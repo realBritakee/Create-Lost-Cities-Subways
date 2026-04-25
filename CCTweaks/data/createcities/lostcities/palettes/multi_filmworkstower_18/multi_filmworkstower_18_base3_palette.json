@@ -1,0 +1,325 @@
+{
+  "name": "multi_filmworkstower_18_base3_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "b",
+      "block": "immersiveengineering:hempcrete"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:lime_concrete"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:sandstone"
+    },
+    {
+      "char": "e",
+      "block": "immersiveengineering:grit_sand"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:sandstone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:hay_block[axis=y]"
+    },
+    {
+      "char": "h",
+      "block": "embellishcraft:sandstone_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "i",
+      "block": "createdeco:zinc_ladder[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "j",
+      "block": "createdeco:zinc_support[waterlogged=false,facing=up]"
+    },
+    {
+      "char": "k",
+      "block": "embellishcraft:sandstone_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "l",
+      "block": "createdeco:industrial_iron_hull[facing=east]"
+    },
+    {
+      "char": "m",
+      "block": "create:cogwheel[waterlogged=false,axis=x]",
+      "tag": {
+        "id": "create:simple_kinetic"
+      }
+    },
+    {
+      "char": "n",
+      "block": "create:shaft[waterlogged=false,axis=x]",
+      "tag": {
+        "id": "create:simple_kinetic"
+      }
+    },
+    {
+      "char": "o",
+      "block": "minecraft:campfire[waterlogged=false,signal_fire=true,facing=east,lit=true]"
+    },
+    {
+      "char": "p",
+      "block": "embellishcraft:basalt_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:polished_deepslate_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "r",
+      "block": "immersiveengineering:slab_storage_lead[type=top,waterlogged=false]"
+    },
+    {
+      "char": "s",
+      "block": "embellishcraft:gray_corrugated_metal_plate_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "t",
+      "block": "createdeco:zinc_catwalk[waterlogged=false,bottom=false]"
+    },
+    {
+      "char": "u",
+      "block": "embellishcraft:sandstone_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "w",
+      "block": "createdeco:zinc_catwalk[waterlogged=false,bottom=true]"
+    },
+    {
+      "char": "x",
+      "block": "buildersdelight:tuff_stairs_6[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "y",
+      "block": "create:polished_cut_tuff_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "A",
+      "block": "immersiveengineering:slab_coke[type=top,waterlogged=false]"
+    },
+    {
+      "char": "B",
+      "block": "create:polished_cut_tuff_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "C",
+      "block": "createdeco:andesite_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=west]"
+    },
+    {
+      "char": "D",
+      "block": "minecraft:polished_deepslate_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "E",
+      "block": "immersiveengineering:thermoelectric_generator"
+    },
+    {
+      "char": "F",
+      "block": "create:contraption_controls[waterlogged=false,open=false,virtual=false,facing=south]",
+      "tag": {
+        "id": "create:contraption_controls"
+      }
+    },
+    {
+      "char": "I",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=east]",
+      "loot": "createcities:multi_filmworkstower_18/base3/lootr_chest"
+    },
+    {
+      "char": "J",
+      "block": "create:gray_seat[waterlogged=false]"
+    },
+    {
+      "char": "K",
+      "block": "create:mechanical_arm[ceiling=false]",
+      "tag": {
+        "id": "create:mechanical_arm"
+      }
+    },
+    {
+      "char": "L",
+      "block": "create:gearbox[axis=x]",
+      "tag": {
+        "id": "create:gearbox"
+      }
+    },
+    {
+      "char": "M",
+      "block": "create:shaft[waterlogged=false,axis=z]",
+      "tag": {
+        "id": "create:simple_kinetic"
+      }
+    },
+    {
+      "char": "N",
+      "block": "create:gearshift[powered=false,axis=z]"
+    },
+    {
+      "char": "O",
+      "block": "create:large_cogwheel[waterlogged=false,axis=x]"
+    },
+    {
+      "char": "P",
+      "block": "create:polished_cut_tuff_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "Q",
+      "block": "embellishcraft:gray_corrugated_metal_plate_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "R",
+      "block": "embellishcraft:gray_corrugated_metal_plate_wall[waterlogged=false,up=false]"
+    },
+    {
+      "char": "S",
+      "block": "minecraft:rail[waterlogged=false,shape=north_south]"
+    },
+    {
+      "char": "T",
+      "block": "create:cart_assembler[waterlogged=false,powered=false,rail_type=regular,backwards=false,shape=north_south]"
+    },
+    {
+      "char": "U",
+      "block": "create:cart_assembler[waterlogged=false,powered=false,rail_type=regular,backwards=true,shape=north_south]"
+    },
+    {
+      "char": "V",
+      "block": "create:polished_cut_tuff_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "W",
+      "block": "buildersdelight:tuff_slab_6[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "X",
+      "block": "buildersdelight:tuff_stairs_6[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "Y",
+      "block": "create:polished_cut_tuff"
+    },
+    {
+      "char": "Z",
+      "block": "createdeco:industrial_iron_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=south]"
+    },
+    {
+      "char": "0",
+      "block": "zombie_extreme:radio_installation[facing=south]"
+    },
+    {
+      "char": "1",
+      "block": "immersiveengineering:slab_coke[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "2",
+      "block": "create:polished_cut_tuff_stairs[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "3",
+      "block": "createdeco:andesite_trapdoor[waterlogged=false,half=bottom,powered=false,open=false,facing=west]"
+    },
+    {
+      "char": "4",
+      "block": "buildersdelight:tuff_6"
+    },
+    {
+      "char": "5",
+      "block": "create:shaft[waterlogged=false,axis=y]",
+      "tag": {
+        "id": "create:simple_kinetic"
+      }
+    },
+    {
+      "char": "6",
+      "block": "create:polished_cut_tuff_stairs[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "7",
+      "block": "createdeco:andesite_mesh_fence[waterlogged=false,up=false]"
+    },
+    {
+      "char": "8",
+      "block": "createdeco:andesite_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=west]"
+    },
+    {
+      "char": "9",
+      "block": "create:cut_tuff_wall[waterlogged=false,up=false]"
+    },
+    {
+      "char": "#",
+      "block": "create:encased_fan[facing=south]"
+    },
+    {
+      "char": "$",
+      "block": "createbigcannons:very_small_nethersteel_cannon_layer[facing=south]",
+      "tag": {
+        "id": "createbigcannons:layered_cannon",
+        "Layers": [
+          {
+            "Shape": "createbigcannons:very_small",
+            "Block": "createbigcannons:very_small_nethersteel_cannon_layer"
+          }
+        ],
+        "Material": "createbigcannons:nethersteel",
+        "Facing": "south"
+      }
+    },
+    {
+      "char": "%",
+      "block": "moa_decor_art:camaradecine[facing=east]"
+    },
+    {
+      "char": "^",
+      "block": "createbigcannons:very_small_nethersteel_cannon_layer[facing=north]",
+      "tag": {
+        "id": "createbigcannons:layered_cannon",
+        "Layers": [
+          {
+            "Shape": "createbigcannons:very_small",
+            "Block": "createbigcannons:very_small_nethersteel_cannon_layer"
+          }
+        ],
+        "Material": "createbigcannons:nethersteel",
+        "Facing": "north"
+      }
+    },
+    {
+      "char": "&",
+      "block": "moa_decor_art:reflector[facing=east]"
+    },
+    {
+      "char": "*",
+      "block": "createbigcannons:nethersteel_cannon_chamber[facing=north]"
+    },
+    {
+      "char": "(",
+      "block": "buildersdelight:tuff_stairs_6[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": ")",
+      "block": "create:polished_cut_tuff_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "+",
+      "block": "createdeco:andesite_catwalk[waterlogged=false,bottom=false]"
+    },
+    {
+      "char": "-",
+      "block": "create:metal_girder[waterlogged=false,bottom=true,z=false,x=false,axis=y,top=true]"
+    },
+    {
+      "char": "[",
+      "block": "createdeco:andesite_trapdoor[waterlogged=false,half=top,powered=false,open=false,facing=south]"
+    }
+  ]
+}

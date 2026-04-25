@@ -1,0 +1,73 @@
+{
+  "name": "multi_filmworkstower_3_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:lime_concrete"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:daylight_detector[power=15,inverted=true]"
+    },
+    {
+      "char": "d",
+      "block": "createdeco:zinc_catwalk_railing[waterlogged=false,west=false,east=false,south=false,north=true]"
+    },
+    {
+      "char": "e",
+      "block": "simplylight:illuminant_panel[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "f",
+      "block": "immersiveengineering:hempcrete"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "h",
+      "block": "createdeco:industrial_iron_support[waterlogged=false,facing=up]"
+    },
+    {
+      "char": "i",
+      "block": "refurbished_furniture:dark_oak_crate[open=false]",
+      "loot": "createcities:multi_filmworkstower_3/base2/dark_oak_crate"
+    },
+    {
+      "char": "j",
+      "block": "apocalypsenow:cardboard_box",
+      "loot": "createcities:multi_filmworkstower_3/base2/dark_oak_crate"
+    },
+    {
+      "char": "k",
+      "block": "apocalypsenow:iron_ladder[facing=south]"
+    },
+    {
+      "char": "l",
+      "block": "apocalypsenow:iron_ladder[facing=north]"
+    },
+    {
+      "char": "m",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=north]",
+      "loot": "createcities:multi_filmworkstower_3/base2/dark_oak_crate"
+    },
+    {
+      "char": "n",
+      "block": "createdeco:industrial_iron_catwalk[waterlogged=false,bottom=false]"
+    },
+    {
+      "char": "o",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=north]",
+      "loot": "createcities:multi_filmworkstower_3/base2/dark_oak_crate"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:smooth_stone"
+    }
+  ]
+}

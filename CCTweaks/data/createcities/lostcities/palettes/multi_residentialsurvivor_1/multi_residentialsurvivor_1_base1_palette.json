@@ -1,0 +1,132 @@
+{
+  "name": "multi_residentialsurvivor_1_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:dirt"
+    },
+    {
+      "char": "b",
+      "block": "quark:dirt_bricks"
+    },
+    {
+      "char": "c",
+      "block": "buildersdelight:cobblestone_1[axis=y]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:farmland[moisture=7]"
+    },
+    {
+      "char": "e",
+      "block": "quark:dirt_bricks_stairs[waterlogged=true,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "f",
+      "block": "quark:dirt_bricks_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:cobblestone"
+    },
+    {
+      "char": "h",
+      "block": "quark:dirt_bricks_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "i",
+      "block": "v_slab_compat:vinery/dirt_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "quark:dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:dead_bush"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:potatoes[age=7]"
+    },
+    {
+      "char": "m",
+      "block": "quark:dark_oak_post[waterlogged=false,connect_west=none,connect_up=other_post,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "n",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=east]",
+      "loot": "createcities:multi_residentialsurvivor_1/base1/lootr_chest"
+    },
+    {
+      "char": "o",
+      "block": "comforts:sleeping_bag_red[waterlogged=false,occupied=false,part=foot,facing=east]",
+      "tag": {
+        "id": "comforts:sleeping_bag"
+      }
+    },
+    {
+      "char": "p",
+      "block": "comforts:sleeping_bag_red[waterlogged=false,occupied=false,part=head,facing=east]",
+      "tag": {
+        "id": "comforts:sleeping_bag"
+      }
+    },
+    {
+      "char": "q",
+      "block": "immersiveengineering:floodlight[waterlogged=false,active=false,facing=up]"
+    },
+    {
+      "char": "r",
+      "block": "quark:dark_oak_ladder[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "s",
+      "block": "v_slab_compat:vinery/dirt_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "t",
+      "block": "embellishcraft:basalt_button[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "u",
+      "block": "embellishcraft:basalt_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "w",
+      "block": "buildersdelight:lantern_5[waterlogged=false,facing=north,face=floor]"
+    },
+    {
+      "char": "x",
+      "block": "v_slab_compat:vinery/dirt_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "y",
+      "block": "quark:dark_oak_post[waterlogged=false,connect_west=none,connect_up=other_post,connect_down=other_post,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "A",
+      "block": "v_slab_compat:vinery/dirt_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "B",
+      "block": "quark:dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=other_post,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "C",
+      "block": "buildersdelight:lantern_5[waterlogged=false,facing=west,face=floor]"
+    },
+    {
+      "char": "D",
+      "block": "embellishcraft:basalt_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "E",
+      "block": "cfm:stripped_dark_oak_table[waterlogged=false]"
+    },
+    {
+      "char": "F",
+      "block": "vinery:dirt_slab[type=top,waterlogged=false]"
+    }
+  ]
+}

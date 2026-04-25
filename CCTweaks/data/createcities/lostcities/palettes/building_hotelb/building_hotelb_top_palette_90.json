@@ -1,0 +1,203 @@
+{
+  "name": "building_hotelb_top_palette_90",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:gray_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:gray_stained_glass"
+    },
+    {
+      "char": "c",
+      "block": "create:cut_calcite"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "e",
+      "block": "immersiveengineering:cokebrick"
+    },
+    {
+      "char": "f",
+      "block": "buildersdelight:dark_oak_planks_1"
+    },
+    {
+      "char": "g",
+      "block": "buildersdelight:dark_oak_stairs_1[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "h",
+      "block": "create:polished_cut_diorite"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:magma_block"
+    },
+    {
+      "char": "j",
+      "block": "buildersdelight:dark_oak_slab_1[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "embellishcraft:smooth_basalt_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "l",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=south]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:coal_block"
+    },
+    {
+      "char": "n",
+      "block": "create:framed_glass_door[half=lower,powered=false,visible=true,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "o",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=east]"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:iron_trapdoor[waterlogged=false,half=bottom,powered=false,open=false,facing=east]"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:iron_trapdoor[waterlogged=false,half=bottom,powered=false,open=false,facing=west]"
+    },
+    {
+      "char": "r",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=west]"
+    },
+    {
+      "char": "s",
+      "block": "create:framed_glass_door[half=lower,powered=false,visible=true,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "t",
+      "block": "immersiveengineering:storage_steel"
+    },
+    {
+      "char": "u",
+      "block": "create:framed_glass_door[half=lower,powered=false,visible=true,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "w",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=north]"
+    },
+    {
+      "char": "x",
+      "block": "moa_decor_bath:toallablancacolg[facing=west]"
+    },
+    {
+      "char": "y",
+      "block": "moa_decor_bath:llavesderegadera[facing=north]"
+    },
+    {
+      "char": "A",
+      "block": "create:framed_glass_door[half=upper,powered=false,visible=true,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "B",
+      "block": "minecraft:candle[waterlogged=false,candles=1,lit=false]"
+    },
+    {
+      "char": "C",
+      "block": "redeco:white_cushion[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "D",
+      "block": "moa_decor_bath:batablanca[facing=north]"
+    },
+    {
+      "char": "E",
+      "block": "redeco:white_cushion[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "F",
+      "block": "create:framed_glass_door[half=upper,powered=false,visible=true,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "I",
+      "block": "minecraft:redstone_wire[power=0]"
+    },
+    {
+      "char": "J",
+      "block": "create:cut_calcite_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "K",
+      "block": "create:framed_glass_door[half=upper,powered=false,visible=true,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "L",
+      "block": "redeco:red_cushion[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "M",
+      "block": "moa_decor_bath:regadera[facing=north]"
+    },
+    {
+      "char": "N",
+      "block": "minecraft:candle[waterlogged=false,candles=2,lit=false]"
+    },
+    {
+      "char": "O",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=east]",
+      "loot": "createcities:building_hotelb/top/dead_body"
+    },
+    {
+      "char": "P",
+      "block": "buildersdelight:dark_oak_slab_1[type=top,waterlogged=false]"
+    },
+    {
+      "char": "Q",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=west]"
+    },
+    {
+      "char": "R",
+      "block": "zombie_extreme:dead_body[facing=south]",
+      "loot": "createcities:building_hotelb/top/dead_body"
+    },
+    {
+      "char": "S",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=north]"
+    },
+    {
+      "char": "T",
+      "block": "create:framed_glass"
+    },
+    {
+      "char": "U",
+      "block": "quark:brown_framed_glass"
+    },
+    {
+      "char": "V",
+      "block": "create:cut_calcite_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "W",
+      "block": "create:cut_calcite_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "X",
+      "block": "create:cut_calcite_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "Y",
+      "block": "createdeco:yellow_iron_lamp[waterlogged=false,inverted=false,facing=east,lit=false]"
+    },
+    {
+      "char": "Z",
+      "block": "createdeco:yellow_iron_lamp[waterlogged=false,inverted=false,facing=south,lit=false]"
+    },
+    {
+      "char": "0",
+      "block": "createdeco:yellow_iron_lamp[waterlogged=false,inverted=true,facing=south,lit=true]"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+	"type": "createcities:abyss_type",
+	"generator": {
+		"type": "lostworlds:lostworlds",
+		"settings": "createcities:abyss_noise_settings",
+		"lwsettings": {
+			"type": "cavespheres",
+			"fog": "None"
+		},
+		"biome_source": {
+			"type": "minecraft:multi_noise",
+			"biomes": [
+				{
+					"biome": "createcities:undiscovered",
+					"parameters": {
+						"temperature": 0,
+						"humidity": 0,
+						"continentalness": 0,
+						"erosion": 0,
+						"weirdness": 0,
+						"depth": 0,
+						"offset": 0
+						}
+				}
+			]
+		}
+	}
+}

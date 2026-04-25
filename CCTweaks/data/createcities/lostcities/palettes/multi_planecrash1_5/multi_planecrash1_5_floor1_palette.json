@@ -1,0 +1,93 @@
+{
+  "name": "multi_planecrash1_5_floor1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:structure_void"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:air"
+    },
+    {
+      "char": "c",
+      "block": "create:polished_cut_calcite_slab[type=top,waterlogged=true]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:bubble_column[drag=true]"
+    },
+    {
+      "char": "e",
+      "block": "buildersdelight:industrial_flat_6[waterlogged=true,facing=north,face=ceiling]"
+    },
+    {
+      "char": "f",
+      "block": "v_slab_compat:create/polished_cut_calcite_vertical_slab[type=north,waterlogged=true]"
+    },
+    {
+      "char": "g",
+      "block": "create:polished_cut_calcite"
+    },
+    {
+      "char": "h",
+      "block": "quark:polished_calcite"
+    },
+    {
+      "char": "i",
+      "block": "quark:polished_calcite_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "buildersdelight:industrial_flat_6[waterlogged=true,facing=west,face=floor]"
+    },
+    {
+      "char": "k",
+      "block": "create:polished_cut_calcite_stairs[waterlogged=true,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "l",
+      "block": "quark:polished_calcite_vertical_slab[type=south,waterlogged=true]"
+    },
+    {
+      "char": "m",
+      "block": "quark:polished_calcite_slab[type=top,waterlogged=true]"
+    },
+    {
+      "char": "n",
+      "block": "v_slab_compat:create/polished_cut_calcite_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "immersiveengineering:coke"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:basalt[axis=z]"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:magma_block"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:smooth_basalt"
+    },
+    {
+      "char": "s",
+      "block": "buildersdelight:industrial_flat_6[waterlogged=false,facing=north,face=floor]"
+    },
+    {
+      "char": "t",
+      "block": "quark:polished_calcite_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "u",
+      "block": "create:polished_cut_calcite_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "v",
+      "block": "create:polished_cut_calcite_slab[type=bottom,waterlogged=false]"
+    }
+  ]
+}

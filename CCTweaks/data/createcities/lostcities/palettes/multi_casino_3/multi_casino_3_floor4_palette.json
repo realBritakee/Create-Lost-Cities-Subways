@@ -1,0 +1,128 @@
+{
+  "name": "multi_casino_3_floor4_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "immersiveengineering:sheetmetal_constantan"
+    },
+    {
+      "char": "b",
+      "block": "buildersdelight:dark_oak_planks_3"
+    },
+    {
+      "char": "c",
+      "block": "immersiveengineering:sheetmetal_copper"
+    },
+    {
+      "char": "d",
+      "block": "immersiveengineering:concrete_pillar"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:quartz_pillar[axis=y]"
+    },
+    {
+      "char": "f",
+      "block": "interiors:brown_floor_chair[waterlogged=false,armrests=both,facing=east,cropped_back=false]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:gray_wool"
+    },
+    {
+      "char": "h",
+      "block": "interiors:brown_floor_chair[waterlogged=false,armrests=both,facing=west,cropped_back=false]"
+    },
+    {
+      "char": "i",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=west]",
+      "loot": "createcities:multi_casino_3/floor10/lootr_chest"
+    },
+    {
+      "char": "j",
+      "block": "create:brass_block"
+    },
+    {
+      "char": "k",
+      "block": "interiors:brown_floor_chair[waterlogged=false,armrests=both,facing=south,cropped_back=false]"
+    },
+    {
+      "char": "l",
+      "block": "refurbished_furniture:red_sofa[facing=west,shape=default]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:gold_block"
+    },
+    {
+      "char": "n",
+      "block": "embellishcraft:dark_oak_terrace_table[waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=south]",
+      "loot": "createcities:multi_casino_3/floor10/lootr_chest"
+    },
+    {
+      "char": "p",
+      "block": "interiors:brown_floor_chair[waterlogged=false,armrests=both,facing=north,cropped_back=false]"
+    },
+    {
+      "char": "q",
+      "block": "refurbished_furniture:red_sofa[facing=south,shape=default]"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:blue_candle[waterlogged=false,candles=3,lit=false]"
+    },
+    {
+      "char": "s",
+      "block": "minecraft:yellow_candle[waterlogged=false,candles=4,lit=false]"
+    },
+    {
+      "char": "t",
+      "block": "minecraft:black_candle[waterlogged=false,candles=3,lit=false]"
+    },
+    {
+      "char": "u",
+      "block": "minecraft:blue_candle[waterlogged=false,candles=4,lit=false]"
+    },
+    {
+      "char": "w",
+      "block": "vinery:noir_wine[facing=east,fake_model=true]",
+      "tag": {
+        "id": "vinery:storage",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "vinery:noir_wine",
+            "tag": {},
+            "Count": 1
+          },
+          {
+            "Slot": 1,
+            "id": "vinery:noir_wine",
+            "tag": {},
+            "Count": 1
+          }
+        ],
+        "size": 3
+      }
+    },
+    {
+      "char": "x",
+      "block": "create:flywheel[axis=y]",
+      "tag": {
+        "id": "create:flywheel"
+      }
+    },
+    {
+      "char": "y",
+      "block": "minecraft:yellow_candle[waterlogged=false,candles=2,lit=false]"
+    },
+    {
+      "char": "A",
+      "block": "minecraft:black_candle[waterlogged=false,candles=4,lit=false]"
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "name": "multi_oasiscondo_8_floor10_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:polished_cut_limestone"
+    },
+    {
+      "char": "b",
+      "block": "v_slab_compat:create/polished_cut_limestone_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:dirt_path"
+    },
+    {
+      "char": "e",
+      "block": "create:tuff_pillar[axis=y]"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:smooth_quartz_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:smooth_quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "embellishcraft:marble_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "l",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "m",
+      "block": "zombie_extreme:shelf[facing=south]"
+    },
+    {
+      "char": "n",
+      "block": "refurbished_furniture:spruce_hedge[waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:spruce_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "p",
+      "block": "quark:spruce_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "q",
+      "block": "moa_decor_bath:lavadoraabierta[facing=east]"
+    },
+    {
+      "char": "r",
+      "block": "quark:stripped_spruce_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "s",
+      "block": "cfm:spruce_hedge[waterlogged=false]"
+    },
+    {
+      "char": "t",
+      "block": "moa_decor_bath:lavadora[facing=east]"
+    },
+    {
+      "char": "u",
+      "block": "quark:spruce_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "w",
+      "block": "another_furniture:oak_shutter[variant=1,waterlogged=false,powered=false,open=false,hinge=left,facing=south,vertical=bottom]"
+    },
+    {
+      "char": "x",
+      "block": "create:framed_glass"
+    },
+    {
+      "char": "y",
+      "block": "apocalypsenow:glass_door[half=lower,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "A",
+      "block": "create:andesite_bars[waterlogged=false]"
+    },
+    {
+      "char": "B",
+      "block": "embellishcraft:smooth_marble_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "C",
+      "block": "embellishcraft:marble_slab[type=double,waterlogged=false]"
+    },
+    {
+      "char": "D",
+      "block": "another_furniture:oak_shutter[variant=1,waterlogged=false,powered=false,open=false,hinge=left,facing=south,vertical=middle]"
+    },
+    {
+      "char": "E",
+      "block": "apocalypsenow:glass_door[half=upper,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "F",
+      "block": "another_furniture:oak_shelf[waterlogged=false,facing=east,horizontal=right]"
+    },
+    {
+      "char": "I",
+      "block": "another_furniture:oak_shelf[waterlogged=false,facing=east,horizontal=middle]"
+    },
+    {
+      "char": "J",
+      "block": "another_furniture:oak_shelf[waterlogged=false,facing=east,horizontal=left]"
+    },
+    {
+      "char": "K",
+      "block": "another_furniture:oak_shutter[variant=1,waterlogged=false,powered=false,open=false,hinge=left,facing=south,vertical=top]"
+    },
+    {
+      "char": "L",
+      "block": "cfm:stripped_oak_blinds[open=true,facing=south,extension=false]"
+    },
+    {
+      "char": "M",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "N",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "healing_charges": 0,
+  "healing_time": 100,
+  "healing_value": 1.5,
+  "recovery_effect_amplifier": 1,
+  "recovery_effect_duration": 100
+}

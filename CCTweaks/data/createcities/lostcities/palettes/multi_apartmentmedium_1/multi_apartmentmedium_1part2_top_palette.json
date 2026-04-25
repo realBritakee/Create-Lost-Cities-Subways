@@ -1,0 +1,17 @@
+{
+  "name": "multi_apartmentmedium_1part2_top_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:smooth_marble_wall[waterlogged=false,up=false]"
+    },
+    {
+      "char": "b",
+      "block": "create:vertical_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:smooth_marble_wall[waterlogged=false,up=true]"
+    }
+  ]
+}

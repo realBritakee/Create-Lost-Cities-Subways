@@ -1,0 +1,55 @@
+{
+  "name": "multi_farmhouse1_1_floor1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:dirt"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:dark_oak_fence[waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:air"
+    },
+    {
+      "char": "e",
+      "block": "biomesoplenty:barley[half=lower]"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:dark_oak_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "g",
+      "block": "quark:crimson_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:dark_oak_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "i",
+      "block": "biomesoplenty:barley[half=upper]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:zombie_head[rotation=4]",
+      "tag": {
+        "id": "minecraft:skull"
+      }
+    },
+    {
+      "char": "k",
+      "block": "minecraft:zombie_head[rotation=12]",
+      "tag": {
+        "id": "minecraft:skull"
+      }
+    }
+  ]
+}

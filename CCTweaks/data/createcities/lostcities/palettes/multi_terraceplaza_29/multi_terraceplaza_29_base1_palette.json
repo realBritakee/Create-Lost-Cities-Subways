@@ -1,0 +1,213 @@
+{
+  "name": "multi_terraceplaza_29_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:limestone_pillar[axis=y]"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:gneiss_paving"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "e",
+      "block": "biomesoplenty:black_sandstone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "biomesoplenty:black_sandstone_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "g",
+      "block": "create:shaft[waterlogged=false,axis=y]",
+      "tag": {
+        "id": "create:simple_kinetic"
+      }
+    },
+    {
+      "char": "h",
+      "block": "createdeco:industrial_iron_support[waterlogged=false,facing=up]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "j",
+      "block": "embellishcraft:air_duct"
+    },
+    {
+      "char": "k",
+      "block": "apocalypsenow:cardboard_box"
+    },
+    {
+      "char": "l",
+      "block": "embellishcraft:marble_ornament"
+    },
+    {
+      "char": "m",
+      "block": "buildersdelight:industrial_flat_8[waterlogged=false,facing=north,face=floor]"
+    },
+    {
+      "char": "n",
+      "block": "embellishcraft:warning_white_steel_door[half=lower,powered=false,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "o",
+      "block": "immersiveengineering:capacitor_mv"
+    },
+    {
+      "char": "p",
+      "block": "create:andesite_bars[waterlogged=false]"
+    },
+    {
+      "char": "q",
+      "block": "create:gearbox[axis=z]",
+      "tag": {
+        "id": "create:gearbox"
+      }
+    },
+    {
+      "char": "r",
+      "block": "create:stressometer[axis_along_first=true,facing=up]"
+    },
+    {
+      "char": "s",
+      "block": "create:framed_glass_door[half=lower,powered=false,visible=true,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "t",
+      "block": "minecraft:iron_door[half=lower,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "u",
+      "block": "embellishcraft:warning_white_steel_door[half=upper,powered=false,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "w",
+      "block": "create:gantry_shaft[powered=false,part=start,facing=up]",
+      "tag": {
+        "id": "create:gantry_shaft"
+      }
+    },
+    {
+      "char": "x",
+      "block": "create:framed_glass_door[half=upper,powered=false,visible=true,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "y",
+      "block": "minecraft:iron_door[half=upper,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "A",
+      "block": "createdeco:decal_electrical[facing=west,face=wall]"
+    },
+    {
+      "char": "B",
+      "block": "immersiveengineering:sheetmetal_iron"
+    },
+    {
+      "char": "C",
+      "block": "immersiveengineering:connector_mv[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "D",
+      "block": "biomesoplenty:black_sandstone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "E",
+      "block": "buildersdelight:industrial_flat_2[state=on,waterlogged=false,facing=west,face=ceiling]"
+    },
+    {
+      "char": "F",
+      "block": "buildersdelight:industrial_flat_2[state=off,waterlogged=false,facing=west,face=ceiling]"
+    },
+    {
+      "char": "I",
+      "block": "create:gantry_shaft[powered=false,part=end,facing=up]",
+      "tag": {
+        "id": "create:gantry_shaft"
+      }
+    },
+    {
+      "char": "J",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "K",
+      "block": "embellishcraft:vent_air_duct[facing=down]"
+    },
+    {
+      "char": "L",
+      "block": "buildersdelight:dark_oak_planks_3"
+    },
+    {
+      "char": "M",
+      "block": "embellishcraft:grid_air_duct[facing=down]"
+    },
+    {
+      "char": "N",
+      "block": "biomesoplenty:black_sandstone_stairs[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "O",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:edge_light_top[waterlogged=false]"
+        },
+        {
+          "random": 42,
+          "block": "minecraft:air"
+        }
+      ]
+    },
+    {
+      "char": "P",
+      "block": "buildersdelight:industrial_2[state=on]"
+    },
+    {
+      "char": "Q",
+      "block": "create:cogwheel[waterlogged=false,axis=y]",
+      "tag": {
+        "id": "create:simple_kinetic"
+      }
+    },
+    {
+      "char": "R",
+      "block": "create:layered_limestone"
+    },
+    {
+      "char": "S",
+      "block": "create:polished_cut_deepslate"
+    },
+    {
+      "char": "T",
+      "block": "biomesoplenty:black_sandstone_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "U",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "V",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "W",
+      "block": "simplylight:illuminant_orange_block_on[on=true]"
+    },
+    {
+      "char": "X",
+      "block": "minecraft:grass_block[snowy=false]"
+    }
+  ]
+}

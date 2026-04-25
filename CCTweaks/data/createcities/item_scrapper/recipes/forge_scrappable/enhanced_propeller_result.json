@@ -1,0 +1,17 @@
+{
+  "immersive_aircraft:enhanced_propeller": [
+    {
+      "roundingType": "STANDARD",
+      "requiredHits": 1.0,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "autoGenerateFromRecipe": true,
+        "recipeId": "immersive_aircraft:enhanced_propeller",
+        "returnAmount": {
+          "min": 30.0,
+          "max": 70.0
+        }
+      }
+    }
+  ]
+}

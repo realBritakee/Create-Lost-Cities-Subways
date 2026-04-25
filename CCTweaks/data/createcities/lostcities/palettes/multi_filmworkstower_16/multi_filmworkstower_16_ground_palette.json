@@ -1,0 +1,62 @@
+{
+  "name": "multi_filmworkstower_16_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:oak_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "refueled:side_corner[color=white,facing=west]"
+    },
+    {
+      "char": "g",
+      "block": "refueled:side_corner[color=white,facing=north]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:command_block[facing=up,conditional=false]",
+      "tag": {
+        "conditionMet": 1,
+        "auto": 1,
+        "Command": "spawnCarBikeOrClassic"
+      }
+    },
+    {
+      "char": "i",
+      "block": "quark:oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "j",
+      "block": "refueled:side_corner[color=white,facing=south]"
+    },
+    {
+      "char": "k",
+      "block": "refueled:side_corner[color=white,facing=east]"
+    },
+    {
+      "char": "l",
+      "block": "quark:oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "m",
+      "block": "cfm:oak_hedge[waterlogged=false]"
+    }
+  ]
+}

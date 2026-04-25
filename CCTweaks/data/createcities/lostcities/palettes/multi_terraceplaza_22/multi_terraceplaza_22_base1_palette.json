@@ -1,0 +1,148 @@
+{
+  "name": "multi_terraceplaza_22_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:limestone_pillar[axis=y]"
+    },
+    {
+      "char": "b",
+      "block": "biomesoplenty:black_sandstone_stairs[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "c",
+      "block": "biomesoplenty:black_sandstone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:gneiss_paving"
+    },
+    {
+      "char": "f",
+      "block": "embellishcraft:marble_ornament"
+    },
+    {
+      "char": "g",
+      "block": "biomesoplenty:fir_planks"
+    },
+    {
+      "char": "h",
+      "block": "create:display_link[powered=false,facing=west]",
+      "tag": {
+        "id": "create:display_link"
+      }
+    },
+    {
+      "char": "i",
+      "block": "refueled:zebra[color=white,facing=west]"
+    },
+    {
+      "char": "j",
+      "block": "buildersdelight:industrial_flat_8[waterlogged=false,facing=north,face=floor]"
+    },
+    {
+      "char": "k",
+      "block": "create:andesite_bars[waterlogged=false]"
+    },
+    {
+      "char": "l",
+      "block": "biomesoplenty:black_sandstone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "m",
+      "block": "biomesoplenty:black_sandstone_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "n",
+      "block": "embellishcraft:smooth_marble_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "p",
+      "block": "apocalypsenow:glass_door[half=lower,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "q",
+      "block": "create:framed_glass"
+    },
+    {
+      "char": "r",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=north]"
+    },
+    {
+      "char": "s",
+      "block": "buildersdelight:industrial_flat_5[waterlogged=false,facing=west,face=wall]"
+    },
+    {
+      "char": "t",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "u",
+      "block": "create:framed_glass_door[half=lower,powered=false,visible=true,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "w",
+      "block": "create:framed_glass_door[half=lower,powered=false,visible=true,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "x",
+      "block": "apocalypsenow:glass_door[half=upper,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "y",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "A",
+      "block": "create:framed_glass_door[half=upper,powered=false,visible=true,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "B",
+      "block": "create:framed_glass_door[half=upper,powered=false,visible=true,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "C",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=north,vertical=single]"
+    },
+    {
+      "char": "D",
+      "block": "buildersdelight:industrial_flat_7[waterlogged=false,facing=south,face=wall,lit=false]"
+    },
+    {
+      "char": "E",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=true]"
+    },
+    {
+      "char": "F",
+      "block": "buildersdelight:dark_oak_planks_3"
+    },
+    {
+      "char": "I",
+      "block": "embellishcraft:smooth_marble_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "J",
+      "block": "create:layered_limestone"
+    },
+    {
+      "char": "K",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "L",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "M",
+      "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+    }
+  ]
+}

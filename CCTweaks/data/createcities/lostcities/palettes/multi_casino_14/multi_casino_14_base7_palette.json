@@ -1,0 +1,102 @@
+{
+  "name": "multi_casino_14_base7_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:stone_slab[type=double,waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:dark_oak_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:quartz_pillar[axis=y]"
+    },
+    {
+      "char": "e",
+      "block": "buildersdelight:industrial_flat_7[waterlogged=false,facing=east,face=ceiling,lit=false]"
+    },
+    {
+      "char": "f",
+      "block": "immersiveengineering:concrete_pillar"
+    },
+    {
+      "char": "g",
+      "block": "buildersdelight:industrial_flat_7[waterlogged=false,facing=north,face=wall,lit=false]"
+    },
+    {
+      "char": "h",
+      "block": "buildersdelight:industrial_flat_7[waterlogged=false,facing=south,face=wall,lit=false]"
+    },
+    {
+      "char": "i",
+      "block": "simplylight:lightbulb[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "j",
+      "block": "quark:white_corundum_cluster[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:note_block[powered=false,instrument=harp,note=0]"
+    },
+    {
+      "char": "l",
+      "block": "quark:white_corundum_pane[waterlogged=false]"
+    },
+    {
+      "char": "m",
+      "block": "quark:white_corundum"
+    },
+    {
+      "char": "n",
+      "block": "buildersdelight:industrial_flat_7[waterlogged=false,facing=east,face=floor,lit=false]"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "p",
+      "block": "create:polished_cut_limestone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "q",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:edge_light_top[waterlogged=false]"
+        },
+        {
+          "random": 42,
+          "block": "minecraft:air"
+        }
+      ]
+    },
+    {
+      "char": "r",
+      "block": "minecraft:end_rod[facing=down]"
+    },
+    {
+      "char": "s",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "t",
+      "block": "simplylight:illuminant_brown_block_on[on=true]"
+    },
+    {
+      "char": "u",
+      "block": "minecraft:dark_oak_trapdoor[waterlogged=false,half=top,powered=false,open=false,facing=east]"
+    },
+    {
+      "char": "w",
+      "block": "quark:black_corundum"
+    }
+  ]
+}

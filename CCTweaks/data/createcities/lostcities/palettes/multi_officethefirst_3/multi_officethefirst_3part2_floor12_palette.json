@@ -1,0 +1,9 @@
+{
+  "name": "multi_officethefirst_3part2_floor12_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:polished_cut_scorchia_wall[waterlogged=false,up=true]"
+    }
+  ]
+}

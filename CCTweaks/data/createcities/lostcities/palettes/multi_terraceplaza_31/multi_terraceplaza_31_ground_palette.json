@@ -1,0 +1,336 @@
+{
+  "name": "multi_terraceplaza_31_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "c",
+      "block": "biomesoplenty:fir_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:gneiss_paving"
+    },
+    {
+      "char": "e",
+      "block": "create:layered_limestone"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:dirt_path"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "i",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:dirt"
+    },
+    {
+      "char": "k",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "l",
+      "block": "create:limestone_pillar[axis=y]"
+    },
+    {
+      "char": "m",
+      "block": "biomesoplenty:fir_pressure_plate[powered=false]"
+    },
+    {
+      "char": "n",
+      "block": "embellishcraft:gneiss_paving_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "o",
+      "block": "biomesoplenty:fir_planks"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "q",
+      "block": "moa_decor_science:camahblanca[facing=north]"
+    },
+    {
+      "char": "r",
+      "block": "buildersdelight:glass_pane_1[waterlogged=false]"
+    },
+    {
+      "char": "s",
+      "block": "refurbished_furniture:dark_oak_hedge[waterlogged=false]"
+    },
+    {
+      "char": "t",
+      "block": "minecraft:dark_oak_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "u",
+      "block": "moa_decor_science:jeringa[facing=north]"
+    },
+    {
+      "char": "w",
+      "block": "minecraft:stripped_dark_oak_log[axis=y]"
+    },
+    {
+      "char": "x",
+      "block": "moa_decor_science:sueroazulclaro[facing=north]"
+    },
+    {
+      "char": "y",
+      "block": "moa_decor_science:lectordesignosvitales[facing=north]"
+    },
+    {
+      "char": "A",
+      "block": "cfm:stripped_dark_oak_upgraded_fence[waterlogged=false]"
+    },
+    {
+      "char": "B",
+      "block": "create:polished_cut_deepslate_wall[waterlogged=false,up=false]"
+    },
+    {
+      "char": "C",
+      "block": "quark:dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "D",
+      "block": "minecraft:emerald_ore"
+    },
+    {
+      "char": "E",
+      "block": "apocalypsenow:ice[waterlogged=false,facing=east]",
+      "loot": "createcities:multi_terraceplaza_31/ground/ice"
+    },
+    {
+      "char": "F",
+      "block": "apocalypsenow:pack_of_canned_melon[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "I",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=south]",
+      "loot": "createcities:multi_terraceplaza_31/ground/lootr_chest_type_single_waterlogged_false_facing_south"
+    },
+    {
+      "char": "J",
+      "block": "minecraft:mangrove_door[half=lower,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "K",
+      "block": "minecraft:mangrove_door[half=lower,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "L",
+      "block": "minecraft:mangrove_door[half=lower,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "M",
+      "block": "minecraft:cauldron"
+    },
+    {
+      "char": "N",
+      "block": "refurbished_furniture:mangrove_kitchen_drawer[open=false,facing=west]",
+      "loot": "createcities:multi_terraceplaza_31/ground/mangrove_kitchen_drawer"
+    },
+    {
+      "char": "O",
+      "block": "refurbished_furniture:mangrove_kitchen_sink[facing=east]"
+    },
+    {
+      "char": "P",
+      "block": "refurbished_furniture:recycle_bin[open=false,facing=west]"
+    },
+    {
+      "char": "Q",
+      "block": "refurbished_furniture:dark_stove[powered=false,open=false,facing=south,lit=false]"
+    },
+    {
+      "char": "R",
+      "block": "refurbished_furniture:dark_freezer[open=false,facing=south]"
+    },
+    {
+      "char": "S",
+      "block": "another_furniture:dark_oak_table[leg_2=false,waterlogged=false,leg_4=true,leg_1=false,facing=south,update=false,leg_3=true]"
+    },
+    {
+      "char": "T",
+      "block": "another_furniture:dark_oak_table[leg_2=true,waterlogged=false,leg_4=false,leg_1=true,facing=south,update=false,leg_3=false]"
+    },
+    {
+      "char": "U",
+      "block": "minecraft:dark_oak_planks"
+    },
+    {
+      "char": "V",
+      "block": "apocalypsenow:medical_storage[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "W",
+      "block": "minecraft:white_stained_glass"
+    },
+    {
+      "char": "X",
+      "block": "minecraft:white_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "Y",
+      "block": "simplylight:lightbulb[waterlogged=false,facing=up]"
+    },
+    {
+      "char": "Z",
+      "block": "minecraft:light_gray_stained_glass"
+    },
+    {
+      "char": "0",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "1",
+      "block": "apocalypsenow:pack_of_canned_melon[type=double,waterlogged=false]"
+    },
+    {
+      "char": "2",
+      "block": "minecraft:mangrove_door[half=upper,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "3",
+      "block": "minecraft:mangrove_door[half=upper,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "4",
+      "block": "minecraft:mangrove_door[half=upper,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "5",
+      "block": "refurbished_furniture:dark_microwave[open=false,facing=west]"
+    },
+    {
+      "char": "6",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=east]",
+      "loot": "createcities:multi_terraceplaza_31/ground/lootr_chest_type_single_waterlogged_false_facing_east"
+    },
+    {
+      "char": "7",
+      "block": "refurbished_furniture:mangrove_lattice_fence_gate[in_wall=false,powered=false,open=false,facing=east]"
+    },
+    {
+      "char": "8",
+      "block": "refurbished_furniture:frying_pan[facing=west,lit=false]"
+    },
+    {
+      "char": "9",
+      "block": "refurbished_furniture:dark_fridge[open=false,facing=south]",
+      "loot": "createcities:multi_terraceplaza_31/ground/dark_fridge"
+    },
+    {
+      "char": "#",
+      "block": "bakery:cake_display[type=middle,facing=south]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [
+          {
+            "Slot": 1,
+            "id": "bakery:sweetberry_cupcake",
+            "Count": 1
+          },
+          {
+            "Slot": 2,
+            "id": "bakery:sweetberry_cupcake",
+            "Count": 1
+          },
+          {
+            "Slot": 3,
+            "id": "bakery:sweetberry_cupcake",
+            "Count": 1
+          },
+          {
+            "Slot": 5,
+            "id": "bakery:sweetberry_cupcake",
+            "Count": 1
+          }
+        ],
+        "size": 6
+      }
+    },
+    {
+      "char": "$",
+      "block": "bakery:cake_display[type=left,facing=south]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "bakery:apple_cupcake",
+            "Count": 1
+          },
+          {
+            "Slot": 2,
+            "id": "bakery:apple_cupcake",
+            "Count": 1
+          },
+          {
+            "Slot": 4,
+            "id": "bakery:apple_cupcake",
+            "Count": 1
+          },
+          {
+            "Slot": 5,
+            "id": "bakery:apple_cupcake",
+            "Count": 1
+          }
+        ],
+        "size": 6
+      }
+    },
+    {
+      "char": "%",
+      "block": "bakery:jar[stack=2,facing=east]"
+    },
+    {
+      "char": "^",
+      "block": "minecraft:iron_trapdoor[waterlogged=false,half=top,powered=false,open=false,facing=north]"
+    },
+    {
+      "char": "&",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "*",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "(",
+      "block": "refurbished_furniture:dark_range_hood[powered=false,facing=south]"
+    },
+    {
+      "char": ")",
+      "block": "refurbished_furniture:white_cooler[open=false,facing=south]",
+      "loot": "createcities:multi_terraceplaza_31/ground/white_cooler"
+    },
+    {
+      "char": "+",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=north]",
+      "loot": "createcities:multi_terraceplaza_31/ground/lootr_chest_type_single_waterlogged_false_facing_north"
+    },
+    {
+      "char": "-",
+      "block": "cfm:stripped_dark_oak_blinds[open=true,facing=east,extension=true]"
+    }
+  ]
+}

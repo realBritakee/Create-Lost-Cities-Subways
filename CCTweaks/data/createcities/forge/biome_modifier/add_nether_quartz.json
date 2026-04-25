@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": [ "biomesoplenty:volcanic_plains", "biomesoplenty:volcano" ],
+  "features": "createcities:nether_quartz",
+  "step": "underground_ores"
+}

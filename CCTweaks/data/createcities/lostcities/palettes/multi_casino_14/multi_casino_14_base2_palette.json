@@ -1,0 +1,203 @@
+{
+  "name": "multi_casino_14_base2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:red_wool"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:polished_diorite"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:stone_slab[type=double,waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:quartz_pillar[axis=y]"
+    },
+    {
+      "char": "h",
+      "block": "immersiveengineering:concrete_pillar"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:dark_oak_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "j",
+      "block": "buildersdelight:dark_oak_chair_2"
+    },
+    {
+      "char": "k",
+      "block": "create:contraption_controls[waterlogged=false,open=false,virtual=false,facing=west]",
+      "tag": {
+        "id": "create:contraption_controls"
+      }
+    },
+    {
+      "char": "l",
+      "block": "create:andesite_casing"
+    },
+    {
+      "char": "m",
+      "block": "create:andesite_alloy_block"
+    },
+    {
+      "char": "n",
+      "block": "create:contraption_controls[waterlogged=false,open=false,virtual=false,facing=east]",
+      "tag": {
+        "id": "create:contraption_controls"
+      }
+    },
+    {
+      "char": "o",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "p",
+      "block": "another_furniture:green_tall_stool[waterlogged=false]"
+    },
+    {
+      "char": "q",
+      "block": "moa_decor_art:maquinadediscos[facing=west]"
+    },
+    {
+      "char": "r",
+      "block": "create:contraption_controls[waterlogged=false,open=false,virtual=false,facing=north]",
+      "tag": {
+        "id": "create:contraption_controls"
+      }
+    },
+    {
+      "char": "s",
+      "block": "create:contraption_controls[waterlogged=false,open=false,virtual=false,facing=south]",
+      "tag": {
+        "id": "create:contraption_controls"
+      }
+    },
+    {
+      "char": "t",
+      "block": "create:hand_crank[waterlogged=false,facing=north]",
+      "tag": {
+        "id": "create:hand_crank"
+      }
+    },
+    {
+      "char": "u",
+      "block": "create:hand_crank[waterlogged=false,facing=south]",
+      "tag": {
+        "id": "create:hand_crank"
+      }
+    },
+    {
+      "char": "w",
+      "block": "minecraft:acacia_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=west]"
+    },
+    {
+      "char": "x",
+      "block": "create:gearshift[powered=false,axis=z]"
+    },
+    {
+      "char": "y",
+      "block": "minecraft:acacia_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=east]"
+    },
+    {
+      "char": "A",
+      "block": "minecraft:green_candle[waterlogged=false,candles=2,lit=false]"
+    },
+    {
+      "char": "B",
+      "block": "minecraft:red_candle[waterlogged=false,candles=3,lit=false]"
+    },
+    {
+      "char": "C",
+      "block": "minecraft:red_candle[waterlogged=false,candles=1,lit=false]"
+    },
+    {
+      "char": "D",
+      "block": "simplylight:illuminant_panel[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "E",
+      "block": "minecraft:blue_candle[waterlogged=false,candles=2,lit=false]"
+    },
+    {
+      "char": "F",
+      "block": "simplylight:illuminant_panel[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "I",
+      "block": "simplylight:illuminant_panel[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "J",
+      "block": "simplylight:illuminant_panel[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "K",
+      "block": "minecraft:red_candle[waterlogged=false,candles=2,lit=false]"
+    },
+    {
+      "char": "L",
+      "block": "create:display_board[waterlogged=false,up=false,facing=east,down=false]"
+    },
+    {
+      "char": "M",
+      "block": "create:display_board[waterlogged=false,up=false,facing=west,down=false]"
+    },
+    {
+      "char": "N",
+      "block": "quark:iron_button[powered=false,facing=north,face=wall]"
+    },
+    {
+      "char": "O",
+      "block": "quark:iron_button[powered=false,facing=west,face=wall]"
+    },
+    {
+      "char": "P",
+      "block": "quark:iron_button[powered=false,facing=east,face=wall]"
+    },
+    {
+      "char": "Q",
+      "block": "quark:iron_button[powered=false,facing=south,face=wall]"
+    },
+    {
+      "char": "R",
+      "block": "simplylight:edge_light[waterlogged=false,west=false,east=false,south=false,north=false]"
+    },
+    {
+      "char": "S",
+      "block": "quark:dark_oak_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "T",
+      "block": "quark:dark_oak_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "U",
+      "block": "quark:dark_oak_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "V",
+      "block": "quark:dark_oak_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "W",
+      "block": "simplylight:illuminant_panel[waterlogged=false,facing=up]"
+    }
+  ]
+}

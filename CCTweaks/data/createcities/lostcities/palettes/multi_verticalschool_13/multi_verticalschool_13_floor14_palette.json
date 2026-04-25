@@ -1,0 +1,53 @@
+{
+  "name": "multi_verticalschool_13_floor14_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=north,vertical=single]"
+    },
+    {
+      "char": "b",
+      "block": "quark:polished_tuff"
+    },
+    {
+      "char": "c",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=right,facing=north,vertical=single]"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:smooth_gneiss"
+    },
+    {
+      "char": "e",
+      "block": "createdeco:zinc_support_wedge[waterlogged=false,facing=south,orientation=1]"
+    },
+    {
+      "char": "f",
+      "block": "createdeco:zinc_support_wedge[waterlogged=false,facing=north,orientation=1]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:note_block[powered=false,instrument=harp,note=0]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:note_block[powered=false,instrument=bass,note=0]"
+    },
+    {
+      "char": "i",
+      "block": "buildersdelight:dark_oak_slab_3[type=top,waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "k",
+      "block": "buildersdelight:dark_oak_planks_3"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:grass_block[snowy=false]"
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "name": "multi_courtyardofficetower_10_floor15_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:birch_planks"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:gray_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:black_stained_glass"
+    },
+    {
+      "char": "h",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=right,facing=south,vertical=top]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:gray_stained_glass"
+    },
+    {
+      "char": "k",
+      "block": "refurbished_furniture:spruce_chair[facing=north,tucked=false]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:stripped_spruce_log[axis=y]"
+    },
+    {
+      "char": "m",
+      "block": "refinedstorage:disk_drive[direction=east]"
+    },
+    {
+      "char": "n",
+      "block": "cfm:stripped_spruce_chair[facing=north]"
+    },
+    {
+      "char": "o",
+      "block": "refurbished_furniture:spruce_chair[facing=west,tucked=false]"
+    },
+    {
+      "char": "p",
+      "block": "refurbished_furniture:spruce_table[west=false,east=false,south=false,north=false]"
+    },
+    {
+      "char": "q",
+      "block": "refurbished_furniture:spruce_chair[facing=east,tucked=false]"
+    },
+    {
+      "char": "r",
+      "block": "refinedstorage:machine_casing"
+    },
+    {
+      "char": "s",
+      "block": "immersiveengineering:sheetmetal_steel"
+    },
+    {
+      "char": "t",
+      "block": "refurbished_furniture:birch_desk[left=false,right=true,facing=south]"
+    },
+    {
+      "char": "u",
+      "block": "refurbished_furniture:birch_desk[left=true,right=false,facing=south]"
+    },
+    {
+      "char": "w",
+      "block": "refurbished_furniture:spruce_chair[facing=south,tucked=false]"
+    },
+    {
+      "char": "x",
+      "block": "minecraft:stripped_birch_log[axis=y]"
+    },
+    {
+      "char": "y",
+      "block": "refinedstorage:yellow_crafter[direction=up,connected=false]"
+    },
+    {
+      "char": "A",
+      "block": "refurbished_furniture:light_gray_sofa[facing=north,shape=left]"
+    },
+    {
+      "char": "B",
+      "block": "refurbished_furniture:light_gray_sofa[facing=north,shape=right]"
+    },
+    {
+      "char": "C",
+      "block": "refurbished_furniture:light_gray_sofa[facing=north,shape=default]"
+    },
+    {
+      "char": "D",
+      "block": "cfm:stripped_spruce_table[waterlogged=false]"
+    },
+    {
+      "char": "E",
+      "block": "cfm:stripped_spruce_chair[facing=west]"
+    },
+    {
+      "char": "F",
+      "block": "refurbished_furniture:birch_desk[left=true,right=false,facing=east]"
+    },
+    {
+      "char": "I",
+      "block": "refurbished_furniture:white_sofa[facing=east,shape=left]"
+    },
+    {
+      "char": "J",
+      "block": "refurbished_furniture:birch_desk[left=false,right=true,facing=east]"
+    },
+    {
+      "char": "K",
+      "block": "cfm:stripped_spruce_coffee_table[waterlogged=false,tall=false]"
+    },
+    {
+      "char": "L",
+      "block": "refurbished_furniture:white_sofa[facing=east,shape=middle]"
+    },
+    {
+      "char": "M",
+      "block": "refurbished_furniture:white_sofa[facing=east,shape=right]"
+    },
+    {
+      "char": "N",
+      "block": "minecraft:spruce_button[powered=false,facing=north,face=wall]"
+    },
+    {
+      "char": "O",
+      "block": "create:andesite_door[half=lower,powered=false,visible=true,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "P",
+      "block": "create:andesite_door[half=lower,powered=false,visible=true,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "Q",
+      "block": "refurbished_furniture:light_gray_sofa[facing=east,shape=default]"
+    },
+    {
+      "char": "R",
+      "block": "quark:spruce_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "S",
+      "block": "minecraft:spruce_fence[waterlogged=false]"
+    },
+    {
+      "char": "T",
+      "block": "minecraft:spruce_pressure_plate[powered=false]"
+    },
+    {
+      "char": "U",
+      "block": "another_furniture:spruce_flower_box[attached=false,facing=north,horizontal=middle]"
+    },
+    {
+      "char": "V",
+      "block": "another_furniture:spruce_flower_box[attached=false,facing=north,horizontal=left]"
+    },
+    {
+      "char": "W",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=right,facing=north,vertical=bottom]"
+    },
+    {
+      "char": "X",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "Y",
+      "block": "quark:spruce_bookshelf"
+    },
+    {
+      "char": "Z",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=east]",
+      "loot": "createcities:multi_courtyardofficetower_6/floor15/spruce_drawer"
+    },
+    {
+      "char": "0",
+      "block": "refinedstorage:portable_grid[direction=north,disk_state=none,active=false]"
+    },
+    {
+      "char": "1",
+      "block": "quark:birch_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "2",
+      "block": "moa_decor_science:libro[facing=west]"
+    },
+    {
+      "char": "3",
+      "block": "refinedstorage:portable_grid[direction=west,disk_state=none,active=false]"
+    },
+    {
+      "char": "4",
+      "block": "moa_decor_science:documentos[facing=west]"
+    },
+    {
+      "char": "5",
+      "block": "create:andesite_door[half=upper,powered=false,visible=true,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "6",
+      "block": "create:andesite_door[half=upper,powered=false,visible=true,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "7",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=right,facing=north,vertical=top]"
+    },
+    {
+      "char": "8",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=right,facing=north,vertical=single]"
+    },
+    {
+      "char": "9",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=left,facing=north,vertical=single]"
+    },
+    {
+      "char": "#",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "$",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=right,facing=south,vertical=bottom]"
+    },
+    {
+      "char": "%",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "^",
+      "block": "simplylight:illuminant_slab[waterlogged=false,facing=down]"
+    }
+  ]
+}

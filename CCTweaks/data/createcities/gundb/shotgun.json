@@ -1,0 +1,15 @@
+{
+  "RepairItem": "createcities:shotgun_assembly_parts",
+  "MaxDurability": 400,
+  "RepairCost": 2,
+  "XpCost": 5,
+  "Jam": false,
+  "FireOnZero": true,
+  "Stats": [
+    {
+      "Type": ["Damage", "AmmoSpeed", "ArmorIgnore", "Inaccuracy", "Headshot", "Pierce", "RPM", "Knockback"],
+      "ReductionThreshold": 0.3,
+      "MaxReduction": 0.5
+    }
+  ]
+}

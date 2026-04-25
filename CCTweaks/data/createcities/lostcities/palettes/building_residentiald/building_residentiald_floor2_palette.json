@@ -1,0 +1,155 @@
+{
+  "name": "building_residentiald_floor2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:cut_calcite"
+    },
+    {
+      "char": "b",
+      "block": "create:dark_oak_window_pane[waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "refurbished_furniture:light_lightswitch[enabled=false,powered=false,facing=south,face=wall]"
+    },
+    {
+      "char": "d",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=north]",
+      "loot": "createcities:building_residentiald/floor2/lootr_chest"
+    },
+    {
+      "char": "e",
+      "block": "moa_decor_art:maquinadecoser[facing=west]"
+    },
+    {
+      "char": "f",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:bricks"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:lantern[waterlogged=false,hanging=true]"
+    },
+    {
+      "char": "i",
+      "block": "quark:dark_oak_bookshelf"
+    },
+    {
+      "char": "j",
+      "block": "create:framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:chain[waterlogged=false,axis=y]"
+    },
+    {
+      "char": "l",
+      "block": "quark:dark_oak_ladder[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:daylight_detector[power=12,inverted=false]"
+    },
+    {
+      "char": "n",
+      "block": "refurbished_furniture:light_lightswitch[enabled=false,powered=false,facing=west,face=wall]"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=top,facing=west,shape=outer_left]"
+    },
+    {
+      "char": "s",
+      "block": "refurbished_furniture:dark_ceiling_light[powered=false,facing=south,face=ceiling]"
+    },
+    {
+      "char": "t",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "u",
+      "block": "minecraft:smooth_stone_slab[type=double,waterlogged=false]"
+    },
+    {
+      "char": "w",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "x",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=bottom,facing=north,shape=inner_left]"
+    },
+    {
+      "char": "y",
+      "block": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "A",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "B",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "C",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "D",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=bottom,facing=north,shape=inner_right]"
+    },
+    {
+      "char": "E",
+      "block": "minecraft:dark_oak_planks"
+    },
+    {
+      "char": "F",
+      "block": "apocalypsenow:safe[facing=south]",
+      "loot": "createcities:building_residentiald/floor2/safe"
+    },
+    {
+      "char": "I",
+      "block": "minecraft:lantern[waterlogged=false,hanging=false]"
+    },
+    {
+      "char": "J",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=south,vertical=single]"
+    },
+    {
+      "char": "K",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=right,facing=south,vertical=single]"
+    },
+    {
+      "char": "L",
+      "block": "refurbished_furniture:dark_ceiling_light[powered=false,facing=east,face=ceiling]"
+    },
+    {
+      "char": "M",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=right,facing=north,vertical=single]"
+    },
+    {
+      "char": "N",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=north,vertical=single]"
+    },
+    {
+      "char": "O",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=bottom,facing=east,shape=inner_left]"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "replace": true,
+  "values": [
+    "undead_revamp2:bomber",
+    "undead_revamp2:thehunter",
+    "undead_revamp2:thesmoker",
+    "undead_revamp2:the_moonflower",
+    "undead_revamp2:thepregnant",
+    "undead_revamp2:theswarmer",
+    "undead_revamp2:theskeeper",
+    "undead_revamp2:thesomnolence",
+    "undead_revamp2:thelurker",
+    "undead_revamp2:thegliter",
+    "undead_revamp2:sucker",
+    "undead_revamp2:bigsucker",
+    "zombie_extreme:boomer",
+    "zombie_extreme:clicker"
+  ]
+}

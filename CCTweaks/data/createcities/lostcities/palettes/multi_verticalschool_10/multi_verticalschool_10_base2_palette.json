@@ -1,0 +1,41 @@
+{
+  "name": "multi_verticalschool_10_base2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:gravel"
+    },
+    {
+      "char": "b",
+      "block": "quark:polished_tuff"
+    },
+    {
+      "char": "c",
+      "block": "buildersdelight:industrial_8"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "e",
+      "block": "buildersdelight:industrial_flat_1[waterlogged=false,facing=north,face=floor]"
+    },
+    {
+      "char": "f",
+      "block": "refueled:side_corner[color=white,facing=west]"
+    },
+    {
+      "char": "g",
+      "block": "refueled:side_corner[color=white,facing=north]"
+    },
+    {
+      "char": "h",
+      "block": "embellishcraft:gneiss_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "i",
+      "block": "biomesoplenty:smooth_white_sandstone"
+    }
+  ]
+}

@@ -1,0 +1,340 @@
+{
+  "name": "multi_policeapartment_0_top_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:white_concrete"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:polished_marble"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "e",
+      "block": "buildersdelight:industrial_flat_8[waterlogged=false,facing=west,face=wall]"
+    },
+    {
+      "char": "f",
+      "block": "buildersdelight:oak_planks_1"
+    },
+    {
+      "char": "g",
+      "block": "moa_decor_bath:portapapelhigienico[facing=east]"
+    },
+    {
+      "char": "h",
+      "block": "refurbished_furniture:oak_toilet[facing=north]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "char": "j",
+      "block": "another_furniture:oak_shutter[variant=1,waterlogged=false,powered=false,open=false,hinge=left,facing=west,vertical=bottom]"
+    },
+    {
+      "char": "k",
+      "block": "embellishcraft:sturdy_steel_door[half=lower,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "l",
+      "block": "refurbished_furniture:oak_basin[facing=east]"
+    },
+    {
+      "char": "m",
+      "block": "apocalypsenow:corpsesack[facing=south]"
+    },
+    {
+      "char": "n",
+      "block": "refurbished_furniture:oak_storage_cabinet[open=false,hinge=left,facing=east]",
+      "loot": "createcities:multi_policeapartment_0/floor2/oak_cabinet"
+    },
+    {
+      "char": "o",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=east]"
+    },
+    {
+      "char": "p",
+      "block": "embellishcraft:oak_plain_door[half=lower,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "q",
+      "block": "redeco:stone_gravestone[waterlogged=false,facing=south,shape=0]"
+    },
+    {
+      "char": "r",
+      "block": "redeco:stone_gravestone[waterlogged=false,facing=south,shape=1]"
+    },
+    {
+      "char": "s",
+      "block": "refurbished_furniture:oak_storage_cabinet[open=false,hinge=right,facing=east]",
+      "loot": "createcities:multi_policeapartment_0/floor2/oak_cabinet"
+    },
+    {
+      "char": "t",
+      "block": "minecraft:potted_lily_of_the_valley"
+    },
+    {
+      "char": "u",
+      "block": "minecraft:potted_oxeye_daisy"
+    },
+    {
+      "char": "w",
+      "block": "minecraft:potted_poppy"
+    },
+    {
+      "char": "x",
+      "block": "minecraft:potted_wither_rose"
+    },
+    {
+      "char": "y",
+      "block": "minecraft:potted_dead_bush"
+    },
+    {
+      "char": "A",
+      "block": "refurbished_furniture:oak_desk[left=true,right=false,facing=east]"
+    },
+    {
+      "char": "B",
+      "block": "refurbished_furniture:dark_stove[powered=false,open=false,facing=north,lit=false]"
+    },
+    {
+      "char": "C",
+      "block": "refurbished_furniture:black_kitchen_drawer[open=false,facing=north]",
+      "loot": "createcities:multi_policeapartment_0/floor2/black_kitchen_drawer"
+    },
+    {
+      "char": "D",
+      "block": "refurbished_furniture:black_kitchen_sink[facing=north]"
+    },
+    {
+      "char": "E",
+      "block": "refurbished_furniture:dark_freezer[open=false,facing=north]"
+    },
+    {
+      "char": "F",
+      "block": "farmersdelight:oak_cabinet[open=false,facing=east]",
+      "loot": "createcities:multi_policeapartment_0/floor2/oak_cabinet"
+    },
+    {
+      "char": "I",
+      "block": "refurbished_furniture:oak_desk[left=false,right=true,facing=east]"
+    },
+    {
+      "char": "J",
+      "block": "moa_decor_bath:toallasnegras[facing=north]"
+    },
+    {
+      "char": "K",
+      "block": "moa_decor_science:documento[facing=south]"
+    },
+    {
+      "char": "L",
+      "block": "redeco:oak_shelf[waterlogged=false,rotating=false,facing=north]"
+    },
+    {
+      "char": "M",
+      "block": "zombie_extreme:dead_body[facing=north]"
+    },
+    {
+      "char": "N",
+      "block": "embellishcraft:oak_fancy_door[half=lower,powered=false,open=true,hinge=left,facing=east]"
+    },
+    {
+      "char": "O",
+      "block": "embellishcraft:smooth_slate"
+    },
+    {
+      "char": "P",
+      "block": "createdeco:industrial_iron_catwalk_railing[waterlogged=false,west=true,east=false,south=false,north=false]"
+    },
+    {
+      "char": "Q",
+      "block": "embellishcraft:smooth_slate_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "R",
+      "block": "createdeco:industrial_iron_catwalk_railing[waterlogged=false,west=true,east=false,south=true,north=false]"
+    },
+    {
+      "char": "S",
+      "block": "createdeco:industrial_iron_catwalk_railing[waterlogged=false,west=false,east=false,south=true,north=false]"
+    },
+    {
+      "char": "T",
+      "block": "v_slab_compat:embellishcraft/smooth_slate_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "U",
+      "block": "another_furniture:oak_shutter[variant=1,waterlogged=false,powered=false,open=false,hinge=left,facing=west,vertical=middle]"
+    },
+    {
+      "char": "V",
+      "block": "embellishcraft:sturdy_steel_door[half=upper,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "W",
+      "block": "minecraft:bookshelf"
+    },
+    {
+      "char": "X",
+      "block": "moa_decor_bath:llavesderegadera[facing=north]"
+    },
+    {
+      "char": "Y",
+      "block": "embellishcraft:oak_plain_door[half=upper,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "Z",
+      "block": "refurbished_furniture:dark_fridge[open=false,facing=north]",
+      "loot": "createcities:multi_policeapartment_0/floor2/dark_fridge"
+    },
+    {
+      "char": "0",
+      "block": "moa_decor_bath:toallasnegras[facing=west]"
+    },
+    {
+      "char": "1",
+      "block": "another_furniture:gray_curtain[waterlogged=false,open=false,facing=north,horizontal=right,vertical=down]"
+    },
+    {
+      "char": "2",
+      "block": "another_furniture:gray_curtain[waterlogged=false,open=false,facing=north,horizontal=middle,vertical=down]"
+    },
+    {
+      "char": "3",
+      "block": "another_furniture:gray_curtain[waterlogged=false,open=false,facing=north,horizontal=left,vertical=down]"
+    },
+    {
+      "char": "4",
+      "block": "embellishcraft:oak_fancy_door[half=upper,powered=false,open=true,hinge=left,facing=east]"
+    },
+    {
+      "char": "5",
+      "block": "create:vertical_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "6",
+      "block": "embellishcraft:smooth_marble_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "7",
+      "block": "embellishcraft:smooth_marble_wall[waterlogged=false,up=false]"
+    },
+    {
+      "char": "8",
+      "block": "cfm:stripped_oak_blinds[open=true,facing=north,extension=false]"
+    },
+    {
+      "char": "9",
+      "block": "minecraft:lever[powered=false,facing=west,face=wall]"
+    },
+    {
+      "char": "#",
+      "block": "another_furniture:oak_shelf[waterlogged=false,facing=east,horizontal=right]"
+    },
+    {
+      "char": "$",
+      "block": "moa_decor_bath:esp_b[facing=west]"
+    },
+    {
+      "char": "%",
+      "block": "another_furniture:oak_shelf[waterlogged=false,facing=east,horizontal=left]"
+    },
+    {
+      "char": "^",
+      "block": "moa_decor_bath:regadera[facing=north]"
+    },
+    {
+      "char": "&",
+      "block": "another_furniture:oak_shelf[waterlogged=false,facing=west,horizontal=left]"
+    },
+    {
+      "char": "*",
+      "block": "refurbished_furniture:black_kitchen_storage_cabinet[open=false,hinge=left,facing=north]",
+      "loot": "createcities:multi_policeapartment_0/floor2/black_kitchen_drawer"
+    },
+    {
+      "char": "(",
+      "block": "refurbished_furniture:black_kitchen_storage_cabinet[open=false,hinge=right,facing=north]",
+      "loot": "createcities:multi_policeapartment_0/floor2/black_kitchen_drawer"
+    },
+    {
+      "char": ")",
+      "block": "another_furniture:oak_shelf[waterlogged=false,facing=west,horizontal=right]"
+    },
+    {
+      "char": "+",
+      "block": "another_furniture:gray_curtain[waterlogged=false,open=false,facing=north,horizontal=right,vertical=up]"
+    },
+    {
+      "char": "-",
+      "block": "another_furniture:gray_curtain[waterlogged=false,open=false,facing=north,horizontal=middle,vertical=up]"
+    },
+    {
+      "char": "[",
+      "block": "another_furniture:gray_curtain[waterlogged=false,open=false,facing=north,horizontal=left,vertical=up]"
+    },
+    {
+      "char": "]",
+      "block": "v_slab_compat:embellishcraft/smooth_marble_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "{",
+      "block": "another_furniture:oak_shutter[variant=1,waterlogged=false,powered=false,open=false,hinge=left,facing=west,vertical=top]"
+    },
+    {
+      "char": "}",
+      "block": "moa_decor_bath:toallasnegras[facing=east]"
+    },
+    {
+      "char": "|",
+      "block": "refurbished_furniture:oak_storage_jar[facing=north]"
+    },
+    {
+      "char": ";",
+      "block": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": ":",
+      "block": "embellishcraft:smooth_slate_stairs[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "'",
+      "block": "embellishcraft:vent_air_duct[facing=down]"
+    },
+    {
+      "char": "<",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": ">",
+      "block": "immersiveengineering:steel_fence[waterlogged=false]"
+    },
+    {
+      "char": ",",
+      "block": "embellishcraft:air_duct"
+    },
+    {
+      "char": ".",
+      "block": "v_slab_compat:embellishcraft/smooth_basalt_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "?",
+      "block": "v_slab_compat:embellishcraft/smooth_basalt_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "/",
+      "block": "minecraft:iron_bars[waterlogged=false]"
+    }
+  ]
+}

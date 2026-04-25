@@ -1,0 +1,378 @@
+{
+  "name": "multi_hospitaldamaged_1_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:coarse_dirt"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:birch_planks"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:netherrack"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:dirt"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:stone_slab[type=bottom,waterlogged=true]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:red_terracotta"
+    },
+    {
+      "char": "k",
+      "block": "quark:oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "l",
+      "block": "quark:stone_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:stone_slab[type=double,waterlogged=false]"
+    },
+    {
+      "char": "n",
+      "block": "redeco:oak_pedestal[waterlogged=false,upholstery=none,rotating=1,facing=south]"
+    },
+    {
+      "char": "o",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=false,facing=south]"
+    },
+    {
+      "char": "p",
+      "block": "embellishcraft:diorite_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "q",
+      "block": "embellishcraft:diorite_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:fire[up=false,age=0]"
+    },
+    {
+      "char": "s",
+      "block": "quark:blossom_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "t",
+      "block": "quark:jasper_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "u",
+      "block": "embellishcraft:red_pillow[waterlogged=false,occupied=false,part=head,facing=west]"
+    },
+    {
+      "char": "w",
+      "block": "create:polished_cut_limestone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "x",
+      "block": "refueled:corner_side_separated[color=white,facing=south]"
+    },
+    {
+      "char": "y",
+      "block": "refueled:corner_side_separated[color=white,facing=east]"
+    },
+    {
+      "char": "A",
+      "block": "minecraft:quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "B",
+      "block": "create:polished_cut_diorite_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "C",
+      "block": "v_slab_compat:create/cut_diorite_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "D",
+      "block": "refueled:corner_side_separated[color=white,facing=west]"
+    },
+    {
+      "char": "E",
+      "block": "refueled:corner_side_separated[color=white,facing=north]"
+    },
+    {
+      "char": "F",
+      "block": "embellishcraft:diorite_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "I",
+      "block": "minecraft:mangrove_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "J",
+      "block": "minecraft:quartz_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "K",
+      "block": "embellishcraft:red_pillow[waterlogged=false,occupied=false,part=head,facing=north]"
+    },
+    {
+      "char": "L",
+      "block": "create:framed_glass"
+    },
+    {
+      "char": "M",
+      "block": "minecraft:stone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "N",
+      "block": "redeco:oak_pedestal[waterlogged=false,upholstery=none,rotating=1,facing=north]"
+    },
+    {
+      "char": "O",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "P",
+      "block": "quark:charcoal_block"
+    },
+    {
+      "char": "Q",
+      "block": "minecraft:dead_bush"
+    },
+    {
+      "char": "R",
+      "block": "minecraft:polished_andesite_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "S",
+      "block": "quark:polished_limestone_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "T",
+      "block": "quark:polished_limestone"
+    },
+    {
+      "char": "U",
+      "block": "quark:polished_calcite"
+    },
+    {
+      "char": "V",
+      "block": "quark:polished_calcite_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "W",
+      "block": "minecraft:oak_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "X",
+      "block": "moa_decor_bath:lavaboconpedestal[facing=east]"
+    },
+    {
+      "char": "Y",
+      "block": "moa_decor_bath:toallablancacolg[facing=east]"
+    },
+    {
+      "char": "Z",
+      "block": "cfm:stripped_oak_chair[facing=west]"
+    },
+    {
+      "char": "0",
+      "block": "minecraft:oak_button[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "1",
+      "block": "quark:oak_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "2",
+      "block": "v_slab_compat:create/cut_tuff_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "3",
+      "block": "quark:quartz_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "4",
+      "block": "createdeco:red_industrial_iron_lamp[waterlogged=false,inverted=false,facing=west,lit=false]"
+    },
+    {
+      "char": "5",
+      "block": "create:cut_diorite_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "6",
+      "block": "createdeco:red_industrial_iron_lamp[waterlogged=false,inverted=true,facing=west,lit=true]"
+    },
+    {
+      "char": "7",
+      "block": "minecraft:quartz_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "8",
+      "block": "v_slab_compat:create/cut_diorite_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "9",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=north]"
+    },
+    {
+      "char": "#",
+      "block": "quark:oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "$",
+      "block": "embellishcraft:gneiss_button[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "%",
+      "block": "quark:polished_calcite_stairs[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "^",
+      "block": "quark:polished_calcite_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "&",
+      "block": "quark:polished_calcite_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "*",
+      "block": "v_slab_compat:create/cut_tuff_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "(",
+      "block": "create:cut_tuff_stairs[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": ")",
+      "block": "quark:jasper_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "+",
+      "block": "quark:jasper_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "-",
+      "block": "quark:oak_hedge[waterlogged=false,extend=true]"
+    },
+    {
+      "char": "[",
+      "block": "create:polished_cut_tuff"
+    },
+    {
+      "char": "]",
+      "block": "quark:calcite_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "{",
+      "block": "v_slab_compat:create/cut_diorite_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "}",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=south]"
+    },
+    {
+      "char": "|",
+      "block": "create:cut_diorite_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": ";",
+      "block": "buildersdelight:industrial_flat_7[waterlogged=false,facing=west,face=wall,lit=false]"
+    },
+    {
+      "char": ":",
+      "block": "minecraft:smooth_quartz_stairs[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "'",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=top,powered=false,open=false,facing=north]"
+    },
+    {
+      "char": "<",
+      "block": "quark:quartz_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": ">",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:edge_light_top[waterlogged=false]"
+        },
+        {
+          "random": 42,
+          "block": "minecraft:air"
+        }
+      ]
+    },
+    {
+      "char": ",",
+      "block": "embellishcraft:basalt_button[powered=false,facing=east,face=ceiling]"
+    },
+    {
+      "char": ".",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "?",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "/",
+      "block": "minecraft:stone_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "`",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "\u0370",
+      "block": "create:cut_deepslate_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "\u0371",
+      "block": "create:polished_cut_tuff_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "\u0372",
+      "block": "create:cut_tuff_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "\u0373",
+      "block": "minecraft:stone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "\u0374",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "\u0375",
+      "block": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "\u0376",
+      "block": "embellishcraft:vent_air_duct[facing=west]"
+    },
+    {
+      "char": "\u0377",
+      "block": "embellishcraft:air_duct"
+    }
+  ]
+}

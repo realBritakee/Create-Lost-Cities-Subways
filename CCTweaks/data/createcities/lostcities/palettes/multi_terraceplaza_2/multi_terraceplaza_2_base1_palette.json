@@ -1,0 +1,174 @@
+{
+  "name": "multi_terraceplaza_2_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:oak_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:ender_chest[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "d",
+      "block": "buildersdelight:dark_oak_planks_6"
+    },
+    {
+      "char": "e",
+      "block": "another_furniture:oak_shutter[variant=1,waterlogged=false,powered=false,open=false,hinge=right,facing=south,vertical=single]"
+    },
+    {
+      "char": "f",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=east]",
+      "loot": "createcities:multi_terraceplaza_1/base2/oak_crate"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:oak_planks"
+    },
+    {
+      "char": "h",
+      "block": "refurbished_furniture:oak_crate[open=false]",
+      "loot": "createcities:multi_terraceplaza_1/base2/oak_crate"
+    },
+    {
+      "char": "i",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=west]",
+      "loot": "createcities:multi_terraceplaza_1/base2/oak_crate"
+    },
+    {
+      "char": "j",
+      "block": "create:polished_cut_diorite"
+    },
+    {
+      "char": "k",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=east]",
+      "loot": "createcities:multi_terraceplaza_1/base2/oak_crate"
+    },
+    {
+      "char": "l",
+      "block": "createdeco:industrial_iron_support[waterlogged=false,facing=up]"
+    },
+    {
+      "char": "m",
+      "block": "create:limestone_pillar[axis=y]"
+    },
+    {
+      "char": "n",
+      "block": "v_slab_compat:embellishcraft/smooth_marble_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "v_slab_compat:embellishcraft/smooth_marble_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "p",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=west,vertical=bottom]"
+    },
+    {
+      "char": "q",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=right,facing=east,vertical=bottom]"
+    },
+    {
+      "char": "r",
+      "block": "refurbished_furniture:dark_oak_kitchen_drawer[open=false,facing=south]",
+      "loot": "createcities:multi_terraceplaza_1/base1/dark_oak_kitchen_drawer"
+    },
+    {
+      "char": "s",
+      "block": "minecraft:dark_oak_trapdoor[waterlogged=false,half=top,powered=false,open=false,facing=north]"
+    },
+    {
+      "char": "t",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=west,vertical=top]"
+    },
+    {
+      "char": "u",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=right,facing=east,vertical=middle]"
+    },
+    {
+      "char": "w",
+      "block": "moa_decor_bath:secadormanos[facing=west]"
+    },
+    {
+      "char": "x",
+      "block": "moa_decor_bath:lavabo[facing=north]"
+    },
+    {
+      "char": "y",
+      "block": "moa_decor_bath:jaboneradepared[facing=west]"
+    },
+    {
+      "char": "A",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "B",
+      "block": "buildersdelight:dark_oak_planks_3"
+    },
+    {
+      "char": "C",
+      "block": "embellishcraft:vent_air_duct[facing=down]"
+    },
+    {
+      "char": "D",
+      "block": "moa_decor_bath:esp_cder[facing=north]"
+    },
+    {
+      "char": "E",
+      "block": "moa_decor_bath:esp_ccent[facing=north]"
+    },
+    {
+      "char": "F",
+      "block": "moa_decor_bath:esp_cizq[facing=north]"
+    },
+    {
+      "char": "I",
+      "block": "buildersdelight:dark_oak_slab_6[type=top,waterlogged=false]"
+    },
+    {
+      "char": "J",
+      "block": "embellishcraft:air_duct"
+    },
+    {
+      "char": "K",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "L",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=right,facing=east,vertical=top]"
+    },
+    {
+      "char": "M",
+      "block": "buildersdelight:glass_1"
+    },
+    {
+      "char": "N",
+      "block": "buildersdelight:oak_slab_6[type=top,waterlogged=false]"
+    },
+    {
+      "char": "O",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "P",
+      "block": "create:layered_limestone"
+    },
+    {
+      "char": "Q",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "R",
+      "block": "simplylight:illuminant_orange_block_on[on=true]"
+    },
+    {
+      "char": "S",
+      "block": "minecraft:glowstone"
+    }
+  ]
+}

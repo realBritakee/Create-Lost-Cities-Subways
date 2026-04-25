@@ -1,0 +1,13 @@
+{
+  "name": "building_office1apart2_ground_palette_90",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:black_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:polished_basalt_wall[waterlogged=false,up=true]"
+    }
+  ]
+}

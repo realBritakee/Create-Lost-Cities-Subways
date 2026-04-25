@@ -1,0 +1,159 @@
+{
+  "name": "multi_hospitaldamaged_0_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "quark:polished_calcite"
+    },
+    {
+      "char": "b",
+      "block": "simplylight:illuminant_block[on=false]"
+    },
+    {
+      "char": "c",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:illuminant_block_on[on=false]"
+        },
+        {
+          "random": 42,
+          "block": "simplylight:illuminant_block_on[on=true]"
+        }
+      ]
+    },
+    {
+      "char": "d",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:red_terracotta"
+    },
+    {
+      "char": "f",
+      "block": "create:encased_chain_drive[axis_along_first=false,part=middle,axis=z]"
+    },
+    {
+      "char": "g",
+      "block": "quark:quartz_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "i",
+      "block": "quark:blaze_lantern"
+    },
+    {
+      "char": "j",
+      "block": "horror_element_mod:blood_4[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "k",
+      "block": "quark:quartz_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "l",
+      "block": "simplylight:illuminant_panel[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "simplylight:illuminant_panel[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "p",
+      "block": "create:deployer[axis_along_first=true,facing=north]",
+      "tag": {
+        "id": "create:deployer"
+      }
+    },
+    {
+      "char": "q",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=north]"
+    },
+    {
+      "char": "r",
+      "block": "cfm:cyan_kitchen_sink[facing=north]"
+    },
+    {
+      "char": "s",
+      "block": "cfm:cyan_kitchen_drawer[open=false,facing=east]",
+      "loot": "createcities:multi_hospitaldamaged_0/base1/cyan_kitchen_drawer"
+    },
+    {
+      "char": "t",
+      "block": "cfm:cyan_kitchen_drawer[open=false,facing=west]",
+      "loot": "createcities:multi_hospitaldamaged_0/base1/cyan_kitchen_drawer"
+    },
+    {
+      "char": "u",
+      "block": "moa_decor_science:frascodepildorasabierto[facing=east]"
+    },
+    {
+      "char": "w",
+      "block": "create:encased_chain_drive[axis_along_first=false,part=end,axis=z]"
+    },
+    {
+      "char": "x",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=north,orientation=3]"
+    },
+    {
+      "char": "y",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=west,orientation=3]"
+    },
+    {
+      "char": "A",
+      "block": "createdeco:andesite_support[waterlogged=false,facing=up]"
+    },
+    {
+      "char": "B",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=east,orientation=3]"
+    },
+    {
+      "char": "C",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=south,orientation=3]"
+    },
+    {
+      "char": "D",
+      "block": "create:mechanical_drill[waterlogged=false,facing=north]",
+      "tag": {
+        "id": "create:drill"
+      }
+    },
+    {
+      "char": "E",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=west]",
+      "loot": "createcities:multi_hospitaldamaged_0/base1/cyan_kitchen_drawer"
+    },
+    {
+      "char": "F",
+      "block": "moa_decor_science:frascodepildoras[facing=east]"
+    },
+    {
+      "char": "I",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "char": "J",
+      "block": "moa_decor_bath:esp_b[facing=south]"
+    },
+    {
+      "char": "K",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "L",
+      "block": "buildersdelight:warning_stripes_8[facing=north]"
+    }
+  ]
+}

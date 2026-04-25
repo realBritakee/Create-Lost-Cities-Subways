@@ -1,0 +1,152 @@
+{
+  "name": "multi_verticalschool_12_floor13_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:smooth_gneiss"
+    },
+    {
+      "char": "b",
+      "block": "quark:polished_tuff_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "buildersdelight:jungle_planks_6"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:gray_wool"
+    },
+    {
+      "char": "e",
+      "block": "quark:polished_tuff"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "g",
+      "block": "another_furniture:light_gray_stool[waterlogged=false,low=false]"
+    },
+    {
+      "char": "h",
+      "block": "cfm:stripped_oak_coffee_table[waterlogged=false,tall=false]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:dark_oak_trapdoor[waterlogged=false,half=top,powered=false,open=false,facing=east]"
+    },
+    {
+      "char": "j",
+      "block": "embellishcraft:polished_gneiss_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "k",
+      "block": "apocalypsenow:iron_locker[waterlogged=false,facing=south]",
+      "loot": "createcities:multi_verticalschool_17/floor7/iron_locker"
+    },
+    {
+      "char": "l",
+      "block": "another_furniture:gray_sofa[type=right,waterlogged=false,facing=north]"
+    },
+    {
+      "char": "m",
+      "block": "another_furniture:gray_sofa[type=left,waterlogged=false,facing=north]"
+    },
+    {
+      "char": "n",
+      "block": "another_furniture:white_stool[waterlogged=false,low=false]"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:quartz_pillar[axis=y]"
+    },
+    {
+      "char": "p",
+      "block": "refurbished_furniture:dark_oak_drawer[left=false,open=false,right=true,facing=west]",
+      "loot": "createcities:multi_verticalschool_17/floor7/dark_oak_drawer"
+    },
+    {
+      "char": "q",
+      "block": "another_furniture:gray_sofa[type=left,waterlogged=false,facing=south]"
+    },
+    {
+      "char": "r",
+      "block": "another_furniture:gray_sofa[type=right,waterlogged=false,facing=south]"
+    },
+    {
+      "char": "s",
+      "block": "refurbished_furniture:dark_oak_desk[left=true,right=true,facing=west]"
+    },
+    {
+      "char": "t",
+      "block": "buildersdelight:dark_oak_chair_1[facing=north]"
+    },
+    {
+      "char": "u",
+      "block": "refurbished_furniture:dark_oak_drawer[left=true,open=false,right=false,facing=west]",
+      "loot": "createcities:multi_verticalschool_17/floor7/dark_oak_drawer"
+    },
+    {
+      "char": "w",
+      "block": "another_furniture:orange_stool[waterlogged=false,low=false]"
+    },
+    {
+      "char": "x",
+      "block": "buildersdelight:dark_oak_chair_1[facing=east]"
+    },
+    {
+      "char": "y",
+      "block": "another_furniture:gray_stool[waterlogged=false,low=false]"
+    },
+    {
+      "char": "A",
+      "block": "buildersdelight:dark_oak_slab_3[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "B",
+      "block": "buildersdelight:dark_oak_planks_3"
+    },
+    {
+      "char": "C",
+      "block": "minecraft:dark_oak_door[half=lower,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "D",
+      "block": "minecraft:dark_oak_door[half=lower,powered=false,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "E",
+      "block": "quark:jungle_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "F",
+      "block": "minecraft:bell[powered=false,facing=west,attachment=floor]"
+    },
+    {
+      "char": "I",
+      "block": "moa_decor_art:acuarelas[facing=east]"
+    },
+    {
+      "char": "J",
+      "block": "embellishcraft:red_sandstone_button[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "K",
+      "block": "moa_decor_art:pincelesenagua[facing=east]"
+    },
+    {
+      "char": "L",
+      "block": "embellishcraft:red_sandstone_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "M",
+      "block": "minecraft:dark_oak_door[half=upper,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "N",
+      "block": "minecraft:dark_oak_door[half=upper,powered=false,open=false,hinge=right,facing=south]"
+    }
+  ]
+}

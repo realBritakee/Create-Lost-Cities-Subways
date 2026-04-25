@@ -1,0 +1,146 @@
+{
+  "name": "building_hotelb_floor1_palette_270",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:gray_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:gray_stained_glass"
+    },
+    {
+      "char": "c",
+      "block": "v_slab_compat:embellishcraft/smooth_basalt_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:edge_light_top[waterlogged=false]"
+        },
+        {
+          "random": 42,
+          "block": "minecraft:air"
+        }
+      ]
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:smooth_basalt_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "f",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "g",
+      "block": "buildersdelight:dark_oak_slab_1[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "buildersdelight:dark_oak_planks_1"
+    },
+    {
+      "char": "i",
+      "block": "buildersdelight:dark_oak_slab_1[type=top,waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "redeco:white_sofa[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "k",
+      "block": "create:vertical_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "l",
+      "block": "v_slab_compat:embellishcraft/smooth_basalt_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "m",
+      "block": "embellishcraft:dark_oak_terrace_table[waterlogged=false]"
+    },
+    {
+      "char": "n",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=north]"
+    },
+    {
+      "char": "o",
+      "block": "redeco:white_sofa[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "p",
+      "block": "redeco:white_sofa[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "q",
+      "block": "redeco:white_sofa[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "r",
+      "block": "create:cut_scoria_brick_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "s",
+      "block": "create:cut_scoria_brick_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "t",
+      "block": "create:cut_scoria_bricks"
+    },
+    {
+      "char": "u",
+      "block": "embellishcraft:smooth_basalt_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "w",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=east]"
+    },
+    {
+      "char": "x",
+      "block": "v_slab_compat:embellishcraft/smooth_basalt_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "y",
+      "block": "displaydelight:hot_cocoa[facing=west]"
+    },
+    {
+      "char": "A",
+      "block": "bakery:chocolate_box[cuts=0,facing=east]"
+    },
+    {
+      "char": "B",
+      "block": "bakery:bun_block[stack=3,facing=east]"
+    },
+    {
+      "char": "C",
+      "block": "create:cut_calcite_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "D",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=south]"
+    },
+    {
+      "char": "E",
+      "block": "v_slab_compat:embellishcraft/smooth_basalt_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "F",
+      "block": "create:cut_calcite_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "I",
+      "block": "create:cut_calcite"
+    },
+    {
+      "char": "J",
+      "block": "create:cut_calcite_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "K",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=west]"
+    }
+  ]
+}

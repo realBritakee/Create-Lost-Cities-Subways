@@ -1,0 +1,45 @@
+{
+  "name": "multi_hospitaldamaged_2_base2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "b",
+      "block": "create:polished_cut_tuff"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "d",
+      "block": "quark:polished_calcite"
+    },
+    {
+      "char": "e",
+      "block": "quark:polished_calcite_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "moa_decor_science:camahblanca[facing=east]"
+    },
+    {
+      "char": "g",
+      "block": "horror_element_mod:blood_1[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "h",
+      "block": "embellishcraft:polished_marble"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:smooth_stone"
+    }
+  ]
+}

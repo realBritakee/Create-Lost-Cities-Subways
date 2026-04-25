@@ -1,0 +1,20 @@
+{
+  "tacz:modern_kinetic_gun": [
+    {
+      "explosionPower": 0.0,
+      "requiredNbt": "{GunId:\"gz:lvoa_c\"}",
+      "roundingType": "STANDARD",
+      "requiredHits": 1.0,
+      "explosionChance": 0.0,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "autoGenerateFromRecipe": true,
+        "recipeId": "gz:lvoa_c",
+        "returnAmount": {
+          "min": 30.0,
+          "max": 70.0
+        }
+      }
+    }
+  ]
+}

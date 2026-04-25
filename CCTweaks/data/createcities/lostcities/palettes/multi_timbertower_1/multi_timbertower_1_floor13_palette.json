@@ -1,0 +1,105 @@
+{
+  "name": "multi_timbertower_1_floor13_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "quark:spruce_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:birch_planks"
+    },
+    {
+      "char": "c",
+      "block": "quark:spruce_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "biomesoplenty:smooth_white_sandstone_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "e",
+      "block": "biomesoplenty:smooth_white_sandstone_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "f",
+      "block": "biomesoplenty:smooth_white_sandstone"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:spruce_fence[waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:spruce_planks"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:stripped_oak_log[axis=y]"
+    },
+    {
+      "char": "j",
+      "block": "quark:calcite_bricks_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "biomesoplenty:smooth_white_sandstone_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "l",
+      "block": "embellishcraft:spruce_plain_door[half=lower,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "m",
+      "block": "quark:polished_calcite_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "n",
+      "block": "quark:polished_calcite_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:brown_shulker_box[facing=up]"
+    },
+    {
+      "char": "p",
+      "block": "quark:iron_button[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "q",
+      "block": "create:brass_block"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:iron_block"
+    },
+    {
+      "char": "s",
+      "block": "embellishcraft:spruce_plain_door[half=upper,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "t",
+      "block": "biomesoplenty:smooth_white_sandstone_stairs[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "u",
+      "block": "create:andesite_bars[waterlogged=false]"
+    },
+    {
+      "char": "w",
+      "block": "minecraft:stripped_oak_log[axis=z]"
+    },
+    {
+      "char": "x",
+      "block": "minecraft:stripped_oak_log[axis=x]"
+    },
+    {
+      "char": "y",
+      "block": "embellishcraft:air_duct"
+    },
+    {
+      "char": "A",
+      "block": "quark:smooth_stone_vertical_slab[type=south,waterlogged=false]"
+    }
+  ]
+}

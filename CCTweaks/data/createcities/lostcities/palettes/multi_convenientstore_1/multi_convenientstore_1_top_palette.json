@@ -1,0 +1,172 @@
+{
+  "name": "multi_convenientstore_1_top_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "immersiveengineering:slab_sheetmetal_colored_light_blue[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "c",
+      "block": "create:polished_cut_limestone_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "d",
+      "block": "create:polished_cut_limestone"
+    },
+    {
+      "char": "e",
+      "block": "justoutdoorstuffs:patio_modern_planter_white[facing=north]"
+    },
+    {
+      "char": "f",
+      "block": "embellishcraft:air_duct"
+    },
+    {
+      "char": "g",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "h",
+      "block": "immersiveengineering:slab_sheetmetal_colored_lime[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "quark:framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "redeco:white_sofa[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "k",
+      "block": "embellishcraft:oak_terrace_table[waterlogged=false]"
+    },
+    {
+      "char": "l",
+      "block": "redeco:white_sofa[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:oak_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=east]"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:oak_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=west]"
+    },
+    {
+      "char": "o",
+      "block": "moa_decor_science:libro[facing=north]"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:oak_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "q",
+      "block": "buildersdelight:oak_chair_2"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:oak_button[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "s",
+      "block": "quark:oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "t",
+      "block": "embellishcraft:oak_table[waterlogged=false,table_north=true,table_west=true,has_foot=true,table_south=false,table_east=false]"
+    },
+    {
+      "char": "u",
+      "block": "embellishcraft:oak_table[waterlogged=false,table_north=false,table_west=false,has_foot=false,table_south=false,table_east=false]"
+    },
+    {
+      "char": "w",
+      "block": "embellishcraft:oak_table[waterlogged=false,table_north=false,table_west=false,has_foot=true,table_south=true,table_east=true]"
+    },
+    {
+      "char": "x",
+      "block": "quark:limestone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "y",
+      "block": "plushie_buddies:plushie_cave_spider[facing=south]"
+    },
+    {
+      "char": "A",
+      "block": "displaydelight:hot_cocoa[facing=west]"
+    },
+    {
+      "char": "B",
+      "block": "quark:oak_hedge[waterlogged=false,extend=true]"
+    },
+    {
+      "char": "C",
+      "block": "minecraft:potted_pink_tulip"
+    },
+    {
+      "char": "D",
+      "block": "moa_decor_science:tintero[facing=north]"
+    },
+    {
+      "char": "E",
+      "block": "moa_decor_science:libroabierto[facing=north]"
+    },
+    {
+      "char": "F",
+      "block": "minecraft:heavy_weighted_pressure_plate[power=0]"
+    },
+    {
+      "char": "I",
+      "block": "moa_decor_science:libro[facing=west]"
+    },
+    {
+      "char": "J",
+      "block": "create:vertical_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "K",
+      "block": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "L",
+      "block": "embellishcraft:vent_air_duct[facing=down]"
+    },
+    {
+      "char": "M",
+      "block": "embellishcraft:smooth_marble_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "N",
+      "block": "embellishcraft:grid_air_duct[facing=east]"
+    },
+    {
+      "char": "O",
+      "block": "buildersdelight:industrial_flat_8[waterlogged=false,facing=north,face=wall]"
+    },
+    {
+      "char": "P",
+      "block": "buildersdelight:industrial_flat_8[waterlogged=false,facing=west,face=wall]"
+    },
+    {
+      "char": "Q",
+      "block": "create:blaze_burner[facing=east,blaze=smouldering]",
+      "tag": {
+        "id": "create:blaze_heater"
+      }
+    },
+    {
+      "char": "R",
+      "block": "buildersdelight:industrial_flat_8[waterlogged=false,facing=east,face=wall]"
+    },
+    {
+      "char": "S",
+      "block": "minecraft:stone_brick_slab[type=bottom,waterlogged=false]"
+    }
+  ]
+}

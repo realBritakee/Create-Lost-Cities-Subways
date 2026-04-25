@@ -1,0 +1,12 @@
+{
+  "bonustable": "createcities:empty",
+  "description": "item.createcities.elite_special_forces_badge.description",
+  "effects": [
+    {
+      "hidden": false,
+      "id": "createcities:special_ammo_loot"
+    }
+  ],
+  "item": "createcities:elite_special_forces_badge",
+  "name": "item.createcities.elite_special_forces_badge"
+}

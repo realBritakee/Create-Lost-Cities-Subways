@@ -1,0 +1,121 @@
+{
+  "name": "multi_policeapartment_3_top_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "b",
+      "block": "buildersdelight:industrial_flat_8[waterlogged=false,facing=east,face=wall]"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:smooth_marble_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:polished_marble"
+    },
+    {
+      "char": "f",
+      "block": "createdeco:andesite_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=north]"
+    },
+    {
+      "char": "g",
+      "block": "createdeco:industrial_iron_catwalk_railing[waterlogged=false,west=true,east=false,south=false,north=false]"
+    },
+    {
+      "char": "h",
+      "block": "embellishcraft:polished_marble_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "i",
+      "block": "zombie_extreme:dead_body[facing=west]"
+    },
+    {
+      "char": "j",
+      "block": "v_slab_compat:embellishcraft/smooth_slate_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "createdeco:industrial_iron_catwalk_railing[waterlogged=false,west=false,east=true,south=false,north=false]"
+    },
+    {
+      "char": "l",
+      "block": "apocalypsenow:construction_barricade[facing=north]"
+    },
+    {
+      "char": "m",
+      "block": "immersiveengineering:razor_wire[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "n",
+      "block": "v_slab_compat:embellishcraft/smooth_slate_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:iron_bars[waterlogged=false]"
+    },
+    {
+      "char": "p",
+      "block": "createdeco:industrial_iron_catwalk_railing[waterlogged=false,west=false,east=false,south=false,north=true]"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:gray_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "r",
+      "block": "embellishcraft:smooth_marble_wall[waterlogged=false,up=false]"
+    },
+    {
+      "char": "s",
+      "block": "embellishcraft:smooth_slate_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "t",
+      "block": "embellishcraft:smooth_slate_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "u",
+      "block": "minecraft:repeater[powered=false,facing=east,locked=false,delay=1]"
+    },
+    {
+      "char": "w",
+      "block": "immersiveengineering:capacitor_mv"
+    },
+    {
+      "char": "x",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "char": "y",
+      "block": "immersiveengineering:metal_barrel"
+    },
+    {
+      "char": "A",
+      "block": "immersiveengineering:steel_fence[waterlogged=false]"
+    },
+    {
+      "char": "B",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "C",
+      "block": "minecraft:polished_andesite_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "D",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "E",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    }
+  ]
+}

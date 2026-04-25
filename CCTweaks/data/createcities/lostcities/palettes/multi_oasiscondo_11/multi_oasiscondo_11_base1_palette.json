@@ -1,0 +1,63 @@
+{
+  "name": "multi_oasiscondo_11_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "b",
+      "block": "immersiveengineering:hempcrete_pillar"
+    },
+    {
+      "char": "c",
+      "block": "refueled:corner_side_separated[color=white,facing=west]"
+    },
+    {
+      "char": "d",
+      "block": "refueled:corner_side_separated[color=white,facing=north]"
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:andesite_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:command_block[facing=east,conditional=false]",
+      "tag": {
+        "conditionMet": 1,
+        "auto": 1,
+        "Command": "spawnCarBikeOrClassic"
+      }
+    },
+    {
+      "char": "g",
+      "block": "refueled:corner_side_separated[color=white,facing=south]"
+    },
+    {
+      "char": "h",
+      "block": "refueled:corner_side_separated[color=white,facing=east]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:command_block[facing=east,conditional=false]",
+      "tag": {
+        "conditionMet": 1,
+        "auto": 1,
+        "Command": "spawnCarBikeOrClassic"
+      }
+    },
+    {
+      "char": "j",
+      "block": "minecraft:stone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "immersiveengineering:hempcrete"
+    },
+    {
+      "char": "l",
+      "block": "immersiveengineering:hempcrete_chiseled"
+    }
+  ]
+}

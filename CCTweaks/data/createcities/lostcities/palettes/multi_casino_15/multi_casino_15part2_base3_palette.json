@@ -1,0 +1,13 @@
+{
+  "name": "multi_casino_15part2_base3_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "simplylight:illuminant_panel[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "b",
+      "block": "simplylight:illuminant_panel[waterlogged=false,facing=west]"
+    }
+  ]
+}

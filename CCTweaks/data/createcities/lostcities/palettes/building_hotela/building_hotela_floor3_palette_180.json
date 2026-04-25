@@ -1,0 +1,356 @@
+{
+  "name": "building_hotela_floor3_palette_180",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:limestone_pillar[axis=y]"
+    },
+    {
+      "char": "b",
+      "block": "v_slab_compat:immersiveengineering/concrete_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "create:cut_calcite"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:spruce_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "e",
+      "block": "redeco:polished_dark_oak_planks"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:gray_terracotta"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:spruce_stairs[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:spruce_planks"
+    },
+    {
+      "char": "i",
+      "block": "create:polished_cut_calcite"
+    },
+    {
+      "char": "j",
+      "block": "zombie_extreme:dead_body[facing=east]",
+      "loot": "createcities:building_hotela/floor2/safe"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:redstone_block"
+    },
+    {
+      "char": "l",
+      "block": "v_slab_compat:immersiveengineering/concrete_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:brown_bed[occupied=false,part=head,facing=south]",
+      "tag": {
+        "id": "minecraft:bed"
+      }
+    },
+    {
+      "char": "n",
+      "block": "refurbished_furniture:spruce_drawer[left=false,open=false,right=false,facing=south]",
+      "loot": "createcities:building_hotela/floor2/spruce_drawer"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:black_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:spruce_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "q",
+      "block": "embellishcraft:spruce_fancy_door[half=lower,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:brown_bed[occupied=false,part=foot,facing=south]",
+      "tag": {
+        "id": "minecraft:bed"
+      }
+    },
+    {
+      "char": "s",
+      "block": "redeco:light_gray_fluffy_carpet[waterlogged=false]"
+    },
+    {
+      "char": "t",
+      "block": "embellishcraft:spruce_fancy_door[half=lower,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "u",
+      "block": "refurbished_furniture:spruce_bath[type=bottom,facing=west]"
+    },
+    {
+      "char": "w",
+      "block": "refurbished_furniture:spruce_bath[type=head,facing=west]"
+    },
+    {
+      "char": "x",
+      "block": "redeco:white_sofa[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "y",
+      "block": "redeco:spruce_cabinet[open=false,facing=east]",
+      "loot": "createcities:building_hotela/floor2/spruce_cabinet"
+    },
+    {
+      "char": "A",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=left,facing=north,vertical=bottom]"
+    },
+    {
+      "char": "B",
+      "block": "refurbished_furniture:spruce_toilet[facing=east]"
+    },
+    {
+      "char": "C",
+      "block": "minecraft:redstone_wire[power=0]"
+    },
+    {
+      "char": "D",
+      "block": "refurbished_furniture:spruce_kitchen_drawer[open=false,facing=west]",
+      "loot": "createcities:building_hotela/floor2/spruce_kitchen_drawer"
+    },
+    {
+      "char": "E",
+      "block": "refurbished_furniture:spruce_basin[facing=east]"
+    },
+    {
+      "char": "F",
+      "block": "embellishcraft:spruce_plain_door[half=lower,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "I",
+      "block": "embellishcraft:spruce_plain_door[half=lower,powered=false,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "J",
+      "block": "refurbished_furniture:spruce_kitchen_sink[facing=west]"
+    },
+    {
+      "char": "K",
+      "block": "minecraft:spruce_trapdoor[waterlogged=false,half=top,powered=false,open=false,facing=south]"
+    },
+    {
+      "char": "L",
+      "block": "refurbished_furniture:spruce_kitchen_cabinetry[facing=west,shape=default]"
+    },
+    {
+      "char": "M",
+      "block": "refurbished_furniture:spruce_kitchen_cabinetry[facing=east,shape=inside_corner_right]"
+    },
+    {
+      "char": "N",
+      "block": "refurbished_furniture:spruce_kitchen_sink[facing=south]"
+    },
+    {
+      "char": "O",
+      "block": "refurbished_furniture:light_freezer[open=false,facing=south]"
+    },
+    {
+      "char": "P",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=right,facing=west,vertical=bottom]"
+    },
+    {
+      "char": "Q",
+      "block": "refurbished_furniture:spruce_kitchen_drawer[open=false,facing=east]",
+      "loot": "createcities:building_hotela/floor2/spruce_kitchen_drawer"
+    },
+    {
+      "char": "R",
+      "block": "moa_decor_science:frascodepildorasabierto[facing=east]"
+    },
+    {
+      "char": "S",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=left,facing=north,vertical=single]"
+    },
+    {
+      "char": "T",
+      "block": "refurbished_furniture:light_toaster[powered=false,facing=west]"
+    },
+    {
+      "char": "U",
+      "block": "minecraft:red_carpet"
+    },
+    {
+      "char": "V",
+      "block": "redeco:white_sofa[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "W",
+      "block": "embellishcraft:spruce_terrace_table[waterlogged=false]"
+    },
+    {
+      "char": "X",
+      "block": "redeco:red_fluffy_carpet[waterlogged=false]"
+    },
+    {
+      "char": "Y",
+      "block": "minecraft:spruce_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "Z",
+      "block": "embellishcraft:spruce_fancy_door[half=upper,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "0",
+      "block": "v_slab_compat:immersiveengineering/concrete_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "1",
+      "block": "embellishcraft:spruce_fancy_door[half=upper,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "2",
+      "block": "moa_decor_bath:batacafe[facing=west]"
+    },
+    {
+      "char": "3",
+      "block": "moa_decor_bath:llavesderegadera[facing=west]"
+    },
+    {
+      "char": "4",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=left,facing=north,vertical=middle]"
+    },
+    {
+      "char": "5",
+      "block": "refurbished_furniture:white_cooler[open=false,facing=west]"
+    },
+    {
+      "char": "6",
+      "block": "moa_decor_science:tuboensayorojo[facing=south]"
+    },
+    {
+      "char": "7",
+      "block": "moa_decor_bath:bataroja[facing=south]"
+    },
+    {
+      "char": "8",
+      "block": "embellishcraft:spruce_plain_door[half=upper,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "9",
+      "block": "embellishcraft:spruce_plain_door[half=upper,powered=false,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "#",
+      "block": "moa_decor_bath:batagrisclara[facing=west]"
+    },
+    {
+      "char": "$",
+      "block": "bakery:bread_crate[cuts=0,facing=south]"
+    },
+    {
+      "char": "%",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=east]",
+      "loot": "createcities:building_hotela/floor2/lootr_chest"
+    },
+    {
+      "char": "^",
+      "block": "refurbished_furniture:light_fridge[open=false,facing=south]",
+      "loot": "createcities:building_hotela/floor2/light_fridge"
+    },
+    {
+      "char": "&",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=right,facing=west,vertical=middle]"
+    },
+    {
+      "char": "*",
+      "block": "refurbished_furniture:light_microwave[open=false,facing=east]"
+    },
+    {
+      "char": "(",
+      "block": "minecraft:tripwire_hook[powered=false,attached=false,facing=north]"
+    },
+    {
+      "char": ")",
+      "block": "another_furniture:white_lamp[waterlogged=false,powered=false,facing=north,base=true,lit=false,level=3]"
+    },
+    {
+      "char": "+",
+      "block": "moa_decor_bath:toallasrojas[facing=south]"
+    },
+    {
+      "char": "-",
+      "block": "minecraft:spruce_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "[",
+      "block": "quark:polished_calcite_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "]",
+      "block": "quark:polished_calcite_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "{",
+      "block": "moa_decor_bath:regadera[facing=west]"
+    },
+    {
+      "char": "}",
+      "block": "moa_decor_bath:esp_b[facing=west]"
+    },
+    {
+      "char": "|",
+      "block": "immersiveengineering:stairs_concrete[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": ";",
+      "block": "another_furniture:spruce_shelf[waterlogged=false,facing=north,horizontal=left]"
+    },
+    {
+      "char": ":",
+      "block": "another_furniture:spruce_shelf[waterlogged=false,facing=north,horizontal=middle]"
+    },
+    {
+      "char": "'",
+      "block": "another_furniture:spruce_shelf[waterlogged=false,facing=north,horizontal=right]"
+    },
+    {
+      "char": "<",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=east]",
+      "loot": "createcities:building_hotela/floor2/lootr_chest"
+    },
+    {
+      "char": ">",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=left,facing=north,vertical=top]"
+    },
+    {
+      "char": ",",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=right,facing=north,vertical=single]"
+    },
+    {
+      "char": ".",
+      "block": "minecraft:redstone_torch[lit=true]"
+    },
+    {
+      "char": "?",
+      "block": "apocalypsenow:safe[facing=north]",
+      "loot": "createcities:building_hotela/floor2/safe"
+    },
+    {
+      "char": "/",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=right,facing=west,vertical=top]"
+    },
+    {
+      "char": "`",
+      "block": "quark:polished_calcite"
+    },
+    {
+      "char": "\u0370",
+      "block": "immersiveengineering:concrete_quarter"
+    }
+  ]
+}

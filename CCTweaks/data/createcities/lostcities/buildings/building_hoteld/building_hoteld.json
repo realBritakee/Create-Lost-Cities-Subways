@@ -1,0 +1,86 @@
+{
+  "filler": "G",
+  "rubber": " ",
+  "allowDoors": false,
+  "allowFillers": false,
+  "overrideFloors": true,
+  "minfloors": 6,
+  "maxfloors": 7,
+  "mincellars": 2,
+  "maxcellars": 2,
+  "parts": [
+    {
+      "top": false,
+      "cellar": true,
+      "ground": false,
+      "part": "createcities:building_hoteld/building_hoteld_base2",
+      "floor": -2
+    },
+    {
+      "top": false,
+      "cellar": true,
+      "ground": false,
+      "part": "createcities:building_hoteld/building_hoteld_base1",
+      "floor": -1
+    },
+    {
+      "top": false,
+      "cellar": false,
+      "ground": true,
+      "part": "createcities:building_hoteld/building_hoteld_ground"
+    },
+    {
+      "top": false,
+      "cellar": false,
+      "ground": false,
+      "part": "createcities:building_hoteld/building_hoteld_floor1",
+      "floor": 1
+    },
+    {
+      "top": false,
+      "cellar": false,
+      "ground": false,
+      "part": "createcities:building_hoteld/building_hoteld_floor2",
+      "range": "2,6"
+    },
+    {
+      "top": false,
+      "cellar": false,
+      "ground": false,
+      "part": "createcities:building_hoteld/building_hoteld_floor3",
+      "range": "2,6"
+    },
+    {
+      "top": true,
+      "cellar": false,
+      "ground": false,
+      "part": "createcities:building_hoteld/building_hoteld_top"
+    }
+  ],
+  "parts2": [
+    {
+      "inpart": "createcities:building_hoteld/building_hoteld_base1",
+      "part": "createcities:building_hoteld/building_hoteldpart2_base1"
+    },
+    {
+      "inpart": "createcities:building_hoteld/building_hoteld_ground",
+      "part": "createcities:building_hoteld/building_hoteldpart2_ground"
+    },
+    {
+      "inpart": "createcities:building_hoteld/building_hoteld_floor1",
+      "part": "createcities:building_hoteld/building_hoteldpart2_floor1"
+    },
+    {
+      "inpart": "createcities:building_hoteld/building_hoteld_floor2",
+      "part": "createcities:building_hoteld/building_hoteldpart2_floor2"
+    },
+    {
+      "inpart": "createcities:building_hoteld/building_hoteld_floor3",
+      "part": "createcities:building_hoteld/building_hoteldpart2_floor3"
+    },
+    {
+      "inpart": "createcities:building_hoteld/building_hoteld_top",
+      "part": "createcities:building_hoteld/building_hoteldpart2_top"
+    }
+  ]
+}

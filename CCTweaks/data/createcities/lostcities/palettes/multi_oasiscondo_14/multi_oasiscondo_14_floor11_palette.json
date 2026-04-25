@@ -1,0 +1,151 @@
+{
+  "name": "multi_oasiscondo_14_floor11_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:light_gray_wool"
+    },
+    {
+      "char": "c",
+      "block": "create:polished_cut_limestone"
+    },
+    {
+      "char": "d",
+      "block": "create:tuff_pillar[axis=y]"
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "f",
+      "block": "v_slab_compat:create/polished_cut_limestone_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "i",
+      "block": "embellishcraft:smooth_andesite_pressure_plate[powered=false]"
+    },
+    {
+      "char": "j",
+      "block": "create:framed_glass_door[half=lower,powered=false,visible=true,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "k",
+      "block": "redeco:white_cushion[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:gray_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "m",
+      "block": "create:framed_glass_door[half=lower,powered=false,visible=true,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "n",
+      "block": "create:framed_glass"
+    },
+    {
+      "char": "o",
+      "block": "redeco:white_cushion[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "p",
+      "block": "redeco:white_cushion[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "q",
+      "block": "redeco:white_cushion[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "r",
+      "block": "redeco:gray_cushion[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "s",
+      "block": "redeco:gray_cushion[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "t",
+      "block": "redeco:brown_cushion[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "u",
+      "block": "redeco:brown_cushion[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "w",
+      "block": "another_furniture:oak_drawer[open=false,facing=north]",
+      "loot": "createcities:multi_oasiscondo_1/floor9/oak_drawer"
+    },
+    {
+      "char": "x",
+      "block": "minecraft:chiseled_bookshelf[slot_5_occupied=false,slot_4_occupied=false,facing=north,slot_2_occupied=false,slot_1_occupied=false,slot_3_occupied=false,slot_0_occupied=false]"
+    },
+    {
+      "char": "y",
+      "block": "quark:spruce_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "A",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "B",
+      "block": "minecraft:smooth_quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "C",
+      "block": "minecraft:smooth_quartz_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "D",
+      "block": "create:framed_glass_door[half=upper,powered=false,visible=true,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "E",
+      "block": "create:framed_glass_door[half=upper,powered=false,visible=true,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "F",
+      "block": "minecraft:bookshelf"
+    },
+    {
+      "char": "I",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=north]",
+      "loot": "createcities:multi_oasiscondo_1/floor9/oak_drawer"
+    },
+    {
+      "char": "J",
+      "block": "moa_decor_science:pizarra[facing=north]"
+    },
+    {
+      "char": "K",
+      "block": "moa_decor_science:libroabierto[facing=north]"
+    },
+    {
+      "char": "L",
+      "block": "minecraft:spruce_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "M",
+      "block": "create:andesite_bars[waterlogged=false]"
+    },
+    {
+      "char": "N",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "name": "multi_verticalschool_20_floor1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:smooth_red_sandstone"
+    },
+    {
+      "char": "b",
+      "block": "quark:spruce_bookshelf"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "d",
+      "block": "refurbished_furniture:spruce_light_ceiling_fan[powered=false,facing=up,lit=false]",
+      "tag": {
+        "id": "refurbished_furniture:ceiling_fan"
+      }
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:polished_basalt"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:quartz_pillar[axis=y]"
+    },
+    {
+      "char": "h",
+      "block": "embellishcraft:polished_basalt_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "quark:polished_tuff"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "k",
+      "block": "vinery:grass_slab[type=bottom,waterlogged=false,snowy=false]"
+    },
+    {
+      "char": "l",
+      "block": "vinery:dirt_path_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:smooth_red_sandstone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "n",
+      "block": "createdeco:iron_window_pane[waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "quark:jungle_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:flowering_azalea_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "q",
+      "block": "quark:jungle_hedge[waterlogged=false,extend=true]"
+    }
+  ]
+}

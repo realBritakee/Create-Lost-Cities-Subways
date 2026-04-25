@@ -1,0 +1,17 @@
+{
+  "apocalypsenow:royal_canada_police_officer_helmet": [
+    {
+      "roundingType": "STANDARD",
+      "requiredHits": 1.0,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "autoGenerateFromRecipe": true,
+        "recipeId": "createcities:royal_canada_police_officer_helmet_recipe",
+        "returnAmount": {
+          "min": 30.0,
+          "max": 70.0
+        }
+      }
+    }
+  ]
+}

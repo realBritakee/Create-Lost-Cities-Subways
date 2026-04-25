@@ -1,0 +1,13 @@
+{
+  "name": "multi_timbertower_8_floor1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:marble"
+    }
+  ]
+}

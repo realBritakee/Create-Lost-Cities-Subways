@@ -1,0 +1,13 @@
+{
+  "name": "multi_taigaresidence_4part2_base2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:redstone_contact[powered=false,facing=east]"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:polished_marble_wall[waterlogged=false,up=true]"
+    }
+  ]
+}

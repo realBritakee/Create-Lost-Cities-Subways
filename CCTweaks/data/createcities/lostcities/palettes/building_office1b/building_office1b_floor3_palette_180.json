@@ -1,0 +1,279 @@
+{
+  "name": "building_office1b_floor3_palette_180",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "c",
+      "block": "biomesoplenty:smooth_black_sandstone"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:stone_slab[type=double,waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:stone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:dark_oak_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:dark_oak_planks"
+    },
+    {
+      "char": "i",
+      "block": "embellishcraft:smooth_marble_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:black_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "refurbished_furniture:dark_oak_drawer[left=false,open=false,right=true,facing=east]",
+      "loot": "createcities:building_office1b/floor3/dark_oak_drawer"
+    },
+    {
+      "char": "l",
+      "block": "interiors:kelp_floor_chair[waterlogged=false,armrests=both,facing=north,cropped_back=false]"
+    },
+    {
+      "char": "m",
+      "block": "refurbished_furniture:dark_oak_desk[left=true,right=true,facing=east]"
+    },
+    {
+      "char": "n",
+      "block": "refurbished_furniture:dark_oak_table[]"
+    },
+    {
+      "char": "o",
+      "block": "interiors:black_floor_chair[waterlogged=false,armrests=both,facing=north,cropped_back=false]"
+    },
+    {
+      "char": "p",
+      "block": "refurbished_furniture:dark_oak_drawer[left=true,open=false,right=false,facing=east]",
+      "loot": "createcities:building_office1b/floor3/dark_oak_drawer"
+    },
+    {
+      "char": "q",
+      "block": "interiors:kelp_floor_chair[waterlogged=false,armrests=both,facing=south,cropped_back=false]"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:stripped_dark_oak_log[axis=y]"
+    },
+    {
+      "char": "s",
+      "block": "minecraft:dark_oak_door[half=lower,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "t",
+      "block": "minecraft:dark_oak_door[half=lower,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "u",
+      "block": "cfm:stripped_spruce_table[waterlogged=false]"
+    },
+    {
+      "char": "w",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "x",
+      "block": "refurbished_furniture:brown_sofa[facing=east,shape=right]"
+    },
+    {
+      "char": "y",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "A",
+      "block": "embellishcraft:steel_door[half=lower,powered=false,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "B",
+      "block": "refurbished_furniture:brown_sofa[facing=east,shape=left]"
+    },
+    {
+      "char": "C",
+      "block": "plushie_buddies:plushie_turtle[facing=west]"
+    },
+    {
+      "char": "D",
+      "block": "embellishcraft:spruce_plain_door[half=lower,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "E",
+      "block": "refurbished_furniture:dark_oak_storage_cabinet[open=false,hinge=left,facing=west]",
+      "loot": "createcities:building_office1b/floor3/dark_oak_storage_cabinet"
+    },
+    {
+      "char": "F",
+      "block": "refurbished_furniture:spruce_toilet[facing=north]"
+    },
+    {
+      "char": "I",
+      "block": "bakery:wall_cabinet[open=false,facing=south]",
+      "loot": "createcities:building_office1b/floor3/wall_cabinet"
+    },
+    {
+      "char": "J",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=left,facing=west,vertical=bottom]"
+    },
+    {
+      "char": "K",
+      "block": "refurbished_furniture:dark_oak_storage_cabinet[open=false,hinge=right,facing=west]",
+      "loot": "createcities:building_office1b/floor3/dark_oak_storage_cabinet"
+    },
+    {
+      "char": "L",
+      "block": "refurbished_furniture:television[powered=false,facing=east]"
+    },
+    {
+      "char": "M",
+      "block": "minecraft:heavy_weighted_pressure_plate[power=0]"
+    },
+    {
+      "char": "N",
+      "block": "moa_decor_science:tintero[facing=south]"
+    },
+    {
+      "char": "O",
+      "block": "moa_decor_science:documento[facing=south]"
+    },
+    {
+      "char": "P",
+      "block": "moa_decor_science:documento[facing=west]"
+    },
+    {
+      "char": "Q",
+      "block": "moa_decor_science:librosapilados[facing=west]"
+    },
+    {
+      "char": "R",
+      "block": "moa_decor_science:documento[facing=north]"
+    },
+    {
+      "char": "S",
+      "block": "moa_decor_science:documentos[facing=north]"
+    },
+    {
+      "char": "T",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=west]",
+      "loot": "createcities:building_office1b/floor3/dark_oak_drawer"
+    },
+    {
+      "char": "U",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "V",
+      "block": "minecraft:dark_oak_door[half=upper,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "W",
+      "block": "minecraft:dark_oak_door[half=upper,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "X",
+      "block": "embellishcraft:steel_door[half=upper,powered=false,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "Y",
+      "block": "embellishcraft:spruce_plain_door[half=upper,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "Z",
+      "block": "quark:dark_oak_bookshelf"
+    },
+    {
+      "char": "0",
+      "block": "moa_decor_bath:lavabo[facing=south]"
+    },
+    {
+      "char": "1",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=left,facing=west,vertical=middle]"
+    },
+    {
+      "char": "2",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=true]"
+    },
+    {
+      "char": "3",
+      "block": "minecraft:stone_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "4",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "5",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=right,facing=west,vertical=bottom]"
+    },
+    {
+      "char": "6",
+      "block": "moa_decor_bath:esp_b[facing=south]"
+    },
+    {
+      "char": "7",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "8",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "9",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=right,facing=west,vertical=top]"
+    },
+    {
+      "char": "#",
+      "block": "apocalypsenow:brokenoldradio[facing=east]"
+    },
+    {
+      "char": "$",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=left,facing=west,vertical=top]"
+    },
+    {
+      "char": "%",
+      "block": "minecraft:daylight_detector[power=6,inverted=false]"
+    },
+    {
+      "char": "^",
+      "block": "embellishcraft:polished_basalt_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "&",
+      "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "*",
+      "block": "simplylight:illuminant_slab[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "(",
+      "block": "minecraft:dark_oak_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": ")",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "char": "+",
+      "block": "minecraft:stripped_spruce_log[axis=z]"
+    }
+  ]
+}

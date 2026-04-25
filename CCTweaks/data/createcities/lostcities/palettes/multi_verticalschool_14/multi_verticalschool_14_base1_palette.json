@@ -1,0 +1,33 @@
+{
+  "name": "multi_verticalschool_14_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "biomesoplenty:smooth_white_sandstone"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:gravel"
+    },
+    {
+      "char": "c",
+      "block": "quark:polished_tuff"
+    },
+    {
+      "char": "d",
+      "block": "quark:polished_tuff_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "f",
+      "block": "buildersdelight:industrial_8"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:stone"
+    }
+  ]
+}

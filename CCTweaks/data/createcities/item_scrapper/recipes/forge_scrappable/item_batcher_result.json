@@ -1,0 +1,17 @@
+{
+  "immersiveengineering:item_batcher": [
+    {
+      "roundingType": "STANDARD",
+      "requiredHits": 1.0,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "autoGenerateFromRecipe": true,
+        "recipeId": "immersiveengineering:crafting/item_batcher",
+        "returnAmount": {
+          "min": 30.0,
+          "max": 70.0
+        }
+      }
+    }
+  ]
+}

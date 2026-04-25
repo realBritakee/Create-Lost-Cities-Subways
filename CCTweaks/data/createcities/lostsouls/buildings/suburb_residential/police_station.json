@@ -1,0 +1,27 @@
+{
+  "buildings": [],
+  "multibuildings": ["createcities:multi_policestation"],
+  "mobs": [
+    {
+      "name": "minecraft:zombie",
+      "weight": 5
+    },
+    {
+      "name": "zombie_extreme:infected_police",
+      "weight": 1
+    }
+  ],
+  "helmets": [],
+  "chestplates": [],
+  "leggings": [],
+  "boots": [],
+  "mobamounts": {
+    "min": 10,
+    "max": 15
+  },
+  "healthbonus": {
+    "min": 0.75,
+    "max": 0.75
+  },
+  "hauntedchance": 1.0
+}

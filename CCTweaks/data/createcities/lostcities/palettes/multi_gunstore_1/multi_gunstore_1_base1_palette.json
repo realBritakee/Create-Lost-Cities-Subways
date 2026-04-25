@@ -1,0 +1,268 @@
+{
+  "name": "multi_gunstore_1_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:obsidian"
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:black_corrugated_metal_plate"
+    },
+    {
+      "char": "f",
+      "block": "buildersdelight:dark_oak_planks_6"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "h",
+      "block": "simplylight:illuminant_slab[waterlogged=false,facing=up]"
+    },
+    {
+      "char": "i",
+      "block": "create:polished_cut_tuff"
+    },
+    {
+      "char": "j",
+      "block": "create:polished_cut_tuff_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "refurbished_furniture:dark_electricity_generator[powered=false,facing=east]"
+    },
+    {
+      "char": "l",
+      "block": "embellishcraft:steel_rungs[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "m",
+      "block": "apocalypsenow:metal_shelvels_two[waterlogged=false,facing=south]",
+      "loot": "createcities:multi_gunstore_1/base1/metal_shelvels_two"
+    },
+    {
+      "char": "n",
+      "block": "apocalypsenow:metal_shelves[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "o",
+      "block": "apocalypsenow:metelshelvesfour[waterlogged=false,facing=south]",
+      "loot": "createcities:multi_gunstore_1/base1/metal_shelvels_two"
+    },
+    {
+      "char": "p",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=south]",
+      "loot": "createcities:multi_gunstore_1/base1/metal_shelvels_two"
+    },
+    {
+      "char": "q",
+      "block": "quark:iron_button[powered=false,facing=west,face=wall]"
+    },
+    {
+      "char": "r",
+      "block": "v_slab_compat:immersiveengineering/sheetmetal_iron_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "s",
+      "block": "apocalypsenow:metalshelvesone[waterlogged=false,facing=north]",
+      "loot": "createcities:multi_gunstore_1/base1/metal_shelvels_two"
+    },
+    {
+      "char": "t",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=north]",
+      "loot": "createcities:multi_gunstore_1/base1/metal_shelvels_two"
+    },
+    {
+      "char": "u",
+      "block": "apocalypsenow:metal_shelves[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "w",
+      "block": "apocalypsenow:metelshelvesfour[waterlogged=false,facing=north]",
+      "loot": "createcities:multi_gunstore_1/base1/metal_shelvels_two"
+    },
+    {
+      "char": "x",
+      "block": "apocalypsenow:metal_shelvels_two[waterlogged=false,facing=north]",
+      "loot": "createcities:multi_gunstore_1/base1/metal_shelvels_two"
+    },
+    {
+      "char": "y",
+      "block": "minecraft:observer[powered=false,facing=north]"
+    },
+    {
+      "char": "A",
+      "block": "minecraft:repeater[powered=false,facing=east,locked=false,delay=4]"
+    },
+    {
+      "char": "B",
+      "block": "minecraft:polished_andesite_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "C",
+      "block": "biomesoplenty:blood[level=2]"
+    },
+    {
+      "char": "D",
+      "block": "biomesoplenty:blood[level=1]"
+    },
+    {
+      "char": "E",
+      "block": "biomesoplenty:blood[level=0]"
+    },
+    {
+      "char": "F",
+      "block": "minecraft:sticky_piston[extended=true,facing=south]"
+    },
+    {
+      "char": "I",
+      "block": "minecraft:piston_head[type=sticky,facing=south,short=false]"
+    },
+    {
+      "char": "J",
+      "block": "minecraft:polished_andesite_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "K",
+      "block": "minecraft:dark_oak_button[powered=false,facing=south,face=wall]"
+    },
+    {
+      "char": "L",
+      "block": "biomesoplenty:hellbark_button[powered=false,facing=south,face=wall]"
+    },
+    {
+      "char": "M",
+      "block": "another_furniture:dark_oak_bench[waterlogged=false,back=true,horizontal_2=left,facing=south,horizontal_1=left]"
+    },
+    {
+      "char": "N",
+      "block": "another_furniture:dark_oak_bench[waterlogged=false,back=true,horizontal_2=middle,facing=south,horizontal_1=middle]"
+    },
+    {
+      "char": "O",
+      "block": "cfm:stripped_dark_oak_coffee_table[waterlogged=false,tall=false]"
+    },
+    {
+      "char": "P",
+      "block": "rocks:rock[waterlogged=false,variation=small]"
+    },
+    {
+      "char": "Q",
+      "block": "minecraft:dark_oak_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "R",
+      "block": "rocks:rock[waterlogged=false,variation=medium]"
+    },
+    {
+      "char": "S",
+      "block": "minecraft:mangrove_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "T",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=west,vertical=single]"
+    },
+    {
+      "char": "U",
+      "block": "minecraft:dark_oak_pressure_plate[powered=false]"
+    },
+    {
+      "char": "V",
+      "block": "bakery:cake_display[type=none,facing=south]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "tacz:ammo",
+            "tag": {
+              "AmmoId": "tacz:357mag"
+            },
+            "Count": 16
+          },
+          {
+            "Slot": 1,
+            "id": "tacz:ammo",
+            "tag": {
+              "AmmoId": "tacz:45acp"
+            },
+            "Count": 24
+          },
+          {
+            "Slot": 2,
+            "id": "tacz:ammo",
+            "tag": {
+              "AmmoId": "tacz:9mm"
+            },
+            "Count": 24
+          }
+        ],
+        "size": 6
+      }
+    },
+    {
+      "char": "W",
+      "block": "quark:blossom_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "X",
+      "block": "minecraft:mangrove_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "Y",
+      "block": "minecraft:dark_oak_button[powered=false,facing=north,face=wall]"
+    },
+    {
+      "char": "Z",
+      "block": "refurbished_furniture:dark_oak_drawer[left=false,open=false,right=true,facing=south]",
+      "loot": "createcities:multi_gunstore_2/base1/dark_oak_drawer"
+    },
+    {
+      "char": "0",
+      "block": "refurbished_furniture:dark_oak_desk[left=true,right=true,facing=south]"
+    },
+    {
+      "char": "1",
+      "block": "minecraft:stone_button[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "2",
+      "block": "rocks:rock[waterlogged=false,variation=large]"
+    },
+    {
+      "char": "3",
+      "block": "securitycraft:security_camera[waterlogged=false,powered=false,facing=east,being_viewed=false]"
+    },
+    {
+      "char": "4",
+      "block": "createdeco:industrial_iron_support_wedge[waterlogged=false,facing=north,orientation=3]"
+    },
+    {
+      "char": "5",
+      "block": "minecraft:command_block[facing=north,conditional=false]",
+      "tag": {
+        "conditionMet": 1,
+        "auto": 1,
+        "Command": "spawnRandomDecentPistol 2 0"
+      }
+    },
+    {
+      "char": "6",
+      "block": "simplylight:illuminant_slab[waterlogged=false,facing=down]"
+    }
+  ]
+}

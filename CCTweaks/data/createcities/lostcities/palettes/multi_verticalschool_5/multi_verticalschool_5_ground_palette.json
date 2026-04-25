@@ -1,0 +1,98 @@
+{
+  "name": "multi_verticalschool_5_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "c",
+      "block": "quark:polished_tuff"
+    },
+    {
+      "char": "d",
+      "block": "quark:polished_tuff_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "e",
+      "block": "quark:polished_tuff_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "quark:polished_tuff_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "quark:polished_tuff_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:smooth_red_sandstone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "j",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:illuminant_block_on[on=false]"
+        },
+        {
+          "random": 42,
+          "block": "simplylight:illuminant_block_on[on=true]"
+        }
+      ]
+    },
+    {
+      "char": "k",
+      "block": "minecraft:smooth_red_sandstone"
+    },
+    {
+      "char": "l",
+      "block": "buildersdelight:jungle_planks_6"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "n",
+      "block": "createdeco:iron_window_pane[waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "embellishcraft:polished_gneiss_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "p",
+      "block": "another_furniture:dark_oak_bench[waterlogged=false,back=true,horizontal_2=left,facing=south,horizontal_1=left]"
+    },
+    {
+      "char": "q",
+      "block": "buildersdelight:jungle_slab_6[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "r",
+      "block": "biomesoplenty:bramble_leaves[facing=up]"
+    },
+    {
+      "char": "s",
+      "block": "quark:jungle_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "t",
+      "block": "quark:jungle_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "u",
+      "block": "quark:jungle_hedge[waterlogged=false,extend=true]"
+    }
+  ]
+}

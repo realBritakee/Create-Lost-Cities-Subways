@@ -1,0 +1,142 @@
+{
+  "name": "multi_verticalschool_8_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "quark:polished_tuff"
+    },
+    {
+      "char": "b",
+      "block": "createdeco:decal_top_left[facing=south,face=wall]"
+    },
+    {
+      "char": "c",
+      "block": "createdeco:decal_electrical[facing=south,face=wall]"
+    },
+    {
+      "char": "d",
+      "block": "biomesoplenty:smooth_white_sandstone"
+    },
+    {
+      "char": "e",
+      "block": "securitycraft:alarm[waterlogged=false,facing=west,lit=false]"
+    },
+    {
+      "char": "f",
+      "block": "quark:polished_andesite_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "quark:polished_andesite_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "createdeco:decal_no_entry[facing=east,face=wall]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:gravel"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "k",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "l",
+      "block": "embellishcraft:smooth_basalt_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "m",
+      "block": "embellishcraft:smooth_basalt_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "n",
+      "block": "biomesoplenty:black_sandstone_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "o",
+      "block": "biomesoplenty:black_sandstone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:quartz_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "s",
+      "block": "minecraft:cobblestone"
+    },
+    {
+      "char": "t",
+      "block": "vinery:grass_slab[type=double,waterlogged=false,snowy=false]"
+    },
+    {
+      "char": "u",
+      "block": "vinery:grass_slab[type=bottom,waterlogged=false,snowy=false]"
+    },
+    {
+      "char": "w",
+      "block": "securitycraft:security_camera[waterlogged=false,powered=false,facing=east,being_viewed=false]"
+    },
+    {
+      "char": "x",
+      "block": "embellishcraft:smooth_gneiss"
+    },
+    {
+      "char": "y",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=north,orientation=1]"
+    },
+    {
+      "char": "A",
+      "block": "embellishcraft:air_duct"
+    },
+    {
+      "char": "B",
+      "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "C",
+      "block": "embellishcraft:vent_air_duct[facing=north]"
+    },
+    {
+      "char": "D",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "E",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "F",
+      "block": "buildersdelight:industrial_8"
+    },
+    {
+      "char": "I",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:illuminant_block_on[on=false]"
+        },
+        {
+          "random": 42,
+          "block": "simplylight:illuminant_block_on[on=true]"
+        }
+      ]
+    },
+    {
+      "char": "J",
+      "block": "minecraft:jungle_fence[waterlogged=false]"
+    }
+  ]
+}

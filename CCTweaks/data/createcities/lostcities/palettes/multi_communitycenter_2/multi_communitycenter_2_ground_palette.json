@@ -1,0 +1,159 @@
+{
+  "name": "multi_communitycenter_2_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:polished_paving"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:gray_wool"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:white_concrete"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:light_gray_wool"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:dirt_path"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:dirt"
+    },
+    {
+      "char": "i",
+      "block": "create:cut_calcite"
+    },
+    {
+      "char": "j",
+      "block": "quark:iron_button[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:stripped_dark_oak_log[axis=y]"
+    },
+    {
+      "char": "l",
+      "block": "create:vertical_framed_glass"
+    },
+    {
+      "char": "m",
+      "block": "cfm:rock_path[waterlogged=false]"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:birch_planks"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:brick_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "p",
+      "block": "quark:birch_bookshelf"
+    },
+    {
+      "char": "q",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=south]",
+      "loot": "createcities:multi_communitycenter_2/ground/birch_drawer"
+    },
+    {
+      "char": "r",
+      "block": "create:birch_window"
+    },
+    {
+      "char": "s",
+      "block": "cfm:stripped_birch_chair[facing=west]"
+    },
+    {
+      "char": "t",
+      "block": "another_furniture:birch_drawer[open=false,facing=west]",
+      "loot": "createcities:multi_communitycenter_2/ground/birch_drawer"
+    },
+    {
+      "char": "u",
+      "block": "minecraft:bricks"
+    },
+    {
+      "char": "w",
+      "block": "cfm:oak_park_bench[type=right,facing=west]"
+    },
+    {
+      "char": "x",
+      "block": "cfm:oak_park_bench[type=left,facing=west]"
+    },
+    {
+      "char": "y",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "A",
+      "block": "cfm:oak_park_bench[type=right,facing=south]"
+    },
+    {
+      "char": "B",
+      "block": "cfm:oak_park_bench[type=left,facing=south]"
+    },
+    {
+      "char": "C",
+      "block": "create:vertical_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "D",
+      "block": "quark:gold_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "E",
+      "block": "minecraft:stone_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "F",
+      "block": "minecraft:potted_dead_bush"
+    },
+    {
+      "char": "I",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "char": "J",
+      "block": "minecraft:iron_trapdoor[waterlogged=false,half=bottom,powered=false,open=false,facing=west]"
+    },
+    {
+      "char": "K",
+      "block": "minecraft:lantern[waterlogged=false,hanging=false]"
+    },
+    {
+      "char": "L",
+      "block": "minecraft:spruce_log[axis=y]"
+    },
+    {
+      "char": "M",
+      "block": "create:framed_glass"
+    },
+    {
+      "char": "N",
+      "block": "minecraft:spruce_leaves[waterlogged=false,persistent=false]"
+    },
+    {
+      "char": "O",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "P",
+      "block": "minecraft:birch_slab[type=top,waterlogged=false]"
+    }
+  ]
+}

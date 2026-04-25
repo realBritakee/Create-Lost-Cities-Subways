@@ -1,0 +1,122 @@
+{
+  "name": "multi_verticalschool_23_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "biomesoplenty:hellbark_button[powered=false,facing=north,face=wall]"
+    },
+    {
+      "char": "b",
+      "block": "biomesoplenty:smooth_white_sandstone"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "d",
+      "block": "apocalypsenow:orange_concrete_bricks"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:dark_oak_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=east]"
+    },
+    {
+      "char": "f",
+      "block": "interiors:kelp_seat[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "g",
+      "block": "interiors:kelp_floor_chair[waterlogged=false,armrests=both,facing=west,cropped_back=false]"
+    },
+    {
+      "char": "h",
+      "block": "biomesoplenty:palm_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=east]"
+    },
+    {
+      "char": "i",
+      "block": "refurbished_furniture:dark_oak_lattice_fence_gate[in_wall=false,powered=false,open=true,facing=west]"
+    },
+    {
+      "char": "j",
+      "block": "refurbished_furniture:dark_oak_lattice_fence_gate[in_wall=false,powered=false,open=true,facing=east]"
+    },
+    {
+      "char": "k",
+      "block": "embellishcraft:brown_corrugated_metal_plate_wall[waterlogged=false,up=false]"
+    },
+    {
+      "char": "l",
+      "block": "biomesoplenty:hellbark_button[powered=false,facing=south,face=wall]"
+    },
+    {
+      "char": "m",
+      "block": "quark:polished_tuff"
+    },
+    {
+      "char": "n",
+      "block": "buildersdelight:jungle_glass_7[facing=north]"
+    },
+    {
+      "char": "o",
+      "block": "biomesoplenty:palm_planks"
+    },
+    {
+      "char": "p",
+      "block": "buildersdelight:jungle_glass_1"
+    },
+    {
+      "char": "q",
+      "block": "buildersdelight:jungle_glass_pane_2[waterlogged=false]"
+    },
+    {
+      "char": "r",
+      "block": "biomesoplenty:palm_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "s",
+      "block": "biomesoplenty:palm_pressure_plate[powered=false]"
+    },
+    {
+      "char": "t",
+      "block": "biomesoplenty:palm_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "u",
+      "block": "biomesoplenty:palm_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "w",
+      "block": "minecraft:polished_andesite_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "x",
+      "block": "biomesoplenty:palm_trapdoor[waterlogged=false,half=bottom,powered=false,open=false,facing=east]"
+    },
+    {
+      "char": "y",
+      "block": "biomesoplenty:palm_trapdoor[waterlogged=false,half=bottom,powered=false,open=false,facing=west]"
+    },
+    {
+      "char": "A",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "B",
+      "block": "buildersdelight:industrial_8"
+    },
+    {
+      "char": "C",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:illuminant_block_on[on=false]"
+        },
+        {
+          "random": 42,
+          "block": "simplylight:illuminant_block_on[on=true]"
+        }
+      ]
+    }
+  ]
+}

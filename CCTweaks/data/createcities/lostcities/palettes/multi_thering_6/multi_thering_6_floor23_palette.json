@@ -1,0 +1,404 @@
+{
+  "name": "multi_thering_6_floor23_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "b",
+      "block": "create:calcite_pillar[axis=y]"
+    },
+    {
+      "char": "c",
+      "block": "buildersdelight:spruce_planks_6"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:gray_wool"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:glowstone"
+    },
+    {
+      "char": "f",
+      "block": "embellishcraft:polished_basalt"
+    },
+    {
+      "char": "g",
+      "block": "buildersdelight:spruce_planks_1"
+    },
+    {
+      "char": "h",
+      "block": "buildersdelight:spruce_stairs_1[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "i",
+      "block": "buildersdelight:spruce_stairs_1[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "j",
+      "block": "create:redstone_contact[powered=false,facing=south]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:gray_stained_glass"
+    },
+    {
+      "char": "l",
+      "block": "quark:spruce_post[waterlogged=false,connect_west=none,connect_up=other_post,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "m",
+      "block": "refurbished_furniture:gray_sofa[facing=north,shape=left]"
+    },
+    {
+      "char": "n",
+      "block": "refurbished_furniture:gray_sofa[facing=north,shape=right]"
+    },
+    {
+      "char": "o",
+      "block": "embellishcraft:spruce_large_suspended_stairs[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "p",
+      "block": "refurbished_furniture:gray_sofa[facing=west,shape=right]"
+    },
+    {
+      "char": "q",
+      "block": "redeco:gray_fluffy_carpet[waterlogged=false]"
+    },
+    {
+      "char": "r",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=left,facing=south,vertical=single]"
+    },
+    {
+      "char": "s",
+      "block": "refurbished_furniture:gray_sofa[facing=west,shape=middle]"
+    },
+    {
+      "char": "t",
+      "block": "redeco:spruce_coffee_table[waterlogged=false]"
+    },
+    {
+      "char": "u",
+      "block": "redeco:glowstone_light_bulb[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "w",
+      "block": "vinery:dark_cherry_planks"
+    },
+    {
+      "char": "x",
+      "block": "createaddition:alternator[facing=north]"
+    },
+    {
+      "char": "y",
+      "block": "vinery:dark_cherry_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "A",
+      "block": "vinery:dark_cherry_stairs[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "B",
+      "block": "vinery:dark_cherry_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "C",
+      "block": "create:redstone_contact[powered=false,facing=east]"
+    },
+    {
+      "char": "D",
+      "block": "interiors:kelp_floor_chair[waterlogged=false,armrests=both,facing=west,cropped_back=false]"
+    },
+    {
+      "char": "E",
+      "block": "createbigcannons:cast_iron_cannon_barrel[facing=west]",
+      "tag": {
+        "id": "createbigcannons:cannon",
+        "Facing": "west"
+      }
+    },
+    {
+      "char": "F",
+      "block": "vinery:dark_cherry_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "I",
+      "block": "createaddition:alternator[facing=south]"
+    },
+    {
+      "char": "J",
+      "block": "vinery:dark_cherry_stairs[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "K",
+      "block": "refurbished_furniture:gray_sofa[facing=west,shape=left]"
+    },
+    {
+      "char": "L",
+      "block": "refurbished_furniture:spruce_drawer[left=false,open=false,right=true,facing=south]",
+      "loot": "createcities:multi_thering_6/floor23/spruce_drawer"
+    },
+    {
+      "char": "M",
+      "block": "refurbished_furniture:spruce_desk[left=true,right=true,facing=south]"
+    },
+    {
+      "char": "N",
+      "block": "refurbished_furniture:spruce_drawer[left=true,open=false,right=false,facing=south]",
+      "loot": "createcities:multi_thering_6/floor23/spruce_drawer"
+    },
+    {
+      "char": "O",
+      "block": "quark:hollow_spruce_log[waterlogged=false,axis=y]"
+    },
+    {
+      "char": "P",
+      "block": "embellishcraft:spruce_fancy_door[half=lower,powered=false,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "Q",
+      "block": "embellishcraft:spruce_fancy_door[half=lower,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "R",
+      "block": "another_furniture:spruce_table[leg_2=false,waterlogged=false,leg_4=true,leg_1=false,facing=south,update=false,leg_3=true]"
+    },
+    {
+      "char": "S",
+      "block": "another_furniture:spruce_table[leg_2=false,waterlogged=false,leg_4=false,leg_1=false,facing=south,update=true,leg_3=false]"
+    },
+    {
+      "char": "T",
+      "block": "another_furniture:spruce_table[leg_2=true,waterlogged=false,leg_4=false,leg_1=true,facing=south,update=false,leg_3=false]"
+    },
+    {
+      "char": "U",
+      "block": "embellishcraft:spruce_plain_door[half=lower,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "V",
+      "block": "createdeco:andesite_door[half=lower,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "W",
+      "block": "another_furniture:gray_tall_stool[waterlogged=false]"
+    },
+    {
+      "char": "X",
+      "block": "create:andesite_door[half=lower,powered=false,visible=true,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "Y",
+      "block": "create:andesite_door[half=lower,powered=false,visible=true,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "Z",
+      "block": "minecraft:spruce_button[powered=false,facing=north,face=wall]"
+    },
+    {
+      "char": "0",
+      "block": "buildersdelight:spruce_stairs_1[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "1",
+      "block": "embellishcraft:basalt_ornament_pressure_plate[powered=false]"
+    },
+    {
+      "char": "2",
+      "block": "moa_decor_bath:toallablancacolg[facing=north]"
+    },
+    {
+      "char": "3",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=north]"
+    },
+    {
+      "char": "4",
+      "block": "refurbished_furniture:spruce_kitchen_sink[facing=east]"
+    },
+    {
+      "char": "5",
+      "block": "create:framed_glass_door[half=lower,powered=false,visible=true,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "6",
+      "block": "moa_decor_bath:portapapelhigienico[facing=west]"
+    },
+    {
+      "char": "7",
+      "block": "refurbished_furniture:light_freezer[open=false,facing=south]"
+    },
+    {
+      "char": "8",
+      "block": "refurbished_furniture:spruce_kitchen_cabinetry[facing=south,shape=default]"
+    },
+    {
+      "char": "9",
+      "block": "refurbished_furniture:light_stove[powered=false,open=false,facing=south,lit=false]"
+    },
+    {
+      "char": "#",
+      "block": "refurbished_furniture:spruce_kitchen_cabinetry[facing=east,shape=inside_corner_right]"
+    },
+    {
+      "char": "$",
+      "block": "refurbished_furniture:spruce_toilet[facing=east]"
+    },
+    {
+      "char": "%",
+      "block": "quark:spruce_post[waterlogged=false,connect_west=none,connect_up=other_post,connect_down=other_post,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "^",
+      "block": "vinery:dark_cherry_trapdoor[waterlogged=false,half=bottom,powered=false,open=false,facing=east]"
+    },
+    {
+      "char": "&",
+      "block": "vinery:dark_cherry_trapdoor[waterlogged=false,half=bottom,powered=false,open=false,facing=west]"
+    },
+    {
+      "char": "*",
+      "block": "vinery:dark_cherry_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "(",
+      "block": "minecraft:comparator[powered=false,facing=east,mode=compare]"
+    },
+    {
+      "char": ")",
+      "block": "apocalypsenow:ventcover[waterlogged=false,half=bottom,powered=false,open=false,facing=east]"
+    },
+    {
+      "char": "+",
+      "block": "apocalypsenow:brokenpremiunradio[facing=north]"
+    },
+    {
+      "char": "-",
+      "block": "create:display_board[waterlogged=false,up=false,facing=north,down=false]"
+    },
+    {
+      "char": "[",
+      "block": "plushie_buddies:plushie_pig[facing=north]"
+    },
+    {
+      "char": "]",
+      "block": "quark:spruce_bookshelf"
+    },
+    {
+      "char": "{",
+      "block": "quark:spruce_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "}",
+      "block": "embellishcraft:spruce_fancy_door[half=upper,powered=false,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "|",
+      "block": "embellishcraft:spruce_fancy_door[half=upper,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": ";",
+      "block": "farmersdelight:rice_roll_medley_block[servings=8,facing=south]"
+    },
+    {
+      "char": ":",
+      "block": "vinery:fermentation_barrel[facing=north]"
+    },
+    {
+      "char": "'",
+      "block": "embellishcraft:spruce_plain_door[half=upper,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "<",
+      "block": "createdeco:andesite_door[half=upper,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": ">",
+      "block": "create:andesite_door[half=upper,powered=false,visible=true,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": ",",
+      "block": "create:andesite_door[half=upper,powered=false,visible=true,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": ".",
+      "block": "create:framed_glass_door[half=upper,powered=false,visible=true,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "?",
+      "block": "buildersdelight:spruce_slab_1[type=top,waterlogged=false]"
+    },
+    {
+      "char": "/",
+      "block": "refurbished_furniture:light_fridge[open=false,facing=south]",
+      "loot": "createcities:multi_thering_6/floor23/light_fridge"
+    },
+    {
+      "char": "`",
+      "block": "quark:spruce_hedge[waterlogged=false,extend=true]"
+    },
+    {
+      "char": "\u0370",
+      "block": "vinery:spruce_wine_rack_big[facing=south]"
+    },
+    {
+      "char": "\u0371",
+      "block": "createdeco:andesite_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=west]"
+    },
+    {
+      "char": "\u0372",
+      "block": "quark:polished_andesite_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "\u0373",
+      "block": "buildersdelight:industrial_flat_7[waterlogged=false,facing=north,face=wall,lit=true]"
+    },
+    {
+      "char": "\u0374",
+      "block": "quark:polished_andesite_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "\u0375",
+      "block": "buildersdelight:spruce_stairs_1[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "\u0376",
+      "block": "moa_decor_bath:esp_bizq[facing=west]"
+    },
+    {
+      "char": "\u0377",
+      "block": "moa_decor_bath:esp_bder[facing=west]"
+    },
+    {
+      "char": "\u037a",
+      "block": "securitycraft:security_camera[waterlogged=false,powered=false,facing=south,being_viewed=false]"
+    },
+    {
+      "char": "\u037b",
+      "block": "cfm:stripped_spruce_blinds[open=true,facing=south,extension=false]"
+    },
+    {
+      "char": "\u037c",
+      "block": "cfm:stripped_spruce_blinds[open=true,facing=east,extension=false]"
+    },
+    {
+      "char": "\u037d",
+      "block": "quark:spruce_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=other_post,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "\u037e",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "\u037f",
+      "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "\u0384",
+      "block": "minecraft:quartz_block"
+    }
+  ]
+}

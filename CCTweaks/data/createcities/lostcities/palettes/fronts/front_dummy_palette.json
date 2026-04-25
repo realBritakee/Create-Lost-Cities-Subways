@@ -1,0 +1,45 @@
+{
+  "name": "front_dummy_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:oak_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "b",
+      "block": "rocks:oak_stick[waterlogged=false,variation=small]"
+    },
+    {
+      "char": "c",
+      "block": "rocks:oak_stick[waterlogged=false,variation=large]"
+    },
+    {
+      "char": "d",
+      "block": "quark:oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "e",
+      "block": "quark:oak_leaf_carpet"
+    },
+    {
+      "char": "f",
+      "block": "rocks:oak_stick[waterlogged=false,variation=medium]"
+    },
+    {
+      "char": "g",
+      "block": "rocks:rock[waterlogged=false,variation=tiny]"
+    },
+    {
+      "char": "h",
+      "block": "rocks:rock[waterlogged=false,variation=medium]"
+    },
+    {
+      "char": "i",
+      "block": "quark:oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "j",
+      "block": "cfm:oak_hedge[waterlogged=false]"
+    }
+  ]
+}

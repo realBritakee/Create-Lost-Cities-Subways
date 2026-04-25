@@ -1,0 +1,109 @@
+{
+  "name": "multi_gunstore_2_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "b",
+      "block": "buildersdelight:dark_oak_stairs_6[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "c",
+      "block": "buildersdelight:dark_oak_planks_6"
+    },
+    {
+      "char": "d",
+      "block": "zombie_extreme:wooden_barricades[facing=north]"
+    },
+    {
+      "char": "e",
+      "block": "createdeco:industrial_iron_support_wedge[waterlogged=false,facing=north,orientation=3]"
+    },
+    {
+      "char": "f",
+      "block": "buildersdelight:dark_oak_stairs_6[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "g",
+      "block": "buildersdelight:dark_oak_glass_pane_7[waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:dark_oak_button[powered=false,facing=south,face=wall]"
+    },
+    {
+      "char": "i",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=0,facing=south,x_offset=0]",
+      "tag": {
+        "id": "fastpaintings:painting",
+        "variant": "minecraft:aztec2"
+      }
+    },
+    {
+      "char": "j",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=0,facing=south,x_offset=0]",
+      "tag": {
+        "id": "fastpaintings:painting",
+        "variant": "minecraft:aztec"
+      }
+    },
+    {
+      "char": "k",
+      "block": "minecraft:dark_oak_button[powered=false,facing=north,face=wall]"
+    },
+    {
+      "char": "l",
+      "block": "v_slab_compat:embellishcraft/black_corrugated_metal_plate_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "m",
+      "block": "v_slab_compat:embellishcraft/black_corrugated_metal_plate_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "n",
+      "block": "embellishcraft:black_corrugated_metal_plate"
+    },
+    {
+      "char": "o",
+      "block": "buildersdelight:industrial_flat_2[state=on,waterlogged=false,facing=north,face=ceiling]"
+    },
+    {
+      "char": "p",
+      "block": "buildersdelight:industrial_flat_7[waterlogged=false,facing=east,face=ceiling,lit=false]"
+    },
+    {
+      "char": "q",
+      "block": "buildersdelight:industrial_flat_7[waterlogged=false,facing=east,face=ceiling,lit=true]"
+    },
+    {
+      "char": "r",
+      "block": "buildersdelight:industrial_flat_2[state=off,waterlogged=false,facing=south,face=ceiling]"
+    },
+    {
+      "char": "s",
+      "block": "embellishcraft:black_corrugated_metal_plate_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "t",
+      "block": "embellishcraft:gray_corrugated_metal_plate"
+    },
+    {
+      "char": "u",
+      "block": "embellishcraft:polished_basalt"
+    },
+    {
+      "char": "w",
+      "block": "embellishcraft:vent_air_duct[facing=down]"
+    },
+    {
+      "char": "x",
+      "block": "immersiveengineering:steel_scaffolding_standard[waterlogged=false]"
+    },
+    {
+      "char": "y",
+      "block": "embellishcraft:air_duct"
+    }
+  ]
+}

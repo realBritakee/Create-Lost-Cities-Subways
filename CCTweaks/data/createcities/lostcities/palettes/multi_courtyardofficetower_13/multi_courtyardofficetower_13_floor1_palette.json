@@ -1,0 +1,21 @@
+{
+  "name": "multi_courtyardofficetower_13_floor1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:spruce_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "b",
+      "block": "cfm:spruce_hedge[waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "v_slab_compat:embellishcraft/smooth_marble_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:smooth_marble"
+    }
+  ]
+}

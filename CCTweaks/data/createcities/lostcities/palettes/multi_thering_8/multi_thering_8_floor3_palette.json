@@ -1,0 +1,492 @@
+{
+  "name": "multi_thering_8_floor3_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:calcite_pillar[axis=y]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "c",
+      "block": "buildersdelight:birch_planks_6"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:polished_marble"
+    },
+    {
+      "char": "e",
+      "block": "buildersdelight:birch_stairs_1[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "f",
+      "block": "embellishcraft:polished_basalt"
+    },
+    {
+      "char": "g",
+      "block": "create:redstone_contact[powered=false,facing=north]"
+    },
+    {
+      "char": "h",
+      "block": "buildersdelight:birch_stairs_1[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "i",
+      "block": "buildersdelight:birch_planks_1"
+    },
+    {
+      "char": "j",
+      "block": "embellishcraft:basalt_ornament"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:gray_stained_glass"
+    },
+    {
+      "char": "l",
+      "block": "embellishcraft:birch_terrace_table[waterlogged=false]"
+    },
+    {
+      "char": "m",
+      "block": "refurbished_furniture:birch_kitchen_storage_cabinet[open=false,hinge=right,facing=south]",
+      "loot": "createcities:multi_thering_6/floor2/birch_kitchen_storage_cabinet"
+    },
+    {
+      "char": "n",
+      "block": "refurbished_furniture:birch_kitchen_storage_cabinet[open=false,hinge=left,facing=south]",
+      "loot": "createcities:multi_thering_6/floor2/birch_kitchen_storage_cabinet"
+    },
+    {
+      "char": "o",
+      "block": "quark:birch_bookshelf"
+    },
+    {
+      "char": "p",
+      "block": "create:framed_glass_door[half=lower,powered=false,visible=true,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "q",
+      "block": "refurbished_furniture:birch_toilet[facing=east]"
+    },
+    {
+      "char": "r",
+      "block": "refurbished_furniture:birch_drawer[left=false,open=false,right=true,facing=west]",
+      "loot": "createcities:multi_thering_6/floor2/spruce_drawer"
+    },
+    {
+      "char": "s",
+      "block": "minecraft:gray_bed[occupied=false,part=foot,facing=south]",
+      "tag": {
+        "id": "minecraft:bed"
+      }
+    },
+    {
+      "char": "t",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=west]"
+    },
+    {
+      "char": "u",
+      "block": "refurbished_furniture:birch_bath[type=bottom,facing=south]"
+    },
+    {
+      "char": "w",
+      "block": "refurbished_furniture:birch_desk[left=true,right=true,facing=west]"
+    },
+    {
+      "char": "x",
+      "block": "buildersdelight:birch_stairs_1[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "y",
+      "block": "embellishcraft:basalt_ornament_pressure_plate[powered=false]"
+    },
+    {
+      "char": "A",
+      "block": "another_furniture:birch_drawer[open=false,facing=north]",
+      "loot": "createcities:multi_thering_6/floor2/spruce_drawer"
+    },
+    {
+      "char": "B",
+      "block": "minecraft:gray_bed[occupied=false,part=head,facing=south]",
+      "tag": {
+        "id": "minecraft:bed"
+      }
+    },
+    {
+      "char": "C",
+      "block": "refurbished_furniture:birch_bath[type=head,facing=south]"
+    },
+    {
+      "char": "D",
+      "block": "refurbished_furniture:birch_drawer[left=true,open=false,right=false,facing=west]",
+      "loot": "createcities:multi_thering_6/floor2/spruce_drawer"
+    },
+    {
+      "char": "E",
+      "block": "create:andesite_door[half=lower,powered=false,visible=true,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "F",
+      "block": "create:andesite_door[half=lower,powered=false,visible=true,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "I",
+      "block": "minecraft:birch_button[powered=false,facing=south,face=wall]"
+    },
+    {
+      "char": "J",
+      "block": "embellishcraft:birch_fancy_door[half=lower,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "K",
+      "block": "createdeco:andesite_door[half=lower,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "L",
+      "block": "refurbished_furniture:birch_drawer[left=true,open=false,right=false,facing=north]",
+      "loot": "createcities:multi_thering_6/floor2/spruce_drawer"
+    },
+    {
+      "char": "M",
+      "block": "refurbished_furniture:birch_desk[left=true,right=true,facing=north]"
+    },
+    {
+      "char": "N",
+      "block": "refurbished_furniture:birch_drawer[left=false,open=false,right=true,facing=north]",
+      "loot": "createcities:multi_thering_6/floor2/spruce_drawer"
+    },
+    {
+      "char": "O",
+      "block": "embellishcraft:birch_fancy_door[half=lower,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "P",
+      "block": "redeco:birch_bench[waterlogged=false,upholstery=none,facing=west]"
+    },
+    {
+      "char": "Q",
+      "block": "refurbished_furniture:birch_bath[type=bottom,facing=east]"
+    },
+    {
+      "char": "R",
+      "block": "refurbished_furniture:birch_bath[type=head,facing=east]"
+    },
+    {
+      "char": "S",
+      "block": "embellishcraft:birch_fancy_door[half=lower,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "T",
+      "block": "create:framed_glass_door[half=lower,powered=false,visible=true,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "U",
+      "block": "refurbished_furniture:birch_kitchen_storage_cabinet[open=false,hinge=left,facing=east]",
+      "loot": "createcities:multi_thering_6/floor2/birch_kitchen_storage_cabinet"
+    },
+    {
+      "char": "V",
+      "block": "refurbished_furniture:birch_toilet[facing=north]"
+    },
+    {
+      "char": "W",
+      "block": "refurbished_furniture:birch_bath[type=head,facing=north]"
+    },
+    {
+      "char": "X",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=east]"
+    },
+    {
+      "char": "Y",
+      "block": "minecraft:gray_bed[occupied=false,part=head,facing=north]",
+      "tag": {
+        "id": "minecraft:bed"
+      }
+    },
+    {
+      "char": "Z",
+      "block": "another_furniture:birch_drawer[open=false,facing=south]",
+      "loot": "createcities:multi_thering_6/floor2/spruce_drawer"
+    },
+    {
+      "char": "0",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=south]"
+    },
+    {
+      "char": "1",
+      "block": "refurbished_furniture:birch_kitchen_storage_cabinet[open=false,hinge=right,facing=east]",
+      "loot": "createcities:multi_thering_6/floor2/birch_kitchen_storage_cabinet"
+    },
+    {
+      "char": "2",
+      "block": "create:framed_glass_door[half=lower,powered=false,visible=true,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "3",
+      "block": "refurbished_furniture:birch_bath[type=bottom,facing=north]"
+    },
+    {
+      "char": "4",
+      "block": "minecraft:gray_bed[occupied=false,part=foot,facing=north]",
+      "tag": {
+        "id": "minecraft:bed"
+      }
+    },
+    {
+      "char": "5",
+      "block": "minecraft:gray_bed[occupied=false,part=foot,facing=east]",
+      "tag": {
+        "id": "minecraft:bed"
+      }
+    },
+    {
+      "char": "6",
+      "block": "minecraft:gray_bed[occupied=false,part=head,facing=east]",
+      "tag": {
+        "id": "minecraft:bed"
+      }
+    },
+    {
+      "char": "7",
+      "block": "another_furniture:birch_drawer[open=false,facing=west]",
+      "loot": "createcities:multi_thering_6/floor2/spruce_drawer"
+    },
+    {
+      "char": "8",
+      "block": "zombie_extreme:tube_tv[facing=south]"
+    },
+    {
+      "char": "9",
+      "block": "moa_decor_bath:lavabo[facing=north]"
+    },
+    {
+      "char": "#",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=north]",
+      "loot": "createcities:multi_thering_6/floor2/lootr_chest"
+    },
+    {
+      "char": "$",
+      "block": "buildersdelight:birch_slab_1[type=top,waterlogged=false]"
+    },
+    {
+      "char": "%",
+      "block": "create:framed_glass_door[half=upper,powered=false,visible=true,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "^",
+      "block": "moa_decor_bath:toallasblancas[facing=south]"
+    },
+    {
+      "char": "&",
+      "block": "moa_decor_bath:batablanca[facing=east]"
+    },
+    {
+      "char": "*",
+      "block": "another_furniture:white_lamp[waterlogged=false,powered=false,facing=up,base=true,lit=true,level=3]"
+    },
+    {
+      "char": "(",
+      "block": "moa_decor_bath:llavesderegadera[facing=north]"
+    },
+    {
+      "char": ")",
+      "block": "create:andesite_door[half=upper,powered=false,visible=true,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "+",
+      "block": "create:andesite_door[half=upper,powered=false,visible=true,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "-",
+      "block": "embellishcraft:birch_fancy_door[half=upper,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "[",
+      "block": "createdeco:andesite_door[half=upper,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "]",
+      "block": "moa_decor_bath:toallasblancas[facing=west]"
+    },
+    {
+      "char": "{",
+      "block": "embellishcraft:birch_fancy_door[half=upper,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "}",
+      "block": "moa_decor_bath:vasocepillosdedientes[facing=north]"
+    },
+    {
+      "char": "|",
+      "block": "moa_decor_bath:llavesderegadera[facing=south]"
+    },
+    {
+      "char": ";",
+      "block": "embellishcraft:birch_fancy_door[half=upper,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": ":",
+      "block": "create:framed_glass_door[half=upper,powered=false,visible=true,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "'",
+      "block": "moa_decor_bath:batablanca[facing=north]"
+    },
+    {
+      "char": "<",
+      "block": "moa_decor_bath:toallasblancas[facing=north]"
+    },
+    {
+      "char": ">",
+      "block": "another_furniture:white_lamp[waterlogged=false,powered=false,facing=up,base=true,lit=false,level=3]"
+    },
+    {
+      "char": ",",
+      "block": "moa_decor_bath:lavabo[facing=west]"
+    },
+    {
+      "char": ".",
+      "block": "create:framed_glass_door[half=upper,powered=false,visible=true,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "?",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=east]",
+      "loot": "createcities:multi_thering_6/floor2/lootr_chest"
+    },
+    {
+      "char": "/",
+      "block": "zombie_extreme:tube_tv[facing=north]"
+    },
+    {
+      "char": "`",
+      "block": "moa_decor_bath:esp_bder[facing=north]"
+    },
+    {
+      "char": "\u0370",
+      "block": "moa_decor_bath:esp_bizq[facing=north]"
+    },
+    {
+      "char": "\u0371",
+      "block": "moa_decor_bath:esp_bder[facing=east]"
+    },
+    {
+      "char": "\u0372",
+      "block": "buildersdelight:birch_stairs_1[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "\u0373",
+      "block": "moa_decor_bath:esp_bcent[facing=east]"
+    },
+    {
+      "char": "\u0374",
+      "block": "quark:polished_andesite_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "\u0375",
+      "block": "moa_decor_bath:regadera[facing=north]"
+    },
+    {
+      "char": "\u0376",
+      "block": "moa_decor_bath:esp_bizq[facing=east]"
+    },
+    {
+      "char": "\u0377",
+      "block": "buildersdelight:industrial_flat_7[waterlogged=false,facing=south,face=wall,lit=false]"
+    },
+    {
+      "char": "\u037a",
+      "block": "createdeco:andesite_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=west]"
+    },
+    {
+      "char": "\u037b",
+      "block": "quark:polished_andesite_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "\u037c",
+      "block": "another_furniture:birch_shelf[waterlogged=false,facing=south,horizontal=left]"
+    },
+    {
+      "char": "\u037d",
+      "block": "another_furniture:birch_shelf[waterlogged=false,facing=south,horizontal=middle]"
+    },
+    {
+      "char": "\u037e",
+      "block": "another_furniture:birch_shelf[waterlogged=false,facing=south,horizontal=right]"
+    },
+    {
+      "char": "\u037f",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=0,facing=south,x_offset=0]",
+      "tag": {
+        "id": "fastpaintings:painting",
+        "variant": "minecraft:aztec2"
+      }
+    },
+    {
+      "char": "\u0384",
+      "block": "moa_decor_bath:regadera[facing=south]"
+    },
+    {
+      "char": "\u0385",
+      "block": "moa_decor_bath:esp_bizq[facing=west]"
+    },
+    {
+      "char": "\u0386",
+      "block": "another_furniture:birch_shelf[waterlogged=false,facing=east,horizontal=right]"
+    },
+    {
+      "char": "\u0387",
+      "block": "moa_decor_bath:esp_bder[facing=west]"
+    },
+    {
+      "char": "\u0388",
+      "block": "another_furniture:birch_shelf[waterlogged=false,facing=east,horizontal=middle]"
+    },
+    {
+      "char": "\u0389",
+      "block": "another_furniture:birch_shelf[waterlogged=false,facing=east,horizontal=left]"
+    },
+    {
+      "char": "\u038a",
+      "block": "minecraft:birch_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=north]"
+    },
+    {
+      "char": "\u038c",
+      "block": "minecraft:birch_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=west]"
+    },
+    {
+      "char": "\u038e",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "\u038f",
+      "block": "minecraft:birch_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=east]"
+    },
+    {
+      "char": "\u0390",
+      "block": "minecraft:birch_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=south]"
+    },
+    {
+      "char": "\u0391",
+      "block": "moa_decor_bath:toallasblancas[facing=east]"
+    },
+    {
+      "char": "\u0392",
+      "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "\u0393",
+      "block": "minecraft:cauldron"
+    },
+    {
+      "char": "\u0394",
+      "block": "quark:polished_tuff_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "\u0395",
+      "block": "simplylight:illuminant_slab[waterlogged=false,facing=down]"
+    }
+  ]
+}

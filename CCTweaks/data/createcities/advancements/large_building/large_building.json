@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "moa_decor_science:mapadeltesoro"
+    },
+    "title": {
+      "translate": "createcities.advancement.title.large_building"
+    },
+    "description": {
+      "translate": "createcities.advancement.description.large_building"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "large_building": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "createcities:exploration"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "multi_filmworkstower_5part2_top_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:redstone_contact[powered=false,facing=west]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:lantern[waterlogged=false,hanging=false]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:redstone_wire[power=0,west=side,east=side,south=side,north=side]"
+    },
+    {
+      "char": "d",
+      "block": "create:redstone_link[powered=false,receiver=false,facing=east]"
+    }
+  ]
+}

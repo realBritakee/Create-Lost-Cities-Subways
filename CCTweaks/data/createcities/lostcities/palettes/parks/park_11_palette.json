@@ -1,0 +1,141 @@
+{
+  "name": "park_11_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:stone_brick_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:stone_brick_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:dirt"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:stone_brick_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:diorite_large_bricks"
+    },
+    {
+      "char": "f",
+      "block": "create:cut_limestone_bricks"
+    },
+    {
+      "char": "g",
+      "block": "embellishcraft:diorite_large_bricks_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "h",
+      "block": "embellishcraft:diorite_large_bricks_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "create:cut_limestone_brick_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "j",
+      "block": "create:cut_limestone_brick_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:stone_brick_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "l",
+      "block": "quark:smooth_stone_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:stone_brick_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "n",
+      "block": "quark:smooth_stone_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "quark:smooth_stone_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "q",
+      "block": "quark:smooth_stone_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:oak_log[axis=y]"
+    },
+    {
+      "char": "s",
+      "block": "quark:oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "t",
+      "block": "cfm:stripped_oak_park_bench[type=left,facing=north]"
+    },
+    {
+      "char": "u",
+      "block": "cfm:stripped_oak_park_bench[type=right,facing=north]"
+    },
+    {
+      "char": "w",
+      "block": "cfm:stripped_oak_park_bench[type=right,facing=west]"
+    },
+    {
+      "char": "x",
+      "block": "cfm:stripped_oak_park_bench[type=left,facing=west]"
+    },
+    {
+      "char": "y",
+      "block": "cfm:stripped_oak_park_bench[type=right,facing=south]"
+    },
+    {
+      "char": "A",
+      "block": "cfm:stripped_oak_park_bench[type=left,facing=south]"
+    },
+    {
+      "char": "B",
+      "block": "minecraft:oak_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "C",
+      "block": "quark:oak_leaf_carpet"
+    },
+    {
+      "char": "D",
+      "block": "minecraft:pink_tulip"
+    },
+    {
+      "char": "E",
+      "block": "minecraft:lily_of_the_valley"
+    },
+    {
+      "char": "F",
+      "block": "minecraft:oak_sapling[stage=1]"
+    },
+    {
+      "char": "I",
+      "block": "minecraft:lantern[waterlogged=false,hanging=false]"
+    },
+    {
+      "char": "J",
+      "block": "minecraft:white_tulip"
+    },
+    {
+      "char": "K",
+      "block": "quark:spruce_leaf_carpet"
+    },
+    {
+      "char": "L",
+      "block": "minecraft:spruce_sapling[stage=1]"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "name": "multi_verticalschool_8_floor12_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:white_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "quark:jungle_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:smooth_gneiss_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:smooth_gneiss_stairs[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:smooth_gneiss"
+    },
+    {
+      "char": "f",
+      "block": "quark:jungle_hedge[waterlogged=false,extend=true]"
+    },
+    {
+      "char": "g",
+      "block": "buildersdelight:jungle_slab_6[type=top,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "quark:polished_tuff"
+    },
+    {
+      "char": "i",
+      "block": "buildersdelight:jungle_planks_6"
+    },
+    {
+      "char": "j",
+      "block": "buildersdelight:jungle_chair_1[facing=west]"
+    },
+    {
+      "char": "k",
+      "block": "buildersdelight:jungle_stairs_6[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:jungle_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:jungle_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=south]"
+    },
+    {
+      "char": "n",
+      "block": "apocalypsenow:marketfridge[waterlogged=false,facing=south]",
+      "loot": "createcities:multi_verticalschool_8/floor12/marketfridge"
+    },
+    {
+      "char": "o",
+      "block": "cfm:stripped_dark_oak_table[waterlogged=false]"
+    },
+    {
+      "char": "p",
+      "block": "apocalypsenow:porpsi_vending_machine[waterlogged=false,facing=south]",
+      "loot": "createcities:multi_verticalschool_8/floor12/porpsi_vending_machine"
+    },
+    {
+      "char": "q",
+      "block": "apocalypsenow:coke_vending_machine[waterlogged=false,facing=south]",
+      "loot": "createcities:multi_verticalschool_8/floor12/coke_vending_machine"
+    },
+    {
+      "char": "r",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=south]",
+      "loot": "createcities:multi_verticalschool_8/floor12/lootr_chest"
+    },
+    {
+      "char": "s",
+      "block": "another_furniture:jungle_shutter[variant=4,waterlogged=false,powered=false,open=false,hinge=right,facing=west,vertical=single]"
+    },
+    {
+      "char": "t",
+      "block": "refurbished_furniture:orange_sofa[facing=west,shape=right]"
+    },
+    {
+      "char": "u",
+      "block": "refurbished_furniture:orange_sofa[facing=east,shape=left]"
+    },
+    {
+      "char": "w",
+      "block": "refurbished_furniture:orange_sofa[facing=west,shape=middle]"
+    },
+    {
+      "char": "x",
+      "block": "cfm:stripped_dark_oak_coffee_table[waterlogged=false,tall=false]"
+    },
+    {
+      "char": "y",
+      "block": "refurbished_furniture:orange_sofa[facing=east,shape=middle]"
+    },
+    {
+      "char": "A",
+      "block": "refurbished_furniture:orange_sofa[facing=west,shape=left]"
+    },
+    {
+      "char": "B",
+      "block": "refurbished_furniture:orange_sofa[facing=east,shape=right]"
+    }
+  ]
+}

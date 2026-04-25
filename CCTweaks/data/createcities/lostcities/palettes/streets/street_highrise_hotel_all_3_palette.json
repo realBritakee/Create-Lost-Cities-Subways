@@ -1,0 +1,109 @@
+{
+  "name": "street_highrise_hotel_all_3_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:polished_gneiss"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:quartz_bricks"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:gneiss_ornament"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:spruce_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "h",
+      "block": "create:polished_cut_deepslate_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "refueled:side[color=white,facing=south]"
+    },
+    {
+      "char": "j",
+      "block": "refueled:side[color=white,facing=north]"
+    },
+    {
+      "char": "k",
+      "block": "refueled:side_corner[color=white,facing=west]"
+    },
+    {
+      "char": "l",
+      "block": "refueled:side[color=white,facing=west]"
+    },
+    {
+      "char": "m",
+      "block": "refueled:corner[color=white,facing=east]"
+    },
+    {
+      "char": "n",
+      "block": "refueled:corner[color=white,facing=south]"
+    },
+    {
+      "char": "o",
+      "block": "refueled:side_corner[color=white,facing=north]"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:chiseled_quartz_block"
+    },
+    {
+      "char": "q",
+      "block": "refueled:side[color=white,facing=east]"
+    },
+    {
+      "char": "r",
+      "block": "refueled:corner[color=white,facing=north]"
+    },
+    {
+      "char": "s",
+      "block": "refueled:corner[color=white,facing=west]"
+    },
+    {
+      "char": "t",
+      "block": "refueled:side_corner[color=white,facing=south]"
+    },
+    {
+      "char": "u",
+      "block": "refueled:side_corner[color=white,facing=east]"
+    },
+    {
+      "char": "w",
+      "block": "simplylight:illuminant_panel[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "x",
+      "block": "simplylight:illuminant_panel[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "y",
+      "block": "simplylight:illuminant_light_gray_block_on[on=true]"
+    },
+    {
+      "char": "A",
+      "block": "simplylight:illuminant_panel[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "B",
+      "block": "simplylight:illuminant_panel[waterlogged=false,facing=south]"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "name": "multi_oasiscondo_13_top_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:yellow_grey_tiles"
+    },
+    {
+      "char": "b",
+      "block": "create:polished_cut_limestone"
+    },
+    {
+      "char": "c",
+      "block": "create:tuff_pillar[axis=y]"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:yellow_grey_tiles_slab[type=bottom,waterlogged=true]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:water[level=0]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "h",
+      "block": "v_slab_compat:embellishcraft/smooth_marble_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "buildersdelight:spruce_slab_6[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:gray_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "refurbished_furniture:brown_sofa[facing=west,shape=default]"
+    },
+    {
+      "char": "l",
+      "block": "refurbished_furniture:white_sofa[facing=east,shape=default]"
+    },
+    {
+      "char": "m",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:oak_fence[waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=up]"
+    },
+    {
+      "char": "p",
+      "block": "cfm:stripped_oak_blinds[open=true,facing=west,extension=false]"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "r",
+      "block": "create:layered_tuff"
+    },
+    {
+      "char": "s",
+      "block": "immersiveengineering:steel_scaffolding_standard[waterlogged=false]"
+    },
+    {
+      "char": "t",
+      "block": "embellishcraft:air_duct"
+    },
+    {
+      "char": "u",
+      "block": "createdeco:industrial_iron_mesh_fence[waterlogged=false,up=false]"
+    },
+    {
+      "char": "w",
+      "block": "createdeco:industrial_iron_support_wedge[waterlogged=false,facing=west,orientation=3]"
+    },
+    {
+      "char": "x",
+      "block": "createdeco:industrial_iron_support_wedge[waterlogged=false,facing=east,orientation=3]"
+    },
+    {
+      "char": "y",
+      "block": "buildersdelight:industrial_flat_3[waterlogged=false,facing=east,face=floor]"
+    },
+    {
+      "char": "A",
+      "block": "v_slab_compat:embellishcraft/smooth_basalt_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "B",
+      "block": "immersiveengineering:treated_fence[waterlogged=false]"
+    },
+    {
+      "char": "C",
+      "block": "immersiveengineering:sheetmetal_iron"
+    }
+  ]
+}

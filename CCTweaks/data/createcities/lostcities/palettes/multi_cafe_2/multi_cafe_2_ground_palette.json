@@ -1,0 +1,355 @@
+{
+  "name": "multi_cafe_2_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:stripped_dark_oak_log[axis=y]"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:polished_paving"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:gray_terracotta"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:dirt"
+    },
+    {
+      "char": "g",
+      "block": "buildersdelight:dark_oak_planks_3"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:azure_bluet"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:cornflower"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:lily_of_the_valley"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:fern"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:allium"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:oxeye_daisy"
+    },
+    {
+      "char": "n",
+      "block": "embellishcraft:basalt_large_bricks_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "o",
+      "block": "quark:spruce_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:dark_oak_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "q",
+      "block": "quark:quartz_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "r",
+      "block": "quark:quartz_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "s",
+      "block": "create:dark_oak_window_pane[waterlogged=false]"
+    },
+    {
+      "char": "t",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "u",
+      "block": "minecraft:dark_oak_door[half=lower,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "w",
+      "block": "minecraft:dark_oak_door[half=lower,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "x",
+      "block": "refurbished_furniture:black_sofa[facing=east,shape=default]"
+    },
+    {
+      "char": "y",
+      "block": "cfm:stripped_dark_oak_table[waterlogged=false]"
+    },
+    {
+      "char": "A",
+      "block": "refurbished_furniture:dark_oak_storage_cabinet[open=false,hinge=left,facing=east]",
+      "loot": "createcities:multi_cafe_2/ground/dark_oak_storage_cabinet"
+    },
+    {
+      "char": "B",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "C",
+      "block": "refurbished_furniture:dark_oak_table[]"
+    },
+    {
+      "char": "D",
+      "block": "buildersdelight:dark_oak_chair_2"
+    },
+    {
+      "char": "E",
+      "block": "refurbished_furniture:dark_oak_storage_cabinet[open=false,hinge=right,facing=east]",
+      "loot": "createcities:multi_cafe_2/ground/dark_oak_storage_cabinet"
+    },
+    {
+      "char": "F",
+      "block": "embellishcraft:smooth_basalt_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "I",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "J",
+      "block": "embellishcraft:dark_oak_plain_door[half=lower,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "K",
+      "block": "quark:polished_calcite_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "L",
+      "block": "minecraft:bricks"
+    },
+    {
+      "char": "M",
+      "block": "quark:polished_calcite_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "N",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "O",
+      "block": "refurbished_furniture:dark_oak_toilet[facing=south]"
+    },
+    {
+      "char": "P",
+      "block": "quark:polished_calcite_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "Q",
+      "block": "bakery:street_sign[facing=west]"
+    },
+    {
+      "char": "R",
+      "block": "quark:quartz_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "S",
+      "block": "refurbished_furniture:dark_oak_kitchen_cabinetry[facing=east,shape=default]"
+    },
+    {
+      "char": "T",
+      "block": "refurbished_furniture:dark_stove[powered=false,open=false,facing=east,lit=false]"
+    },
+    {
+      "char": "U",
+      "block": "refurbished_furniture:dark_oak_kitchen_sink[facing=east]"
+    },
+    {
+      "char": "V",
+      "block": "minecraft:dark_oak_door[half=upper,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "W",
+      "block": "minecraft:dark_oak_door[half=upper,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "X",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "Y",
+      "block": "moa_decor_bath:lavabo[facing=west]"
+    },
+    {
+      "char": "Z",
+      "block": "plushie_buddies:plushie_iron_golem[facing=east]"
+    },
+    {
+      "char": "0",
+      "block": "embellishcraft:basalt_large_bricks_wall[waterlogged=false,up=false]"
+    },
+    {
+      "char": "1",
+      "block": "cfm:gray_picket_fence[waterlogged=false]"
+    },
+    {
+      "char": "2",
+      "block": "embellishcraft:dark_oak_plain_door[half=upper,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "3",
+      "block": "displaydelight:melon_juice[facing=east]"
+    },
+    {
+      "char": "4",
+      "block": "bakery:chocolate_tart[cuts=0,facing=east]"
+    },
+    {
+      "char": "5",
+      "block": "minecraft:potted_dead_bush"
+    },
+    {
+      "char": "6",
+      "block": "bakery:cake_display[type=none,facing=east]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [
+          {
+            "Slot": 2,
+            "id": "bakery:strawberry_glazed_cookie",
+            "Count": 1
+          },
+          {
+            "Slot": 4,
+            "id": "bakery:jam_roll",
+            "Count": 1
+          },
+          {
+            "Slot": 5,
+            "id": "bakery:jam_roll",
+            "Count": 1
+          }
+        ],
+        "size": 6
+      }
+    },
+    {
+      "char": "7",
+      "block": "bakery:small_cooking_pot[cooking=false,damage=0,facing=east,lit=false]"
+    },
+    {
+      "char": "8",
+      "block": "another_furniture:service_bell[waterlogged=false,powered=false]"
+    },
+    {
+      "char": "9",
+      "block": "minecraft:quartz_stairs[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "#",
+      "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "$",
+      "block": "minecraft:quartz_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "%",
+      "block": "moa_decor_bath:esp_cizq[facing=west]"
+    },
+    {
+      "char": "^",
+      "block": "moa_decor_bath:esp_cder[facing=west]"
+    },
+    {
+      "char": "&",
+      "block": "cfm:stripped_dark_oak_blinds[open=true,facing=east,extension=false]"
+    },
+    {
+      "char": "*",
+      "block": "minecraft:quartz_stairs[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "(",
+      "block": "another_furniture:dark_oak_shelf[waterlogged=false,facing=west,horizontal=left]",
+      "tag": {
+        "id": "another_furniture:shelf",
+        "Items": []
+      }
+    },
+    {
+      "char": ")",
+      "block": "another_furniture:dark_oak_shelf[waterlogged=false,facing=west,horizontal=middle]",
+      "tag": {
+        "id": "another_furniture:shelf",
+        "Items": []
+      }
+    },
+    {
+      "char": "+",
+      "block": "minecraft:smooth_quartz_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "-",
+      "block": "minecraft:spruce_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "[",
+      "block": "v_slab_compat:create/polished_cut_limestone_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "]",
+      "block": "v_slab_compat:create/polished_cut_limestone_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "{",
+      "block": "v_slab_compat:create/polished_cut_limestone_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "}",
+      "block": "bakery:glowberry_jam[stack=1,facing=west]"
+    },
+    {
+      "char": "|",
+      "block": "refurbished_furniture:dark_oak_dark_ceiling_fan[powered=false,facing=up,lit=false]",
+      "tag": {
+        "id": "refurbished_furniture:ceiling_fan"
+      }
+    },
+    {
+      "char": ";",
+      "block": "embellishcraft:air_duct"
+    },
+    {
+      "char": ":",
+      "block": "create:fluid_tank[bottom=true,shape=window,top=false]"
+    },
+    {
+      "char": "'",
+      "block": "buildersdelight:industrial_flat_2[state=on,waterlogged=false,facing=north,face=wall]"
+    },
+    {
+      "char": "<",
+      "block": "embellishcraft:vent_air_duct[facing=north]"
+    },
+    {
+      "char": ">",
+      "block": "create:copper_valve_handle[waterlogged=false,facing=west]"
+    },
+    {
+      "char": ",",
+      "block": "create:fluid_valve[waterlogged=false,enabled=false,axis_along_first=true,facing=north]"
+    }
+  ]
+}

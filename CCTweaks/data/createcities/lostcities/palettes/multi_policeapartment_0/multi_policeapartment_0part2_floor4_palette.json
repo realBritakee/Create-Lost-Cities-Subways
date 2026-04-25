@@ -1,0 +1,17 @@
+{
+  "name": "multi_policeapartment_0part2_floor4_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:vertical_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:smooth_marble_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:smooth_marble_wall[waterlogged=false,up=false]"
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "name": "multi_verticalschool_13_floor28_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "buildersdelight:industrial_8"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:smooth_gneiss"
+    },
+    {
+      "char": "e",
+      "block": "moa_decor_art:caballete[facing=west]"
+    },
+    {
+      "char": "f",
+      "block": "refurbished_furniture:andesite_stepping_stones[facing=south]"
+    },
+    {
+      "char": "g",
+      "block": "createdeco:zinc_door[half=lower,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "char": "i",
+      "block": "createdeco:zinc_door[half=lower,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "j",
+      "block": "moa_decor_art:pincelesenagua[facing=east]"
+    },
+    {
+      "char": "k",
+      "block": "buildersdelight:spruce_chair_2"
+    },
+    {
+      "char": "l",
+      "block": "moa_decor_science:telescopio[facing=east]"
+    },
+    {
+      "char": "m",
+      "block": "moa_decor_art:caballetelienzo[facing=north]"
+    },
+    {
+      "char": "n",
+      "block": "moa_decor_art:caballete[facing=north]"
+    },
+    {
+      "char": "o",
+      "block": "moa_decor_art:caballeteconlamonalisa[facing=west]"
+    },
+    {
+      "char": "p",
+      "block": "moa_decor_art:caballetelienzo[facing=west]"
+    },
+    {
+      "char": "q",
+      "block": "quark:oak_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "r",
+      "block": "moa_decor_art:caballete[facing=east]"
+    },
+    {
+      "char": "s",
+      "block": "moa_decor_art:caballetegoticoestadounidense[facing=west]"
+    },
+    {
+      "char": "t",
+      "block": "minecraft:oak_planks"
+    },
+    {
+      "char": "u",
+      "block": "moa_decor_art:caballetelajovendelaperla[facing=west]"
+    },
+    {
+      "char": "w",
+      "block": "moa_decor_art:pincelesenagua[facing=south]"
+    },
+    {
+      "char": "x",
+      "block": "moa_decor_art:pinturablanca[facing=south]"
+    },
+    {
+      "char": "y",
+      "block": "moa_decor_art:caballeteserenatamexicana[facing=west]"
+    },
+    {
+      "char": "A",
+      "block": "quark:oak_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "B",
+      "block": "moa_decor_art:caballetelienzo[facing=east]"
+    },
+    {
+      "char": "C",
+      "block": "moa_decor_art:caballete[facing=south]"
+    },
+    {
+      "char": "D",
+      "block": "moa_decor_art:caballetelienzo[facing=south]"
+    },
+    {
+      "char": "E",
+      "block": "refurbished_furniture:oak_storage_cabinet[open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "F",
+      "block": "refurbished_furniture:oak_storage_cabinet[open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "I",
+      "block": "refurbished_furniture:oak_drawer[left=false,open=false,right=true,facing=south]",
+      "loot": "createcities:multi_verticalschool_13/floor28/oak_drawer"
+    },
+    {
+      "char": "J",
+      "block": "refurbished_furniture:oak_drawer[left=true,open=false,right=true,facing=south]",
+      "loot": "createcities:multi_verticalschool_13/floor28/oak_drawer"
+    },
+    {
+      "char": "K",
+      "block": "refurbished_furniture:oak_drawer[left=true,open=false,right=false,facing=south]",
+      "loot": "createcities:multi_verticalschool_13/floor28/oak_drawer"
+    },
+    {
+      "char": "L",
+      "block": "refurbished_furniture:andesite_stepping_stones[facing=east]"
+    },
+    {
+      "char": "M",
+      "block": "biomesoplenty:smooth_white_sandstone"
+    },
+    {
+      "char": "N",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=1,facing=south,x_offset=0]"
+    },
+    {
+      "char": "O",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=1,facing=south,x_offset=1]"
+    },
+    {
+      "char": "P",
+      "block": "createdeco:zinc_door[half=upper,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "Q",
+      "block": "createdeco:zinc_door[half=upper,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "R",
+      "block": "createdeco:zinc_window_pane[waterlogged=false]"
+    },
+    {
+      "char": "S",
+      "block": "simplylight:edge_light[waterlogged=false,west=false,east=false,south=true,north=false]"
+    },
+    {
+      "char": "T",
+      "block": "moa_decor_science:librosapilados[facing=west]"
+    },
+    {
+      "char": "U",
+      "block": "moa_decor_art:esculturachacmool[facing=west]"
+    },
+    {
+      "char": "V",
+      "block": "simplylight:edge_light[waterlogged=false,west=false,east=false,south=false,north=true]"
+    },
+    {
+      "char": "W",
+      "block": "minecraft:potted_torchflower"
+    },
+    {
+      "char": "X",
+      "block": "moa_decor_art:planocheestrellada[facing=north]"
+    },
+    {
+      "char": "Y",
+      "block": "moa_decor_art:paletadepintura[facing=east]"
+    },
+    {
+      "char": "Z",
+      "block": "moa_decor_science:pizarra[facing=north]"
+    },
+    {
+      "char": "0",
+      "block": "moa_decor_art:pelgrito[facing=north]"
+    },
+    {
+      "char": "1",
+      "block": "minecraft:decorated_pot[waterlogged=false,cracked=false,facing=south]",
+      "tag": {
+        "id": "minecraft:decorated_pot"
+      }
+    },
+    {
+      "char": "2",
+      "block": "vinery:flower_pot_big[facing=north]"
+    },
+    {
+      "char": "3",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=0,facing=south,x_offset=0]",
+      "tag": {
+        "id": "fastpaintings:painting",
+        "variant": "minecraft:stage"
+      }
+    },
+    {
+      "char": "4",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=0,facing=south,x_offset=1]"
+    },
+    {
+      "char": "5",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=0,facing=south,x_offset=0]",
+      "tag": {
+        "id": "fastpaintings:painting",
+        "variant": "minecraft:graham"
+      }
+    },
+    {
+      "char": "6",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=0,facing=south,x_offset=0]",
+      "tag": {
+        "id": "fastpaintings:painting",
+        "variant": "darkpaintings:whale_dream"
+      }
+    },
+    {
+      "char": "7",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=0,facing=south,x_offset=0]",
+      "tag": {
+        "id": "fastpaintings:painting",
+        "variant": "darkpaintings:antler_maze"
+      }
+    },
+    {
+      "char": "8",
+      "block": "createdeco:zinc_support_wedge[waterlogged=false,facing=north,orientation=1]"
+    },
+    {
+      "char": "9",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "#",
+      "block": "minecraft:note_block[powered=false,instrument=harp,note=0]"
+    },
+    {
+      "char": "$",
+      "block": "createdeco:industrial_iron_support_wedge[waterlogged=false,facing=north,orientation=3]"
+    },
+    {
+      "char": "%",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "^",
+      "block": "quark:polished_tuff_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "&",
+      "block": "simplylight:illuminant_block[on=false]"
+    },
+    {
+      "char": "*",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:illuminant_block_on[on=false]"
+        },
+        {
+          "random": 42,
+          "block": "simplylight:illuminant_block_on[on=true]"
+        }
+      ]
+    }
+  ]
+}

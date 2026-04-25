@@ -1,0 +1,25 @@
+{
+  "name": "fountain_highrise_office_trash_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:slate_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "b",
+      "block": "moa_decor_science:documento[facing=north]"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:slate_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "d",
+      "block": "moa_decor_science:documento[facing=east]"
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:slate_button[powered=false,facing=west,face=floor]"
+    }
+  ]
+}

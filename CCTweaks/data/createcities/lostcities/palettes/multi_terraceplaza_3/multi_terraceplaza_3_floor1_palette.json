@@ -1,0 +1,207 @@
+{
+  "name": "multi_terraceplaza_3_floor1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:white_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:white_stained_glass"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:iron_trapdoor[waterlogged=false,half=top,powered=false,open=false,facing=west]"
+    },
+    {
+      "char": "d",
+      "block": "cfm:stripped_dark_oak_blinds[open=true,facing=west,extension=false]"
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:light_gray_stained_glass"
+    },
+    {
+      "char": "g",
+      "block": "create:limestone_pillar[axis=y]"
+    },
+    {
+      "char": "h",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=south,vertical=top]"
+    },
+    {
+      "char": "i",
+      "block": "buildersdelight:dark_oak_frame_7"
+    },
+    {
+      "char": "j",
+      "block": "zombie_extreme:wooden_barricades[facing=east]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:dark_oak_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=west]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "m",
+      "block": "create:layered_limestone"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "o",
+      "block": "createdeco:iron_support[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "p",
+      "block": "simplylight:illuminant_orange_block_on[on=true]"
+    },
+    {
+      "char": "q",
+      "block": "biomesoplenty:fir_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "r",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "s",
+      "block": "biomesoplenty:fir_planks"
+    },
+    {
+      "char": "t",
+      "block": "biomesoplenty:fir_pressure_plate[powered=false]"
+    },
+    {
+      "char": "u",
+      "block": "create:cut_calcite_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "w",
+      "block": "embellishcraft:white_couch[waterlogged=false,right_end=false,facing=east,shape=straight,left_end=true]"
+    },
+    {
+      "char": "x",
+      "block": "embellishcraft:white_couch[waterlogged=false,right_end=false,facing=east,shape=straight,left_end=false]"
+    },
+    {
+      "char": "y",
+      "block": "embellishcraft:white_couch[waterlogged=false,right_end=true,facing=east,shape=straight,left_end=false]"
+    },
+    {
+      "char": "A",
+      "block": "another_furniture:birch_drawer[open=false,facing=west]",
+      "loot": "createcities:multi_terraceplaza_3/floor1/birch_drawer"
+    },
+    {
+      "char": "B",
+      "block": "minecraft:lectern[powered=false,has_book=false,facing=south]"
+    },
+    {
+      "char": "C",
+      "block": "minecraft:oak_planks"
+    },
+    {
+      "char": "D",
+      "block": "minecraft:oak_stairs[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "E",
+      "block": "another_furniture:oak_shutter[variant=1,waterlogged=false,powered=false,open=false,hinge=left,facing=west,vertical=bottom]"
+    },
+    {
+      "char": "F",
+      "block": "another_furniture:oak_shutter[variant=1,waterlogged=false,powered=false,open=false,hinge=right,facing=west,vertical=bottom]"
+    },
+    {
+      "char": "I",
+      "block": "minecraft:oak_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "J",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "K",
+      "block": "another_furniture:oak_shutter[variant=1,waterlogged=false,powered=false,open=false,hinge=left,facing=south,vertical=single]"
+    },
+    {
+      "char": "L",
+      "block": "another_furniture:oak_shutter[variant=1,waterlogged=false,powered=false,open=false,hinge=right,facing=south,vertical=single]"
+    },
+    {
+      "char": "M",
+      "block": "buildersdelight:glass_pane_1[waterlogged=false]"
+    },
+    {
+      "char": "N",
+      "block": "moa_decor_art:tijeras[facing=north]"
+    },
+    {
+      "char": "O",
+      "block": "moa_decor_bath:toallasblancas[facing=west]"
+    },
+    {
+      "char": "P",
+      "block": "moa_decor_art:maquinadecoser[facing=west]"
+    },
+    {
+      "char": "Q",
+      "block": "minecraft:bookshelf"
+    },
+    {
+      "char": "R",
+      "block": "moa_decor_science:libro[facing=north]"
+    },
+    {
+      "char": "S",
+      "block": "another_furniture:oak_shutter[variant=1,waterlogged=false,powered=false,open=false,hinge=left,facing=west,vertical=middle]"
+    },
+    {
+      "char": "T",
+      "block": "another_furniture:oak_shutter[variant=1,waterlogged=false,powered=false,open=false,hinge=right,facing=west,vertical=middle]"
+    },
+    {
+      "char": "U",
+      "block": "moa_decor_science:librosapilados[facing=north]"
+    },
+    {
+      "char": "V",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=north]",
+      "loot": "createcities:multi_terraceplaza_3/floor1/oak_drawer"
+    },
+    {
+      "char": "W",
+      "block": "minecraft:dark_oak_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "X",
+      "block": "another_furniture:birch_shelf[waterlogged=false,facing=west,horizontal=left]"
+    },
+    {
+      "char": "Y",
+      "block": "another_furniture:birch_shelf[waterlogged=false,facing=west,horizontal=middle]"
+    },
+    {
+      "char": "Z",
+      "block": "another_furniture:birch_shelf[waterlogged=false,facing=west,horizontal=right]"
+    },
+    {
+      "char": "0",
+      "block": "another_furniture:oak_shutter[variant=1,waterlogged=false,powered=false,open=false,hinge=left,facing=west,vertical=top]"
+    },
+    {
+      "char": "1",
+      "block": "another_furniture:oak_shutter[variant=1,waterlogged=false,powered=false,open=false,hinge=right,facing=west,vertical=top]"
+    }
+  ]
+}

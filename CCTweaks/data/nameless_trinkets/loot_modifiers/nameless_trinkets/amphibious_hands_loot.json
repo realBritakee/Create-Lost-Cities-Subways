@@ -1,0 +1,10 @@
+{
+  "type": "nameless_trinkets:blindfold_loot",
+  "conditions": [
+    {
+      "condition": "random_chance",
+      "chance": 0.0
+    }
+  ],
+  "item": "nameless_trinkets:blindfold"
+}

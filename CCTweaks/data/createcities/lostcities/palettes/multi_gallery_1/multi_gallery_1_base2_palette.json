@@ -1,0 +1,190 @@
+{
+  "name": "multi_gallery_1_base2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:deepslate[axis=y]"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:lapis_block"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:gneiss_tiles"
+    },
+    {
+      "char": "f",
+      "block": "embellishcraft:spruce_plain_door[half=lower,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:gray_glazed_terracotta[facing=south]"
+    },
+    {
+      "char": "h",
+      "block": "buildersdelight:spruce_planks_6"
+    },
+    {
+      "char": "i",
+      "block": "quark:blaze_lantern"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "k",
+      "block": "refurbished_furniture:spruce_toilet[facing=west]"
+    },
+    {
+      "char": "l",
+      "block": "embellishcraft:spruce_plain_door[half=lower,powered=false,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:gray_glazed_terracotta[facing=east]"
+    },
+    {
+      "char": "n",
+      "block": "quark:quartz_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "quark:quartz_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "q",
+      "block": "embellishcraft:spruce_plain_door[half=lower,powered=false,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:spruce_planks"
+    },
+    {
+      "char": "s",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "t",
+      "block": "quark:oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "u",
+      "block": "quark:spruce_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "w",
+      "block": "cfm:oak_park_bench[type=right,facing=west]"
+    },
+    {
+      "char": "x",
+      "block": "buildersdelight:spruce_slab_6[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "y",
+      "block": "cfm:oak_park_bench[type=left,facing=west]"
+    },
+    {
+      "char": "A",
+      "block": "minecraft:sea_lantern"
+    },
+    {
+      "char": "B",
+      "block": "embellishcraft:spruce_plain_door[half=upper,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "C",
+      "block": "minecraft:gray_glazed_terracotta[facing=west]"
+    },
+    {
+      "char": "D",
+      "block": "cfm:brown_kitchen_counter[type=default,facing=west]"
+    },
+    {
+      "char": "E",
+      "block": "buildersdelight:dark_oak_glass_pane_6[waterlogged=false]"
+    },
+    {
+      "char": "F",
+      "block": "embellishcraft:spruce_plain_door[half=upper,powered=false,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "I",
+      "block": "minecraft:gray_glazed_terracotta[facing=north]"
+    },
+    {
+      "char": "J",
+      "block": "buildersdelight:oak_chair_2"
+    },
+    {
+      "char": "K",
+      "block": "minecraft:polished_deepslate_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "L",
+      "block": "embellishcraft:spruce_plain_door[half=upper,powered=false,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "M",
+      "block": "moa_decor_bath:lavabo[facing=west]"
+    },
+    {
+      "char": "N",
+      "block": "moa_decor_bath:jabonera[facing=west]"
+    },
+    {
+      "char": "O",
+      "block": "embellishcraft:white_couch[waterlogged=false,right_end=true,facing=west,shape=straight,left_end=false]"
+    },
+    {
+      "char": "P",
+      "block": "embellishcraft:white_couch[waterlogged=false,right_end=false,facing=west,shape=straight,left_end=true]"
+    },
+    {
+      "char": "Q",
+      "block": "quark:oak_hedge[waterlogged=false,extend=true]"
+    },
+    {
+      "char": "R",
+      "block": "apocalypsenow:medical_storage[waterlogged=false,facing=south]",
+      "loot": "createcities:multi_gallery_0/base2/medical_storage"
+    },
+    {
+      "char": "S",
+      "block": "moa_decor_bath:secadormanos[facing=west]"
+    },
+    {
+      "char": "T",
+      "block": "minecraft:white_stained_glass"
+    },
+    {
+      "char": "U",
+      "block": "buildersdelight:dark_oak_planks_3"
+    },
+    {
+      "char": "V",
+      "block": "moa_decor_bath:esp_cizq[facing=west]"
+    },
+    {
+      "char": "W",
+      "block": "moa_decor_bath:esp_ccent[facing=west]"
+    },
+    {
+      "char": "X",
+      "block": "moa_decor_bath:esp_cder[facing=west]"
+    }
+  ]
+}

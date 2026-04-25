@@ -1,0 +1,76 @@
+{
+  "name": "building_office4_base1_palette_180",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "b",
+      "block": "create:framed_glass"
+    },
+    {
+      "char": "c",
+      "block": "immersiveengineering:hempcrete_pillar"
+    },
+    {
+      "char": "d",
+      "block": "quark:spruce_ladder[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "char": "f",
+      "block": "embellishcraft:air_duct"
+    },
+    {
+      "char": "g",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "h",
+      "block": "embellishcraft:grid_air_duct[facing=north]"
+    },
+    {
+      "char": "i",
+      "block": "embellishcraft:grid_air_duct[facing=south]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:lava[level=0]"
+    },
+    {
+      "char": "k",
+      "block": "create:polished_cut_scorchia"
+    },
+    {
+      "char": "l",
+      "block": "v_slab_compat:create/polished_cut_scorchia_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "m",
+      "block": "v_slab_compat:create/polished_cut_scorchia_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "n",
+      "block": "v_slab_compat:create/polished_cut_scorchia_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "v_slab_compat:create/polished_cut_scorchia_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "p",
+      "block": "immersiveengineering:creosote_fluid_block[level=0]"
+    },
+    {
+      "char": "q",
+      "block": "create:fluid_pipe[waterlogged=false,up=true,down=true]",
+      "tag": {
+        "id": "create:fluid_pipe"
+      }
+    }
+  ]
+}

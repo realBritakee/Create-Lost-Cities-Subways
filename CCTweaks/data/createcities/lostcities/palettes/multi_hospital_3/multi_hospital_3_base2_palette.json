@@ -1,0 +1,158 @@
+{
+  "name": "multi_hospital_3_base2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:black_stained_glass"
+    },
+    {
+      "char": "b",
+      "block": "create:display_board[waterlogged=false,up=true,facing=west,down=true]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "d",
+      "block": "quark:polished_calcite_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "simplylight:illuminant_red_block_on[on=true]"
+    },
+    {
+      "char": "f",
+      "block": "createdeco:iron_catwalk[waterlogged=false,bottom=false]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:repeater[powered=false,facing=north,locked=false,delay=4]"
+    },
+    {
+      "char": "m",
+      "block": "create:framed_glass"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:obsidian"
+    },
+    {
+      "char": "o",
+      "block": "create:cut_tuff_bricks"
+    },
+    {
+      "char": "p",
+      "block": "quark:polished_calcite"
+    },
+    {
+      "char": "q",
+      "block": "create:display_board[waterlogged=false,up=false,facing=west,down=true]"
+    },
+    {
+      "char": "r",
+      "block": "createdeco:iron_catwalk_railing[waterlogged=false,west=false,east=false,south=false,north=true]"
+    },
+    {
+      "char": "s",
+      "block": "spore:rusted_reinforced_door[half=lower,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "t",
+      "block": "embellishcraft:smooth_andesite_pressure_plate[powered=false]"
+    },
+    {
+      "char": "u",
+      "block": "quark:iron_button[powered=false,facing=west,face=wall]"
+    },
+    {
+      "char": "w",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:illuminant_block_on[on=false]"
+        },
+        {
+          "random": 42,
+          "block": "simplylight:illuminant_block_on[on=true]"
+        }
+      ]
+    },
+    {
+      "char": "x",
+      "block": "spore:rusted_reinforced_door[half=upper,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "y",
+      "block": "embellishcraft:steel_rungs[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "A",
+      "block": "minecraft:repeater[powered=false,facing=east,locked=false,delay=2]"
+    },
+    {
+      "char": "B",
+      "block": "minecraft:observer[powered=false,facing=east]"
+    },
+    {
+      "char": "C",
+      "block": "quark:smooth_stone_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "D",
+      "block": "securitycraft:security_camera[waterlogged=false,powered=false,facing=east,being_viewed=false]"
+    },
+    {
+      "char": "E",
+      "block": "create:polished_cut_tuff"
+    },
+    {
+      "char": "F",
+      "block": "minecraft:observer[powered=false,facing=down]"
+    },
+    {
+      "char": "I",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "J",
+      "block": "minecraft:repeater[powered=false,facing=east,locked=false,delay=4]"
+    },
+    {
+      "char": "K",
+      "block": "minecraft:observer[powered=false,facing=north]"
+    },
+    {
+      "char": "L",
+      "block": "minecraft:piston[extended=false,facing=east]"
+    },
+    {
+      "char": "M",
+      "block": "minecraft:piston[extended=false,facing=west]"
+    },
+    {
+      "char": "N",
+      "block": "minecraft:repeater[powered=false,facing=south,locked=false,delay=1]"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "multi_verticalschool_13_floor4_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "quark:jungle_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:jungle_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:cherry_sapling[stage=0]"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:smooth_gneiss"
+    },
+    {
+      "char": "e",
+      "block": "quark:jungle_hedge[waterlogged=false,extend=true]"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:tripwire[powered=false,attached=false,disarmed=false]"
+    }
+  ]
+}

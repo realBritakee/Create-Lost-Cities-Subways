@@ -1,0 +1,136 @@
+{
+  "name": "multi_policeapartment_4_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:smooth_slate"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "d",
+      "block": "buildersdelight:industrial_1[facing=north]"
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "g",
+      "block": "zombie_extreme:tool_box[facing=west]",
+      "loot": "createcities:multi_policeapartment_0/ground/tool_box"
+    },
+    {
+      "char": "h",
+      "block": "apocalypsenow:iron_locker[waterlogged=false,facing=west]",
+      "loot": "createcities:multi_policeapartment_0/ground/iron_locker"
+    },
+    {
+      "char": "i",
+      "block": "refueled:side_corner[color=yellow,facing=west]"
+    },
+    {
+      "char": "j",
+      "block": "refueled:side_corner[color=yellow,facing=north]"
+    },
+    {
+      "char": "k",
+      "block": "refueled:side_start[color=yellow,facing=south]"
+    },
+    {
+      "char": "l",
+      "block": "refueled:side_end[color=yellow,facing=north]"
+    },
+    {
+      "char": "m",
+      "block": "embellishcraft:basalt_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "n",
+      "block": "apocalypsenow:pile_of_tires[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "o",
+      "block": "refueled:side_end[color=yellow,facing=south]"
+    },
+    {
+      "char": "p",
+      "block": "refueled:side_start[color=yellow,facing=north]"
+    },
+    {
+      "char": "q",
+      "block": "refueled:side_corner[color=yellow,facing=south]"
+    },
+    {
+      "char": "r",
+      "block": "refueled:side_corner[color=yellow,facing=east]"
+    },
+    {
+      "char": "s",
+      "block": "embellishcraft:basalt_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "t",
+      "block": "v_slab_compat:create/polished_cut_deepslate_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "u",
+      "block": "v_slab_compat:embellishcraft/smooth_slate_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "w",
+      "block": "quark:oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "x",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=west]",
+      "loot": "createcities:multi_policeapartment_0/ground/lootr_chest"
+    },
+    {
+      "char": "y",
+      "block": "v_slab_compat:createdeco/corner_pearl_brick_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "A",
+      "block": "create:analog_lever[facing=north,face=wall]"
+    },
+    {
+      "char": "B",
+      "block": "quark:oak_hedge[waterlogged=false,extend=true]"
+    },
+    {
+      "char": "C",
+      "block": "redeco:glowstone_light_bulb[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "D",
+      "block": "createdeco:iron_window_pane[waterlogged=false]"
+    },
+    {
+      "char": "E",
+      "block": "embellishcraft:smooth_marble_wall[waterlogged=false,up=false]"
+    },
+    {
+      "char": "F",
+      "block": "minecraft:oak_fence[waterlogged=false]"
+    },
+    {
+      "char": "I",
+      "block": "embellishcraft:smooth_slate_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "J",
+      "block": "embellishcraft:smooth_slate_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    }
+  ]
+}

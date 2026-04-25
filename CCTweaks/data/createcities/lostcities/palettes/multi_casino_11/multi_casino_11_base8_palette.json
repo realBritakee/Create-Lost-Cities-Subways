@@ -1,0 +1,81 @@
+{
+  "name": "multi_casino_11_base8_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:black_wool"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "d",
+      "block": "immersiveengineering:concrete_pillar"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:polished_diorite"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:quartz_pillar[axis=y]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:stone_slab[type=double,waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "j",
+      "block": "another_furniture:white_tall_stool[waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "refurbished_furniture:white_stool"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:polished_deepslate_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "m",
+      "block": "embellishcraft:dark_oak_terrace_table[waterlogged=false]"
+    },
+    {
+      "char": "n",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=west,vertical=single]"
+    },
+    {
+      "char": "o",
+      "block": "embellishcraft:dark_oak_suspended_stairs[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "p",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:dark_oak_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:dark_oak_trapdoor[waterlogged=false,half=bottom,powered=false,open=false,facing=west]"
+    },
+    {
+      "char": "s",
+      "block": "displaydelight:melon_juice[facing=east]"
+    }
+  ]
+}

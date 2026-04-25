@@ -1,0 +1,49 @@
+{
+  "name": "multi_policestation_1_floor1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:white_concrete"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:air_duct"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "f",
+      "block": "embellishcraft:steel_rungs[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "g",
+      "block": "embellishcraft:vent_air_duct[facing=down]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:iron_trapdoor[waterlogged=false,half=bottom,powered=false,open=false,facing=south]"
+    },
+    {
+      "char": "i",
+      "block": "v_slab_compat:embellishcraft/smooth_basalt_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "k",
+      "block": "v_slab_compat:embellishcraft/smooth_basalt_vertical_slab[type=south,waterlogged=false]"
+    }
+  ]
+}

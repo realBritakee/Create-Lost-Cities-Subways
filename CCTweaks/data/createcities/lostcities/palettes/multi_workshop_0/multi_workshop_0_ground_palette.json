@@ -1,0 +1,129 @@
+{
+  "name": "multi_workshop_0_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:mud"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:stone_slab[type=double,waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "apocalypsenow:concrete_bricks"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:dirt"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:spruce_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "j",
+      "block": "quark:spruce_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "k",
+      "block": "biomesoplenty:bramble_leaves[facing=up]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:gray_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "n",
+      "block": "refueled:gas_station[facing=south,gas_station_bottom=true]",
+      "tag": {
+        "FluidName": "createdieselgenerators:gasoline",
+        "Amount": 12000,
+        "id": "refueled:gas_station_block_entity"
+      }
+    },
+    {
+      "char": "o",
+      "block": "minecraft:chipped_anvil[facing=east]"
+    },
+    {
+      "char": "p",
+      "block": "refueled:gas_station[facing=south,gas_station_bottom=true]",
+      "tag": {
+        "FluidName": "createdieselgenerators:gasoline",
+        "Amount": 12000,
+        "id": "refueled:gas_station_block_entity"
+      }
+    },
+    {
+      "char": "q",
+      "block": "refueled:side_corner[color=yellow,facing=west]"
+    },
+    {
+      "char": "r",
+      "block": "refueled:side_corner[color=yellow,facing=north]"
+    },
+    {
+      "char": "s",
+      "block": "embellishcraft:steel_rungs[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "t",
+      "block": "refueled:side_corner[color=yellow,facing=south]"
+    },
+    {
+      "char": "u",
+      "block": "refueled:side_corner[color=yellow,facing=east]"
+    },
+    {
+      "char": "w",
+      "block": "quark:spruce_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "x",
+      "block": "refueled:gas_station[facing=south,gas_station_bottom=false]",
+      "tag": {
+        "FluidName": "createdieselgenerators:gasoline",
+        "Amount": 12000,
+        "id": "refueled:gas_station_block_entity"
+      }
+    },
+    {
+      "char": "y",
+      "block": "refueled:gas_station[facing=south,gas_station_bottom=false]",
+      "tag": {
+        "FluidName": "createdieselgenerators:gasoline",
+        "Amount": 12000,
+        "id": "refueled:gas_station_block_entity"
+      }
+    },
+    {
+      "char": "A",
+      "block": "cfm:spruce_hedge[waterlogged=false]"
+    },
+    {
+      "char": "B",
+      "block": "minecraft:stone_slab[type=top,waterlogged=false]"
+    }
+  ]
+}

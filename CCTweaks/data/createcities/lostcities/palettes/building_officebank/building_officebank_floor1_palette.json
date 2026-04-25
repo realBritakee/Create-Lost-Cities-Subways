@@ -1,0 +1,178 @@
+{
+  "name": "building_officebank_floor1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:smooth_marble_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "d",
+      "block": "create:polished_cut_deepslate"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:birch_planks"
+    },
+    {
+      "char": "f",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "g",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:birch_stairs[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "j",
+      "block": "immersiveengineering:metal_ladder_steel[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:birch_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "l",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "m",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:black_stained_glass"
+    },
+    {
+      "char": "o",
+      "block": "buildersdelight:spruce_chair_1[facing=north]"
+    },
+    {
+      "char": "p",
+      "block": "securitycraft:panic_button[waterlogged=false,powered=false,facing=north,face=wall]"
+    },
+    {
+      "char": "q",
+      "block": "buildersdelight:spruce_chair_1[facing=east]"
+    },
+    {
+      "char": "r",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "s",
+      "block": "mapperbase:steel_fence_gate[in_wall=false,powered=false,open=false,facing=north]"
+    },
+    {
+      "char": "t",
+      "block": "cfm:cyan_kitchen_counter[type=default,facing=north]"
+    },
+    {
+      "char": "u",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "w",
+      "block": "buildersdelight:spruce_chair_2"
+    },
+    {
+      "char": "x",
+      "block": "securitycraft:panic_button[waterlogged=false,powered=false,facing=east,face=wall]"
+    },
+    {
+      "char": "y",
+      "block": "cfm:cyan_kitchen_counter[type=default,facing=east]"
+    },
+    {
+      "char": "A",
+      "block": "minecraft:birch_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "B",
+      "block": "embellishcraft:sturdy_steel_door[half=lower,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "C",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=east]",
+      "loot": "createcities:building_officebank/floor1/stripped_spruce_desk_cabinet"
+    },
+    {
+      "char": "D",
+      "block": "minecraft:birch_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "E",
+      "block": "embellishcraft:sturdy_steel_door[half=lower,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "F",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "I",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=south]"
+    },
+    {
+      "char": "J",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=top,powered=false,open=false,facing=south]"
+    },
+    {
+      "char": "K",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=west]"
+    },
+    {
+      "char": "L",
+      "block": "embellishcraft:sturdy_steel_door[half=upper,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "M",
+      "block": "embellishcraft:sturdy_steel_door[half=upper,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "N",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=top,powered=false,open=false,facing=west]"
+    },
+    {
+      "char": "O",
+      "block": "buildersdelight:industrial_flat_7[waterlogged=false,facing=south,face=wall,lit=false]"
+    },
+    {
+      "char": "P",
+      "block": "buildersdelight:industrial_flat_7[waterlogged=false,facing=west,face=wall,lit=false]"
+    },
+    {
+      "char": "Q",
+      "block": "buildersdelight:industrial_flat_7[waterlogged=false,facing=west,face=wall,lit=true]"
+    },
+    {
+      "char": "R",
+      "block": "minecraft:birch_stairs[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "S",
+      "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "T",
+      "block": "minecraft:birch_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "U",
+      "block": "securitycraft:portable_radar[waterlogged=false,powered=false,facing=down]"
+    }
+  ]
+}

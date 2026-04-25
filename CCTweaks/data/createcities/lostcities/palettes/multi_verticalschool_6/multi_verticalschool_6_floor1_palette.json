@@ -1,0 +1,41 @@
+{
+  "name": "multi_verticalschool_6_floor1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "createdeco:iron_window_pane[waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "quark:polished_tuff"
+    },
+    {
+      "char": "c",
+      "block": "quark:polished_tuff_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:smooth_gneiss"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:smooth_red_sandstone"
+    },
+    {
+      "char": "f",
+      "block": "buildersdelight:jungle_planks_6"
+    },
+    {
+      "char": "g",
+      "block": "create:white_seat[waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "buildersdelight:jungle_slab_6[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:smooth_red_sandstone_slab[type=bottom,waterlogged=false]"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "buildings": [],
+  "multibuildings": ["createcities:multi_residentialbunker"],
+  "mobs": [
+    {
+      "name": "minecraft:zombie",
+      "weight": 5
+    },
+    {
+      "name": "zombie_extreme:infected_hazmat",
+      "weight": 5
+    },
+    {
+      "name": "zombie_extreme:infected_military",
+      "weight": 5
+    },
+    {
+      "name": "zombie_extreme:inflated",
+      "weight": 3
+    },
+    {
+      "name": "zombie_extreme:fetus",
+      "weight": 3
+    },
+    {
+      "name": "zombie_extreme:explosive_infected",
+      "weight": 3
+    },
+    {
+      "name": "zombie_extreme:demolisher",
+      "weight": 1
+    }
+  ],
+  "helmets": [],
+  "chestplates": [],
+  "leggings": [],
+  "boots": [],
+  "healthbonus": {
+    "min": 1.25,
+    "max": 1.25
+  },
+  "hauntedchance": 1.0
+}

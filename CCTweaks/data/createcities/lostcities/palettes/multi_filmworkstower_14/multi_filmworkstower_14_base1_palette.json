@@ -1,0 +1,73 @@
+{
+  "name": "multi_filmworkstower_14_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:lime_concrete"
+    },
+    {
+      "char": "b",
+      "block": "createdeco:andesite_support[waterlogged=false,facing=up]"
+    },
+    {
+      "char": "c",
+      "block": "immersiveengineering:hempcrete"
+    },
+    {
+      "char": "d",
+      "block": "immersiveengineering:stairs_hempcrete[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "e",
+      "block": "immersiveengineering:stairs_hempcrete[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "f",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=north,orientation=1]"
+    },
+    {
+      "char": "g",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=east,orientation=1]"
+    },
+    {
+      "char": "h",
+      "block": "v_slab_compat:immersiveengineering/hempcrete_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=south,orientation=1]"
+    },
+    {
+      "char": "j",
+      "block": "createdeco:andesite_support[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "k",
+      "block": "createdeco:andesite_support[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "l",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=west,orientation=3]"
+    },
+    {
+      "char": "m",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=east,orientation=3]"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:dark_oak_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "p",
+      "block": "buildersdelight:industrial_flat_5[waterlogged=false,facing=west,face=ceiling]"
+    },
+    {
+      "char": "q",
+      "block": "createdeco:andesite_support[waterlogged=false,facing=down]"
+    }
+  ]
+}

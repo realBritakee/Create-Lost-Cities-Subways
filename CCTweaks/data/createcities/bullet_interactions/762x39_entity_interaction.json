@@ -1,0 +1,20 @@
+{
+    "type": "entity",
+    "target": {
+        "type": "ammo",
+        "values": [
+            "tacz:762x39"
+        ]
+    },
+    "pierce": {
+        "type": "count",
+        "count": 4,
+        "conditional": false,
+        "damage_falloff": 0.0,
+        "damage_multiplier": 0.75
+    },
+    "gun_pierce": {
+        "required": false,
+        "consume": false
+    }
+}

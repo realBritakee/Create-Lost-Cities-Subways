@@ -1,0 +1,17 @@
+{
+  "name": "multi_verticalschool_13part2_floor21_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "createdeco:zinc_window_pane[waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "v_slab_compat:embellishcraft/beige_wallpaper_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "v_slab_compat:embellishcraft/beige_wallpaper_vertical_slab[type=west,waterlogged=false]"
+    }
+  ]
+}

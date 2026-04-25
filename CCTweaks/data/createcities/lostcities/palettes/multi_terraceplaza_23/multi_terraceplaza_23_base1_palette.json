@@ -1,0 +1,181 @@
+{
+  "name": "multi_terraceplaza_23_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "biomesoplenty:fir_planks"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:marble_ornament"
+    },
+    {
+      "char": "c",
+      "block": "buildersdelight:dark_oak_planks_6"
+    },
+    {
+      "char": "d",
+      "block": "create:display_link[powered=false,facing=west]",
+      "tag": {
+        "id": "create:display_link"
+      }
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "f",
+      "block": "biomesoplenty:fir_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "h",
+      "block": "quark:dark_oak_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "create:limestone_pillar[axis=y]"
+    },
+    {
+      "char": "j",
+      "block": "buildersdelight:industrial_flat_5[waterlogged=false,facing=south,face=wall]"
+    },
+    {
+      "char": "k",
+      "block": "biomesoplenty:fir_button[powered=false,facing=south,face=wall]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:dark_oak_pressure_plate[powered=false]"
+    },
+    {
+      "char": "m",
+      "block": "buildersdelight:industrial_flat_5[waterlogged=false,facing=north,face=wall]"
+    },
+    {
+      "char": "n",
+      "block": "biomesoplenty:fir_button[powered=false,facing=north,face=wall]"
+    },
+    {
+      "char": "o",
+      "block": "buildersdelight:industrial_flat_5[waterlogged=false,facing=west,face=wall]"
+    },
+    {
+      "char": "p",
+      "block": "create:framed_glass_door[half=lower,powered=false,visible=true,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "q",
+      "block": "create:framed_glass_door[half=lower,powered=false,visible=true,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "r",
+      "block": "another_furniture:dark_oak_bench[waterlogged=false,back=true,horizontal_2=right,facing=north,horizontal_1=right]"
+    },
+    {
+      "char": "s",
+      "block": "another_furniture:dark_oak_bench[waterlogged=false,back=true,horizontal_2=left,facing=north,horizontal_1=left]"
+    },
+    {
+      "char": "t",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "u",
+      "block": "minecraft:dark_oak_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "w",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "x",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "y",
+      "block": "create:vertical_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "A",
+      "block": "create:framed_glass_door[half=upper,powered=false,visible=true,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "B",
+      "block": "create:framed_glass_door[half=upper,powered=false,visible=true,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "C",
+      "block": "minecraft:dark_oak_trapdoor[waterlogged=false,half=bottom,powered=false,open=false,facing=east]"
+    },
+    {
+      "char": "D",
+      "block": "minecraft:dark_oak_trapdoor[waterlogged=false,half=bottom,powered=false,open=false,facing=west]"
+    },
+    {
+      "char": "E",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=true]"
+    },
+    {
+      "char": "F",
+      "block": "buildersdelight:dark_oak_planks_3"
+    },
+    {
+      "char": "I",
+      "block": "buildersdelight:dark_oak_slab_6[type=top,waterlogged=false]"
+    },
+    {
+      "char": "J",
+      "block": "embellishcraft:smooth_marble_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "K",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:edge_light_top[waterlogged=false]"
+        },
+        {
+          "random": 42,
+          "block": "minecraft:air"
+        }
+      ]
+    },
+    {
+      "char": "L",
+      "block": "buildersdelight:glass_1"
+    },
+    {
+      "char": "M",
+      "block": "buildersdelight:oak_slab_6[type=top,waterlogged=false]"
+    },
+    {
+      "char": "N",
+      "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "O",
+      "block": "create:layered_limestone"
+    },
+    {
+      "char": "P",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "Q",
+      "block": "create:polished_cut_deepslate"
+    },
+    {
+      "char": "R",
+      "block": "minecraft:glowstone"
+    },
+    {
+      "char": "S",
+      "block": "minecraft:oak_planks"
+    }
+  ]
+}

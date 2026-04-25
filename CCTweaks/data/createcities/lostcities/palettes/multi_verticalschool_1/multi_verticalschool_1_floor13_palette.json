@@ -1,0 +1,117 @@
+{
+  "name": "multi_verticalschool_1_floor13_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:smooth_quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "quark:polished_tuff_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "simplylight:illuminant_slab[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:smooth_quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "g",
+      "block": "quark:polished_tuff"
+    },
+    {
+      "char": "h",
+      "block": "buildersdelight:jungle_planks_6"
+    },
+    {
+      "char": "i",
+      "block": "zombie_extreme:shelf[facing=north]"
+    },
+    {
+      "char": "j",
+      "block": "embellishcraft:sturdy_steel_door[half=lower,powered=false,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "k",
+      "block": "embellishcraft:sturdy_steel_door[half=lower,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "l",
+      "block": "createdeco:industrial_iron_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=west]"
+    },
+    {
+      "char": "m",
+      "block": "refurbished_furniture:oak_crate[open=false]",
+      "loot": "createcities:multi_verticalschool_1/floor13/oak_crate"
+    },
+    {
+      "char": "n",
+      "block": "immersiveengineering:steel_scaffolding_standard[waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "immersiveengineering:slab_steel_scaffolding_standard[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "p",
+      "block": "embellishcraft:sturdy_steel_door[half=lower,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "q",
+      "block": "embellishcraft:sturdy_steel_door[half=lower,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "r",
+      "block": "createdeco:decal_no_entry[facing=north,face=wall]"
+    },
+    {
+      "char": "s",
+      "block": "create:blaze_burner[facing=north,blaze=none]"
+    },
+    {
+      "char": "t",
+      "block": "create:cogwheel[waterlogged=false,axis=y]",
+      "tag": {
+        "id": "create:simple_kinetic"
+      }
+    },
+    {
+      "char": "u",
+      "block": "embellishcraft:sturdy_steel_door[half=upper,powered=false,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "w",
+      "block": "embellishcraft:sturdy_steel_door[half=upper,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "x",
+      "block": "createdeco:industrial_iron_catwalk[waterlogged=false,bottom=false]"
+    },
+    {
+      "char": "y",
+      "block": "minecraft:white_stained_glass"
+    },
+    {
+      "char": "A",
+      "block": "embellishcraft:sturdy_steel_door[half=upper,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "B",
+      "block": "embellishcraft:sturdy_steel_door[half=upper,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "C",
+      "block": "createdeco:decal_no_entry[facing=south,face=wall]"
+    }
+  ]
+}

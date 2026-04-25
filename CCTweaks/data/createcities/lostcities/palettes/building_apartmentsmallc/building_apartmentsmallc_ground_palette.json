@@ -1,0 +1,249 @@
+{
+  "name": "building_apartmentsmallc_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:dirt_path"
+    },
+    {
+      "char": "c",
+      "block": "biomesoplenty:fir_planks"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "f",
+      "block": "create:polished_cut_limestone"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "h",
+      "block": "embellishcraft:warning_steel_door[half=lower,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "i",
+      "block": "immersiveengineering:rs_engineering"
+    },
+    {
+      "char": "j",
+      "block": "v_slab_compat:create/polished_cut_limestone_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "apocalypsenow:glass_door[half=lower,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "n",
+      "block": "immersiveengineering:capacitor_mv"
+    },
+    {
+      "char": "o",
+      "block": "create:polished_cut_limestone_wall[waterlogged=false,up=false]"
+    },
+    {
+      "char": "p",
+      "block": "buildersdelight:birch_planks_6"
+    },
+    {
+      "char": "q",
+      "block": "createdeco:andesite_door[half=lower,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "r",
+      "block": "refurbished_furniture:recycle_bin[open=false,facing=north]"
+    },
+    {
+      "char": "s",
+      "block": "apocalypsenow:porpsi_vending_machine[waterlogged=false,facing=south]",
+      "loot": "createcities:building_apartmentsmallc/ground/porpsi_vending_machine"
+    },
+    {
+      "char": "t",
+      "block": "apocalypsenow:coke_vending_machine[waterlogged=false,facing=south]",
+      "loot": "createcities:building_apartmentsmallc/ground/coke_vending_machine"
+    },
+    {
+      "char": "u",
+      "block": "quark:polished_andesite_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "w",
+      "block": "zombie_extreme:empty_cans[facing=south]"
+    },
+    {
+      "char": "x",
+      "block": "refurbished_furniture:post_box[facing=east]"
+    },
+    {
+      "char": "y",
+      "block": "redeco:birch_bench[waterlogged=false,upholstery=none,facing=west]"
+    },
+    {
+      "char": "A",
+      "block": "redeco:birch_pedestal[waterlogged=false,upholstery=none,rotating=1,facing=north]"
+    },
+    {
+      "char": "B",
+      "block": "buildersdelight:birch_planks_1"
+    },
+    {
+      "char": "C",
+      "block": "farmersdelight:birch_cabinet[open=false,facing=south]",
+      "loot": "createcities:building_apartmentsmallc/ground/birch_cabinet"
+    },
+    {
+      "char": "D",
+      "block": "redeco:birch_pedestal[waterlogged=false,upholstery=none,rotating=1,facing=south]"
+    },
+    {
+      "char": "E",
+      "block": "minecraft:birch_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=west]"
+    },
+    {
+      "char": "F",
+      "block": "embellishcraft:light_gray_couch[waterlogged=false,right_end=true,facing=west,shape=straight,left_end=false]"
+    },
+    {
+      "char": "I",
+      "block": "redeco:birch_coffee_table[waterlogged=false]"
+    },
+    {
+      "char": "J",
+      "block": "embellishcraft:light_gray_couch[waterlogged=false,right_end=false,facing=east,shape=straight,left_end=true]"
+    },
+    {
+      "char": "K",
+      "block": "minecraft:birch_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=east]"
+    },
+    {
+      "char": "L",
+      "block": "embellishcraft:light_gray_couch[waterlogged=false,right_end=false,facing=west,shape=straight,left_end=true]"
+    },
+    {
+      "char": "M",
+      "block": "embellishcraft:light_gray_couch[waterlogged=false,right_end=true,facing=east,shape=straight,left_end=false]"
+    },
+    {
+      "char": "N",
+      "block": "create:polished_cut_limestone_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "O",
+      "block": "create:vertical_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "P",
+      "block": "biomesoplenty:fir_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "Q",
+      "block": "biomesoplenty:fir_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "R",
+      "block": "embellishcraft:warning_steel_door[half=upper,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "S",
+      "block": "minecraft:redstone_torch[lit=true]"
+    },
+    {
+      "char": "T",
+      "block": "biomesoplenty:fir_stairs[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "U",
+      "block": "apocalypsenow:glass_door[half=upper,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "V",
+      "block": "biomesoplenty:fir_stairs[waterlogged=false,half=top,facing=south,shape=inner_right]"
+    },
+    {
+      "char": "W",
+      "block": "another_furniture:birch_drawer[open=false,facing=west]"
+    },
+    {
+      "char": "X",
+      "block": "createdeco:andesite_door[half=upper,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "Y",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=1,facing=east,x_offset=0]"
+    },
+    {
+      "char": "Z",
+      "block": "quark:birch_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "0",
+      "block": "quark:birch_bookshelf"
+    },
+    {
+      "char": "1",
+      "block": "biomesoplenty:fir_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "2",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "3",
+      "block": "createdeco:andesite_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=north]"
+    },
+    {
+      "char": "4",
+      "block": "createdeco:decal_top_right[facing=south,face=wall]"
+    },
+    {
+      "char": "5",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=south]",
+      "loot": "createcities:building_apartmentsmallc/ground/lootr_chest"
+    },
+    {
+      "char": "6",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=0,facing=east,x_offset=0]",
+      "tag": {
+        "id": "fastpaintings:painting",
+        "variant": "texelspaintings:ivory_empire"
+      }
+    },
+    {
+      "char": "7",
+      "block": "quark:birch_hedge[waterlogged=false,extend=true]"
+    },
+    {
+      "char": "8",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "9",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "#",
+      "block": "create:vertical_framed_glass"
+    }
+  ]
+}

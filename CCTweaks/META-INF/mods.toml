@@ -1,0 +1,108 @@
+modLoader="lowcodefml"
+loaderVersion="[47,)"
+license="All Right Reserved"
+authors="TqLxQuanZ"
+
+[[mods]]
+modId="createcities"
+version="5.10.14"
+displayName="CreateCities"
+description='Bunch of tags tweaks for CreateCities'
+
+[[dependencies.createcities]]
+    modId="apocalypsenow"
+    mandatory=true
+    versionRange="[3.0.1,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.createcities]]
+    modId="animal_pen"
+    mandatory=false
+    versionRange="[1.6.1,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.createcities]]
+    modId="parcool"
+    mandatory=false
+    versionRange="[3.4.1.5,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.createcities]]
+    modId="biomesoplenty"
+    mandatory=true
+    versionRange="[19.0.0.96,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.createcities]]
+    modId="nameless_trinkets"
+    mandatory=true
+    versionRange="[1.20.1-1.8.5,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.createcities]]
+    modId="diet"
+    mandatory=true
+    versionRange="[2.1.1+1.20.1,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.createcities]]
+    modId="createbigcannons"
+    mandatory=true
+    versionRange="[5.9.1,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.createcities]]
+    modId="legendarysurvivaloverhaul"
+    mandatory=true
+    versionRange="[1.20.1-2.3.23.1,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.createcities]]
+    modId="ftbquests"
+    mandatory=true
+    versionRange="[2001.4.16,)"
+    ordering="AFTER"
+    side="BOTH"
+    
+[[dependencies.createcities]]
+    modId="bakery"
+    mandatory=true
+    versionRange="[1.1.15,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.createcities]]
+    modId="horror_element_mod"
+    mandatory=true
+    versionRange="[1.6.2,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.createcities]]
+    modId="vinery"
+    mandatory=false
+    versionRange="[1.4.39,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.createcities]]
+    modId="spore"
+    mandatory=true
+    versionRange="[2.1.5,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.createcities]]
+    modId="zombie_extreme"
+    mandatory=true
+    versionRange="[0.2.6,)"
+    ordering="AFTER"
+    side="BOTH"

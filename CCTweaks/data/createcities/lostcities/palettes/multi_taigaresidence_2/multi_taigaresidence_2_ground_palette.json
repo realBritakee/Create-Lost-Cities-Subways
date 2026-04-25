@@ -1,0 +1,234 @@
+{
+  "name": "multi_taigaresidence_2_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "d",
+      "block": "create:cut_limestone"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:andesite"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "g",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "h",
+      "block": "refurbished_furniture:recycle_bin[open=false,facing=west]"
+    },
+    {
+      "char": "i",
+      "block": "refurbished_furniture:light_gray_sofa[facing=south,shape=right]"
+    },
+    {
+      "char": "j",
+      "block": "refurbished_furniture:light_gray_sofa[facing=south,shape=middle]"
+    },
+    {
+      "char": "k",
+      "block": "refurbished_furniture:light_gray_sofa[facing=east,shape=corner_right]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:gray_stained_glass"
+    },
+    {
+      "char": "m",
+      "block": "apocalypsenow:glass_door[half=lower,powered=false,open=true,hinge=left,facing=north]"
+    },
+    {
+      "char": "n",
+      "block": "apocalypsenow:glass_door[half=lower,powered=false,open=true,hinge=right,facing=north]"
+    },
+    {
+      "char": "o",
+      "block": "cfm:stripped_spruce_table[waterlogged=false]"
+    },
+    {
+      "char": "p",
+      "block": "refurbished_furniture:gray_kitchen_cabinetry[facing=west,shape=inside_corner_right]"
+    },
+    {
+      "char": "q",
+      "block": "refurbished_furniture:gray_kitchen_cabinetry[facing=north,shape=default]"
+    },
+    {
+      "char": "r",
+      "block": "buildersdelight:spruce_chair_2"
+    },
+    {
+      "char": "s",
+      "block": "embellishcraft:andesite_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "t",
+      "block": "refurbished_furniture:gray_kitchen_cabinetry[facing=west,shape=default]"
+    },
+    {
+      "char": "u",
+      "block": "embellishcraft:andesite_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "w",
+      "block": "another_furniture:spruce_table[leg_2=false,waterlogged=false,leg_4=true,leg_1=false,facing=south,update=false,leg_3=true]"
+    },
+    {
+      "char": "x",
+      "block": "another_furniture:spruce_table[leg_2=false,waterlogged=false,leg_4=false,leg_1=false,facing=south,update=true,leg_3=false]"
+    },
+    {
+      "char": "y",
+      "block": "another_furniture:spruce_table[leg_2=true,waterlogged=false,leg_4=false,leg_1=true,facing=south,update=false,leg_3=false]"
+    },
+    {
+      "char": "A",
+      "block": "embellishcraft:basalt_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "B",
+      "block": "quark:spruce_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "C",
+      "block": "embellishcraft:andesite_button[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "D",
+      "block": "embellishcraft:basalt_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "E",
+      "block": "another_furniture:spruce_table[leg_2=false,waterlogged=false,leg_4=true,leg_1=false,facing=north,update=false,leg_3=true]"
+    },
+    {
+      "char": "F",
+      "block": "another_furniture:spruce_table[leg_2=false,waterlogged=false,leg_4=false,leg_1=false,facing=north,update=true,leg_3=false]"
+    },
+    {
+      "char": "I",
+      "block": "another_furniture:spruce_table[leg_2=true,waterlogged=false,leg_4=false,leg_1=true,facing=north,update=false,leg_3=false]"
+    },
+    {
+      "char": "J",
+      "block": "zombie_extreme:empty_cans[facing=west]"
+    },
+    {
+      "char": "K",
+      "block": "refurbished_furniture:recycle_bin[open=false,facing=south]"
+    },
+    {
+      "char": "L",
+      "block": "minecraft:water[level=0]"
+    },
+    {
+      "char": "M",
+      "block": "quark:spruce_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "N",
+      "block": "apocalypsenow:glass_door[half=upper,powered=false,open=true,hinge=left,facing=north]"
+    },
+    {
+      "char": "O",
+      "block": "apocalypsenow:glass_door[half=upper,powered=false,open=true,hinge=right,facing=north]"
+    },
+    {
+      "char": "P",
+      "block": "refurbished_furniture:light_toaster[powered=false,facing=south]"
+    },
+    {
+      "char": "Q",
+      "block": "zombie_extreme:drinks_vending_machine[facing=south]"
+    },
+    {
+      "char": "R",
+      "block": "zombie_extreme:empty_cans[facing=south]"
+    },
+    {
+      "char": "S",
+      "block": "embellishcraft:spruce_large_suspended_stairs[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "T",
+      "block": "zombie_extreme:cash_register[facing=east]"
+    },
+    {
+      "char": "U",
+      "block": "embellishcraft:marble_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "V",
+      "block": "another_furniture:service_bell[waterlogged=false,powered=false]"
+    },
+    {
+      "char": "W",
+      "block": "cfm:stripped_spruce_coffee_table[waterlogged=false,tall=false]"
+    },
+    {
+      "char": "X",
+      "block": "quark:spruce_bookshelf"
+    },
+    {
+      "char": "Y",
+      "block": "embellishcraft:green_pillow[waterlogged=false,occupied=false,part=head,facing=south]"
+    },
+    {
+      "char": "Z",
+      "block": "embellishcraft:basalt_button[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "0",
+      "block": "embellishcraft:yellow_pillow[waterlogged=false,occupied=false,part=head,facing=east]"
+    },
+    {
+      "char": "1",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=south]",
+      "loot": "createcities:multi_taigaresidence_2/ground/lootr_chest"
+    },
+    {
+      "char": "2",
+      "block": "zombie_extreme:empty_cans[facing=east]"
+    },
+    {
+      "char": "3",
+      "block": "cfm:stripped_spruce_coffee_table[waterlogged=false,tall=true]"
+    },
+    {
+      "char": "4",
+      "block": "embellishcraft:yellow_pillow[waterlogged=false,occupied=false,part=head,facing=south]"
+    },
+    {
+      "char": "5",
+      "block": "minecraft:spruce_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "6",
+      "block": "embellishcraft:red_pillow[waterlogged=false,occupied=false,part=head,facing=south]"
+    },
+    {
+      "char": "7",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "8",
+      "block": "cfm:spruce_hedge[waterlogged=false]"
+    }
+  ]
+}

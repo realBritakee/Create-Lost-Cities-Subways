@@ -1,0 +1,17 @@
+{
+  "refinedstorage:destructor": [
+    {
+      "roundingType": "STANDARD",
+      "requiredHits": 1.0,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "autoGenerateFromRecipe": true,
+        "recipeId": "refinedstorage:destructor",
+        "returnAmount": {
+          "min": 30.0,
+          "max": 70.0
+        }
+      }
+    }
+  ]
+}

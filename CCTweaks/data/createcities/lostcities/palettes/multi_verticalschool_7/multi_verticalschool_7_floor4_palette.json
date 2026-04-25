@@ -1,0 +1,238 @@
+{
+  "name": "multi_verticalschool_7_floor4_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "quark:polished_tuff"
+    },
+    {
+      "char": "b",
+      "block": "another_furniture:jungle_bench[waterlogged=false,back=true,horizontal_2=right,facing=east,horizontal_1=right]"
+    },
+    {
+      "char": "c",
+      "block": "another_furniture:jungle_bench[waterlogged=false,back=true,horizontal_2=left,facing=east,horizontal_1=left]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:quartz_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "f",
+      "block": "create:display_link[powered=false,facing=west]",
+      "tag": {
+        "id": "create:display_link"
+      }
+    },
+    {
+      "char": "g",
+      "block": "minecraft:water[level=0]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:polished_deepslate_slab[type=bottom,waterlogged=true]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:water[level=1]"
+    },
+    {
+      "char": "j",
+      "block": "buildersdelight:jungle_slab_6[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "buildersdelight:jungle_planks_6"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:lily_pad"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:polished_andesite_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:jungle_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=south]"
+    },
+    {
+      "char": "r",
+      "block": "embellishcraft:vent_air_duct[facing=east]"
+    },
+    {
+      "char": "s",
+      "block": "createdeco:andesite_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=south]"
+    },
+    {
+      "char": "t",
+      "block": "moa_decor_art:esculturamujerconjarra[facing=south]"
+    },
+    {
+      "char": "u",
+      "block": "embellishcraft:smooth_gneiss_pressure_plate[powered=false]"
+    },
+    {
+      "char": "w",
+      "block": "embellishcraft:gneiss_button[powered=false,facing=south,face=wall]"
+    },
+    {
+      "char": "x",
+      "block": "create:train_door[half=lower,powered=false,visible=true,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "y",
+      "block": "create:train_door[half=lower,powered=false,visible=true,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "A",
+      "block": "createdeco:iron_window_pane[waterlogged=false]"
+    },
+    {
+      "char": "B",
+      "block": "createdeco:andesite_door[half=lower,powered=false,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "C",
+      "block": "embellishcraft:warning_steel_door[half=lower,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "D",
+      "block": "moa_decor_art:esculturamujerconjarra[facing=north]"
+    },
+    {
+      "char": "E",
+      "block": "immersiveengineering:capacitor_mv"
+    },
+    {
+      "char": "F",
+      "block": "another_furniture:jungle_shutter[variant=4,waterlogged=false,powered=false,open=false,hinge=left,facing=south,vertical=single]"
+    },
+    {
+      "char": "I",
+      "block": "embellishcraft:air_duct"
+    },
+    {
+      "char": "J",
+      "block": "create:train_door[half=upper,powered=false,visible=true,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "K",
+      "block": "create:train_door[half=upper,powered=false,visible=true,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "L",
+      "block": "createdeco:andesite_door[half=upper,powered=false,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "M",
+      "block": "embellishcraft:warning_steel_door[half=upper,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "N",
+      "block": "minecraft:polished_andesite_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "O",
+      "block": "minecraft:jungle_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=north]"
+    },
+    {
+      "char": "P",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=north,orientation=1]"
+    },
+    {
+      "char": "Q",
+      "block": "create:train_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=south]"
+    },
+    {
+      "char": "R",
+      "block": "createdeco:decal_down_left[facing=north,face=wall]"
+    },
+    {
+      "char": "S",
+      "block": "createdeco:decal_electrical[facing=north,face=wall]"
+    },
+    {
+      "char": "T",
+      "block": "quark:polished_andesite_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "U",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "V",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "W",
+      "blocks": [
+        {
+          "random": 74,
+          "block": "createdeco:yellow_andesite_lamp[waterlogged=false,inverted=true,facing=south,lit=false]"
+        },
+        {
+          "random": 12,
+          "block": "createdeco:yellow_andesite_lamp[waterlogged=false,inverted=true,facing=south,lit=true]"
+        },
+        {
+          "random": 42,
+          "block": "minecraft:air"
+        }
+      ]
+    },
+    {
+      "char": "X",
+      "block": "buildersdelight:industrial_flat_2[state=off,waterlogged=false,facing=north,face=wall]"
+    },
+    {
+      "char": "Y",
+      "block": "another_furniture:jungle_shutter[variant=4,waterlogged=false,powered=false,open=false,hinge=left,facing=north,vertical=single]"
+    },
+    {
+      "char": "Z",
+      "block": "immersiveengineering:rs_engineering"
+    },
+    {
+      "char": "0",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:illuminant_block_on[on=false]"
+        },
+        {
+          "random": 42,
+          "block": "simplylight:illuminant_block_on[on=true]"
+        }
+      ]
+    },
+    {
+      "char": "1",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "2",
+      "block": "minecraft:smooth_red_sandstone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "3",
+      "block": "immersiveengineering:steel_fence[waterlogged=false]"
+    }
+  ]
+}

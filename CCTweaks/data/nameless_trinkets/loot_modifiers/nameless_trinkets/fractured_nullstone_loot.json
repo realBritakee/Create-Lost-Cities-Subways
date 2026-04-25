@@ -1,0 +1,11 @@
+{
+  "type": "nameless_trinkets:fractured_nullstone_loot",
+  "conditions": [
+    
+    {
+      "condition": "random_chance",
+      "chance": 0.0
+    }
+  ],
+  "item": "nameless_trinkets:fractured_nullstone"
+}

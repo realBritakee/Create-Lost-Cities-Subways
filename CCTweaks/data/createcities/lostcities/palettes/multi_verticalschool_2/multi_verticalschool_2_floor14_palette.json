@@ -1,0 +1,81 @@
+{
+  "name": "multi_verticalschool_2_floor14_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:smooth_quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "c",
+      "block": "quark:jungle_hedge[waterlogged=false,extend=true]"
+    },
+    {
+      "char": "d",
+      "block": "quark:polished_tuff"
+    },
+    {
+      "char": "e",
+      "block": "refinedstorage:machine_casing"
+    },
+    {
+      "char": "f",
+      "block": "refinedstorage:orange_disk_manipulator[direction=south,connected=false]"
+    },
+    {
+      "char": "g",
+      "block": "quark:polished_andesite_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "refinedstorage:cable[waterlogged=false,up=false,down=false]",
+      "tag": {
+        "id": "refinedstorage:cable"
+      }
+    },
+    {
+      "char": "i",
+      "block": "refinedstorage:orange_network_receiver[connected=false]"
+    },
+    {
+      "char": "j",
+      "block": "refinedstorage:16k_storage_block"
+    },
+    {
+      "char": "k",
+      "block": "embellishcraft:polished_basalt"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "n",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:illuminant_block_on[on=false]"
+        },
+        {
+          "random": 42,
+          "block": "simplylight:illuminant_block_on[on=true]"
+        }
+      ]
+    },
+    {
+      "char": "o",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:grass_block[snowy=false]"
+    }
+  ]
+}

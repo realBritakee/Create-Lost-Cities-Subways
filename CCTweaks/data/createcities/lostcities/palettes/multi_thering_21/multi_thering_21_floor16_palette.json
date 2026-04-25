@@ -1,0 +1,53 @@
+{
+  "name": "multi_thering_21_floor16_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "quark:polished_tuff_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "quark:polished_tuff"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:skyblue_tiles"
+    },
+    {
+      "char": "d",
+      "block": "v_slab_compat:embellishcraft/skyblue_tiles_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:skyblue_tiles_slab[type=bottom,waterlogged=true]"
+    },
+    {
+      "char": "f",
+      "block": "immersiveengineering:storage_steel"
+    },
+    {
+      "char": "g",
+      "block": "embellishcraft:skyblue_tiles_stairs[waterlogged=true,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:sea_lantern"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:water[level=0]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:light_gray_stained_glass"
+    },
+    {
+      "char": "k",
+      "block": "refurbished_furniture:dark_oak_lattice_fence_gate[in_wall=false,powered=false,open=false,facing=north]"
+    },
+    {
+      "char": "l",
+      "block": "refurbished_furniture:dark_oak_lattice_fence[waterlogged=false]"
+    }
+  ]
+}

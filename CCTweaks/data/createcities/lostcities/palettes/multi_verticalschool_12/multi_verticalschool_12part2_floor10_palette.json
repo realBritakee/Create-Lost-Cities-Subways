@@ -1,0 +1,13 @@
+{
+  "name": "multi_verticalschool_12part2_floor10_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "quark:blaze_lantern"
+    },
+    {
+      "char": "b",
+      "block": "quark:jungle_leaf_carpet"
+    }
+  ]
+}

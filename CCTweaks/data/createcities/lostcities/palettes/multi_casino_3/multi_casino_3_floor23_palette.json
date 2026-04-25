@@ -1,0 +1,81 @@
+{
+  "name": "multi_casino_3_floor23_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:brown_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "buildersdelight:dark_oak_glass_pane_8[waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:end_rod[facing=down]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:chain[waterlogged=false,axis=y]"
+    },
+    {
+      "char": "e",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=0,facing=west,x_offset=0]",
+      "tag": {
+        "id": "fastpaintings:painting",
+        "variant": "texelspaintings:rolling_sunset"
+      }
+    },
+    {
+      "char": "f",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=0,facing=west,x_offset=1]"
+    },
+    {
+      "char": "g",
+      "block": "immersiveengineering:concrete_pillar"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:brown_stained_glass"
+    },
+    {
+      "char": "i",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=west]"
+    },
+    {
+      "char": "j",
+      "block": "quark:black_corundum_pane[waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "quark:iron_button[powered=false,facing=north,face=ceiling]"
+    },
+    {
+      "char": "l",
+      "block": "quark:iron_button[powered=false,facing=west,face=ceiling]"
+    },
+    {
+      "char": "m",
+      "block": "quark:iron_button[powered=false,facing=east,face=ceiling]"
+    },
+    {
+      "char": "n",
+      "block": "quark:polished_calcite_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "quark:polished_calcite"
+    },
+    {
+      "char": "p",
+      "block": "quark:black_corundum"
+    },
+    {
+      "char": "q",
+      "block": "quark:black_crystal_lamp[lit=false]"
+    },
+    {
+      "char": "r",
+      "block": "embellishcraft:polished_basalt"
+    }
+  ]
+}

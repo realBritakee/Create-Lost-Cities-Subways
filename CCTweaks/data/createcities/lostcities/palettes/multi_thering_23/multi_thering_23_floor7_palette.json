@@ -1,0 +1,45 @@
+{
+  "name": "multi_thering_23_floor7_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "quark:polished_tuff"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "c",
+      "block": "quark:polished_tuff_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "vinery:grass_slab[type=bottom,waterlogged=false,snowy=false]"
+    },
+    {
+      "char": "f",
+      "block": "quark:flowering_azalea_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:dark_oak_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "h",
+      "block": "quark:polished_tuff_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:dead_bush"
+    },
+    {
+      "char": "j",
+      "block": "biomesoplenty:bramble_leaves[facing=up]"
+    }
+  ]
+}

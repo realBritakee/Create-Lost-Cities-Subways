@@ -1,0 +1,17 @@
+{
+  "undead_revamp2:nullifymask_helmet": [
+    {
+      "roundingType": "STANDARD",
+      "requiredHits": 1.0,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "autoGenerateFromRecipe": true,
+        "recipeId": "undead_revamp2:nullifymask_helmet",
+        "returnAmount": {
+          "min": 30.0,
+          "max": 70.0
+        }
+      }
+    }
+  ]
+}

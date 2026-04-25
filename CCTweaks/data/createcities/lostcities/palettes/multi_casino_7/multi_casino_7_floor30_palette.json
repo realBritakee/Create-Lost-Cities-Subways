@@ -1,0 +1,17 @@
+{
+  "name": "multi_casino_7_floor30_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "immersiveengineering:concrete_pillar"
+    },
+    {
+      "char": "b",
+      "block": "buildersdelight:dark_oak_glass_pane_8[waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=down]"
+    }
+  ]
+}

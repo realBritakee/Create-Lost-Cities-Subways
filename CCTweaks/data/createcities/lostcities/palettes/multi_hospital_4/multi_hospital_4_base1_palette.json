@@ -1,0 +1,146 @@
+{
+  "name": "multi_hospital_4_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "b",
+      "block": "quark:polished_calcite"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "d",
+      "block": "quark:quartz_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "f",
+      "block": "quark:quartz_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "simplylight:illuminant_panel[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "h",
+      "block": "simplylight:illuminant_block[on=false]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:red_terracotta"
+    },
+    {
+      "char": "j",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:illuminant_block_on[on=false]"
+        },
+        {
+          "random": 42,
+          "block": "simplylight:illuminant_block_on[on=true]"
+        }
+      ]
+    },
+    {
+      "char": "k",
+      "block": "create:encased_chain_drive[axis_along_first=true,part=middle,axis=x]"
+    },
+    {
+      "char": "l",
+      "block": "cfm:cyan_kitchen_sink[facing=east]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "n",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=east]"
+    },
+    {
+      "char": "o",
+      "block": "cfm:cyan_kitchen_drawer[open=false,facing=south]",
+      "loot": "createcities:multi_hospital_4/base1/cyan_kitchen_drawer"
+    },
+    {
+      "char": "p",
+      "block": "cfm:cyan_kitchen_drawer[open=false,facing=north]",
+      "loot": "createcities:multi_hospital_4/base1/cyan_kitchen_drawer"
+    },
+    {
+      "char": "q",
+      "block": "simplylight:illuminant_panel[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "r",
+      "block": "create:deployer[axis_along_first=false,facing=east]",
+      "tag": {
+        "id": "create:deployer"
+      }
+    },
+    {
+      "char": "s",
+      "block": "moa_decor_science:matrazbrojo[facing=north]"
+    },
+    {
+      "char": "t",
+      "block": "moa_decor_science:librosapilados[facing=south]"
+    },
+    {
+      "char": "u",
+      "block": "createdeco:iron_support_wedge[waterlogged=false,facing=north,orientation=3]"
+    },
+    {
+      "char": "w",
+      "block": "create:encased_chain_drive[axis_along_first=true,part=end,axis=x]"
+    },
+    {
+      "char": "x",
+      "block": "create:mechanical_drill[waterlogged=false,facing=east]",
+      "tag": {
+        "id": "create:drill"
+      }
+    },
+    {
+      "char": "y",
+      "block": "createdeco:iron_support_wedge[waterlogged=false,facing=west,orientation=3]"
+    },
+    {
+      "char": "A",
+      "block": "createdeco:iron_support[waterlogged=false,facing=up]"
+    },
+    {
+      "char": "B",
+      "block": "createdeco:iron_support_wedge[waterlogged=false,facing=east,orientation=3]"
+    },
+    {
+      "char": "C",
+      "block": "createdeco:iron_support_wedge[waterlogged=false,facing=south,orientation=3]"
+    },
+    {
+      "char": "D",
+      "block": "moa_decor_science:pergamino[facing=north]"
+    },
+    {
+      "char": "E",
+      "block": "moa_decor_bath:esp_b[facing=west]"
+    },
+    {
+      "char": "F",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "I",
+      "block": "buildersdelight:warning_stripes_8[facing=east]"
+    }
+  ]
+}

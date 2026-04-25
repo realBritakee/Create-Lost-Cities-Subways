@@ -1,0 +1,250 @@
+{
+  "name": "building_office4_base2_palette_180",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "b",
+      "block": "zombie_extreme:dead_body[facing=north]",
+      "loot": "createcities:building_office4/base2/dead_body"
+    },
+    {
+      "char": "c",
+      "block": "create:polished_cut_scorchia"
+    },
+    {
+      "char": "d",
+      "block": "immersiveengineering:hempcrete_pillar"
+    },
+    {
+      "char": "e",
+      "block": "cfm:stripped_spruce_desk_cabinet[type=left,open=false,facing=south]",
+      "loot": "createcities:building_office4/base2/stripped_spruce_desk_cabinet"
+    },
+    {
+      "char": "f",
+      "block": "cfm:stripped_spruce_desk[type=middle,facing=south]"
+    },
+    {
+      "char": "g",
+      "block": "cfm:stripped_spruce_desk_cabinet[type=right,open=false,facing=south]",
+      "loot": "createcities:building_office4/base2/stripped_spruce_desk_cabinet"
+    },
+    {
+      "char": "h",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=east]",
+      "loot": "createcities:building_office4/base2/stripped_spruce_desk_cabinet"
+    },
+    {
+      "char": "i",
+      "block": "v_slab_compat:create/polished_cut_scorchia_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "refurbished_furniture:spruce_chair[facing=north,tucked=false]"
+    },
+    {
+      "char": "k",
+      "block": "v_slab_compat:create/polished_cut_scorchia_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "l",
+      "block": "v_slab_compat:create/polished_cut_scorchia_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "m",
+      "block": "v_slab_compat:create/polished_cut_scorchia_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "n",
+      "block": "quark:spruce_ladder[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "o",
+      "block": "cfm:stripped_spruce_desk_cabinet[type=left,open=false,facing=west]",
+      "loot": "createcities:building_office4/base2/stripped_spruce_desk_cabinet"
+    },
+    {
+      "char": "p",
+      "block": "moa_decor_science:barrilinflamable[facing=west]"
+    },
+    {
+      "char": "q",
+      "block": "cfm:stripped_spruce_desk[type=middle,facing=west]"
+    },
+    {
+      "char": "r",
+      "block": "moa_decor_science:barrilinflamable[facing=south]"
+    },
+    {
+      "char": "s",
+      "block": "refurbished_furniture:spruce_chair[facing=east,tucked=false]"
+    },
+    {
+      "char": "t",
+      "block": "moa_decor_science:barrilinflamablederramado[facing=west]"
+    },
+    {
+      "char": "u",
+      "block": "cfm:stripped_spruce_desk_cabinet[type=right,open=false,facing=west]",
+      "loot": "createcities:building_office4/base2/stripped_spruce_desk_cabinet"
+    },
+    {
+      "char": "w",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=false,facing=south]"
+    },
+    {
+      "char": "x",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=false,facing=east]"
+    },
+    {
+      "char": "y",
+      "block": "create:framed_glass"
+    },
+    {
+      "char": "A",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "char": "B",
+      "block": "cfm:stripped_spruce_desk_cabinet[type=right,open=false,facing=north]",
+      "loot": "createcities:building_office4/base2/stripped_spruce_desk_cabinet"
+    },
+    {
+      "char": "C",
+      "block": "cfm:stripped_spruce_desk[type=middle,facing=north]"
+    },
+    {
+      "char": "D",
+      "block": "cfm:stripped_spruce_desk_cabinet[type=left,open=false,facing=north]",
+      "loot": "createcities:building_office4/base2/stripped_spruce_desk_cabinet"
+    },
+    {
+      "char": "E",
+      "block": "moa_decor_science:pergaminos[facing=north]"
+    },
+    {
+      "char": "F",
+      "block": "moa_decor_science:microscopio[facing=north]"
+    },
+    {
+      "char": "I",
+      "block": "moa_decor_science:pergamino[facing=north]"
+    },
+    {
+      "char": "J",
+      "block": "moa_decor_science:lupa[facing=north]"
+    },
+    {
+      "char": "K",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=up]"
+    },
+    {
+      "char": "L",
+      "block": "moa_decor_science:matrazbnaranja[facing=east]"
+    },
+    {
+      "char": "M",
+      "block": "moa_decor_science:microscopio[facing=east]"
+    },
+    {
+      "char": "N",
+      "block": "moa_decor_science:documento[facing=east]"
+    },
+    {
+      "char": "O",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=south]"
+    },
+    {
+      "char": "P",
+      "block": "moa_decor_science:portapapeles[facing=south]"
+    },
+    {
+      "char": "Q",
+      "block": "moa_decor_science:microscopio[facing=south]"
+    },
+    {
+      "char": "R",
+      "block": "moa_decor_science:matrazb[facing=south]"
+    },
+    {
+      "char": "S",
+      "block": "moa_decor_science:documentos[facing=south]"
+    },
+    {
+      "char": "T",
+      "block": "another_furniture:spruce_shelf[waterlogged=false,facing=north,horizontal=left]"
+    },
+    {
+      "char": "U",
+      "block": "another_furniture:spruce_shelf[waterlogged=false,facing=north,horizontal=middle]"
+    },
+    {
+      "char": "V",
+      "block": "another_furniture:spruce_shelf[waterlogged=false,facing=north,horizontal=right]"
+    },
+    {
+      "char": "W",
+      "block": "another_furniture:spruce_shelf[waterlogged=false,facing=east,horizontal=left]"
+    },
+    {
+      "char": "X",
+      "block": "another_furniture:spruce_shelf[waterlogged=false,facing=east,horizontal=middle]"
+    },
+    {
+      "char": "Y",
+      "block": "another_furniture:spruce_shelf[waterlogged=false,facing=east,horizontal=right]"
+    },
+    {
+      "char": "Z",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=north]"
+    },
+    {
+      "char": "0",
+      "block": "another_furniture:spruce_shelf[waterlogged=false,facing=south,horizontal=right]"
+    },
+    {
+      "char": "1",
+      "block": "another_furniture:spruce_shelf[waterlogged=false,facing=south,horizontal=middle]"
+    },
+    {
+      "char": "2",
+      "block": "another_furniture:spruce_shelf[waterlogged=false,facing=south,horizontal=left]"
+    },
+    {
+      "char": "3",
+      "block": "moa_decor_science:matrazbcafe[facing=north]"
+    },
+    {
+      "char": "4",
+      "block": "moa_decor_science:matrazbverde[facing=north]"
+    },
+    {
+      "char": "5",
+      "block": "moa_decor_science:matrazb[facing=east]"
+    },
+    {
+      "char": "6",
+      "block": "moa_decor_science:matrazbverde[facing=east]"
+    },
+    {
+      "char": "7",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=south]",
+      "loot": "createcities:building_office4/base2/stripped_spruce_desk_cabinet"
+    },
+    {
+      "char": "8",
+      "block": "minecraft:brewing_stand[has_bottle_2=false,has_bottle_0=false,has_bottle_1=false]"
+    },
+    {
+      "char": "9",
+      "block": "moa_decor_science:matrazbcafe[facing=south]"
+    },
+    {
+      "char": "#",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=east]"
+    }
+  ]
+}

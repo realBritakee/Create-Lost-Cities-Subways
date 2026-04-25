@@ -1,0 +1,25 @@
+{
+  "name": "building_hardwarestoreie_top_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "quark:polished_calcite_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "immersiveengineering:cokebrick"
+    },
+    {
+      "char": "c",
+      "block": "buildersdelight:industrial_2[state=off]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:daylight_detector[power=15,inverted=false]"
+    },
+    {
+      "char": "e",
+      "block": "buildersdelight:industrial_2[state=on]"
+    }
+  ]
+}

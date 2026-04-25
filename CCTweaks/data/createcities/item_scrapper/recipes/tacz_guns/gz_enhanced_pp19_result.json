@@ -1,0 +1,20 @@
+{
+  "tacz:modern_kinetic_gun": [
+    {
+      "explosionPower": 0.0,
+      "requiredNbt": "{GunId:\"gz:enhanced_pp19\"}",
+      "roundingType": "STANDARD",
+      "requiredHits": 1.0,
+      "explosionChance": 0.0,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "autoGenerateFromRecipe": true,
+        "recipeId": "gz:enhanced_pp19",
+        "returnAmount": {
+          "min": 30.0,
+          "max": 70.0
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "multi_casino_2part2_floor15_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "buildersdelight:dark_oak_glass_pane_8[waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:brown_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "quark:black_corundum_pane[waterlogged=false]"
+    }
+  ]
+}

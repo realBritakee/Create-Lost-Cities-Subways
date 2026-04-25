@@ -1,0 +1,30 @@
+{
+  "dimx": 6,
+  "dimz": 2,
+  "buildings": [
+    [
+      "createcities:multi_gallery/multi_gallery_0",
+      "createcities:multi_gallery/multi_gallery_1"
+    ],
+    [
+      "createcities:multi_gallery/multi_gallery_2",
+      "createcities:multi_gallery/multi_gallery_3"
+    ],
+    [
+      "createcities:multi_gallery/multi_gallery_4",
+      "createcities:multi_gallery/multi_gallery_5"
+    ],
+    [
+      "createcities:multi_gallery/multi_gallery_6",
+      "createcities:multi_gallery/multi_gallery_7"
+    ],
+    [
+      "createcities:multi_gallery/multi_gallery_8",
+      "createcities:multi_gallery/multi_gallery_9"
+    ],
+    [
+      "createcities:multi_gallery/multi_gallery_10",
+      "createcities:multi_gallery/multi_gallery_11"
+    ]
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "attributes": {
+    "attack_range": 2.75,
+    "category": "one_handed_short_punch",
+    "two_handed": false,
+    "attacks": [
+      {
+        "hitbox": "FORWARD_BOX",
+        "upswing": 0.5,
+        "animation": "bettercombat:one_handed_punch",
+        "swing_sound": {
+          "id": "bettercombat:fist_punch"
+        }
+      }
+    ]
+  }
+}

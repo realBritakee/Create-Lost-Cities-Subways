@@ -1,0 +1,73 @@
+{
+  "name": "multi_gallery_10_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:polished_paving"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:stone_brick_slab[type=bottom,waterlogged=true]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:stone_brick_stairs[waterlogged=true,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:glowstone"
+    },
+    {
+      "char": "f",
+      "block": "quark:stone_brick_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "quark:oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "h",
+      "block": "quark:stone_brick_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "quark:stone_brick_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "quark:stone_brick_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "quark:polished_calcite_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "l",
+      "block": "quark:polished_calcite_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "m",
+      "block": "quark:polished_calcite_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "n",
+      "block": "quark:polished_calcite_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "quark:polished_calcite_stairs[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "p",
+      "block": "quark:polished_calcite_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "q",
+      "block": "quark:polished_calcite_slab[type=top,waterlogged=false]"
+    }
+  ]
+}

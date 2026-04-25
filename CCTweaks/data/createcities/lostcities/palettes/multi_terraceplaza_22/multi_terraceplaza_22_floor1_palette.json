@@ -1,0 +1,238 @@
+{
+  "name": "multi_terraceplaza_22_floor1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:limestone_pillar[axis=y]"
+    },
+    {
+      "char": "b",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=north]"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "d",
+      "block": "create:layered_limestone"
+    },
+    {
+      "char": "e",
+      "block": "buildersdelight:dark_oak_slab_3[type=top,waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "buildersdelight:dark_oak_planks_2"
+    },
+    {
+      "char": "g",
+      "block": "simplylight:illuminant_slab[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "quark:dark_oak_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "k",
+      "block": "biomesoplenty:fir_planks"
+    },
+    {
+      "char": "l",
+      "block": "embellishcraft:marble_ornament"
+    },
+    {
+      "char": "m",
+      "block": "embellishcraft:polished_gneiss"
+    },
+    {
+      "char": "n",
+      "block": "create:display_link[powered=false,facing=west]",
+      "tag": {
+        "id": "create:display_link"
+      }
+    },
+    {
+      "char": "o",
+      "block": "minecraft:gray_stained_glass"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:smooth_quartz_stairs[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:smooth_quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:smooth_quartz_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "s",
+      "block": "minecraft:polished_blackstone_button[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "t",
+      "block": "minecraft:stone_button[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "u",
+      "block": "minecraft:stone_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "w",
+      "block": "refinedstorage:disk_drive[direction=west]"
+    },
+    {
+      "char": "x",
+      "block": "refinedstorage:disk_manipulator[direction=east,connected=false]",
+      "tag": {
+        "id": "refinedstorage:disk_manipulator"
+      }
+    },
+    {
+      "char": "y",
+      "block": "embellishcraft:dark_oak_fancy_door[half=lower,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "A",
+      "block": "embellishcraft:dark_oak_fancy_door[half=lower,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "B",
+      "block": "createdeco:industrial_iron_support_wedge[waterlogged=false,facing=west,orientation=1]"
+    },
+    {
+      "char": "C",
+      "block": "minecraft:iron_block"
+    },
+    {
+      "char": "D",
+      "block": "refurbished_furniture:oak_crate[open=false]",
+      "loot": "createcities:multi_terraceplaza_22/floor1/oak_crate"
+    },
+    {
+      "char": "E",
+      "block": "refinedstorage:quartz_enriched_iron_block"
+    },
+    {
+      "char": "F",
+      "block": "immersiveengineering:storage_steel"
+    },
+    {
+      "char": "I",
+      "block": "create:framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "J",
+      "block": "buildersdelight:glass_pane_1[waterlogged=false]"
+    },
+    {
+      "char": "K",
+      "block": "buildersdelight:industrial_flat_5[waterlogged=false,facing=west,face=wall]"
+    },
+    {
+      "char": "L",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "M",
+      "block": "create:framed_glass_door[half=lower,powered=false,visible=true,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "N",
+      "block": "create:framed_glass_door[half=lower,powered=false,visible=true,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "O",
+      "block": "minecraft:light_gray_stained_glass"
+    },
+    {
+      "char": "P",
+      "block": "refinedstorage:security_manager[direction=south,connected=false]"
+    },
+    {
+      "char": "Q",
+      "block": "refinedstorage:security_manager[direction=east,connected=false]"
+    },
+    {
+      "char": "R",
+      "block": "minecraft:polished_blackstone_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "S",
+      "block": "refinedstorage:security_manager[direction=north,connected=false]"
+    },
+    {
+      "char": "T",
+      "block": "refinedstorage:interface[connected=false]"
+    },
+    {
+      "char": "U",
+      "block": "refinedstorage:crafter[direction=south,connected=false]"
+    },
+    {
+      "char": "V",
+      "block": "securitycraft:panic_button[waterlogged=false,powered=false,facing=north,face=wall]"
+    },
+    {
+      "char": "W",
+      "block": "refurbished_furniture:dark_lightswitch[enabled=false,powered=false,facing=west,face=wall]"
+    },
+    {
+      "char": "X",
+      "block": "embellishcraft:dark_oak_fancy_door[half=upper,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "Y",
+      "block": "embellishcraft:dark_oak_fancy_door[half=upper,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "Z",
+      "block": "apocalypsenow:brokenoldradio[facing=west]"
+    },
+    {
+      "char": "0",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=west]",
+      "loot": "createcities:multi_terraceplaza_22/floor1/oak_crate"
+    },
+    {
+      "char": "1",
+      "block": "apocalypsenow:safe[facing=east]",
+      "loot": "createcities:multi_terraceplaza_22/floor1/safe"
+    },
+    {
+      "char": "2",
+      "block": "apocalypsenow:brokenpremiunradio[facing=west]"
+    },
+    {
+      "char": "3",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "4",
+      "block": "create:framed_glass_door[half=upper,powered=false,visible=true,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "5",
+      "block": "create:framed_glass_door[half=upper,powered=false,visible=true,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "6",
+      "block": "buildersdelight:dark_oak_planks_3"
+    },
+    {
+      "char": "7",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=true]"
+    }
+  ]
+}

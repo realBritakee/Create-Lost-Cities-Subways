@@ -1,0 +1,11 @@
+{
+  "type": "nameless_trinkets:missing_page_loot",
+  "conditions": [
+    
+    {
+      "condition": "random_chance",
+      "chance": 0.0
+    }
+  ],
+  "item": "nameless_trinkets:missing_page"
+}

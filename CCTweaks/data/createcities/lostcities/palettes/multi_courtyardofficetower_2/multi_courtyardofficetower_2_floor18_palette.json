@@ -1,0 +1,49 @@
+{
+  "name": "multi_courtyardofficetower_2_floor18_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:spruce_planks"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:gray_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:gray_stained_glass"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:black_stained_glass"
+    },
+    {
+      "char": "h",
+      "block": "quark:spruce_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "i",
+      "block": "biomesoplenty:bramble_leaves[facing=up]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:spruce_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "k",
+      "block": "quark:spruce_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    }
+  ]
+}

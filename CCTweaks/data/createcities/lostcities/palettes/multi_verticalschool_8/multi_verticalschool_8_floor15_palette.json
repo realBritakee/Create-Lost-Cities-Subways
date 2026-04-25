@@ -1,0 +1,324 @@
+{
+  "name": "multi_verticalschool_8_floor15_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "quark:polished_tuff"
+    },
+    {
+      "char": "b",
+      "block": "buildersdelight:dark_oak_slab_3[type=top,waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:smooth_gneiss"
+    },
+    {
+      "char": "d",
+      "block": "buildersdelight:dark_oak_planks_3"
+    },
+    {
+      "char": "e",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:illuminant_block_on[on=false]"
+        },
+        {
+          "random": 42,
+          "block": "simplylight:illuminant_block_on[on=true]"
+        }
+      ]
+    },
+    {
+      "char": "f",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=z,connect_south=other_post,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "g",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=z,connect_south=other_post,connect_north=other_post,connect_east=none]"
+    },
+    {
+      "char": "h",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=z,connect_south=none,connect_north=other_post,connect_east=none]"
+    },
+    {
+      "char": "i",
+      "block": "buildersdelight:jungle_planks_6"
+    },
+    {
+      "char": "j",
+      "block": "simplylight:illuminant_slab[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "k",
+      "block": "buildersdelight:industrial_8"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:dirt"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:dirt_path"
+    },
+    {
+      "char": "p",
+      "block": "refurbished_furniture:light_freezer[open=false,facing=north]"
+    },
+    {
+      "char": "q",
+      "block": "farmersdelight:tomato_crate"
+    },
+    {
+      "char": "r",
+      "block": "farmersdelight:potato_crate"
+    },
+    {
+      "char": "s",
+      "block": "farmersdelight:beetroot_crate"
+    },
+    {
+      "char": "t",
+      "block": "farmersdelight:cabbage_crate"
+    },
+    {
+      "char": "u",
+      "block": "buildersdelight:industrial_flat_5[waterlogged=false,facing=west,face=wall]"
+    },
+    {
+      "char": "w",
+      "block": "createdeco:zinc_door[half=lower,powered=false,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "x",
+      "block": "farmersdelight:onion_crate"
+    },
+    {
+      "char": "y",
+      "block": "quark:golden_apple_crate"
+    },
+    {
+      "char": "A",
+      "block": "createdeco:zinc_door[half=lower,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "B",
+      "block": "farmersdelight:rice_bag"
+    },
+    {
+      "char": "C",
+      "block": "refurbished_furniture:recycle_bin[open=false,facing=west]"
+    },
+    {
+      "char": "D",
+      "block": "refurbished_furniture:oak_crate[open=false]",
+      "loot": "createcities:multi_verticalschool_8/floor15/oak_crate"
+    },
+    {
+      "char": "E",
+      "block": "embellishcraft:steel_wall_ladder[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "F",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=north]",
+      "loot": "createcities:multi_verticalschool_8/floor15/lootr_chest"
+    },
+    {
+      "char": "I",
+      "block": "minecraft:dead_bush"
+    },
+    {
+      "char": "J",
+      "block": "createdeco:zinc_door[half=lower,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "K",
+      "block": "biomesoplenty:bramble_leaves[facing=up]"
+    },
+    {
+      "char": "L",
+      "block": "refurbished_furniture:oak_kitchen_drawer[open=false,facing=west]",
+      "loot": "createcities:multi_verticalschool_8/floor15/oak_kitchen_drawer"
+    },
+    {
+      "char": "M",
+      "block": "farmersdelight:basket[waterlogged=false,enabled=true,facing=up]"
+    },
+    {
+      "char": "N",
+      "block": "refurbished_furniture:oak_kitchen_drawer[open=false,facing=east]",
+      "loot": "createcities:multi_verticalschool_8/floor15/oak_kitchen_drawer"
+    },
+    {
+      "char": "O",
+      "block": "refurbished_furniture:oak_kitchen_cabinetry[facing=west,shape=default]"
+    },
+    {
+      "char": "P",
+      "block": "refurbished_furniture:oak_kitchen_cabinetry[facing=east,shape=default]"
+    },
+    {
+      "char": "Q",
+      "block": "refurbished_furniture:light_stove[powered=false,open=false,facing=west,lit=false]"
+    },
+    {
+      "char": "R",
+      "block": "refurbished_furniture:oak_kitchen_cabinetry[facing=south,shape=outside_corner_right]"
+    },
+    {
+      "char": "S",
+      "block": "refurbished_furniture:oak_kitchen_cabinetry[facing=south,shape=default]"
+    },
+    {
+      "char": "T",
+      "block": "refurbished_furniture:oak_kitchen_cabinetry[facing=south,shape=outside_corner_left]"
+    },
+    {
+      "char": "U",
+      "block": "refurbished_furniture:oak_kitchen_sink[facing=east]"
+    },
+    {
+      "char": "V",
+      "block": "minecraft:stripped_oak_log[axis=y]"
+    },
+    {
+      "char": "W",
+      "block": "refurbished_furniture:oak_kitchen_cabinetry[facing=north,shape=outside_corner_left]"
+    },
+    {
+      "char": "X",
+      "block": "refurbished_furniture:oak_kitchen_cabinetry[facing=north,shape=default]"
+    },
+    {
+      "char": "Y",
+      "block": "refurbished_furniture:oak_kitchen_cabinetry[facing=north,shape=outside_corner_right]"
+    },
+    {
+      "char": "Z",
+      "block": "buildersdelight:industrial_flat_5[waterlogged=false,facing=south,face=wall]"
+    },
+    {
+      "char": "0",
+      "block": "biomesoplenty:smooth_white_sandstone"
+    },
+    {
+      "char": "1",
+      "block": "refurbished_furniture:light_fridge[open=false,facing=north]",
+      "loot": "createcities:multi_verticalschool_8/floor15/light_fridge"
+    },
+    {
+      "char": "2",
+      "block": "farmersdelight:carrot_crate"
+    },
+    {
+      "char": "3",
+      "block": "minecraft:azalea_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "4",
+      "block": "createdeco:zinc_door[half=upper,powered=false,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "5",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=west]",
+      "loot": "createcities:multi_verticalschool_8/floor15/lootr_chest"
+    },
+    {
+      "char": "6",
+      "block": "createdeco:zinc_door[half=upper,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "7",
+      "block": "createdeco:zinc_door[half=upper,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "8",
+      "block": "createdeco:decal_left[facing=east,face=wall]"
+    },
+    {
+      "char": "9",
+      "block": "quark:dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "#",
+      "block": "refurbished_furniture:frying_pan[facing=west,lit=false]"
+    },
+    {
+      "char": "$",
+      "block": "farmersdelight:shepherds_pie_block[servings=4,facing=east]"
+    },
+    {
+      "char": "%",
+      "block": "displaydelight:shepherds_pie[facing=east]"
+    },
+    {
+      "char": "^",
+      "block": "farmersdelight:cooking_pot[waterlogged=false,support=none,facing=west]"
+    },
+    {
+      "char": "&",
+      "block": "farmersdelight:cutting_board[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "*",
+      "block": "farmersdelight:skillet[waterlogged=false,support=false,facing=west]"
+    },
+    {
+      "char": "(",
+      "block": "vinery:storage_pot[open=false,facing=west]"
+    },
+    {
+      "char": ")",
+      "block": "farmersdelight:cutting_board[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "+",
+      "block": "farmersdelight:roast_chicken_block[servings=4,facing=north]"
+    },
+    {
+      "char": "-",
+      "block": "displaydelight:roast_chicken[facing=east]"
+    },
+    {
+      "char": "[",
+      "block": "farmersdelight:honey_glazed_ham_block[servings=4,facing=south]"
+    },
+    {
+      "char": "]",
+      "block": "displaydelight:honey_glazed_ham[facing=east]"
+    },
+    {
+      "char": "{",
+      "block": "minecraft:flowering_azalea_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "}",
+      "block": "farmersdelight:cooking_pot[waterlogged=false,support=none,facing=east]"
+    },
+    {
+      "char": "|",
+      "block": "farmersdelight:cutting_board[waterlogged=false,facing=south]"
+    },
+    {
+      "char": ";",
+      "block": "refurbished_furniture:oak_storage_jar[facing=west]"
+    },
+    {
+      "char": ":",
+      "block": "farmersdelight:stuffed_pumpkin_block[servings=4,facing=east]"
+    },
+    {
+      "char": "'",
+      "block": "displaydelight:stuffed_pumpkin[facing=east]"
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "name": "multi_filmworkstower_17_base3_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "b",
+      "block": "immersiveengineering:hempcrete"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:lime_concrete"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:sandstone"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:magma_block"
+    },
+    {
+      "char": "f",
+      "block": "immersiveengineering:coke"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:campfire[waterlogged=false,signal_fire=false,facing=west,lit=true]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:sandstone_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:sandstone_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "j",
+      "block": "createdeco:zinc_support[waterlogged=false,facing=up]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:sandstone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "l",
+      "block": "embellishcraft:sandstone_button[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "m",
+      "block": "zombie_extreme:dead_body[facing=north]",
+      "loot": "createcities:multi_filmworkstower_17/base3/dead_body"
+    },
+    {
+      "char": "n",
+      "block": "zombie_extreme:dead_body[facing=west]",
+      "loot": "createcities:multi_filmworkstower_17/base3/dead_body"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:sandstone_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "p",
+      "block": "apocalypsenow:sandbags"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:campfire[waterlogged=false,signal_fire=false,facing=south,lit=true]"
+    },
+    {
+      "char": "r",
+      "block": "createdeco:zinc_support[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "s",
+      "block": "embellishcraft:sandstone_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "t",
+      "block": "embellishcraft:sandstone_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "u",
+      "block": "embellishcraft:basalt_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "w",
+      "block": "createdeco:zinc_ladder[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "x",
+      "block": "embellishcraft:basalt_button[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "y",
+      "block": "embellishcraft:basalt_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "A",
+      "block": "createdeco:zinc_catwalk[waterlogged=false,bottom=true]"
+    },
+    {
+      "char": "B",
+      "block": "createdeco:zinc_catwalk[waterlogged=false,bottom=false]"
+    },
+    {
+      "char": "C",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=north]",
+      "loot": "createcities:multi_filmworkstower_17/base3/dead_body"
+    },
+    {
+      "char": "D",
+      "block": "apocalypsenow:sandbagsslab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "E",
+      "block": "immersiveengineering:razor_wire[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "F",
+      "block": "embellishcraft:basalt_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "I",
+      "block": "immersiveengineering:slab_coke[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "J",
+      "block": "createdeco:zinc_ladder[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "K",
+      "block": "minecraft:detector_rail[waterlogged=false,powered=false,shape=north_south]"
+    },
+    {
+      "char": "L",
+      "block": "minecraft:rail[waterlogged=false,shape=north_south]"
+    },
+    {
+      "char": "M",
+      "block": "immersiveengineering:razor_wire[waterlogged=false,facing=south]"
+    }
+  ]
+}

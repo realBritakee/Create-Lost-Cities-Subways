@@ -1,0 +1,179 @@
+{
+  "name": "multi_officethefirst_1_base2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "quark:polished_calcite"
+    },
+    {
+      "char": "b",
+      "block": "createdeco:industrial_iron_catwalk[waterlogged=false,bottom=false]"
+    },
+    {
+      "char": "c",
+      "block": "buildersdelight:industrial_flat_2[state=off,waterlogged=false,facing=north,face=wall]"
+    },
+    {
+      "char": "d",
+      "block": "buildersdelight:industrial_flat_2[state=on,waterlogged=false,facing=north,face=wall]"
+    },
+    {
+      "char": "e",
+      "block": "refinedstorage:cable[waterlogged=false,up=true,down=true]",
+      "tag": {
+        "id": "refinedstorage:cable"
+      }
+    },
+    {
+      "char": "f",
+      "block": "buildersdelight:industrial_2[state=on]"
+    },
+    {
+      "char": "g",
+      "block": "immersiveengineering:sheetmetal_colored_gray"
+    },
+    {
+      "char": "h",
+      "block": "refinedstorage:crafter[direction=up,connected=false]"
+    },
+    {
+      "char": "i",
+      "block": "createdeco:andesite_catwalk[waterlogged=false,bottom=false]"
+    },
+    {
+      "char": "j",
+      "block": "create:framed_glass"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:packed_ice"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:ice"
+    },
+    {
+      "char": "m",
+      "block": "immersiveengineering:metal_ladder_steel[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:water[level=0]"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "char": "p",
+      "block": "createdeco:andesite_support[waterlogged=false,facing=up]"
+    },
+    {
+      "char": "q",
+      "block": "createdeco:industrial_iron_catwalk_railing[waterlogged=false,west=true,east=false,south=false,north=false]"
+    },
+    {
+      "char": "r",
+      "block": "buildersdelight:industrial_flat_3[waterlogged=false,facing=north,face=wall]"
+    },
+    {
+      "char": "s",
+      "block": "create:fluid_tank[bottom=true,shape=window,top=false]"
+    },
+    {
+      "char": "t",
+      "block": "immersiveengineering:sheetmetal_colored_light_gray"
+    },
+    {
+      "char": "u",
+      "block": "refinedstorage:disk_drive[direction=south]"
+    },
+    {
+      "char": "w",
+      "block": "embellishcraft:warning_white_steel_door[half=lower,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "x",
+      "block": "createdeco:andesite_catwalk_railing[waterlogged=false,west=false,east=false,south=true,north=false]"
+    },
+    {
+      "char": "y",
+      "block": "createdeco:andesite_catwalk_railing[waterlogged=false,west=false,east=true,south=true,north=false]"
+    },
+    {
+      "char": "A",
+      "block": "createdeco:industrial_iron_catwalk_stairs[waterlogged=false,railing_left=false,railing_right=true,facing=east]"
+    },
+    {
+      "char": "B",
+      "block": "create:fluid_tank[bottom=false,shape=window,top=false]"
+    },
+    {
+      "char": "C",
+      "block": "refinedstorage:machine_casing"
+    },
+    {
+      "char": "D",
+      "block": "apocalypsenow:ironcrate",
+      "loot": "createcities:multi_officethefirst_0/base4/ironcrate"
+    },
+    {
+      "char": "E",
+      "block": "refinedstorage:disk_manipulator[direction=south,connected=false]",
+      "tag": {
+        "id": "refinedstorage:disk_manipulator"
+      }
+    },
+    {
+      "char": "F",
+      "block": "embellishcraft:warning_white_steel_door[half=upper,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "I",
+      "block": "createdeco:blue_iron_lamp[waterlogged=false,inverted=false,facing=west,lit=false]"
+    },
+    {
+      "char": "J",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=west,orientation=2]"
+    },
+    {
+      "char": "K",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=north,orientation=2]"
+    },
+    {
+      "char": "L",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=south,orientation=4]"
+    },
+    {
+      "char": "M",
+      "block": "createdeco:industrial_iron_catwalk_railing[waterlogged=false,west=false,east=true,south=false,north=false]"
+    },
+    {
+      "char": "N",
+      "block": "create:fluid_pipe[waterlogged=false,up=false,down=false]",
+      "tag": {
+        "id": "create:fluid_pipe"
+      }
+    },
+    {
+      "char": "O",
+      "block": "create:fluid_tank[bottom=false,shape=window,top=true]"
+    },
+    {
+      "char": "P",
+      "block": "create:copper_valve_handle[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "Q",
+      "block": "create:fluid_valve[waterlogged=false,enabled=false,axis_along_first=false,facing=down]"
+    },
+    {
+      "char": "R",
+      "block": "buildersdelight:industrial_7[lit=false]"
+    },
+    {
+      "char": "S",
+      "block": "minecraft:blue_ice"
+    }
+  ]
+}

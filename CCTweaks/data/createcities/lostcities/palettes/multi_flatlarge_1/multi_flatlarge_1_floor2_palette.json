@@ -1,0 +1,337 @@
+{
+  "name": "multi_flatlarge_1_floor2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=right,facing=west,vertical=single]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "c",
+      "block": "v_slab_compat:embellishcraft/polished_marble_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:polished_diorite"
+    },
+    {
+      "char": "g",
+      "block": "v_slab_compat:embellishcraft/polished_marble_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "createdeco:andesite_catwalk_railing[waterlogged=false,west=false,east=true,south=false,north=false]"
+    },
+    {
+      "char": "i",
+      "block": "v_slab_compat:embellishcraft/smooth_marble_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "embellishcraft:spruce_fancy_door[half=lower,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "k",
+      "block": "securitycraft:motion_activated_light[waterlogged=false,facing=north,lit=false]",
+      "tag": {
+        "id": "securitycraft:motion_light"
+      }
+    },
+    {
+      "char": "l",
+      "block": "refurbished_furniture:light_freezer[open=false,facing=west]"
+    },
+    {
+      "char": "m",
+      "block": "refurbished_furniture:gray_kitchen_cabinetry[facing=east,shape=default]"
+    },
+    {
+      "char": "n",
+      "block": "refurbished_furniture:spruce_drawer[left=true,open=false,right=false,facing=east]"
+    },
+    {
+      "char": "o",
+      "block": "refurbished_furniture:spruce_drawer[left=false,open=false,right=true,facing=west]"
+    },
+    {
+      "char": "p",
+      "block": "refurbished_furniture:gray_kitchen_drawer[open=false,facing=west]"
+    },
+    {
+      "char": "q",
+      "block": "refurbished_furniture:light_stove[powered=false,open=false,facing=east,lit=false]"
+    },
+    {
+      "char": "r",
+      "block": "embellishcraft:gray_spruce_fancy_bed[occupied=false,part=head,facing=west]",
+      "tag": {
+        "id": "embellishcraft:custom_bed"
+      }
+    },
+    {
+      "char": "s",
+      "block": "embellishcraft:gray_spruce_fancy_bed[occupied=false,part=foot,facing=west]",
+      "tag": {
+        "id": "embellishcraft:custom_bed"
+      }
+    },
+    {
+      "char": "t",
+      "block": "refurbished_furniture:spruce_desk[left=true,right=true,facing=east]"
+    },
+    {
+      "char": "u",
+      "block": "refurbished_furniture:spruce_desk[left=true,right=true,facing=west]"
+    },
+    {
+      "char": "w",
+      "block": "embellishcraft:gray_spruce_fancy_bed[occupied=false,part=foot,facing=east]",
+      "tag": {
+        "id": "embellishcraft:custom_bed"
+      }
+    },
+    {
+      "char": "x",
+      "block": "refurbished_furniture:gray_kitchen_sink[facing=west]"
+    },
+    {
+      "char": "y",
+      "block": "refurbished_furniture:spruce_drawer[left=false,open=false,right=true,facing=east]"
+    },
+    {
+      "char": "A",
+      "block": "refurbished_furniture:spruce_drawer[left=true,open=false,right=false,facing=west]"
+    },
+    {
+      "char": "B",
+      "block": "refurbished_furniture:gray_kitchen_cabinetry[facing=west,shape=default]"
+    },
+    {
+      "char": "C",
+      "block": "embellishcraft:spruce_fancy_door[half=lower,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "D",
+      "block": "redeco:spruce_cabinet[open=false,facing=west]"
+    },
+    {
+      "char": "E",
+      "block": "redeco:spruce_cabinet[open=false,facing=east]"
+    },
+    {
+      "char": "F",
+      "block": "refurbished_furniture:gray_kitchen_cabinetry[facing=south,shape=inside_corner_right]"
+    },
+    {
+      "char": "I",
+      "block": "refurbished_furniture:gray_kitchen_cabinetry[facing=south,shape=default]"
+    },
+    {
+      "char": "J",
+      "block": "embellishcraft:spruce_plain_door[half=lower,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "K",
+      "block": "embellishcraft:spruce_plain_door[half=lower,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "L",
+      "block": "refurbished_furniture:white_stool"
+    },
+    {
+      "char": "M",
+      "block": "redeco:spruce_coffee_table[waterlogged=false]"
+    },
+    {
+      "char": "N",
+      "block": "embellishcraft:polished_marble_wall[waterlogged=false,up=false]"
+    },
+    {
+      "char": "O",
+      "block": "refurbished_furniture:spruce_basin[facing=east]"
+    },
+    {
+      "char": "P",
+      "block": "refurbished_furniture:spruce_basin[facing=west]"
+    },
+    {
+      "char": "Q",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=right,facing=north,vertical=bottom]"
+    },
+    {
+      "char": "R",
+      "block": "refurbished_furniture:white_sofa[facing=east,shape=left]"
+    },
+    {
+      "char": "S",
+      "block": "refurbished_furniture:spruce_toilet[facing=east]"
+    },
+    {
+      "char": "T",
+      "block": "refurbished_furniture:spruce_toilet[facing=west]"
+    },
+    {
+      "char": "U",
+      "block": "minecraft:stripped_spruce_log[axis=z]"
+    },
+    {
+      "char": "V",
+      "block": "another_furniture:spruce_shelf[waterlogged=false,facing=east,horizontal=right]"
+    },
+    {
+      "char": "W",
+      "block": "refurbished_furniture:white_sofa[facing=east,shape=middle]"
+    },
+    {
+      "char": "X",
+      "block": "create:tiled_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "Y",
+      "block": "another_furniture:spruce_shelf[waterlogged=false,facing=east,horizontal=left]"
+    },
+    {
+      "char": "Z",
+      "block": "refurbished_furniture:white_sofa[facing=east,shape=right]"
+    },
+    {
+      "char": "0",
+      "block": "embellishcraft:polished_marble_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "1",
+      "block": "embellishcraft:spruce_fancy_door[half=upper,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "2",
+      "block": "refurbished_furniture:light_fridge[open=false,facing=west]"
+    },
+    {
+      "char": "3",
+      "block": "create:spruce_window_pane[waterlogged=false]"
+    },
+    {
+      "char": "4",
+      "block": "another_furniture:gray_curtain[waterlogged=false,open=false,facing=east,horizontal=single,vertical=down]"
+    },
+    {
+      "char": "5",
+      "block": "embellishcraft:spruce_fancy_door[half=upper,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "6",
+      "block": "embellishcraft:spruce_plain_door[half=upper,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "7",
+      "block": "embellishcraft:spruce_plain_door[half=upper,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "8",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=right,facing=north,vertical=middle]"
+    },
+    {
+      "char": "9",
+      "block": "quark:spruce_bookshelf"
+    },
+    {
+      "char": "#",
+      "block": "another_furniture:gray_curtain[waterlogged=false,open=false,facing=north,horizontal=right,vertical=down]"
+    },
+    {
+      "char": "$",
+      "block": "another_furniture:gray_curtain[waterlogged=false,open=false,facing=north,horizontal=middle,vertical=down]"
+    },
+    {
+      "char": "%",
+      "block": "another_furniture:gray_curtain[waterlogged=false,open=false,facing=north,horizontal=left,vertical=down]"
+    },
+    {
+      "char": "^",
+      "block": "moa_decor_bath:llavesderegadera[facing=west]"
+    },
+    {
+      "char": "&",
+      "block": "moa_decor_bath:llavesderegadera[facing=east]"
+    },
+    {
+      "char": "*",
+      "block": "v_slab_compat:embellishcraft/polished_marble_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "(",
+      "block": "refurbished_furniture:gray_kitchen_storage_cabinet[open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": ")",
+      "block": "another_furniture:gray_curtain[waterlogged=false,open=false,facing=east,horizontal=single,vertical=up]"
+    },
+    {
+      "char": "+",
+      "block": "moa_decor_bath:esp_b[facing=west]"
+    },
+    {
+      "char": "-",
+      "block": "moa_decor_bath:esp_b[facing=east]"
+    },
+    {
+      "char": "[",
+      "block": "another_furniture:gray_curtain[waterlogged=false,open=false,facing=north,horizontal=right,vertical=up]"
+    },
+    {
+      "char": "]",
+      "block": "another_furniture:gray_curtain[waterlogged=false,open=false,facing=north,horizontal=middle,vertical=up]"
+    },
+    {
+      "char": "{",
+      "block": "another_furniture:gray_curtain[waterlogged=false,open=false,facing=north,horizontal=left,vertical=up]"
+    },
+    {
+      "char": "}",
+      "block": "moa_decor_bath:regadera[facing=west]"
+    },
+    {
+      "char": "|",
+      "block": "moa_decor_bath:regadera[facing=east]"
+    },
+    {
+      "char": ";",
+      "block": "quark:polished_calcite_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": ":",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=right,facing=north,vertical=top]"
+    },
+    {
+      "char": "'",
+      "block": "createdeco:andesite_facade[waterlogged=false,up=false,down=false]"
+    },
+    {
+      "char": "<",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": ">",
+      "block": "embellishcraft:polished_marble"
+    },
+    {
+      "char": ",",
+      "block": "embellishcraft:smooth_marble_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": ".",
+      "block": "minecraft:cauldron"
+    }
+  ]
+}

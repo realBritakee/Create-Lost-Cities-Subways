@@ -1,0 +1,43 @@
+{
+  "buildings": [],
+  "multibuildings": ["createcities:multi_gallery", "createcities:multi_sunkenclub", "createcities:multi_thering"],
+  "mobs": [
+    {
+      "name": "minecraft:zombie",
+      "weight": 10
+    },
+    {
+      "name": "zombie_extreme:infected_military",
+      "weight": 5
+    },
+    {
+      "name": "undead_revamp2:the_moonflower",
+      "weight": 3
+    },
+    {
+      "name": "undead_revamp2:therod",
+      "weight": 3
+    },
+    {
+      "name": "zombie_extreme:clicker",
+      "weight": 3
+    },
+    {
+      "name": "undead_revamp2:thepregnant",
+      "weight": 1
+    }
+  ],
+  "helmets": [],
+  "chestplates": [],
+  "leggings": [],
+  "boots": [],
+  "healthbonus": {
+    "min": 1.0,
+    "max": 1.0
+  },
+  "mobamounts": {
+    "min": 30,
+    "max": 40
+  },
+  "hauntedchance": 1.0
+}

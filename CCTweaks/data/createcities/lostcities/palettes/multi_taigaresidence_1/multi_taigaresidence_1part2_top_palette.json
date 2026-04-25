@@ -1,0 +1,9 @@
+{
+  "name": "multi_taigaresidence_1part2_top_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:smooth_marble_wall[waterlogged=false,up=true]"
+    }
+  ]
+}

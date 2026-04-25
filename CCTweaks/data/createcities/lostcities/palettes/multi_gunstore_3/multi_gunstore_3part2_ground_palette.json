@@ -1,0 +1,9 @@
+{
+  "name": "multi_gunstore_3part2_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "buildersdelight:dark_oak_glass_pane_7[waterlogged=false]"
+    }
+  ]
+}

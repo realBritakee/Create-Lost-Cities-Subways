@@ -1,0 +1,55 @@
+{
+  "name": "multi_timbertower_3_top_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "simplylight:edge_light[waterlogged=false,west=false,east=true,south=false,north=false]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:stripped_oak_log[axis=y]"
+    },
+    {
+      "char": "c",
+      "block": "simplylight:edge_light[waterlogged=false,west=true,east=false,south=false,north=false]"
+    },
+    {
+      "char": "d",
+      "block": "create:andesite_bars[waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "create:gearbox[axis=x]",
+      "tag": {
+        "id": "create:gearbox"
+      }
+    },
+    {
+      "char": "f",
+      "block": "minecraft:cauldron"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "char": "h",
+      "block": "create:shaft[waterlogged=false,axis=z]",
+      "tag": {
+        "id": "create:simple_kinetic"
+      }
+    },
+    {
+      "char": "i",
+      "block": "minecraft:stripped_oak_log[axis=x]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:stripped_oak_log[axis=z]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:oak_trapdoor[waterlogged=false,half=bottom,powered=false,open=false,facing=west]"
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "name": "multi_verticalschool_6_floor29_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:smooth_gneiss"
+    },
+    {
+      "char": "c",
+      "block": "buildersdelight:industrial_8"
+    },
+    {
+      "char": "d",
+      "block": "buildersdelight:jungle_planks_6"
+    },
+    {
+      "char": "e",
+      "block": "create:polished_cut_diorite"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "g",
+      "block": "refurbished_furniture:andesite_stepping_stones[facing=east]"
+    },
+    {
+      "char": "h",
+      "block": "refurbished_furniture:andesite_stepping_stones[facing=south]"
+    },
+    {
+      "char": "i",
+      "block": "refurbished_furniture:jungle_lattice_fence_gate[in_wall=false,powered=false,open=false,facing=north]"
+    },
+    {
+      "char": "j",
+      "block": "refurbished_furniture:white_toilet[facing=north]"
+    },
+    {
+      "char": "k",
+      "block": "quark:smooth_quartz_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "l",
+      "block": "embellishcraft:jungle_plain_door[half=lower,powered=false,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "m",
+      "block": "quark:smooth_quartz_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "n",
+      "block": "moa_decor_bath:ljunglasc[facing=north]"
+    },
+    {
+      "char": "o",
+      "block": "moa_decor_bath:ljunglasc[facing=south]"
+    },
+    {
+      "char": "p",
+      "block": "embellishcraft:jungle_plain_door[half=lower,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "q",
+      "block": "quark:smooth_quartz_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "r",
+      "block": "embellishcraft:jungle_plain_door[half=lower,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "s",
+      "block": "moa_decor_bath:destapador[facing=north]"
+    },
+    {
+      "char": "t",
+      "block": "moa_decor_bath:esco[facing=east]"
+    },
+    {
+      "char": "u",
+      "block": "refurbished_furniture:white_toilet[facing=south]"
+    },
+    {
+      "char": "w",
+      "block": "moa_decor_bath:cubetadeagua[facing=east]"
+    },
+    {
+      "char": "x",
+      "block": "moa_decor_bath:letreropisomojado[facing=east]"
+    },
+    {
+      "char": "y",
+      "block": "zombie_extreme:shelf[facing=south]"
+    },
+    {
+      "char": "A",
+      "block": "refurbished_furniture:black_kitchen_drawer[open=false,facing=north]",
+      "loot": "createcities:multi_verticalschool_6/floor28/iron_locker"
+    },
+    {
+      "char": "B",
+      "block": "refurbished_furniture:black_kitchen_cabinetry[facing=north,shape=default]"
+    },
+    {
+      "char": "C",
+      "block": "interiors:kelp_floor_chair[waterlogged=false,armrests=both,facing=north,cropped_back=false]"
+    },
+    {
+      "char": "D",
+      "block": "createdeco:zinc_door[half=lower,powered=false,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "E",
+      "block": "createdeco:zinc_door[half=lower,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "F",
+      "block": "apocalypsenow:iron_locker[waterlogged=false,facing=north]",
+      "loot": "createcities:multi_verticalschool_6/floor28/iron_locker"
+    },
+    {
+      "char": "I",
+      "block": "minecraft:observer[powered=false,facing=north]"
+    },
+    {
+      "char": "J",
+      "block": "biomesoplenty:smooth_white_sandstone"
+    },
+    {
+      "char": "K",
+      "block": "embellishcraft:jungle_plain_door[half=upper,powered=false,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "L",
+      "block": "moa_decor_bath:secadormanos[facing=north]"
+    },
+    {
+      "char": "M",
+      "block": "moa_decor_bath:secadormanos[facing=south]"
+    },
+    {
+      "char": "N",
+      "block": "embellishcraft:jungle_plain_door[half=upper,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "O",
+      "block": "embellishcraft:jungle_plain_door[half=upper,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "P",
+      "block": "minecraft:daylight_detector[power=5,inverted=false]"
+    },
+    {
+      "char": "Q",
+      "block": "moa_decor_art:mezcladordj[facing=south]"
+    },
+    {
+      "char": "R",
+      "block": "zombie_extreme:radio_installation[facing=south]"
+    },
+    {
+      "char": "S",
+      "block": "moa_decor_art:microfono[facing=west]"
+    },
+    {
+      "char": "T",
+      "block": "moa_decor_art:rollosdepelicula[facing=south]"
+    },
+    {
+      "char": "U",
+      "block": "apocalypsenow:brokenoldradio[facing=south]"
+    },
+    {
+      "char": "V",
+      "block": "createdeco:zinc_door[half=upper,powered=false,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "W",
+      "block": "createdeco:zinc_door[half=upper,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "X",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=north]",
+      "loot": "createcities:multi_verticalschool_6/floor28/iron_locker"
+    },
+    {
+      "char": "Y",
+      "block": "createdeco:zinc_window_pane[waterlogged=false]"
+    },
+    {
+      "char": "Z",
+      "block": "moa_decor_bath:esp_bder[facing=north]"
+    },
+    {
+      "char": "0",
+      "block": "moa_decor_bath:esp_bizq[facing=north]"
+    },
+    {
+      "char": "1",
+      "block": "moa_decor_bath:esp_bizq[facing=south]"
+    },
+    {
+      "char": "2",
+      "block": "moa_decor_bath:esp_bder[facing=south]"
+    },
+    {
+      "char": "3",
+      "block": "securitycraft:panic_button[waterlogged=false,powered=false,facing=south,face=wall]"
+    },
+    {
+      "char": "4",
+      "block": "createdeco:zinc_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=west]"
+    },
+    {
+      "char": "5",
+      "block": "buildersdelight:industrial_flat_7[waterlogged=false,facing=east,face=wall,lit=false]"
+    },
+    {
+      "char": "6",
+      "block": "createdeco:zinc_mesh_fence[waterlogged=false,up=false]"
+    },
+    {
+      "char": "7",
+      "block": "quark:polished_tuff_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "8",
+      "block": "buildersdelight:industrial_flat_8[waterlogged=false,facing=north,face=ceiling]"
+    },
+    {
+      "char": "9",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "#",
+      "block": "minecraft:spruce_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "$",
+      "block": "create:polished_cut_deepslate_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "%",
+      "block": "simplylight:illuminant_block[on=false]"
+    }
+  ]
+}

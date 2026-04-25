@@ -1,0 +1,77 @@
+{
+  "name": "multi_gallery_3_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "buildersdelight:glass_pane_1[waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:polished_marble"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:glowstone"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:brown_shulker_box[facing=up]"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:sand"
+    },
+    {
+      "char": "g",
+      "block": "embellishcraft:smooth_marble_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "i",
+      "block": "embellishcraft:polished_paving"
+    },
+    {
+      "char": "j",
+      "block": "buildersdelight:dark_oak_glass_pane_6[waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "moa_decor_art:esculturaelpensador[facing=north]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:lily_of_the_valley"
+    },
+    {
+      "char": "m",
+      "block": "biomesoplenty:fir_log[axis=y]"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:white_tulip"
+    },
+    {
+      "char": "o",
+      "block": "biomesoplenty:fir_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "p",
+      "block": "embellishcraft:smooth_marble_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]"
+    }
+  ]
+}

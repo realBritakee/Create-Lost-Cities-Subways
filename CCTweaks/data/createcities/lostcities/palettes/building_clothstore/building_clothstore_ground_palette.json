@@ -1,0 +1,368 @@
+{
+  "name": "building_clothstore_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:polished_gneiss"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:polished_basalt"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:gray_wool"
+    },
+    {
+      "char": "f",
+      "block": "embellishcraft:polished_basalt_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "g",
+      "block": "embellishcraft:polished_basalt_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "embellishcraft:polished_basalt_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "i",
+      "block": "embellishcraft:gneiss_paving"
+    },
+    {
+      "char": "j",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "k",
+      "block": "refurbished_furniture:dark_oak_hedge[waterlogged=false]"
+    },
+    {
+      "char": "l",
+      "block": "create:layered_limestone"
+    },
+    {
+      "char": "m",
+      "block": "create:dark_oak_window_pane[waterlogged=false]"
+    },
+    {
+      "char": "n",
+      "block": "redeco:dark_oak_pedestal[waterlogged=false,upholstery=none,rotating=1,facing=east]"
+    },
+    {
+      "char": "o",
+      "block": "redeco:dark_oak_pedestal[waterlogged=false,upholstery=none,rotating=1,facing=west]"
+    },
+    {
+      "char": "p",
+      "block": "v_slab_compat:embellishcraft/smooth_gneiss_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:iron_door[half=lower,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "r",
+      "block": "bakery:wall_display[type=none,facing=north]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [],
+        "size": 6
+      }
+    },
+    {
+      "char": "s",
+      "block": "bakery:wall_display[type=left,facing=north]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [],
+        "size": 6
+      }
+    },
+    {
+      "char": "t",
+      "block": "bakery:wall_display[type=middle,facing=north]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [],
+        "size": 6
+      }
+    },
+    {
+      "char": "u",
+      "block": "bakery:wall_display[type=right,facing=north]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [],
+        "size": 6
+      }
+    },
+    {
+      "char": "w",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=right,facing=north,vertical=single]"
+    },
+    {
+      "char": "x",
+      "block": "embellishcraft:dark_oak_plain_door[half=lower,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "y",
+      "block": "bakery:wall_cabinet[open=false,facing=east]",
+      "loot": "createcities:building_clothstore/ground/dark_oak_drawer"
+    },
+    {
+      "char": "A",
+      "block": "embellishcraft:smooth_gneiss"
+    },
+    {
+      "char": "B",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "char": "C",
+      "block": "moa_decor_bath:toallanegracolg[facing=south]"
+    },
+    {
+      "char": "D",
+      "block": "v_slab_compat:create/cut_calcite_brick_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "E",
+      "block": "create:cut_calcite_bricks"
+    },
+    {
+      "char": "F",
+      "block": "refurbished_furniture:brown_stool"
+    },
+    {
+      "char": "I",
+      "block": "moa_decor_art:maniqui[facing=east]"
+    },
+    {
+      "char": "J",
+      "block": "another_furniture:dark_oak_drawer[open=false,facing=north]",
+      "loot": "createcities:building_clothstore/ground/dark_oak_drawer"
+    },
+    {
+      "char": "K",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=east,vertical=bottom]"
+    },
+    {
+      "char": "L",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=right,facing=west,vertical=bottom]"
+    },
+    {
+      "char": "M",
+      "block": "embellishcraft:dark_oak_fancy_door[half=lower,powered=false,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "N",
+      "block": "embellishcraft:dark_oak_fancy_door[half=lower,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "O",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "P",
+      "block": "minecraft:dark_oak_fence[waterlogged=false]"
+    },
+    {
+      "char": "Q",
+      "block": "create:cut_limestone_bricks"
+    },
+    {
+      "char": "R",
+      "block": "minecraft:iron_door[half=upper,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "S",
+      "block": "zombie_extreme:cash_register[facing=north]"
+    },
+    {
+      "char": "T",
+      "block": "embellishcraft:dark_oak_plain_door[half=upper,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "U",
+      "block": "moa_decor_bath:toallasgrises[facing=south]"
+    },
+    {
+      "char": "V",
+      "block": "moa_decor_bath:batablanca[facing=north]"
+    },
+    {
+      "char": "W",
+      "block": "moa_decor_bath:batanegra[facing=north]"
+    },
+    {
+      "char": "X",
+      "block": "moa_decor_art:tijeras[facing=east]"
+    },
+    {
+      "char": "Y",
+      "block": "moa_decor_bath:batagris[facing=north]"
+    },
+    {
+      "char": "Z",
+      "block": "moa_decor_bath:batagris[facing=east]"
+    },
+    {
+      "char": "0",
+      "block": "moa_decor_art:maquinadecoser[facing=east]"
+    },
+    {
+      "char": "1",
+      "block": "moa_decor_bath:toallasgrises[facing=north]"
+    },
+    {
+      "char": "2",
+      "block": "moa_decor_bath:toallasnegras[facing=south]"
+    },
+    {
+      "char": "3",
+      "block": "moa_decor_bath:toallasnegras[facing=north]"
+    },
+    {
+      "char": "4",
+      "block": "moa_decor_bath:batanegra[facing=east]"
+    },
+    {
+      "char": "5",
+      "block": "moa_decor_bath:toallasnegras[facing=east]"
+    },
+    {
+      "char": "6",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=north]",
+      "loot": "createcities:building_clothstore/ground/lootr_chest"
+    },
+    {
+      "char": "7",
+      "block": "moa_decor_bath:esp_cder[facing=north]"
+    },
+    {
+      "char": "8",
+      "block": "moa_decor_bath:esp_cizq[facing=north]"
+    },
+    {
+      "char": "9",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=east,vertical=middle]"
+    },
+    {
+      "char": "#",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=right,facing=west,vertical=middle]"
+    },
+    {
+      "char": "$",
+      "block": "embellishcraft:dark_oak_fancy_door[half=upper,powered=false,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "%",
+      "block": "embellishcraft:dark_oak_fancy_door[half=upper,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "^",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=up]"
+    },
+    {
+      "char": "&",
+      "block": "embellishcraft:smooth_basalt_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "*",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=south,vertical=single]"
+    },
+    {
+      "char": "(",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=right,facing=south,vertical=single]"
+    },
+    {
+      "char": ")",
+      "block": "v_slab_compat:embellishcraft/smooth_basalt_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "+",
+      "block": "embellishcraft:smooth_basalt_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "-",
+      "block": "cfm:stripped_dark_oak_blinds[open=true,facing=west,extension=false]"
+    },
+    {
+      "char": "[",
+      "block": "vinery:dark_oak_lattice[type=none,bottom=true,support=true,grape=none,facing=north,age=0]"
+    },
+    {
+      "char": "]",
+      "block": "cfm:stripped_dark_oak_blinds[open=true,facing=east,extension=false]"
+    },
+    {
+      "char": "{",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=east,vertical=top]"
+    },
+    {
+      "char": "}",
+      "block": "simplylight:edge_light[waterlogged=false,west=false,east=false,south=true,north=false]"
+    },
+    {
+      "char": "|",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=right,facing=west,vertical=top]"
+    },
+    {
+      "char": ";",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=north,vertical=single]"
+    },
+    {
+      "char": ":",
+      "block": "embellishcraft:smooth_basalt_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "'",
+      "block": "buildersdelight:calcite_3"
+    },
+    {
+      "char": "<",
+      "block": "buildersdelight:calcite_stairs_3[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": ">",
+      "block": "buildersdelight:calcite_slab_3[type=top,waterlogged=false]"
+    },
+    {
+      "char": ",",
+      "block": "minecraft:iron_trapdoor[waterlogged=false,half=top,powered=false,open=false,facing=south]"
+    },
+    {
+      "char": ".",
+      "block": "minecraft:iron_trapdoor[waterlogged=false,half=top,powered=false,open=false,facing=north]"
+    },
+    {
+      "char": "?",
+      "block": "create:polished_cut_limestone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "/",
+      "block": "buildersdelight:industrial_flat_5[waterlogged=false,facing=north,face=floor]"
+    },
+    {
+      "char": "`",
+      "block": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "\u0370",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=false,facing=south]"
+    },
+    {
+      "char": "\u0371",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=false,facing=north]"
+    }
+  ]
+}

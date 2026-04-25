@@ -1,0 +1,33 @@
+{
+  "name": "multi_communitycenter_2_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "c",
+      "block": "refueled:side_corner[color=white,facing=south]"
+    },
+    {
+      "char": "d",
+      "block": "refueled:side_corner[color=white,facing=east]"
+    },
+    {
+      "char": "e",
+      "block": "refueled:side_corner[color=white,facing=west]"
+    },
+    {
+      "char": "f",
+      "block": "refueled:side_corner[color=white,facing=north]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    }
+  ]
+}

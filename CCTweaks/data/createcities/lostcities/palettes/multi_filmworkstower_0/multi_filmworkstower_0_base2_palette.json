@@ -1,0 +1,210 @@
+{
+  "name": "multi_filmworkstower_0_base2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "b",
+      "block": "immersiveengineering:hempcrete"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:white_concrete"
+    },
+    {
+      "char": "f",
+      "block": "create:cut_tuff"
+    },
+    {
+      "char": "g",
+      "block": "immersiveengineering:storage_steel"
+    },
+    {
+      "char": "h",
+      "block": "v_slab_compat:create/cut_tuff_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "buildersdelight:dark_oak_planks_3"
+    },
+    {
+      "char": "j",
+      "block": "buildersdelight:dark_oak_planks_1"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "l",
+      "block": "exposure:lightroom[facing=north,lit=false]"
+    },
+    {
+      "char": "m",
+      "block": "createdieselgenerators:gasoline[level=0]"
+    },
+    {
+      "char": "n",
+      "block": "another_furniture:black_tall_stool[waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "immersiveengineering:plantoil_fluid_block[level=0]"
+    },
+    {
+      "char": "p",
+      "block": "exposure:lightroom[facing=east,lit=false]"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:water_cauldron[level=3]"
+    },
+    {
+      "char": "r",
+      "block": "create:blaze_burner[facing=east,blaze=smouldering]",
+      "tag": {
+        "id": "create:blaze_heater"
+      }
+    },
+    {
+      "char": "s",
+      "block": "embellishcraft:rusty_rungs[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "t",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=east]",
+      "loot": "createcities:multi_filmworkstower_0/base2/lootr_chest"
+    },
+    {
+      "char": "u",
+      "block": "moa_decor_art:pincelesenagua[facing=east]"
+    },
+    {
+      "char": "w",
+      "block": "moa_decor_science:matrazbamarillo[facing=east]"
+    },
+    {
+      "char": "x",
+      "block": "another_furniture:dark_oak_flower_box[attached=false,facing=east,horizontal=right]",
+      "tag": {
+        "id": "another_furniture:planter_box",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "quark:dark_oak_hedge",
+            "Count": 1
+          },
+          {
+            "Slot": 1,
+            "id": "quark:dark_oak_hedge",
+            "Count": 1
+          }
+        ]
+      }
+    },
+    {
+      "char": "y",
+      "block": "moa_decor_bath:cubetadeagua[facing=east]"
+    },
+    {
+      "char": "A",
+      "block": "another_furniture:dark_oak_flower_box[attached=false,facing=east,horizontal=middle]",
+      "tag": {
+        "id": "another_furniture:planter_box",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "quark:dark_oak_hedge",
+            "Count": 1
+          },
+          {
+            "Slot": 1,
+            "id": "quark:dark_oak_hedge",
+            "Count": 1
+          }
+        ]
+      }
+    },
+    {
+      "char": "B",
+      "block": "embellishcraft:steel_rungs[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "C",
+      "block": "another_furniture:dark_oak_flower_box[attached=false,facing=east,horizontal=left]",
+      "tag": {
+        "id": "another_furniture:planter_box",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "quark:dark_oak_hedge",
+            "Count": 1
+          },
+          {
+            "Slot": 1,
+            "id": "quark:dark_oak_hedge",
+            "Count": 1
+          }
+        ]
+      }
+    },
+    {
+      "char": "D",
+      "block": "createdeco:industrial_iron_support_wedge[waterlogged=false,facing=west,orientation=1]"
+    },
+    {
+      "char": "E",
+      "block": "moa_decor_art:pgoticoestadounidense[facing=west]"
+    },
+    {
+      "char": "F",
+      "block": "moa_decor_art:pserenatamexicana[facing=west]"
+    },
+    {
+      "char": "I",
+      "block": "moa_decor_art:plamonalisa[facing=west]"
+    },
+    {
+      "char": "J",
+      "block": "moa_decor_art:plajovendelaperla[facing=west]"
+    },
+    {
+      "char": "K",
+      "block": "createdeco:red_industrial_iron_lamp[waterlogged=false,inverted=true,facing=down,lit=true]"
+    },
+    {
+      "char": "L",
+      "block": "minecraft:tripwire[powered=false,attached=false,disarmed=false]"
+    },
+    {
+      "char": "M",
+      "block": "securitycraft:security_camera[waterlogged=false,powered=false,facing=down,being_viewed=false]"
+    },
+    {
+      "char": "N",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "O",
+      "block": "buildersdelight:industrial_2[state=on]"
+    },
+    {
+      "char": "P",
+      "block": "minecraft:dispenser[facing=down,triggered=false]"
+    },
+    {
+      "char": "Q",
+      "block": "minecraft:observer[powered=false,facing=east]"
+    }
+  ]
+}

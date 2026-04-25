@@ -1,0 +1,174 @@
+{
+  "name": "building_office3b_ground_palette_180",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:quartz_pillar[axis=y]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "d",
+      "block": "buildersdelight:birch_planks_1"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:stripped_birch_log[axis=z]"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:stripped_birch_log[axis=x]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:birch_planks"
+    },
+    {
+      "char": "h",
+      "block": "v_slab_compat:embellishcraft/gneiss_paving_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "quark:birch_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "j",
+      "block": "v_slab_compat:embellishcraft/gneiss_paving_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:light_gray_stained_glass"
+    },
+    {
+      "char": "l",
+      "block": "v_slab_compat:immersiveengineering/hempcrete_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "m",
+      "block": "cfm:birch_chair[facing=south]"
+    },
+    {
+      "char": "n",
+      "block": "quark:oak_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "cfm:stripped_oak_kitchen_counter[type=default,facing=south]"
+    },
+    {
+      "char": "p",
+      "block": "quark:oak_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "q",
+      "block": "v_slab_compat:immersiveengineering/hempcrete_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:iron_door[half=lower,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "s",
+      "block": "embellishcraft:white_steel_door[half=lower,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "t",
+      "block": "minecraft:iron_door[half=lower,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "u",
+      "block": "embellishcraft:white_steel_door[half=lower,powered=false,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "w",
+      "block": "cfm:stripped_oak_coffee_table[waterlogged=false,tall=false]"
+    },
+    {
+      "char": "x",
+      "block": "refurbished_furniture:white_sofa[facing=north,shape=right]"
+    },
+    {
+      "char": "y",
+      "block": "refurbished_furniture:white_sofa[facing=north,shape=middle]"
+    },
+    {
+      "char": "A",
+      "block": "refurbished_furniture:white_sofa[facing=north,shape=left]"
+    },
+    {
+      "char": "B",
+      "block": "quark:stripped_oak_post[waterlogged=false,connect_west=none,connect_up=other_post,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "C",
+      "block": "quark:oak_post[waterlogged=false,connect_west=none,connect_up=other_post,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "D",
+      "block": "zombie_extreme:vending_machine[facing=south]",
+      "loot": "createcities:building_office3b/ground/vending_machine"
+    },
+    {
+      "char": "E",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "char": "F",
+      "block": "buildersdelight:birch_stairs_1[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "I",
+      "block": "buildersdelight:birch_stairs_1[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "J",
+      "block": "minecraft:birch_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "K",
+      "block": "quark:birch_hedge[waterlogged=false,extend=true]"
+    },
+    {
+      "char": "L",
+      "block": "moa_decor_science:portapapeles[facing=south]"
+    },
+    {
+      "char": "M",
+      "block": "minecraft:iron_door[half=upper,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "N",
+      "block": "embellishcraft:white_steel_door[half=upper,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "O",
+      "block": "minecraft:iron_door[half=upper,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "P",
+      "block": "embellishcraft:white_steel_door[half=upper,powered=false,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "Q",
+      "block": "quark:oak_post[waterlogged=false,connect_west=none,connect_up=other_post,connect_down=other_post,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "R",
+      "block": "quark:stripped_oak_post[waterlogged=false,connect_west=none,connect_up=other_post,connect_down=other_post,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "S",
+      "block": "cfm:birch_hedge[waterlogged=false]"
+    },
+    {
+      "char": "T",
+      "block": "quark:oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=other_post,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    }
+  ]
+}

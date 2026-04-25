@@ -1,0 +1,33 @@
+{
+  "name": "multi_casino_6_floor11_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "immersiveengineering:sheetmetal_constantan"
+    },
+    {
+      "char": "b",
+      "block": "buildersdelight:dark_oak_glass_8"
+    },
+    {
+      "char": "c",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "d",
+      "block": "immersiveengineering:concrete_pillar"
+    },
+    {
+      "char": "e",
+      "block": "simplylight:illuminant_brown_block_on[on=true]"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:quartz_pillar[axis=y]"
+    },
+    {
+      "char": "g",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=down]"
+    }
+  ]
+}

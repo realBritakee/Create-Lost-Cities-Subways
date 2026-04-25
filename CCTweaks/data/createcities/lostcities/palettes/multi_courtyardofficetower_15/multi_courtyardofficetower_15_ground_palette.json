@@ -1,0 +1,41 @@
+{
+  "name": "multi_courtyardofficetower_15_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:polished_paving"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:moist_paving"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:spruce_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "f",
+      "block": "simplylight:lamp_post[waterlogged=false,position=bottom]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "simplylight:lamp_post[waterlogged=false,position=middle]"
+    },
+    {
+      "char": "i",
+      "block": "simplylight:lamp_post[waterlogged=false,position=top]"
+    }
+  ]
+}

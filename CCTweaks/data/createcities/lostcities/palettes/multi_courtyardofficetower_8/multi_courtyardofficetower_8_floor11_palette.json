@@ -1,0 +1,25 @@
+{
+  "name": "multi_courtyardofficetower_8_floor11_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:spruce_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "c",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:spruce_fence[waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=up]"
+    }
+  ]
+}

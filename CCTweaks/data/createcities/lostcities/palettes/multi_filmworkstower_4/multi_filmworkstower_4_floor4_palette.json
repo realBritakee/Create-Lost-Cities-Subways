@@ -1,0 +1,154 @@
+{
+  "name": "multi_filmworkstower_4_floor4_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:black_stained_glass"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:oak_planks"
+    },
+    {
+      "char": "c",
+      "block": "quark:gray_framed_glass"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "e",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=west,vertical=single]"
+    },
+    {
+      "char": "f",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=right,facing=west,vertical=single]"
+    },
+    {
+      "char": "g",
+      "block": "refurbished_furniture:dark_oak_kitchen_drawer[open=false,facing=east]",
+      "loot": "createcities:multi_filmworkstower_4/floor4/dark_oak_kitchen_drawer"
+    },
+    {
+      "char": "h",
+      "block": "bakery:wall_display[type=left,facing=east]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [],
+        "size": 6
+      }
+    },
+    {
+      "char": "i",
+      "block": "refurbished_furniture:dark_oak_chair[facing=east,tucked=false]"
+    },
+    {
+      "char": "j",
+      "block": "bakery:wall_display[type=middle,facing=east]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [],
+        "size": 6
+      }
+    },
+    {
+      "char": "k",
+      "block": "cfm:stripped_dark_oak_table[waterlogged=false]"
+    },
+    {
+      "char": "l",
+      "block": "refurbished_furniture:dark_oak_kitchen_cabinetry[facing=east,shape=default]"
+    },
+    {
+      "char": "m",
+      "block": "refurbished_furniture:dark_oak_chair[facing=south,tucked=false]"
+    },
+    {
+      "char": "n",
+      "block": "refurbished_furniture:dark_oak_kitchen_sink[facing=east]"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:dark_oak_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=west]"
+    },
+    {
+      "char": "p",
+      "block": "refurbished_furniture:dark_freezer[open=false,facing=south]"
+    },
+    {
+      "char": "q",
+      "block": "refurbished_furniture:dark_stove[powered=false,open=false,facing=south,lit=false]"
+    },
+    {
+      "char": "r",
+      "block": "bakery:wall_display[type=right,facing=east]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [],
+        "size": 6
+      }
+    },
+    {
+      "char": "s",
+      "block": "create:scoria_pillar[axis=y]"
+    },
+    {
+      "char": "t",
+      "block": "refurbished_furniture:dark_oak_chair[facing=north,tucked=false]"
+    },
+    {
+      "char": "u",
+      "block": "another_furniture:service_bell[waterlogged=false,powered=false]"
+    },
+    {
+      "char": "w",
+      "block": "displaydelight:bacon_and_eggs[facing=west]"
+    },
+    {
+      "char": "x",
+      "block": "displaydelight:pasta_with_meatballs[facing=west]"
+    },
+    {
+      "char": "y",
+      "block": "farmersdelight:cutting_board[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "A",
+      "block": "refurbished_furniture:dark_fridge[open=false,facing=south]",
+      "loot": "createcities:multi_filmworkstower_4/floor4/dark_fridge"
+    },
+    {
+      "char": "B",
+      "block": "farmersdelight:cooking_pot[waterlogged=false,support=none,facing=north]"
+    },
+    {
+      "char": "C",
+      "block": "refurbished_furniture:frying_pan[facing=west,lit=false]"
+    },
+    {
+      "char": "D",
+      "block": "refurbished_furniture:plate"
+    },
+    {
+      "char": "E",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "F",
+      "block": "refurbished_furniture:dark_range_hood[powered=false,facing=south]"
+    },
+    {
+      "char": "I",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=true]"
+    },
+    {
+      "char": "J",
+      "block": "embellishcraft:polished_basalt_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "K",
+      "block": "simplylight:illuminant_slab[waterlogged=false,facing=down]"
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "name": "multi_verticalschool_12_floor30_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:polished_basalt"
+    },
+    {
+      "char": "b",
+      "block": "quark:polished_tuff"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:smooth_gneiss"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "e",
+      "block": "create:polished_cut_diorite"
+    },
+    {
+      "char": "f",
+      "block": "buildersdelight:jungle_planks_6"
+    },
+    {
+      "char": "g",
+      "block": "quark:smooth_quartz_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "refurbished_furniture:white_toilet[facing=north]"
+    },
+    {
+      "char": "i",
+      "block": "refurbished_furniture:white_basin[facing=west]"
+    },
+    {
+      "char": "j",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:illuminant_block_on[on=false]"
+        },
+        {
+          "random": 42,
+          "block": "simplylight:illuminant_block_on[on=true]"
+        }
+      ]
+    },
+    {
+      "char": "k",
+      "block": "embellishcraft:jungle_plain_door[half=lower,powered=false,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "l",
+      "block": "quark:smooth_quartz_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "m",
+      "block": "immersiveengineering:sheetmetal_steel"
+    },
+    {
+      "char": "n",
+      "block": "apocalypsenow:iron_locker[waterlogged=false,facing=south]",
+      "loot": "createcities:multi_verticalschool_7/floor30/iron_locker"
+    },
+    {
+      "char": "o",
+      "block": "createdeco:andesite_door[half=lower,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "p",
+      "block": "createdeco:andesite_catwalk_stairs[waterlogged=false,railing_left=true,railing_right=false,facing=east]"
+    },
+    {
+      "char": "q",
+      "block": "createdeco:andesite_catwalk_railing[waterlogged=false,west=false,east=false,south=true,north=false]"
+    },
+    {
+      "char": "r",
+      "block": "apocalypsenow:iron_locker[waterlogged=false,facing=north]",
+      "loot": "createcities:multi_verticalschool_7/floor30/iron_locker"
+    },
+    {
+      "char": "s",
+      "block": "createdeco:andesite_door[half=lower,powered=false,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "t",
+      "block": "embellishcraft:jungle_plain_door[half=lower,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "u",
+      "block": "quark:smooth_quartz_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "w",
+      "block": "embellishcraft:jungle_plain_door[half=lower,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "x",
+      "block": "moa_decor_bath:toallanaranjacolg[facing=east]"
+    },
+    {
+      "char": "y",
+      "block": "moa_decor_bath:destapador[facing=north]"
+    },
+    {
+      "char": "A",
+      "block": "refurbished_furniture:white_toilet[facing=south]"
+    },
+    {
+      "char": "B",
+      "block": "buildersdelight:jungle_slab_6[type=top,waterlogged=false]"
+    },
+    {
+      "char": "C",
+      "block": "moa_decor_bath:llavesderegadera[facing=south]"
+    },
+    {
+      "char": "D",
+      "block": "apocalypsenow:medical_storage[waterlogged=false,facing=south]",
+      "loot": "createcities:multi_verticalschool_6/floor30/medical_storage"
+    },
+    {
+      "char": "E",
+      "block": "moa_decor_bath:barradebanohorizontal[facing=east]"
+    },
+    {
+      "char": "F",
+      "block": "embellishcraft:jungle_plain_door[half=upper,powered=false,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "I",
+      "block": "immersiveengineering:slab_sheetmetal_steel[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "J",
+      "block": "createdeco:andesite_door[half=upper,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "K",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=north]",
+      "loot": "createcities:multi_verticalschool_7/floor30/iron_locker"
+    },
+    {
+      "char": "L",
+      "block": "createdeco:andesite_door[half=upper,powered=false,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "M",
+      "block": "embellishcraft:jungle_plain_door[half=upper,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "N",
+      "block": "embellishcraft:jungle_plain_door[half=upper,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "O",
+      "block": "moa_decor_bath:llavesderegadera[facing=north]"
+    },
+    {
+      "char": "P",
+      "block": "apocalypsenow:medical_storage[waterlogged=false,facing=north]",
+      "loot": "createcities:multi_verticalschool_6/floor30/medical_storage"
+    },
+    {
+      "char": "Q",
+      "block": "createdeco:andesite_catwalk_railing[waterlogged=false,west=false,east=false,south=false,north=true]"
+    },
+    {
+      "char": "R",
+      "block": "buildersdelight:jungle_chair_1[facing=south]"
+    },
+    {
+      "char": "S",
+      "block": "buildersdelight:jungle_stairs_6[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "T",
+      "block": "moa_decor_bath:regadera[facing=south]"
+    },
+    {
+      "char": "U",
+      "block": "moa_decor_bath:esp_bder[facing=east]"
+    },
+    {
+      "char": "V",
+      "block": "moa_decor_bath:esp_bizq[facing=east]"
+    },
+    {
+      "char": "W",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:edge_light_top[waterlogged=false]"
+        },
+        {
+          "random": 42,
+          "block": "minecraft:air"
+        }
+      ]
+    },
+    {
+      "char": "X",
+      "block": "quark:polished_andesite_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "Y",
+      "block": "quark:polished_tuff_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "Z",
+      "block": "buildersdelight:jungle_chair_1[facing=north]"
+    },
+    {
+      "char": "0",
+      "block": "buildersdelight:jungle_stairs_6[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "1",
+      "block": "moa_decor_bath:regadera[facing=north]"
+    },
+    {
+      "char": "2",
+      "block": "createdeco:andesite_catwalk[waterlogged=false,bottom=false]"
+    },
+    {
+      "char": "3",
+      "block": "minecraft:polished_blackstone"
+    },
+    {
+      "char": "4",
+      "block": "minecraft:polished_blackstone_stairs[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "5",
+      "block": "interiors:brown_chair[waterlogged=false,armrests=both,facing=east,cropped_back=false]"
+    },
+    {
+      "char": "6",
+      "block": "interiors:brown_chair[waterlogged=false,armrests=both,facing=north,cropped_back=false]"
+    },
+    {
+      "char": "7",
+      "block": "embellishcraft:sturdy_steel_door[half=lower,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "8",
+      "block": "createdeco:andesite_catwalk_railing[waterlogged=false,west=true,east=false,south=false,north=false]"
+    },
+    {
+      "char": "9",
+      "block": "createdeco:andesite_catwalk_railing[waterlogged=false,west=true,east=true,south=false,north=false]"
+    },
+    {
+      "char": "#",
+      "block": "embellishcraft:sturdy_steel_door[half=lower,powered=false,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "$",
+      "block": "interiors:brown_chair[waterlogged=false,armrests=both,facing=south,cropped_back=false]"
+    },
+    {
+      "char": "%",
+      "block": "minecraft:polished_blackstone_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    }
+  ]
+}

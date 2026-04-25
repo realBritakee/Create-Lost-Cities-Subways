@@ -1,0 +1,49 @@
+{
+  "name": "multi_filmworkstower_18_floor1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "immersiveengineering:stairs_hempcrete[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "b",
+      "block": "immersiveengineering:stairs_hempcrete[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "c",
+      "block": "cfm:oak_hedge[waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:oak_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "e",
+      "block": "immersiveengineering:slab_hempcrete[type=top,waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "immersiveengineering:stairs_hempcrete[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "g",
+      "block": "immersiveengineering:hempcrete"
+    },
+    {
+      "char": "h",
+      "block": "simplylight:lightbulb[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "i",
+      "block": "buildersdelight:glass_pane_1[waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:polished_deepslate_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:polished_deepslate"
+    }
+  ]
+}

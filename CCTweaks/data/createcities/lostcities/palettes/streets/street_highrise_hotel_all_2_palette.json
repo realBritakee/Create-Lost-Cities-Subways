@@ -1,0 +1,143 @@
+{
+  "name": "street_highrise_hotel_all_2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:polished_gneiss"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:quartz_bricks"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:gneiss_ornament"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:spruce_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "h",
+      "block": "create:polished_cut_deepslate_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "refueled:side[color=white,facing=south]"
+    },
+    {
+      "char": "j",
+      "block": "refueled:side[color=white,facing=north]"
+    },
+    {
+      "char": "k",
+      "block": "refueled:side_corner[color=white,facing=west]"
+    },
+    {
+      "char": "l",
+      "block": "refueled:side[color=white,facing=west]"
+    },
+    {
+      "char": "m",
+      "block": "refueled:corner[color=white,facing=east]"
+    },
+    {
+      "char": "n",
+      "block": "refueled:corner[color=white,facing=south]"
+    },
+    {
+      "char": "o",
+      "block": "refueled:side_corner[color=white,facing=north]"
+    },
+    {
+      "char": "p",
+      "block": "create:polished_cut_deepslate"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:water[level=8]"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:water[level=1]"
+    },
+    {
+      "char": "s",
+      "block": "minecraft:chiseled_quartz_block"
+    },
+    {
+      "char": "t",
+      "block": "minecraft:water[level=2]"
+    },
+    {
+      "char": "u",
+      "block": "refueled:side[color=white,facing=east]"
+    },
+    {
+      "char": "w",
+      "block": "refueled:corner[color=white,facing=north]"
+    },
+    {
+      "char": "x",
+      "block": "refueled:corner[color=white,facing=west]"
+    },
+    {
+      "char": "y",
+      "block": "refueled:side_corner[color=white,facing=south]"
+    },
+    {
+      "char": "A",
+      "block": "refueled:side_corner[color=white,facing=east]"
+    },
+    {
+      "char": "B",
+      "block": "refurbished_furniture:spruce_lattice_fence[waterlogged=false]"
+    },
+    {
+      "char": "C",
+      "blocks": [
+        {
+          "random": 22,
+          "block": "buildersdelight:lantern_4[waterlogged=false,facing=south,face=floor]"
+        },
+        {
+          "random": 106,
+          "block": "minecraft:air"
+        }
+      ]
+    },
+    {
+      "char": "D",
+      "blocks": [
+        {
+          "random": 22,
+          "block": "buildersdelight:lantern_4[waterlogged=false,facing=east,face=floor]"
+        },
+        {
+          "random": 106,
+          "block": "minecraft:air"
+        }
+      ]
+    },
+    {
+      "char": "E",
+      "block": "minecraft:water[level=0]"
+    },
+    {
+      "char": "F",
+      "block": "moa_decor_art:esculturamujerconjarra[facing=west]"
+    }
+  ]
+}

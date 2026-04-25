@@ -1,0 +1,45 @@
+{
+  "name": "multi_verticalschool_14_floor30_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "b",
+      "block": "buildersdelight:industrial_8"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "d",
+      "block": "cfm:stripped_oak_table[waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "another_furniture:jungle_bench[waterlogged=false,back=true,horizontal_2=right,facing=north,horizontal_1=right]"
+    },
+    {
+      "char": "f",
+      "block": "another_furniture:jungle_bench[waterlogged=false,back=true,horizontal_2=middle,facing=north,horizontal_1=middle]"
+    },
+    {
+      "char": "g",
+      "block": "another_furniture:jungle_bench[waterlogged=false,back=true,horizontal_2=left,facing=north,horizontal_1=left]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:smooth_quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "moa_decor_bath:toallasblancas[facing=north]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:white_stained_glass"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "name": "multi_policestation_0_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "d",
+      "block": "apocalypsenow:corpsecloth[facing=west]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "g",
+      "block": "apocalypsenow:corpsecloth[facing=south]"
+    },
+    {
+      "char": "h",
+      "block": "apocalypsenow:metal_bars[facing=north]"
+    },
+    {
+      "char": "i",
+      "block": "createdeco:locked_industrial_iron_door[half=lower,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "j",
+      "block": "createdeco:locked_industrial_iron_door[half=lower,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "k",
+      "block": "createdeco:locked_industrial_iron_door[half=upper,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "l",
+      "block": "createdeco:locked_industrial_iron_door[half=upper,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:smooth_stone"
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "name": "multi_oasiscondo_15_floor3_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "b",
+      "block": "create:polished_cut_limestone"
+    },
+    {
+      "char": "c",
+      "block": "v_slab_compat:create/polished_cut_limestone_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "create:tuff_pillar[axis=y]"
+    },
+    {
+      "char": "e",
+      "block": "v_slab_compat:create/polished_cut_limestone_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "another_furniture:oak_table[leg_2=false,waterlogged=false,leg_4=true,leg_1=false,facing=east,update=false,leg_3=true]"
+    },
+    {
+      "char": "g",
+      "block": "another_furniture:oak_table[leg_2=true,waterlogged=false,leg_4=false,leg_1=true,facing=east,update=false,leg_3=false]"
+    },
+    {
+      "char": "h",
+      "block": "another_furniture:oak_shelf[waterlogged=false,facing=east,horizontal=single]"
+    },
+    {
+      "char": "i",
+      "block": "bakery:crusty_bread_block[stack=1,facing=west]"
+    },
+    {
+      "char": "j",
+      "block": "another_furniture:oak_shelf[waterlogged=false,facing=west,horizontal=middle]"
+    },
+    {
+      "char": "k",
+      "block": "embellishcraft:marble_slab[type=double,waterlogged=false]"
+    },
+    {
+      "char": "l",
+      "block": "buildersdelight:oak_chair_2"
+    },
+    {
+      "char": "m",
+      "block": "another_furniture:oak_shelf[waterlogged=false,facing=west,horizontal=right]"
+    },
+    {
+      "char": "n",
+      "block": "embellishcraft:oak_fancy_door[half=lower,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "o",
+      "block": "v_slab_compat:embellishcraft/smooth_marble_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "p",
+      "block": "embellishcraft:oak_plain_door[half=lower,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "q",
+      "block": "embellishcraft:oak_plain_door[half=lower,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "r",
+      "block": "moa_decor_science:documento[facing=east]"
+    },
+    {
+      "char": "s",
+      "block": "zombie_extreme:iron_table[facing=east]"
+    },
+    {
+      "char": "t",
+      "block": "refurbished_furniture:oak_bath[type=bottom,facing=south]"
+    },
+    {
+      "char": "u",
+      "block": "v_slab_compat:embellishcraft/smooth_marble_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "w",
+      "block": "v_slab_compat:embellishcraft/smooth_marble_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "x",
+      "block": "redeco:oak_cabinet[open=false,facing=east]",
+      "loot": "createcities:multi_oasiscondo_0/floor2/oak_cabinet"
+    },
+    {
+      "char": "y",
+      "block": "moa_decor_science:documentos[facing=north]"
+    },
+    {
+      "char": "A",
+      "block": "refurbished_furniture:oak_bath[type=head,facing=south]"
+    },
+    {
+      "char": "B",
+      "block": "refurbished_furniture:oak_chair[facing=north,tucked=false]"
+    },
+    {
+      "char": "C",
+      "block": "refurbished_furniture:oak_toilet[facing=east]"
+    },
+    {
+      "char": "D",
+      "block": "refurbished_furniture:oak_desk[left=true,right=true,facing=south]"
+    },
+    {
+      "char": "E",
+      "block": "refurbished_furniture:oak_desk[left=true,right=false,facing=south]"
+    },
+    {
+      "char": "F",
+      "block": "v_slab_compat:embellishcraft/smooth_marble_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "I",
+      "block": "displaydelight:apple_cider[facing=south]"
+    },
+    {
+      "char": "J",
+      "block": "bakery:crusty_bread_block[stack=3,facing=north]"
+    },
+    {
+      "char": "K",
+      "block": "minecraft:gray_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "L",
+      "block": "bakery:bread_crate[cuts=0,facing=west]"
+    },
+    {
+      "char": "M",
+      "block": "embellishcraft:oak_fancy_door[half=upper,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "N",
+      "block": "embellishcraft:oak_plain_door[half=upper,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "O",
+      "block": "embellishcraft:oak_plain_door[half=upper,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "P",
+      "block": "moa_decor_bath:lavabo[facing=east]"
+    },
+    {
+      "char": "Q",
+      "block": "moa_decor_bath:llavesderegadera[facing=north]"
+    },
+    {
+      "char": "R",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=east]"
+    },
+    {
+      "char": "S",
+      "block": "minecraft:heavy_weighted_pressure_plate[power=0]"
+    },
+    {
+      "char": "T",
+      "block": "another_furniture:oak_shutter[variant=1,waterlogged=false,powered=false,open=false,hinge=left,facing=north,vertical=single]"
+    },
+    {
+      "char": "U",
+      "block": "another_furniture:oak_shutter[variant=1,waterlogged=false,powered=false,open=false,hinge=left,facing=west,vertical=single]"
+    },
+    {
+      "char": "V",
+      "block": "moa_decor_bath:esp_bder[facing=east]"
+    },
+    {
+      "char": "W",
+      "block": "moa_decor_bath:regadera[facing=north]"
+    },
+    {
+      "char": "X",
+      "block": "moa_decor_bath:esp_bizq[facing=east]"
+    },
+    {
+      "char": "Y",
+      "block": "refurbished_furniture:light_ceiling_light[powered=false,facing=north,face=ceiling]"
+    },
+    {
+      "char": "Z",
+      "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "0",
+      "block": "quark:quartz_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "1",
+      "block": "refurbished_furniture:light_ceiling_light[powered=false,facing=south,face=ceiling]"
+    },
+    {
+      "char": "2",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "3",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "char": "4",
+      "block": "apocalypsenow:corpsesack[facing=north]"
+    },
+    {
+      "char": "5",
+      "block": "moa_decor_science:documento[facing=north]"
+    },
+    {
+      "char": "6",
+      "block": "minecraft:cauldron"
+    }
+  ]
+}

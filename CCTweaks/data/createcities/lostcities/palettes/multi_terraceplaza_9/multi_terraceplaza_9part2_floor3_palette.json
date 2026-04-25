@@ -1,0 +1,9 @@
+{
+  "name": "multi_terraceplaza_9part2_floor3_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "simplylight:illuminant_panel[waterlogged=false,facing=south]"
+    }
+  ]
+}

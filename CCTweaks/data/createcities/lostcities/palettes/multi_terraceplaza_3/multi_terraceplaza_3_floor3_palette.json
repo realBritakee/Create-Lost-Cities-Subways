@@ -1,0 +1,81 @@
+{
+  "name": "multi_terraceplaza_3_floor3_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:white_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:white_stained_glass"
+    },
+    {
+      "char": "c",
+      "block": "biomesoplenty:fir_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:light_gray_stained_glass"
+    },
+    {
+      "char": "e",
+      "block": "create:limestone_pillar[axis=y]"
+    },
+    {
+      "char": "f",
+      "block": "createdeco:iron_window"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:smooth_quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "biomesoplenty:fir_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:smooth_quartz_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "j",
+      "block": "biomesoplenty:fir_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "l",
+      "block": "biomesoplenty:fir_planks"
+    },
+    {
+      "char": "m",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=x,connect_south=none,connect_north=none,connect_east=other_post]"
+    },
+    {
+      "char": "n",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=other_post,connect_up=none,connect_down=none,axis=x,connect_south=none,connect_north=none,connect_east=other_post]"
+    },
+    {
+      "char": "o",
+      "block": "biomesoplenty:fir_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "p",
+      "block": "biomesoplenty:fir_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:smooth_quartz_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:smooth_quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "s",
+      "block": "create:layered_limestone"
+    }
+  ]
+}

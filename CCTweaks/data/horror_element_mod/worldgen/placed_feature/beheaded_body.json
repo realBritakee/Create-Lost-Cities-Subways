@@ -1,0 +1,9 @@
+{
+  "feature": "horror_element_mod:dead_cow",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 0
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "multi_oasiscondo_7_base3_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:smooth_basalt_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:smooth_basalt_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "immersiveengineering:hempcrete_pillar"
+    },
+    {
+      "char": "d",
+      "block": "buildersdelight:industrial_flat_1[waterlogged=false,facing=east,face=ceiling]"
+    },
+    {
+      "char": "e",
+      "block": "immersiveengineering:hempcrete"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:stone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "immersiveengineering:hempcrete_chiseled"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "multi_filmworkstower_22part2_floor1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "buildersdelight:glass_pane_1[waterlogged=false]"
+    }
+  ]
+}

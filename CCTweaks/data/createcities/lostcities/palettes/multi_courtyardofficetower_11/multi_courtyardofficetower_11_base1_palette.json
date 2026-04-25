@@ -1,0 +1,29 @@
+{
+  "name": "multi_courtyardofficetower_11_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:smooth_basalt_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:smooth_basalt_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "e",
+      "block": "biomesoplenty:black_sandstone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "biomesoplenty:black_sandstone_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    }
+  ]
+}

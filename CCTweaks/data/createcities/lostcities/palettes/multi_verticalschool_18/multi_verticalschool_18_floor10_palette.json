@@ -1,0 +1,77 @@
+{
+  "name": "multi_verticalschool_18_floor10_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:white_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:smooth_quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "simplylight:illuminant_slab[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:smooth_quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "g",
+      "block": "quark:polished_tuff"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:white_concrete"
+    },
+    {
+      "char": "i",
+      "block": "buildersdelight:industrial_8"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "k",
+      "block": "embellishcraft:gneiss_bricks"
+    },
+    {
+      "char": "l",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=east]"
+    },
+    {
+      "char": "m",
+      "block": "embellishcraft:gray_couch[waterlogged=false,right_end=true,facing=east,shape=straight,left_end=false]"
+    },
+    {
+      "char": "n",
+      "block": "embellishcraft:gray_couch[waterlogged=false,right_end=false,facing=east,shape=straight,left_end=true]"
+    },
+    {
+      "char": "o",
+      "block": "embellishcraft:gray_couch[waterlogged=false,right_end=false,facing=east,shape=straight,left_end=false]"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:white_stained_glass"
+    },
+    {
+      "char": "q",
+      "block": "moa_decor_art:lienzo[facing=east]"
+    },
+    {
+      "char": "r",
+      "block": "moa_decor_art:lienzo[facing=west]"
+    }
+  ]
+}

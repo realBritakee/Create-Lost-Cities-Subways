@@ -1,0 +1,178 @@
+{
+  "name": "multi_taigaresidence_3_floor2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:cut_limestone"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:smooth_quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:spruce_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:polished_andesite_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:spruce_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:spruce_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "i",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "j",
+      "block": "another_furniture:spruce_bench[waterlogged=false,back=true,horizontal_2=single,facing=north,horizontal_1=single]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "l",
+      "block": "createdeco:andesite_door[half=lower,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "m",
+      "block": "refurbished_furniture:light_gray_sofa[facing=west,shape=default]"
+    },
+    {
+      "char": "n",
+      "block": "another_furniture:light_gray_stool[waterlogged=false,low=false]"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:jukebox[has_record=false]"
+    },
+    {
+      "char": "p",
+      "block": "quark:spruce_bookshelf"
+    },
+    {
+      "char": "q",
+      "block": "cfm:stripped_dark_oak_table[waterlogged=false]"
+    },
+    {
+      "char": "r",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=east]",
+      "loot": "createcities:multi_taigaresidence_0/floor2/lootr_chest"
+    },
+    {
+      "char": "s",
+      "block": "createdeco:andesite_door[half=lower,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "t",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "u",
+      "block": "quark:spruce_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "w",
+      "block": "createdeco:andesite_door[half=upper,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "x",
+      "block": "zombie_extreme:computer_monitor[facing=west]"
+    },
+    {
+      "char": "y",
+      "block": "simplylight:illuminant_slab[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "A",
+      "block": "createdeco:andesite_door[half=upper,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "B",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "C",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "D",
+      "block": "embellishcraft:smooth_marble_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "E",
+      "block": "minecraft:smooth_quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "F",
+      "block": "minecraft:polished_deepslate_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "I",
+      "block": "buildersdelight:industrial_flat_8[waterlogged=false,facing=south,face=ceiling]"
+    },
+    {
+      "char": "J",
+      "block": "create:andesite_bars[waterlogged=false]"
+    },
+    {
+      "char": "K",
+      "block": "simplylight:illuminant_red_block_on[on=true]"
+    },
+    {
+      "char": "L",
+      "block": "simplylight:illuminant_magenta_block_on[on=true]"
+    },
+    {
+      "char": "M",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "N",
+      "block": "simplylight:illuminant_purple_block_on[on=true]"
+    },
+    {
+      "char": "O",
+      "block": "simplylight:illuminant_blue_block_on[on=true]"
+    },
+    {
+      "char": "P",
+      "block": "simplylight:illuminant_slab[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "Q",
+      "block": "simplylight:illuminant_light_blue_block_on[on=true]"
+    },
+    {
+      "char": "R",
+      "block": "simplylight:illuminant_lime_block_on[on=true]"
+    },
+    {
+      "char": "S",
+      "block": "simplylight:illuminant_yellow_block_on[on=true]"
+    },
+    {
+      "char": "T",
+      "block": "simplylight:illuminant_orange_block_on[on=true]"
+    },
+    {
+      "char": "U",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    }
+  ]
+}

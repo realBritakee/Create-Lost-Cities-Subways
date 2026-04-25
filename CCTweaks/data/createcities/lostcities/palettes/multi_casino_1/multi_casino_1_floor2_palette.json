@@ -1,0 +1,25 @@
+{
+  "name": "multi_casino_1_floor2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "immersiveengineering:concrete_pillar"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:polished_deepslate_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "d",
+      "block": "buildersdelight:dark_oak_slab_2[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "buildersdelight:dark_oak_glass_8"
+    }
+  ]
+}

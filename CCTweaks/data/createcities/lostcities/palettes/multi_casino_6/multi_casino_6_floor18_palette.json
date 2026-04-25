@@ -1,0 +1,186 @@
+{
+  "name": "multi_casino_6_floor18_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "buildersdelight:dark_oak_glass_pane_8[waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:brown_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "immersiveengineering:concrete_pillar"
+    },
+    {
+      "char": "d",
+      "block": "buildersdelight:dark_oak_planks_3"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:brown_glazed_terracotta[facing=west]"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:brown_glazed_terracotta[facing=south]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:brown_glazed_terracotta[facing=north]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:brown_glazed_terracotta[facing=east]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:brown_stained_glass"
+    },
+    {
+      "char": "j",
+      "block": "refurbished_furniture:dark_oak_drawer[left=true,open=false,right=false,facing=north]",
+      "loot": "createcities:multi_casino_2/floor18/dark_oak_drawer"
+    },
+    {
+      "char": "k",
+      "block": "refurbished_furniture:dark_oak_drawer[left=true,open=false,right=true,facing=north]",
+      "loot": "createcities:multi_casino_2/floor18/dark_oak_drawer"
+    },
+    {
+      "char": "l",
+      "block": "refurbished_furniture:dark_oak_desk[left=true,right=true,facing=north]"
+    },
+    {
+      "char": "m",
+      "block": "refurbished_furniture:dark_oak_desk[left=false,right=true,facing=north]"
+    },
+    {
+      "char": "n",
+      "block": "refurbished_furniture:red_stool"
+    },
+    {
+      "char": "o",
+      "block": "redeco:dark_oak_coffee_table[waterlogged=false]"
+    },
+    {
+      "char": "p",
+      "block": "immersiveengineering:slab_storage_constantan[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "q",
+      "block": "refurbished_furniture:red_sofa[facing=south,shape=right]"
+    },
+    {
+      "char": "r",
+      "block": "refurbished_furniture:red_sofa[facing=south,shape=middle]"
+    },
+    {
+      "char": "s",
+      "block": "refurbished_furniture:red_sofa[facing=south,shape=left]"
+    },
+    {
+      "char": "t",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=north,vertical=bottom]"
+    },
+    {
+      "char": "u",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=north]",
+      "loot": "createcities:multi_casino_2/floor18/lootr_chest"
+    },
+    {
+      "char": "w",
+      "block": "refurbished_furniture:dark_oak_kitchen_cabinetry[facing=north,shape=default]"
+    },
+    {
+      "char": "x",
+      "block": "refurbished_furniture:dark_oak_kitchen_drawer[open=false,facing=north]",
+      "loot": "createcities:multi_casino_2/floor18/dark_oak_kitchen_drawer"
+    },
+    {
+      "char": "y",
+      "block": "refurbished_furniture:dark_oak_kitchen_sink[facing=north]"
+    },
+    {
+      "char": "A",
+      "block": "refurbished_furniture:dark_freezer[open=false,facing=north]"
+    },
+    {
+      "char": "B",
+      "block": "moa_decor_art:gafas_3d[facing=south]"
+    },
+    {
+      "char": "C",
+      "block": "moa_decor_art:gafas_3d[facing=west]"
+    },
+    {
+      "char": "D",
+      "block": "apocalypsenow:broken_plasma_tv[facing=south]"
+    },
+    {
+      "char": "E",
+      "block": "moa_decor_art:tocadiscos[facing=south]"
+    },
+    {
+      "char": "F",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=north,vertical=middle]"
+    },
+    {
+      "char": "I",
+      "block": "refurbished_furniture:dark_microwave[open=false,facing=north]"
+    },
+    {
+      "char": "J",
+      "block": "refurbished_furniture:dark_toaster[powered=false,facing=west]"
+    },
+    {
+      "char": "K",
+      "block": "refurbished_furniture:dark_fridge[open=false,facing=north]",
+      "loot": "createcities:multi_casino_2/floor18/dark_fridge"
+    },
+    {
+      "char": "L",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "M",
+      "block": "embellishcraft:basalt_button[powered=false,facing=north,face=ceiling]"
+    },
+    {
+      "char": "N",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=north,vertical=top]"
+    },
+    {
+      "char": "O",
+      "block": "quark:polished_calcite_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "P",
+      "block": "quark:polished_calcite"
+    },
+    {
+      "char": "Q",
+      "block": "quark:polished_calcite_stairs[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "R",
+      "block": "quark:polished_calcite_stairs[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "S",
+      "block": "embellishcraft:polished_basalt_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "T",
+      "block": "quark:polished_calcite_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "U",
+      "block": "immersiveengineering:slab_storage_constantan[type=top,waterlogged=false]"
+    },
+    {
+      "char": "V",
+      "block": "quark:polished_calcite_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    }
+  ]
+}

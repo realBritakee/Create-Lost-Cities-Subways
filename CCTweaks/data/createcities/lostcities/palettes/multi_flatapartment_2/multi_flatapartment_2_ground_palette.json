@@ -1,0 +1,178 @@
+{
+  "name": "multi_flatapartment_2_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:nether_bricks"
+    },
+    {
+      "char": "e",
+      "block": "quark:netherrack_bricks_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "quark:charcoal_block"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:netherrack"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:magma_block"
+    },
+    {
+      "char": "i",
+      "block": "cfm:spruce_hedge[waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "simplylight:lamp_post[waterlogged=false,position=bottom]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:quartz_pillar[axis=y]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:stone_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "m",
+      "block": "refueled:corner_side_separated[color=white,facing=west]"
+    },
+    {
+      "char": "n",
+      "block": "refueled:corner_side_separated[color=white,facing=north]"
+    },
+    {
+      "char": "o",
+      "block": "horror_element_mod:blood_6[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "p",
+      "block": "horror_element_mod:blood_5[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "q",
+      "block": "refueled:corner_side_separated[color=white,facing=south]"
+    },
+    {
+      "char": "r",
+      "block": "refueled:corner_side_separated[color=white,facing=east]"
+    },
+    {
+      "char": "s",
+      "block": "minecraft:stone_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "t",
+      "block": "horror_element_mod:self_terminated_body[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "u",
+      "block": "horror_element_mod:blood_7[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "w",
+      "block": "refueled:side_triple_middle_separated[color=white,facing=north]"
+    },
+    {
+      "char": "x",
+      "block": "refueled:side_triple_middle_separated[color=white,facing=south]"
+    },
+    {
+      "char": "y",
+      "block": "minecraft:command_block[facing=west,conditional=false]",
+      "tag": {
+        "conditionMet": 1,
+        "auto": 1,
+        "Command": "spawnCarBikeOrClassic"
+      }
+    },
+    {
+      "char": "A",
+      "block": "horror_element_mod:blood_7[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "B",
+      "block": "horror_element_mod:colonial_marine_body[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "C",
+      "block": "minecraft:stone_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "D",
+      "block": "minecraft:crimson_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "E",
+      "block": "horror_element_mod:blood_5[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "F",
+      "block": "horror_element_mod:blood_7[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "I",
+      "block": "horror_element_mod:rotten_body[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "J",
+      "block": "minecraft:fire[up=false,age=0]"
+    },
+    {
+      "char": "K",
+      "block": "minecraft:crimson_button[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "L",
+      "block": "horror_element_mod:blood_6[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "M",
+      "block": "minecraft:crimson_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "N",
+      "block": "simplylight:lamp_post[waterlogged=false,position=middle]"
+    },
+    {
+      "char": "O",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "P",
+      "block": "horror_element_mod:impaled_soldier[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "Q",
+      "block": "simplylight:lamp_post[waterlogged=false,position=top]"
+    },
+    {
+      "char": "R",
+      "block": "minecraft:smooth_quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "S",
+      "block": "minecraft:smooth_quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "T",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    }
+  ]
+}

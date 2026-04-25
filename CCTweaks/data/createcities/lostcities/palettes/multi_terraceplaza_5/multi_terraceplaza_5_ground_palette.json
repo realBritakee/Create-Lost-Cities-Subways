@@ -1,0 +1,223 @@
+{
+  "name": "multi_terraceplaza_5_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:dirt_path"
+    },
+    {
+      "char": "e",
+      "block": "create:layered_limestone"
+    },
+    {
+      "char": "f",
+      "block": "embellishcraft:gneiss_paving"
+    },
+    {
+      "char": "g",
+      "block": "biomesoplenty:fir_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "h",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "i",
+      "block": "biomesoplenty:fir_planks"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:dirt"
+    },
+    {
+      "char": "k",
+      "block": "embellishcraft:gneiss_paving_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "l",
+      "block": "biomesoplenty:fir_pressure_plate[powered=false]"
+    },
+    {
+      "char": "m",
+      "block": "create:limestone_pillar[axis=y]"
+    },
+    {
+      "char": "n",
+      "block": "embellishcraft:marble_ornament"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:dark_oak_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "p",
+      "block": "refurbished_furniture:dark_oak_hedge[waterlogged=false]"
+    },
+    {
+      "char": "q",
+      "block": "buildersdelight:glass_pane_1[waterlogged=false]"
+    },
+    {
+      "char": "r",
+      "block": "refurbished_furniture:dark_oak_lattice_fence[waterlogged=false]"
+    },
+    {
+      "char": "s",
+      "block": "minecraft:stripped_dark_oak_log[axis=y]"
+    },
+    {
+      "char": "t",
+      "block": "cfm:stripped_dark_oak_upgraded_fence[waterlogged=false]"
+    },
+    {
+      "char": "u",
+      "block": "buildersdelight:industrial_flat_8[waterlogged=false,facing=north,face=wall]"
+    },
+    {
+      "char": "w",
+      "block": "quark:dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "x",
+      "block": "create:polished_cut_deepslate_wall[waterlogged=false,up=false]"
+    },
+    {
+      "char": "y",
+      "block": "buildersdelight:industrial_flat_8[waterlogged=false,facing=east,face=wall]"
+    },
+    {
+      "char": "A",
+      "block": "embellishcraft:marble_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "B",
+      "block": "refurbished_furniture:spruce_table[west=false,east=true,south=false,north=false]"
+    },
+    {
+      "char": "C",
+      "block": "refurbished_furniture:spruce_table[west=true,east=true,south=false,north=false]"
+    },
+    {
+      "char": "D",
+      "block": "refurbished_furniture:spruce_table[west=true,east=false,south=false,north=false]"
+    },
+    {
+      "char": "E",
+      "block": "refurbished_furniture:white_stool"
+    },
+    {
+      "char": "F",
+      "block": "embellishcraft:steel_terrace_chair[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "I",
+      "block": "embellishcraft:spruce_terrace_table[waterlogged=false]"
+    },
+    {
+      "char": "J",
+      "block": "embellishcraft:steel_terrace_chair[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "K",
+      "block": "another_furniture:spruce_shelf[waterlogged=false,facing=west,horizontal=single]"
+    },
+    {
+      "char": "L",
+      "block": "another_furniture:spruce_table[leg_2=true,waterlogged=false,leg_4=true,leg_1=true,facing=west,update=true,leg_3=true]"
+    },
+    {
+      "char": "M",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=south]"
+    },
+    {
+      "char": "N",
+      "block": "minecraft:white_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "O",
+      "block": "minecraft:white_stained_glass"
+    },
+    {
+      "char": "P",
+      "block": "minecraft:light_gray_stained_glass"
+    },
+    {
+      "char": "Q",
+      "block": "simplylight:lightbulb[waterlogged=false,facing=up]"
+    },
+    {
+      "char": "R",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "S",
+      "block": "biomesoplenty:bramble_leaves[facing=up]"
+    },
+    {
+      "char": "T",
+      "block": "quark:potted_tall_grass"
+    },
+    {
+      "char": "U",
+      "block": "displaydelight:melon_juice[facing=east]"
+    },
+    {
+      "char": "V",
+      "block": "minecraft:potted_dead_bush"
+    },
+    {
+      "char": "W",
+      "block": "quark:potted_large_fern"
+    },
+    {
+      "char": "X",
+      "block": "cfm:stripped_dark_oak_blinds[open=true,facing=west,extension=true]"
+    },
+    {
+      "char": "Y",
+      "block": "refurbished_furniture:spruce_light_ceiling_fan[powered=false,facing=up,lit=true]",
+      "tag": {
+        "id": "refurbished_furniture:ceiling_fan"
+      }
+    },
+    {
+      "char": "Z",
+      "block": "refurbished_furniture:spruce_light_ceiling_fan[powered=false,facing=up,lit=false]",
+      "tag": {
+        "id": "refurbished_furniture:ceiling_fan"
+      }
+    },
+    {
+      "char": "0",
+      "block": "createdeco:iron_window"
+    },
+    {
+      "char": "1",
+      "block": "minecraft:smooth_quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "2",
+      "block": "biomesoplenty:fir_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "3",
+      "block": "minecraft:smooth_quartz_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "4",
+      "block": "cfm:stripped_dark_oak_blinds[open=true,facing=north,extension=false]"
+    }
+  ]
+}

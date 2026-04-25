@@ -1,0 +1,101 @@
+{
+  "name": "multi_gallery_9_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:polished_paving"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:water[level=0]"
+    },
+    {
+      "char": "d",
+      "block": "v_slab_compat:embellishcraft/smooth_basalt_vertical_slab[type=west,waterlogged=true]"
+    },
+    {
+      "char": "e",
+      "block": "v_slab_compat:embellishcraft/smooth_basalt_vertical_slab[type=east,waterlogged=true]"
+    },
+    {
+      "char": "f",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:white_stained_glass"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:oak_fence[waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "buildersdelight:spruce_slab_6[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "buildersdelight:spruce_planks_6"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:water[level=7]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:water[level=6]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:water[level=5]"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:water[level=4]"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:water[level=3]"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:water[level=2]"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:lily_pad"
+    },
+    {
+      "char": "r",
+      "block": "v_slab_compat:embellishcraft/smooth_basalt_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "s",
+      "block": "v_slab_compat:embellishcraft/smooth_basalt_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "t",
+      "block": "embellishcraft:smooth_marble_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "u",
+      "block": "quark:potted_cave_vines"
+    },
+    {
+      "char": "w",
+      "block": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "x",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "y",
+      "block": "embellishcraft:smooth_basalt_stairs[waterlogged=false,half=top,facing=north,shape=straight]"
+    }
+  ]
+}

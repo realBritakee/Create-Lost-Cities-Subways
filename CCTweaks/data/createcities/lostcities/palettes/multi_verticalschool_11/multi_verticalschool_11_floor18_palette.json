@@ -1,0 +1,195 @@
+{
+  "name": "multi_verticalschool_11_floor18_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "biomesoplenty:smooth_white_sandstone"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:smooth_gneiss"
+    },
+    {
+      "char": "c",
+      "block": "buildersdelight:industrial_flat_5[waterlogged=false,facing=north,face=floor]"
+    },
+    {
+      "char": "d",
+      "block": "createdeco:zinc_window_pane[waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "createdeco:zinc_support_wedge[waterlogged=false,facing=north,orientation=1]"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:note_block[powered=false,instrument=harp,note=1]"
+    },
+    {
+      "char": "g",
+      "block": "quark:polished_tuff_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "i",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:illuminant_block_on[on=false]"
+        },
+        {
+          "random": 42,
+          "block": "simplylight:illuminant_block_on[on=true]"
+        }
+      ]
+    },
+    {
+      "char": "j",
+      "block": "simplylight:illuminant_block[on=false]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "l",
+      "block": "buildersdelight:jungle_planks_6"
+    },
+    {
+      "char": "m",
+      "block": "buildersdelight:industrial_8"
+    },
+    {
+      "char": "n",
+      "block": "buildersdelight:jungle_slab_6[type=top,waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "p",
+      "block": "refurbished_furniture:jungle_lattice_fence_gate[in_wall=false,powered=false,open=false,facing=east]"
+    },
+    {
+      "char": "q",
+      "block": "createdeco:zinc_catwalk_railing[waterlogged=false,west=false,east=false,south=true,north=false]"
+    },
+    {
+      "char": "r",
+      "block": "quark:hollow_oak_log[waterlogged=false,axis=z]"
+    },
+    {
+      "char": "s",
+      "block": "refurbished_furniture:oak_crate[open=false]",
+      "loot": "createcities:multi_verticalschool_8/floor17/oak_crate"
+    },
+    {
+      "char": "t",
+      "block": "createdeco:zinc_catwalk_railing[waterlogged=false,west=true,east=false,south=false,north=false]"
+    },
+    {
+      "char": "u",
+      "block": "createdeco:zinc_door[half=lower,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "w",
+      "block": "createdeco:zinc_door[half=lower,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "x",
+      "block": "another_furniture:oak_chair[variant=1,waterlogged=false,facing=south,tucked=false]"
+    },
+    {
+      "char": "y",
+      "block": "another_furniture:oak_table[leg_2=true,waterlogged=false,leg_4=true,leg_1=true,facing=north,update=true,leg_3=true]"
+    },
+    {
+      "char": "A",
+      "block": "another_furniture:oak_table[leg_2=false,waterlogged=false,leg_4=true,leg_1=false,facing=north,update=false,leg_3=true]"
+    },
+    {
+      "char": "B",
+      "block": "another_furniture:oak_table[leg_2=true,waterlogged=false,leg_4=false,leg_1=true,facing=north,update=false,leg_3=false]"
+    },
+    {
+      "char": "C",
+      "block": "createdeco:zinc_door[half=lower,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "D",
+      "block": "moa_decor_science:libroabierto[facing=south]"
+    },
+    {
+      "char": "E",
+      "block": "minecraft:lectern[powered=false,has_book=false,facing=south]"
+    },
+    {
+      "char": "F",
+      "block": "refurbished_furniture:oak_drawer[left=false,open=false,right=true,facing=south]",
+      "loot": "createcities:multi_verticalschool_8/floor17/iron_locker"
+    },
+    {
+      "char": "I",
+      "block": "refurbished_furniture:oak_drawer[left=true,open=false,right=false,facing=south]",
+      "loot": "createcities:multi_verticalschool_8/floor17/iron_locker"
+    },
+    {
+      "char": "J",
+      "block": "buildersdelight:industrial_flat_8[waterlogged=false,facing=north,face=wall]"
+    },
+    {
+      "char": "K",
+      "block": "apocalypsenow:iron_locker[waterlogged=false,facing=north]",
+      "loot": "createcities:multi_verticalschool_8/floor17/iron_locker"
+    },
+    {
+      "char": "L",
+      "block": "immersiveengineering:sheetmetal_steel"
+    },
+    {
+      "char": "M",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=south]",
+      "loot": "createcities:multi_verticalschool_8/floor17/lootr_chest"
+    },
+    {
+      "char": "N",
+      "block": "createdeco:zinc_door[half=upper,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "O",
+      "block": "createdeco:zinc_door[half=upper,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "P",
+      "block": "moa_decor_science:libro[facing=north]"
+    },
+    {
+      "char": "Q",
+      "block": "moa_decor_science:libroabierto[facing=north]"
+    },
+    {
+      "char": "R",
+      "block": "minecraft:oak_button[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "S",
+      "block": "minecraft:jungle_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "T",
+      "block": "createdeco:zinc_door[half=upper,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "U",
+      "block": "moa_decor_science:librosapilados[facing=east]"
+    },
+    {
+      "char": "V",
+      "block": "moa_decor_science:pizarra[facing=north]"
+    }
+  ]
+}

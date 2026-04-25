@@ -1,0 +1,17 @@
+{
+  "name": "front_suburb_residential_1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "another_furniture:dark_oak_bench[waterlogged=false,back=false,horizontal_2=single,facing=east,horizontal_1=right]"
+    },
+    {
+      "char": "b",
+      "block": "another_furniture:dark_oak_bench[waterlogged=false,back=false,horizontal_2=single,facing=east,horizontal_1=left]"
+    },
+    {
+      "char": "c",
+      "block": "refurbished_furniture:post_box[facing=east]"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "multi_filmworkstower_20_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "refueled:side_corner[color=white,facing=west]"
+    },
+    {
+      "char": "e",
+      "block": "refueled:side_corner[color=white,facing=north]"
+    },
+    {
+      "char": "f",
+      "block": "refueled:side_corner[color=white,facing=south]"
+    },
+    {
+      "char": "g",
+      "block": "refueled:side_corner[color=white,facing=east]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:command_block[facing=up,conditional=false]",
+      "tag": {
+        "conditionMet": 1,
+        "auto": 1,
+        "Command": "spawnCarBikeOrClassic"
+      }
+    }
+  ]
+}

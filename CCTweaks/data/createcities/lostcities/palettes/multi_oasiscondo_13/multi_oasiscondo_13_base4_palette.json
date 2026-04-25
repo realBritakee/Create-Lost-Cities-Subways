@@ -1,0 +1,85 @@
+{
+  "name": "multi_oasiscondo_13_base4_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "b",
+      "block": "immersiveengineering:hempcrete_pillar"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "d",
+      "block": "immersiveengineering:stairs_hempcrete[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "f",
+      "block": "immersiveengineering:stairs_hempcrete[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "g",
+      "block": "refueled:edge_stripes_right[color=white,facing=west]"
+    },
+    {
+      "char": "h",
+      "block": "refueled:corner_stripes_right[color=white,facing=north]"
+    },
+    {
+      "char": "i",
+      "block": "refueled:center_stripes[color=white,facing=south]"
+    },
+    {
+      "char": "j",
+      "block": "refueled:edge_stripes_right[color=white,facing=east]"
+    },
+    {
+      "char": "k",
+      "block": "refueled:edge_stripes_left[color=white,facing=south]"
+    },
+    {
+      "char": "l",
+      "block": "refueled:corner_stripes_right[color=white,facing=south]"
+    },
+    {
+      "char": "m",
+      "block": "refueled:corner_stripes_left[color=white,facing=south]"
+    },
+    {
+      "char": "n",
+      "block": "create:framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "p",
+      "block": "embellishcraft:andesite_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "q",
+      "block": "refueled:corner_side_separated[color=white,facing=west]"
+    },
+    {
+      "char": "r",
+      "block": "refueled:corner_side_separated[color=white,facing=north]"
+    },
+    {
+      "char": "s",
+      "block": "refueled:corner_side_separated[color=white,facing=south]"
+    },
+    {
+      "char": "t",
+      "block": "refueled:corner_side_separated[color=white,facing=east]"
+    }
+  ]
+}

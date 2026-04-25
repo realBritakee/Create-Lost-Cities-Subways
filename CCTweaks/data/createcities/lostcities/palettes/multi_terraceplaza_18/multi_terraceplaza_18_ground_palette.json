@@ -1,0 +1,49 @@
+{
+  "name": "multi_terraceplaza_18_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:polished_gneiss"
+    },
+    {
+      "char": "b",
+      "block": "quark:dark_oak_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "quark:dark_oak_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "create:limestone_pillar[axis=y]"
+    },
+    {
+      "char": "e",
+      "block": "refurbished_furniture:dark_ceiling_light[powered=false,facing=east,face=wall]"
+    },
+    {
+      "char": "f",
+      "block": "refurbished_furniture:dark_ceiling_light[powered=false,facing=west,face=wall]"
+    },
+    {
+      "char": "g",
+      "block": "create:vertical_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "embellishcraft:light_gray_corrugated_metal_plate"
+    },
+    {
+      "char": "i",
+      "block": "embellishcraft:gray_corrugated_metal_plate_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "j",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=east]"
+    },
+    {
+      "char": "k",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=west]"
+    }
+  ]
+}

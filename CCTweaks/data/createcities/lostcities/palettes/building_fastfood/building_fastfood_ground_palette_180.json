@@ -1,0 +1,427 @@
+{
+  "name": "building_fastfood_ground_palette_180",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:gneiss_paving"
+    },
+    {
+      "char": "b",
+      "block": "buildersdelight:dark_oak_planks_6"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:polished_gneiss"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "f",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "g",
+      "block": "create:dark_oak_window"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:dark_oak_pressure_plate[powered=false]"
+    },
+    {
+      "char": "i",
+      "block": "buildersdelight:mangrove_chair_2"
+    },
+    {
+      "char": "j",
+      "block": "cfm:stripped_mangrove_table[waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "create:framed_glass_door[half=lower,powered=false,visible=true,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "l",
+      "block": "create:framed_glass_door[half=lower,powered=false,visible=true,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "m",
+      "block": "refurbished_furniture:mangrove_lattice_fence_gate[in_wall=false,powered=false,open=false,facing=west]"
+    },
+    {
+      "char": "n",
+      "block": "refurbished_furniture:mangrove_kitchen_cabinetry[facing=north,shape=default]"
+    },
+    {
+      "char": "o",
+      "block": "v_slab_compat:embellishcraft/light_gray_corrugated_metal_plate_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "p",
+      "block": "createdeco:long_umber_bricks"
+    },
+    {
+      "char": "q",
+      "block": "another_furniture:mangrove_shutter[variant=7,waterlogged=false,powered=false,open=false,hinge=left,facing=west,vertical=single]"
+    },
+    {
+      "char": "r",
+      "block": "another_furniture:mangrove_shutter[variant=7,waterlogged=false,powered=false,open=false,hinge=left,facing=east,vertical=single]"
+    },
+    {
+      "char": "s",
+      "block": "v_slab_compat:biomesoplenty/redwood_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "t",
+      "block": "biomesoplenty:hellbark_planks"
+    },
+    {
+      "char": "u",
+      "block": "create:cut_limestone"
+    },
+    {
+      "char": "w",
+      "block": "refurbished_furniture:mangrove_lattice_fence_gate[in_wall=false,powered=false,open=false,facing=north]"
+    },
+    {
+      "char": "x",
+      "block": "biomesoplenty:redwood_planks"
+    },
+    {
+      "char": "y",
+      "block": "refurbished_furniture:dark_oak_storage_cabinet[open=false,hinge=right,facing=east]",
+      "loot": "createcities:building_fastfood/ground/dark_oak_storage_cabinet"
+    },
+    {
+      "char": "A",
+      "block": "embellishcraft:dark_oak_plain_door[half=lower,powered=false,open=true,hinge=left,facing=north]"
+    },
+    {
+      "char": "B",
+      "block": "another_furniture:mangrove_shutter[variant=7,waterlogged=false,powered=false,open=false,hinge=right,facing=west,vertical=bottom]"
+    },
+    {
+      "char": "C",
+      "block": "refurbished_furniture:mangrove_kitchen_sink[facing=south]"
+    },
+    {
+      "char": "D",
+      "block": "refurbished_furniture:mangrove_kitchen_cabinetry[facing=south,shape=default]"
+    },
+    {
+      "char": "E",
+      "block": "refurbished_furniture:dark_stove[powered=false,open=false,facing=south,lit=false]"
+    },
+    {
+      "char": "F",
+      "block": "refurbished_furniture:dark_freezer[open=false,facing=south]"
+    },
+    {
+      "char": "I",
+      "block": "refurbished_furniture:dark_oak_storage_cabinet[open=false,hinge=left,facing=east]",
+      "loot": "createcities:building_fastfood/ground/dark_oak_storage_cabinet"
+    },
+    {
+      "char": "J",
+      "block": "v_slab_compat:create/cut_limestone_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "K",
+      "block": "v_slab_compat:biomesoplenty/redwood_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "L",
+      "block": "refurbished_furniture:dark_oak_toilet[facing=north]"
+    },
+    {
+      "char": "M",
+      "block": "refurbished_furniture:recycle_bin[open=false,facing=north]"
+    },
+    {
+      "char": "N",
+      "block": "apocalypsenow:ice[waterlogged=false,facing=south]",
+      "loot": "createcities:building_fastfood/ground/ice"
+    },
+    {
+      "char": "O",
+      "block": "refurbished_furniture:dark_oak_kitchen_drawer[open=false,facing=north]",
+      "loot": "createcities:building_fastfood/ground/dark_oak_kitchen_drawer"
+    },
+    {
+      "char": "P",
+      "block": "refurbished_furniture:dark_oak_kitchen_cabinetry[facing=north,shape=default]"
+    },
+    {
+      "char": "Q",
+      "block": "v_slab_compat:embellishcraft/light_gray_corrugated_metal_plate_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "R",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=north,vertical=single]"
+    },
+    {
+      "char": "S",
+      "block": "create:framed_glass_door[half=upper,powered=false,visible=true,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "T",
+      "block": "create:framed_glass_door[half=upper,powered=false,visible=true,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "U",
+      "block": "displaydelight:chicken_soup[facing=west]"
+    },
+    {
+      "char": "V",
+      "block": "zombie_extreme:cash_register[facing=north]"
+    },
+    {
+      "char": "W",
+      "block": "another_furniture:service_bell[waterlogged=false,powered=false]"
+    },
+    {
+      "char": "X",
+      "block": "farmersdelight:roast_chicken_block[servings=4,facing=west]"
+    },
+    {
+      "char": "Y",
+      "block": "moa_decor_bath:lavabo[facing=west]"
+    },
+    {
+      "char": "Z",
+      "block": "embellishcraft:dark_oak_plain_door[half=upper,powered=false,open=true,hinge=left,facing=north]"
+    },
+    {
+      "char": "0",
+      "block": "another_furniture:mangrove_shutter[variant=7,waterlogged=false,powered=false,open=false,hinge=right,facing=west,vertical=middle]"
+    },
+    {
+      "char": "1",
+      "block": "refurbished_furniture:frying_pan[facing=west,lit=false]"
+    },
+    {
+      "char": "2",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=north]",
+      "loot": "createcities:building_fastfood/ground/lootr_chest"
+    },
+    {
+      "char": "3",
+      "block": "refurbished_furniture:dark_fridge[open=false,facing=south]",
+      "loot": "createcities:building_fastfood/ground/dark_fridge"
+    },
+    {
+      "char": "4",
+      "block": "moa_decor_bath:jaboneradepared[facing=west]"
+    },
+    {
+      "char": "5",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=south]"
+    },
+    {
+      "char": "6",
+      "block": "another_furniture:dark_oak_shelf[waterlogged=false,facing=south,horizontal=single]",
+      "tag": {
+        "id": "another_furniture:shelf",
+        "Items": []
+      }
+    },
+    {
+      "char": "7",
+      "block": "zombie_extreme:cash_register[facing=south]"
+    },
+    {
+      "char": "8",
+      "block": "plushie_buddies:plushie_slime[facing=north]"
+    },
+    {
+      "char": "9",
+      "block": "createdeco:decal_right[facing=north,face=wall]"
+    },
+    {
+      "char": "#",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=0,facing=south,x_offset=0]",
+      "tag": {
+        "id": "fastpaintings:painting",
+        "variant": "darkpaintings:turkey"
+      }
+    },
+    {
+      "char": "$",
+      "block": "create:cut_limestone_stairs[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "%",
+      "block": "moa_decor_bath:esp_c[facing=west]"
+    },
+    {
+      "char": "^",
+      "block": "another_furniture:mangrove_shutter[variant=7,waterlogged=false,powered=false,open=false,hinge=right,facing=west,vertical=top]"
+    },
+    {
+      "char": "&",
+      "block": "minecraft:bell[powered=false,facing=south,attachment=single_wall]"
+    },
+    {
+      "char": "*",
+      "block": "refurbished_furniture:dark_range_hood[powered=false,facing=south]"
+    },
+    {
+      "char": "(",
+      "block": "buildersdelight:lantern_2[waterlogged=false,facing=south,face=floor]"
+    },
+    {
+      "char": ")",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=south]"
+    },
+    {
+      "char": "+",
+      "block": "moa_decor_bath:papelhigienico[facing=west]"
+    },
+    {
+      "char": "-",
+      "block": "create:cut_limestone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "[",
+      "block": "embellishcraft:light_gray_corrugated_metal_plate_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "]",
+      "block": "minecraft:lantern[waterlogged=false,hanging=true]"
+    },
+    {
+      "char": "{",
+      "block": "embellishcraft:light_gray_corrugated_metal_plate_stairs[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "}",
+      "block": "simplylight:illuminant_panel[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "|",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": ";",
+      "block": "embellishcraft:vent_air_duct[facing=down]"
+    },
+    {
+      "char": ":",
+      "block": "bakery:wall_cabinet[open=false,facing=south]",
+      "loot": "createcities:building_fastfood/ground/wall_cabinet"
+    },
+    {
+      "char": "'",
+      "block": "bakery:wall_display[type=left,facing=south]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "bakery:bun",
+            "Count": 1
+          },
+          {
+            "Slot": 1,
+            "id": "bakery:bun",
+            "Count": 1
+          }
+        ],
+        "size": 6
+      }
+    },
+    {
+      "char": "<",
+      "block": "bakery:wall_display[type=middle,facing=south]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "bakery:bun",
+            "Count": 1
+          },
+          {
+            "Slot": 2,
+            "id": "bakery:bun",
+            "Count": 1
+          }
+        ],
+        "size": 6
+      }
+    },
+    {
+      "char": ">",
+      "block": "bakery:wall_display[type=middle,facing=south]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [
+          {
+            "Slot": 1,
+            "id": "bakery:bun",
+            "Count": 1
+          },
+          {
+            "Slot": 2,
+            "id": "bakery:bun",
+            "Count": 1
+          },
+          {
+            "Slot": 3,
+            "id": "bakery:bun",
+            "Count": 1
+          }
+        ],
+        "size": 6
+      }
+    },
+    {
+      "char": ",",
+      "block": "bakery:wall_display[type=right,facing=south]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "bakery:bun",
+            "Count": 1
+          },
+          {
+            "Slot": 1,
+            "id": "bakery:bun",
+            "Count": 1
+          },
+          {
+            "Slot": 2,
+            "id": "bakery:bun",
+            "Count": 1
+          },
+          {
+            "Slot": 3,
+            "id": "bakery:bun",
+            "Count": 1
+          }
+        ],
+        "size": 6
+      }
+    },
+    {
+      "char": ".",
+      "block": "embellishcraft:light_gray_corrugated_metal_plate_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "?",
+      "block": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "/",
+      "block": "embellishcraft:air_duct"
+    }
+  ]
+}

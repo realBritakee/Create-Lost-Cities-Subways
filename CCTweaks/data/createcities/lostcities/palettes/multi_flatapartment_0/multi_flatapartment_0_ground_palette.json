@@ -1,0 +1,162 @@
+{
+  "name": "multi_flatapartment_0_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "d",
+      "block": "quark:netherrack_bricks_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:netherrack"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:nether_bricks"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:magma_block"
+    },
+    {
+      "char": "h",
+      "block": "quark:charcoal_block"
+    },
+    {
+      "char": "i",
+      "block": "refueled:corner_side_separated[color=white,facing=west]"
+    },
+    {
+      "char": "j",
+      "block": "refueled:corner_side_separated[color=white,facing=north]"
+    },
+    {
+      "char": "k",
+      "block": "simplylight:lamp_post[waterlogged=false,position=bottom]"
+    },
+    {
+      "char": "l",
+      "block": "cfm:spruce_hedge[waterlogged=false]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:quartz_pillar[axis=y]"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:stone_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:stone_button[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "p",
+      "block": "refueled:corner_side_separated[color=white,facing=south]"
+    },
+    {
+      "char": "q",
+      "block": "refueled:corner_side_separated[color=white,facing=east]"
+    },
+    {
+      "char": "r",
+      "block": "horror_element_mod:blood_7[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "s",
+      "block": "embellishcraft:andesite_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "t",
+      "block": "horror_element_mod:beheaded_body[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "u",
+      "block": "horror_element_mod:blood_5[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "w",
+      "block": "embellishcraft:andesite_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "x",
+      "block": "minecraft:crimson_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "y",
+      "block": "minecraft:crimson_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "A",
+      "block": "minecraft:fire[up=false,age=0]"
+    },
+    {
+      "char": "B",
+      "block": "horror_element_mod:sliced_body[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "C",
+      "block": "horror_element_mod:blood_6[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "D",
+      "block": "minecraft:crimson_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "E",
+      "block": "refueled:side_triple_middle_separated[color=white,facing=south]"
+    },
+    {
+      "char": "F",
+      "block": "minecraft:lava[level=0]"
+    },
+    {
+      "char": "I",
+      "block": "minecraft:command_block[facing=north,conditional=false]",
+      "tag": {
+        "conditionMet": 1,
+        "auto": 1,
+        "Command": "spawnCarBikeOrClassic"
+      }
+    },
+    {
+      "char": "J",
+      "block": "minecraft:stone_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "K",
+      "block": "simplylight:lamp_post[waterlogged=false,position=middle]"
+    },
+    {
+      "char": "L",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "M",
+      "block": "simplylight:lamp_post[waterlogged=false,position=top]"
+    },
+    {
+      "char": "N",
+      "block": "minecraft:smooth_quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "O",
+      "block": "minecraft:smooth_quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "P",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    }
+  ]
+}

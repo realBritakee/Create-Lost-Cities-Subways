@@ -1,0 +1,30 @@
+{
+  "dimx": 4,
+  "dimz": 4,
+  "buildings": [
+    [
+      "createcities:multi_sunkenmonumentpark/multi_sunkenmonumentpark_0",
+      "createcities:multi_sunkenmonumentpark/multi_sunkenmonumentpark_1",
+      "createcities:multi_sunkenmonumentpark/multi_sunkenmonumentpark_2",
+      "createcities:multi_sunkenmonumentpark/multi_sunkenmonumentpark_3"
+    ],
+    [
+      "createcities:multi_sunkenmonumentpark/multi_sunkenmonumentpark_4",
+      "createcities:multi_sunkenmonumentpark/multi_sunkenmonumentpark_5",
+      "createcities:multi_sunkenmonumentpark/multi_sunkenmonumentpark_6",
+      "createcities:multi_sunkenmonumentpark/multi_sunkenmonumentpark_7"
+    ],
+    [
+      "createcities:multi_sunkenmonumentpark/multi_sunkenmonumentpark_8",
+      "createcities:multi_sunkenmonumentpark/multi_sunkenmonumentpark_9",
+      "createcities:multi_sunkenmonumentpark/multi_sunkenmonumentpark_10",
+      "createcities:multi_sunkenmonumentpark/multi_sunkenmonumentpark_11"
+    ],
+    [
+      "createcities:multi_sunkenmonumentpark/multi_sunkenmonumentpark_12",
+      "createcities:multi_sunkenmonumentpark/multi_sunkenmonumentpark_13",
+      "createcities:multi_sunkenmonumentpark/multi_sunkenmonumentpark_14",
+      "createcities:multi_sunkenmonumentpark/multi_sunkenmonumentpark_15"
+    ]
+  ]
+}

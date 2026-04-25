@@ -1,0 +1,17 @@
+{
+  "name": "multi_cabin1_1part2_top_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:air"
+    },
+    {
+      "char": "b",
+      "block": "buildersdelight:lantern_6[waterlogged=false,facing=east,face=wall,lit=false]"
+    },
+    {
+      "char": "c",
+      "block": "buildersdelight:lantern_6[waterlogged=false,facing=west,face=wall,lit=false]"
+    }
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "name": "multi_thering_8_base2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:deepslate_pillar[axis=y]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "e",
+      "block": "buildersdelight:dark_oak_planks_1"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:dark_oak_planks"
+    },
+    {
+      "char": "g",
+      "block": "buildersdelight:birch_planks_1"
+    },
+    {
+      "char": "h",
+      "block": "embellishcraft:polished_basalt"
+    },
+    {
+      "char": "i",
+      "block": "create:redstone_contact[powered=false,facing=north]"
+    },
+    {
+      "char": "j",
+      "block": "create:calcite_pillar[axis=y]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:gray_stained_glass"
+    },
+    {
+      "char": "l",
+      "block": "quark:polished_tuff"
+    },
+    {
+      "char": "m",
+      "block": "redeco:polished_dark_oak_planks"
+    },
+    {
+      "char": "n",
+      "block": "bakery:street_sign[facing=east]"
+    },
+    {
+      "char": "o",
+      "block": "quark:polished_tuff_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "p",
+      "block": "buildersdelight:birch_stairs_1[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "q",
+      "block": "embellishcraft:basalt_ornament_pressure_plate[powered=false]"
+    },
+    {
+      "char": "r",
+      "block": "bakery:bread_block[stack=1,facing=north]"
+    },
+    {
+      "char": "s",
+      "block": "create:andesite_door[half=lower,powered=false,visible=true,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "t",
+      "block": "create:andesite_door[half=lower,powered=false,visible=true,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "u",
+      "block": "minecraft:birch_button[powered=false,facing=south,face=wall]"
+    },
+    {
+      "char": "w",
+      "block": "bakery:bun_block[stack=1,facing=east]"
+    },
+    {
+      "char": "x",
+      "block": "apocalypsenow:large_shelves_fill[waterlogged=false,facing=south]",
+      "loot": "createcities:multi_thering_8/base2/large_shelves_fill"
+    },
+    {
+      "char": "y",
+      "block": "apocalypsenow:large_shelves[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "A",
+      "block": "apocalypsenow:large_shelves_fill[waterlogged=false,facing=north]",
+      "loot": "createcities:multi_thering_8/base2/large_shelves_fill"
+    },
+    {
+      "char": "B",
+      "block": "apocalypsenow:ice[waterlogged=false,facing=west]",
+      "loot": "createcities:multi_thering_8/base2/ice"
+    },
+    {
+      "char": "C",
+      "block": "cfm:cyan_kitchen_counter[type=default,facing=south]"
+    },
+    {
+      "char": "D",
+      "block": "apocalypsenow:large_shelves[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "E",
+      "block": "cfm:cyan_kitchen_drawer[open=false,facing=south]",
+      "loot": "createcities:multi_thering_8/base2/cyan_kitchen_drawer"
+    },
+    {
+      "char": "F",
+      "block": "buildersdelight:industrial_flat_8[waterlogged=false,facing=east,face=wall]"
+    },
+    {
+      "char": "I",
+      "block": "apocalypsenow:porpsi_vending_machine[waterlogged=false,facing=north]",
+      "loot": "createcities:multi_thering_8/base2/porpsi_vending_machine"
+    },
+    {
+      "char": "J",
+      "block": "apocalypsenow:coke_vending_machine[waterlogged=false,facing=north]",
+      "loot": "createcities:multi_thering_8/base2/coke_vending_machine"
+    },
+    {
+      "char": "K",
+      "block": "apocalypsenow:marketfridge[waterlogged=false,facing=north]",
+      "loot": "createcities:multi_thering_8/base2/marketfridge"
+    },
+    {
+      "char": "L",
+      "block": "bakery:cake_stand[facing=north]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "bakery:chocolate_cake",
+            "Count": 1
+          }
+        ],
+        "size": 3
+      }
+    },
+    {
+      "char": "M",
+      "block": "bakery:cake_stand[facing=north]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "bakery:sweetberry_cake",
+            "Count": 1
+          }
+        ],
+        "size": 3
+      }
+    },
+    {
+      "char": "N",
+      "block": "bakery:cake_stand[facing=north]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "bakery:chocolate_gateau",
+            "Count": 1
+          }
+        ],
+        "size": 3
+      }
+    },
+    {
+      "char": "O",
+      "block": "bakery:breadbox[facing=west]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [],
+        "size": 4
+      }
+    },
+    {
+      "char": "P",
+      "block": "bakery:bread_crate[cuts=0,facing=east]"
+    },
+    {
+      "char": "Q",
+      "block": "bakery:bread_crate[cuts=3,facing=east]"
+    },
+    {
+      "char": "R",
+      "block": "create:andesite_door[half=upper,powered=false,visible=true,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "S",
+      "block": "create:andesite_door[half=upper,powered=false,visible=true,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "T",
+      "block": "bakery:bread_crate[cuts=1,facing=east]"
+    },
+    {
+      "char": "U",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=south]",
+      "loot": "createcities:multi_thering_8/base2/lootr_chest"
+    },
+    {
+      "char": "V",
+      "block": "zombie_extreme:cash_register[facing=south]"
+    },
+    {
+      "char": "W",
+      "block": "bakery:tray[facing=south]"
+    },
+    {
+      "char": "X",
+      "block": "another_furniture:service_bell[waterlogged=false,powered=false]"
+    },
+    {
+      "char": "Y",
+      "block": "apocalypsenow:market_shelves[waterlogged=false,facing=north]",
+      "loot": "createcities:multi_thering_8/base2/market_shelves"
+    },
+    {
+      "char": "Z",
+      "block": "apocalypsenow:empty_market_shelves[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "0",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=north]",
+      "loot": "createcities:multi_thering_8/base2/lootr_chest"
+    }
+  ]
+}

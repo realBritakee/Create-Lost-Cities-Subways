@@ -1,0 +1,137 @@
+{
+  "name": "multi_verticalschool_8_floor10_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "b",
+      "block": "buildersdelight:jungle_slab_6[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "buildersdelight:jungle_planks_6"
+    },
+    {
+      "char": "d",
+      "block": "quark:polished_tuff"
+    },
+    {
+      "char": "e",
+      "block": "create:shaft[waterlogged=false,axis=z]",
+      "tag": {
+        "id": "create:simple_kinetic"
+      }
+    },
+    {
+      "char": "f",
+      "block": "createdeco:andesite_support[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "g",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=east,orientation=1]"
+    },
+    {
+      "char": "h",
+      "block": "createbigcannons:cast_iron_cannon_end[facing=west]",
+      "tag": {
+        "id": "createbigcannons:cannon_end",
+        "Facing": "west"
+      }
+    },
+    {
+      "char": "i",
+      "block": "buildersdelight:industrial_flat_7[waterlogged=false,facing=east,face=wall,lit=false]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "char": "k",
+      "block": "create:cogwheel[waterlogged=false,axis=z]",
+      "tag": {
+        "id": "create:simple_kinetic"
+      }
+    },
+    {
+      "char": "l",
+      "block": "buildersdelight:industrial_flat_5[waterlogged=false,facing=west,face=wall]"
+    },
+    {
+      "char": "m",
+      "block": "create:gearbox[axis=x]",
+      "tag": {
+        "id": "create:gearbox"
+      }
+    },
+    {
+      "char": "n",
+      "block": "buildersdelight:industrial_flat_5[waterlogged=false,facing=east,face=wall]"
+    },
+    {
+      "char": "o",
+      "block": "buildersdelight:industrial_flat_5[waterlogged=false,facing=south,face=wall]"
+    },
+    {
+      "char": "p",
+      "block": "embellishcraft:smooth_gneiss"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "r",
+      "block": "quark:dark_oak_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "s",
+      "block": "quark:polished_tuff_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "t",
+      "block": "minecraft:dark_oak_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "u",
+      "block": "createbigcannons:cast_iron_cannon_end[facing=up]",
+      "tag": {
+        "id": "createbigcannons:cannon_end",
+        "Facing": "up"
+      }
+    },
+    {
+      "char": "w",
+      "block": "create:gantry_shaft[powered=false,part=single,facing=down]",
+      "tag": {
+        "id": "create:gantry_shaft"
+      }
+    },
+    {
+      "char": "x",
+      "block": "minecraft:dark_oak_planks"
+    },
+    {
+      "char": "y",
+      "block": "immersiveengineering:steel_scaffolding_standard[waterlogged=false]"
+    },
+    {
+      "char": "A",
+      "block": "create:gearshift[powered=false,axis=y]"
+    },
+    {
+      "char": "B",
+      "block": "buildersdelight:industrial_8"
+    },
+    {
+      "char": "C",
+      "block": "minecraft:white_concrete"
+    },
+    {
+      "char": "D",
+      "block": "quark:smooth_stone_vertical_slab[type=west,waterlogged=false]"
+    }
+  ]
+}

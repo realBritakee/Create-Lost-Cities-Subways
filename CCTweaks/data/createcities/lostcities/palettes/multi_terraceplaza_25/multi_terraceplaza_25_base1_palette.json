@@ -1,0 +1,57 @@
+{
+  "name": "multi_terraceplaza_25_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:limestone_pillar[axis=y]"
+    },
+    {
+      "char": "b",
+      "block": "buildersdelight:dark_oak_planks_6"
+    },
+    {
+      "char": "c",
+      "block": "biomesoplenty:smooth_white_sandstone_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "d",
+      "block": "biomesoplenty:smooth_white_sandstone_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "e",
+      "block": "v_slab_compat:biomesoplenty/smooth_white_sandstone_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "biomesoplenty:smooth_white_sandstone_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "g",
+      "block": "biomesoplenty:smooth_white_sandstone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "buildersdelight:dark_oak_slab_6[type=top,waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "buildersdelight:glass_1"
+    },
+    {
+      "char": "j",
+      "block": "buildersdelight:oak_slab_6[type=top,waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:glowstone"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:oak_planks"
+    },
+    {
+      "char": "m",
+      "block": "create:layered_limestone"
+    }
+  ]
+}

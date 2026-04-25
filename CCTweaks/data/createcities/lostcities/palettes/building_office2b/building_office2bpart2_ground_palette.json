@@ -1,0 +1,25 @@
+{
+  "name": "building_office2bpart2_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:smooth_gneiss_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "b",
+      "block": "quark:framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "quark:white_corundum_pane[waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:smooth_gneiss_wall[waterlogged=false,up=false]"
+    },
+    {
+      "char": "e",
+      "block": "simplylight:illuminant_panel[waterlogged=false,facing=down]"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "name": "multi_filmworkstower_7_floor1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:oak_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:polished_deepslate_stairs[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "d",
+      "block": "buildersdelight:oak_planks_1"
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:gray_couch[waterlogged=false,right_end=false,facing=east,shape=straight,left_end=true]"
+    },
+    {
+      "char": "f",
+      "block": "embellishcraft:gray_couch[waterlogged=false,right_end=true,facing=east,shape=straight,left_end=false]"
+    },
+    {
+      "char": "g",
+      "block": "immersiveengineering:hempcrete"
+    },
+    {
+      "char": "h",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:dark_oak_planks"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:dark_oak_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "l",
+      "block": "buildersdelight:glass_pane_1[waterlogged=false]"
+    },
+    {
+      "char": "m",
+      "block": "quark:calcite_pillar[axis=y]"
+    }
+  ]
+}

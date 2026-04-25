@@ -1,0 +1,25 @@
+{
+  "name": "multi_thering_13_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "b",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:gneiss_paving_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:polished_gneiss"
+    },
+    {
+      "char": "e",
+      "block": "create:calcite_pillar[axis=y]"
+    }
+  ]
+}

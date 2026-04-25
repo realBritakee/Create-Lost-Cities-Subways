@@ -1,0 +1,13 @@
+{
+  "name": "building_office3apart2_floor2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "b",
+      "block": "quark:white_corundum_pane[waterlogged=false]"
+    }
+  ]
+}

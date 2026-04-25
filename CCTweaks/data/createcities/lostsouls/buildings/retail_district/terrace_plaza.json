@@ -1,0 +1,43 @@
+{
+  "buildings": [],
+  "multibuildings": ["createcities:multi_terraceplaza"],
+  "mobs": [
+    {
+      "name": "minecraft:zombie",
+      "weight": 10
+    },
+    {
+      "name": "zombie_extreme:infected_military",
+      "weight": 5
+    },
+    {
+      "name": "undead_revamp2:thespitter",
+      "weight": 3
+    },
+    {
+      "name": "zombie_extreme:boomer",
+      "weight": 3
+    },
+    {
+      "name": "undead_revamp2:thegliter",
+      "weight": 1
+    },
+    {
+      "name": "undead_revamp2:thelurker",
+      "weight": 1
+    }
+  ],
+  "helmets": [],
+  "chestplates": [],
+  "leggings": [],
+  "boots": [],
+  "mobamounts": {
+    "min": 40,
+    "max": 50
+  },
+  "healthbonus": {
+    "min": 1.25,
+    "max": 1.25
+  },
+  "hauntedchance": 1.0
+}

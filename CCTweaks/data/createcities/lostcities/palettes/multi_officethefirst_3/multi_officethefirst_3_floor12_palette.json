@@ -1,0 +1,105 @@
+{
+  "name": "multi_officethefirst_3_floor12_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:smooth_basalt_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "create:polished_cut_scorchia_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "d",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=3,facing=north,x_offset=1]"
+    },
+    {
+      "char": "e",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=3,facing=north,x_offset=0]"
+    },
+    {
+      "char": "f",
+      "block": "create:polished_cut_scorchia"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:stone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:stone_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:stone_slab[type=double,waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:black_stained_glass"
+    },
+    {
+      "char": "k",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=2,facing=north,x_offset=1]"
+    },
+    {
+      "char": "l",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=2,facing=north,x_offset=0]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:stone_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:gray_stained_glass"
+    },
+    {
+      "char": "o",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=1,facing=north,x_offset=1]"
+    },
+    {
+      "char": "p",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=1,facing=north,x_offset=0]"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:stone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "r",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=0,facing=north,x_offset=1]"
+    },
+    {
+      "char": "s",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=0,facing=north,x_offset=0]",
+      "tag": {
+        "id": "fastpaintings:painting",
+        "variant": "minecraft:pigscene"
+      }
+    },
+    {
+      "char": "t",
+      "block": "minecraft:stone_stairs[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "u",
+      "block": "minecraft:stone_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "w",
+      "block": "create:polished_cut_calcite_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "x",
+      "block": "buildersdelight:industrial_flat_7[waterlogged=false,facing=north,face=ceiling,lit=true]"
+    },
+    {
+      "char": "y",
+      "block": "buildersdelight:industrial_flat_7[waterlogged=false,facing=north,face=ceiling,lit=false]"
+    }
+  ]
+}

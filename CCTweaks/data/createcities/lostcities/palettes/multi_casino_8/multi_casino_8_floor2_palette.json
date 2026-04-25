@@ -1,0 +1,33 @@
+{
+  "name": "multi_casino_8_floor2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "immersiveengineering:slab_concrete_tile[type=top,waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "immersiveengineering:stairs_concrete_tile[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "c",
+      "block": "immersiveengineering:concrete_pillar"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:polished_deepslate_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "f",
+      "block": "buildersdelight:dark_oak_slab_2[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "buildersdelight:dark_oak_glass_8"
+    }
+  ]
+}

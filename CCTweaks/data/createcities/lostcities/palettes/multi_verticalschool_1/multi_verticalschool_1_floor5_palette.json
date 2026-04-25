@@ -1,0 +1,49 @@
+{
+  "name": "multi_verticalschool_1_floor5_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:smooth_red_sandstone"
+    },
+    {
+      "char": "b",
+      "block": "buildersdelight:jungle_planks_6"
+    },
+    {
+      "char": "c",
+      "block": "quark:polished_tuff"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:white_tiles"
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:concrete_tiles"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:water[level=0]"
+    },
+    {
+      "char": "h",
+      "block": "simplylight:wall_lamp[waterlogged=true,facing=east]"
+    },
+    {
+      "char": "i",
+      "block": "simplylight:wall_lamp[waterlogged=true,facing=west]"
+    },
+    {
+      "char": "j",
+      "block": "createdeco:iron_ladder[waterlogged=true,facing=south]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:stripped_acacia_log[axis=y]"
+    }
+  ]
+}

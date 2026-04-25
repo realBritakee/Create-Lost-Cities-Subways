@@ -1,0 +1,9 @@
+{
+  "name": "building_apartmentsmalldpart2_top_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "buildersdelight:jungle_glass_pane_3[waterlogged=false]"
+    }
+  ]
+}

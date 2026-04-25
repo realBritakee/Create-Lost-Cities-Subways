@@ -1,0 +1,17 @@
+{
+  "apocalypsenow:contamination_suit_green_helmet": [
+    {
+      "roundingType": "STANDARD",
+      "requiredHits": 1.0,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "autoGenerateFromRecipe": true,
+        "recipeId": "createcities:contamination_suit_green_helmet_recipe",
+        "returnAmount": {
+          "min": 30.0,
+          "max": 70.0
+        }
+      }
+    }
+  ]
+}

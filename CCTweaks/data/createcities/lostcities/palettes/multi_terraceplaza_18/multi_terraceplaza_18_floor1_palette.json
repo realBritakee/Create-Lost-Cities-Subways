@@ -1,0 +1,109 @@
+{
+  "name": "multi_terraceplaza_18_floor1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:limestone_pillar[axis=y]"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:light_gray_corrugated_metal_plate"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:gray_corrugated_metal_plate_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "d",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=east]"
+    },
+    {
+      "char": "e",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=west]"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "create:layered_limestone"
+    },
+    {
+      "char": "h",
+      "block": "embellishcraft:light_gray_corrugated_metal_plate_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "embellishcraft:polished_gneiss"
+    },
+    {
+      "char": "j",
+      "block": "quark:dark_oak_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "quark:dark_oak_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "l",
+      "block": "biomesoplenty:fir_planks"
+    },
+    {
+      "char": "m",
+      "block": "biomesoplenty:fir_stairs[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "n",
+      "block": "biomesoplenty:fir_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "biomesoplenty:fir_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "p",
+      "block": "embellishcraft:gray_corrugated_metal_plate"
+    },
+    {
+      "char": "q",
+      "block": "refurbished_furniture:dark_ceiling_light[powered=false,facing=east,face=wall]"
+    },
+    {
+      "char": "r",
+      "block": "refurbished_furniture:dark_ceiling_light[powered=false,facing=west,face=wall]"
+    },
+    {
+      "char": "s",
+      "block": "create:vertical_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "t",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=south]"
+    },
+    {
+      "char": "u",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=north]"
+    },
+    {
+      "char": "w",
+      "block": "buildersdelight:glass_1"
+    },
+    {
+      "char": "x",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=top,powered=false,open=false,facing=north]"
+    },
+    {
+      "char": "y",
+      "block": "biomesoplenty:fir_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "A",
+      "block": "create:horizontal_framed_glass"
+    },
+    {
+      "char": "B",
+      "block": "biomesoplenty:fir_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    }
+  ]
+}

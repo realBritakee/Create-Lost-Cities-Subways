@@ -1,0 +1,13 @@
+{
+  "name": "building_office3bpart2_top_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "redeco:white_fluffy_carpet[waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=down]"
+    }
+  ]
+}

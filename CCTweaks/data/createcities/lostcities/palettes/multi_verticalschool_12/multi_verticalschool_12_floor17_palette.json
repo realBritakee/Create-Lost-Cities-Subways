@@ -1,0 +1,147 @@
+{
+  "name": "multi_verticalschool_12_floor17_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:black_corrugated_metal_plate_fence[waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:smooth_gneiss"
+    },
+    {
+      "char": "c",
+      "block": "quark:polished_tuff"
+    },
+    {
+      "char": "d",
+      "block": "buildersdelight:dark_oak_slab_6[type=top,waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:black_corrugated_metal_plate"
+    },
+    {
+      "char": "f",
+      "block": "buildersdelight:jungle_slab_6[type=top,waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "buildersdelight:jungle_planks_6"
+    },
+    {
+      "char": "h",
+      "block": "buildersdelight:industrial_8"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "k",
+      "block": "createdeco:zinc_catwalk_railing[waterlogged=false,west=true,east=false,south=false,north=false]"
+    },
+    {
+      "char": "l",
+      "block": "quark:hollow_oak_log[waterlogged=false,axis=z]"
+    },
+    {
+      "char": "m",
+      "block": "refurbished_furniture:oak_crate[open=false]",
+      "loot": "createcities:multi_verticalschool_8/floor17/oak_crate"
+    },
+    {
+      "char": "n",
+      "block": "createdeco:zinc_door[half=lower,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "o",
+      "block": "createdeco:zinc_door[half=lower,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "p",
+      "block": "another_furniture:oak_chair[variant=1,waterlogged=false,facing=south,tucked=false]"
+    },
+    {
+      "char": "q",
+      "block": "another_furniture:oak_table[leg_2=true,waterlogged=false,leg_4=true,leg_1=true,facing=north,update=true,leg_3=true]"
+    },
+    {
+      "char": "r",
+      "block": "another_furniture:oak_table[leg_2=false,waterlogged=false,leg_4=true,leg_1=false,facing=north,update=false,leg_3=true]"
+    },
+    {
+      "char": "s",
+      "block": "another_furniture:oak_table[leg_2=true,waterlogged=false,leg_4=false,leg_1=true,facing=north,update=false,leg_3=false]"
+    },
+    {
+      "char": "t",
+      "block": "createdeco:zinc_catwalk_railing[waterlogged=false,west=false,east=false,south=false,north=true]"
+    },
+    {
+      "char": "u",
+      "block": "createdeco:zinc_catwalk_railing[waterlogged=false,west=false,east=false,south=true,north=false]"
+    },
+    {
+      "char": "w",
+      "block": "minecraft:lectern[powered=false,has_book=false,facing=south]"
+    },
+    {
+      "char": "x",
+      "block": "refurbished_furniture:oak_drawer[left=false,open=false,right=true,facing=south]",
+      "loot": "createcities:multi_verticalschool_8/floor17/iron_locker"
+    },
+    {
+      "char": "y",
+      "block": "refurbished_furniture:oak_drawer[left=true,open=false,right=false,facing=south]",
+      "loot": "createcities:multi_verticalschool_8/floor17/iron_locker"
+    },
+    {
+      "char": "A",
+      "block": "buildersdelight:industrial_flat_8[waterlogged=false,facing=north,face=wall]"
+    },
+    {
+      "char": "B",
+      "block": "apocalypsenow:iron_locker[waterlogged=false,facing=north]",
+      "loot": "createcities:multi_verticalschool_8/floor17/iron_locker"
+    },
+    {
+      "char": "C",
+      "block": "biomesoplenty:smooth_white_sandstone"
+    },
+    {
+      "char": "D",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=south]",
+      "loot": "createcities:multi_verticalschool_8/floor17/lootr_chest"
+    },
+    {
+      "char": "E",
+      "block": "createdeco:zinc_door[half=upper,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "F",
+      "block": "createdeco:zinc_window_pane[waterlogged=false]"
+    },
+    {
+      "char": "I",
+      "block": "createdeco:zinc_door[half=upper,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "J",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=north]",
+      "loot": "createcities:multi_verticalschool_8/floor17/lootr_chest"
+    },
+    {
+      "char": "K",
+      "block": "moa_decor_science:libroytintero[facing=north]"
+    },
+    {
+      "char": "L",
+      "block": "moa_decor_science:pizarra[facing=north]"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "immersiveengineering:armor_faraday_chestplate": [
+    {
+      "roundingType": "STANDARD",
+      "requiredHits": 1.0,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "autoGenerateFromRecipe": true,
+        "recipeId": "immersiveengineering:crafting/armor_faraday_chestplate",
+        "returnAmount": {
+          "min": 30.0,
+          "max": 70.0
+        }
+      }
+    }
+  ]
+}

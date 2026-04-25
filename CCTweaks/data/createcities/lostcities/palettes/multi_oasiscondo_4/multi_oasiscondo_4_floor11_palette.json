@@ -1,0 +1,137 @@
+{
+  "name": "multi_oasiscondo_4_floor11_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:polished_cut_limestone"
+    },
+    {
+      "char": "b",
+      "block": "v_slab_compat:create/polished_cut_limestone_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:black_wool"
+    },
+    {
+      "char": "d",
+      "block": "create:tuff_pillar[axis=y]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:coal_block"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "g",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:smooth_quartz_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:smooth_quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "embellishcraft:smooth_marble_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "l",
+      "block": "refurbished_furniture:oak_drawer[left=true,open=false,right=false,facing=north]"
+    },
+    {
+      "char": "m",
+      "block": "refurbished_furniture:oak_desk[left=true,right=true,facing=north]"
+    },
+    {
+      "char": "n",
+      "block": "redeco:light_gray_cushion[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "o",
+      "block": "redeco:white_cushion[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "p",
+      "block": "refurbished_furniture:gray_sofa[facing=west,shape=right]"
+    },
+    {
+      "char": "q",
+      "block": "redeco:oak_coffee_table[waterlogged=false]"
+    },
+    {
+      "char": "r",
+      "block": "redeco:gray_cushion[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "s",
+      "block": "redeco:light_gray_cushion[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "t",
+      "block": "redeco:spruce_coffee_table[waterlogged=false]"
+    },
+    {
+      "char": "u",
+      "block": "refurbished_furniture:gray_sofa[facing=west,shape=middle]"
+    },
+    {
+      "char": "w",
+      "block": "refurbished_furniture:gray_sofa[facing=west,shape=left]"
+    },
+    {
+      "char": "x",
+      "block": "create:framed_glass"
+    },
+    {
+      "char": "y",
+      "block": "apocalypsenow:glass_door[half=lower,powered=false,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "A",
+      "block": "create:andesite_bars[waterlogged=false]"
+    },
+    {
+      "char": "B",
+      "block": "embellishcraft:marble_slab[type=double,waterlogged=false]"
+    },
+    {
+      "char": "C",
+      "block": "minecraft:gray_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "D",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=south]"
+    },
+    {
+      "char": "E",
+      "block": "apocalypsenow:glass_door[half=upper,powered=false,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "F",
+      "block": "cfm:stripped_oak_blinds[open=true,facing=south,extension=false]"
+    },
+    {
+      "char": "I",
+      "block": "embellishcraft:marble_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "J",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "K",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    }
+  ]
+}

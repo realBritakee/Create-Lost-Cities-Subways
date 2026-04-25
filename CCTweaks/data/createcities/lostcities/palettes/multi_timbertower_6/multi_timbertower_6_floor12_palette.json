@@ -1,0 +1,78 @@
+{
+  "name": "multi_timbertower_6_floor12_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:spruce_fence[waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "quark:spruce_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:spruce_planks"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:birch_planks"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:stripped_oak_log[axis=y]"
+    },
+    {
+      "char": "f",
+      "block": "quark:spruce_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "quark:polished_calcite_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "embellishcraft:spruce_terrace_table[waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "quark:polished_calcite_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "cfm:stripped_spruce_kitchen_drawer[open=false,facing=east]",
+      "loot": "createcities:multi_timbertower_1/floor11/spruce_cabinet"
+    },
+    {
+      "char": "k",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=north]"
+    },
+    {
+      "char": "l",
+      "block": "another_furniture:gray_curtain[waterlogged=false,open=false,facing=south,horizontal=right,vertical=down]"
+    },
+    {
+      "char": "m",
+      "block": "redeco:glow_ink_light_bulb[waterlogged=false,facing=up]"
+    },
+    {
+      "char": "n",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=north]"
+    },
+    {
+      "char": "o",
+      "block": "another_furniture:gray_curtain[waterlogged=false,open=false,facing=south,horizontal=right,vertical=up]"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:stripped_oak_log[axis=x]"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:stripped_oak_log[axis=z]"
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "name": "multi_gasstation_0_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "d",
+      "block": "simplylight:illuminant_yellow_block[on=false]"
+    },
+    {
+      "char": "e",
+      "block": "refueled:side_corner[color=white,facing=west]"
+    },
+    {
+      "char": "f",
+      "block": "refueled:side_corner[color=white,facing=north]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "refueled:side_corner[color=white,facing=south]"
+    },
+    {
+      "char": "i",
+      "block": "refueled:side_corner[color=white,facing=east]"
+    },
+    {
+      "char": "j",
+      "block": "embellishcraft:smooth_marble_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "k",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "l",
+      "block": "refueled:side_corner[color=yellow,facing=west]"
+    },
+    {
+      "char": "m",
+      "block": "refueled:side_corner[color=yellow,facing=north]"
+    },
+    {
+      "char": "n",
+      "block": "refueled:gas_station[facing=west,gas_station_bottom=true]",
+      "tag": {
+        "FluidName": "createdieselgenerators:gasoline",
+        "Amount": 12000,
+        "id": "refueled:gas_station_block_entity"
+      }
+    },
+    {
+      "char": "o",
+      "block": "moa_decor_bath:portapapelhigienico[facing=west]"
+    },
+    {
+      "char": "p",
+      "block": "refurbished_furniture:birch_toilet[facing=west]"
+    },
+    {
+      "char": "q",
+      "block": "refurbished_furniture:birch_toilet[facing=east]"
+    },
+    {
+      "char": "r",
+      "block": "moa_decor_bath:portapapelhigienico[facing=east]"
+    },
+    {
+      "char": "s",
+      "block": "refueled:side_corner[color=yellow,facing=south]"
+    },
+    {
+      "char": "t",
+      "block": "refueled:side_corner[color=yellow,facing=east]"
+    },
+    {
+      "char": "u",
+      "block": "embellishcraft:birch_plain_door[half=lower,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "w",
+      "block": "embellishcraft:birch_plain_door[half=lower,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "x",
+      "block": "refurbished_furniture:birch_basin[facing=north]"
+    },
+    {
+      "char": "y",
+      "block": "refueled:gas_station[facing=west,gas_station_bottom=true]",
+      "tag": {
+        "FluidName": "createdieselgenerators:gasoline",
+        "Amount": 12000,
+        "id": "refueled:gas_station_block_entity"
+      }
+    },
+    {
+      "char": "A",
+      "block": "embellishcraft:birch_plain_door[half=lower,powered=false,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "B",
+      "block": "minecraft:command_block[facing=up,conditional=false]",
+      "tag": {
+        "conditionMet": 1,
+        "auto": 1,
+        "Command": "spawnCarBikeOrClassic"
+      }
+    },
+    {
+      "char": "C",
+      "block": "create:vertical_framed_glass"
+    },
+    {
+      "char": "D",
+      "block": "apocalypsenow:marketfridge[waterlogged=false,facing=south]",
+      "loot": "createcities:multi_gasstation_0/ground/marketfridge"
+    },
+    {
+      "char": "E",
+      "block": "simplylight:illuminant_yellow_block_on[on=true]"
+    },
+    {
+      "char": "F",
+      "block": "refueled:gas_station[facing=west,gas_station_bottom=false]",
+      "tag": {
+        "FluidName": "createdieselgenerators:gasoline",
+        "Amount": 12000,
+        "id": "refueled:gas_station_block_entity"
+      }
+    },
+    {
+      "char": "I",
+      "block": "embellishcraft:birch_plain_door[half=upper,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "J",
+      "block": "embellishcraft:birch_plain_door[half=upper,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "K",
+      "block": "apocalypsenow:medical_storage[waterlogged=false,facing=north]",
+      "loot": "createcities:multi_gasstation_0/ground/medical_storage"
+    },
+    {
+      "char": "L",
+      "block": "refueled:gas_station[facing=west,gas_station_bottom=false]",
+      "tag": {
+        "FluidName": "createdieselgenerators:gasoline",
+        "Amount": 12000,
+        "id": "refueled:gas_station_block_entity"
+      }
+    },
+    {
+      "char": "M",
+      "block": "embellishcraft:birch_plain_door[half=upper,powered=false,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "N",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=south]",
+      "loot": "createcities:multi_gasstation_0/ground/lootr_chest"
+    },
+    {
+      "char": "O",
+      "block": "minecraft:red_terracotta"
+    },
+    {
+      "char": "P",
+      "block": "create:vertical_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "Q",
+      "block": "another_furniture:oak_shelf[waterlogged=false,facing=south,horizontal=left]"
+    },
+    {
+      "char": "R",
+      "block": "another_furniture:oak_shelf[waterlogged=false,facing=south,horizontal=middle]"
+    },
+    {
+      "char": "S",
+      "block": "another_furniture:oak_shelf[waterlogged=false,facing=south,horizontal=right]"
+    },
+    {
+      "char": "T",
+      "block": "minecraft:chain[waterlogged=false,axis=y]"
+    },
+    {
+      "char": "U",
+      "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "V",
+      "block": "simplylight:illuminant_panel[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "W",
+      "block": "minecraft:daylight_detector[power=8,inverted=false]"
+    },
+    {
+      "char": "X",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "char": "Y",
+      "block": "embellishcraft:gray_corrugated_metal_plate_slab[type=bottom,waterlogged=false]"
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "name": "multi_terraceplaza_32_base2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:polished_gneiss"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "d",
+      "block": "biomesoplenty:maple_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=north]"
+    },
+    {
+      "char": "e",
+      "block": "biomesoplenty:maple_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=west]"
+    },
+    {
+      "char": "f",
+      "block": "quark:apple_crate"
+    },
+    {
+      "char": "g",
+      "block": "immersiveengineering:steel_scaffolding_standard[waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "vinery:cherry_bag[facing=west]"
+    },
+    {
+      "char": "i",
+      "block": "biomesoplenty:maple_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=east]"
+    },
+    {
+      "char": "j",
+      "block": "vinery:apple_bag[facing=west]"
+    },
+    {
+      "char": "k",
+      "block": "biomesoplenty:maple_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=south]"
+    },
+    {
+      "char": "l",
+      "block": "vinery:red_grape_bag[facing=west]"
+    },
+    {
+      "char": "m",
+      "block": "vinery:white_grape_bag[facing=west]"
+    },
+    {
+      "char": "n",
+      "block": "quark:golden_apple_crate"
+    },
+    {
+      "char": "o",
+      "block": "buildersdelight:dark_oak_planks_6"
+    },
+    {
+      "char": "p",
+      "block": "vinery:grapevine_pot[type=none,storage=0,stage=0]"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:composter[level=0]"
+    },
+    {
+      "char": "r",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=west,orientation=1]"
+    },
+    {
+      "char": "s",
+      "block": "biomesoplenty:pine_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=north]"
+    },
+    {
+      "char": "t",
+      "block": "biomesoplenty:pine_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=west]"
+    },
+    {
+      "char": "u",
+      "block": "farmersdelight:cabbage_crate"
+    },
+    {
+      "char": "w",
+      "block": "farmersdelight:potato_crate"
+    },
+    {
+      "char": "x",
+      "block": "quark:potato_crate"
+    },
+    {
+      "char": "y",
+      "block": "biomesoplenty:pine_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=east]"
+    },
+    {
+      "char": "A",
+      "block": "biomesoplenty:pine_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=south]"
+    },
+    {
+      "char": "B",
+      "block": "bakery:strawberry_crate"
+    },
+    {
+      "char": "C",
+      "block": "minecraft:jungle_sign[waterlogged=false,rotation=4]",
+      "tag": {
+        "id": "minecraft:sign"
+      }
+    },
+    {
+      "char": "D",
+      "block": "minecraft:mangrove_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "E",
+      "block": "vinery:dark_cherry_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "F",
+      "block": "minecraft:mangrove_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "I",
+      "block": "biomesoplenty:redwood_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "J",
+      "block": "biomesoplenty:empyreal_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "K",
+      "block": "biomesoplenty:willow_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "L",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=north]",
+      "loot": "createcities:multi_terraceplaza_32/base2/lootr_chest_type_single_waterlogged_false_facing_north"
+    },
+    {
+      "char": "M",
+      "block": "biomesoplenty:empyreal_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "N",
+      "block": "biomesoplenty:pine_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "O",
+      "block": "quark:stripped_jungle_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "P",
+      "block": "quark:sugar_cane_block[axis=y]"
+    },
+    {
+      "char": "Q",
+      "block": "minecraft:oak_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "R",
+      "block": "minecraft:oak_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "S",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=west]",
+      "loot": "createcities:multi_terraceplaza_32/base2/lootr_chest_type_single_waterlogged_false_facing_west"
+    },
+    {
+      "char": "T",
+      "block": "minecraft:oak_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "U",
+      "block": "minecraft:jungle_sign[waterlogged=false,rotation=6]",
+      "tag": {
+        "id": "minecraft:sign"
+      }
+    },
+    {
+      "char": "V",
+      "block": "biomesoplenty:redwood_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "W",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=west,orientation=3]"
+    },
+    {
+      "char": "X",
+      "block": "biomesoplenty:willow_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "Y",
+      "block": "minecraft:end_rod[facing=south]"
+    },
+    {
+      "char": "Z",
+      "block": "minecraft:end_rod[facing=north]"
+    }
+  ]
+}

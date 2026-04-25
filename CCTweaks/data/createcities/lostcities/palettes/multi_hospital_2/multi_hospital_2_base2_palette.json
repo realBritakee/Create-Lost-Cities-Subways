@@ -1,0 +1,73 @@
+{
+  "name": "multi_hospital_2_base2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "c",
+      "block": "quark:polished_andesite_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "e",
+      "block": "quark:polished_calcite_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "simplylight:illuminant_red_block_on[on=true]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:black_stained_glass"
+    },
+    {
+      "char": "h",
+      "block": "create:display_board[waterlogged=false,up=true,facing=west,down=true]"
+    },
+    {
+      "char": "i",
+      "block": "create:display_board[waterlogged=false,up=false,facing=west,down=true]"
+    },
+    {
+      "char": "j",
+      "block": "securitycraft:projector[waterlogged=false,hanging=true,facing=west]"
+    },
+    {
+      "char": "k",
+      "block": "createdeco:andesite_mesh_fence[waterlogged=false,up=false]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:quartz_pillar[axis=y]"
+    },
+    {
+      "char": "m",
+      "block": "create:polished_cut_tuff"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:red_terracotta"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:moss_block"
+    }
+  ]
+}

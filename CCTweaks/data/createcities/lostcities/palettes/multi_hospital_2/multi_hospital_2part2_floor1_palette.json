@@ -1,0 +1,29 @@
+{
+  "name": "multi_hospital_2part2_floor1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "create:horizontal_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "create:vertical_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "quark:black_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "pfm:wall_toilet_paper[facing=north,wall=false]"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:black_stained_glass_pane[waterlogged=false]"
+    }
+  ]
+}

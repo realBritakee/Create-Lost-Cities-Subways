@@ -1,0 +1,87 @@
+{
+  "name": "multi_filmworkstower_8_floor5_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:black_stained_glass"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:oak_planks"
+    },
+    {
+      "char": "c",
+      "block": "buildersdelight:glass_pane_1[waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "immersiveengineering:hempcrete"
+    },
+    {
+      "char": "e",
+      "block": "v_slab_compat:immersiveengineering/hempcrete_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=north,vertical=single]"
+    },
+    {
+      "char": "g",
+      "block": "refurbished_furniture:dark_oak_drawer[left=true,open=false,right=false,facing=east]",
+      "loot": "createcities:multi_filmworkstower_4/floor5/dark_oak_drawer"
+    },
+    {
+      "char": "h",
+      "block": "interiors:kelp_floor_chair[waterlogged=false,armrests=both,facing=east,cropped_back=false]"
+    },
+    {
+      "char": "i",
+      "block": "refurbished_furniture:dark_oak_desk[left=true,right=true,facing=east]"
+    },
+    {
+      "char": "j",
+      "block": "refurbished_furniture:dark_oak_drawer[left=false,open=false,right=true,facing=east]",
+      "loot": "createcities:multi_filmworkstower_4/floor5/dark_oak_drawer"
+    },
+    {
+      "char": "k",
+      "block": "quark:dark_oak_bookshelf"
+    },
+    {
+      "char": "l",
+      "block": "quark:gray_framed_glass"
+    },
+    {
+      "char": "m",
+      "block": "moa_decor_science:libroabierto[facing=west]"
+    },
+    {
+      "char": "n",
+      "block": "zombie_extreme:computer_monitor[facing=west]"
+    },
+    {
+      "char": "o",
+      "block": "embellishcraft:andesite_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "p",
+      "block": "moa_decor_science:libros[facing=north]"
+    },
+    {
+      "char": "q",
+      "block": "moa_decor_science:librosapilados[facing=west]"
+    },
+    {
+      "char": "r",
+      "block": "embellishcraft:polished_basalt_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "s",
+      "block": "simplylight:illuminant_slab[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "t",
+      "block": "minecraft:polished_deepslate"
+    }
+  ]
+}

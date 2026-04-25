@@ -1,0 +1,101 @@
+{
+  "name": "multi_terraceplaza_15_floor4_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "buildersdelight:oak_slab_6[type=top,waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "create:limestone_pillar[axis=y]"
+    },
+    {
+      "char": "c",
+      "block": "buildersdelight:dark_oak_planks_3"
+    },
+    {
+      "char": "d",
+      "block": "buildersdelight:industrial_flat_7[waterlogged=false,facing=south,face=wall,lit=true]"
+    },
+    {
+      "char": "e",
+      "block": "buildersdelight:industrial_flat_7[waterlogged=false,facing=south,face=wall,lit=false]"
+    },
+    {
+      "char": "f",
+      "block": "create:polished_cut_diorite_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "create:polished_cut_diorite"
+    },
+    {
+      "char": "h",
+      "block": "embellishcraft:beige_wallpaper"
+    },
+    {
+      "char": "i",
+      "block": "apocalypsenow:trashbag"
+    },
+    {
+      "char": "j",
+      "block": "zombie_extreme:empty_cans[facing=west]"
+    },
+    {
+      "char": "k",
+      "block": "farmersdelight:rice_bag"
+    },
+    {
+      "char": "l",
+      "block": "farmersdelight:straw_bale[axis=y]"
+    },
+    {
+      "char": "m",
+      "block": "createdeco:industrial_iron_catwalk[waterlogged=false,bottom=false]"
+    },
+    {
+      "char": "n",
+      "block": "biomesoplenty:fir_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "buildersdelight:glass_1"
+    },
+    {
+      "char": "p",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=top,powered=false,open=false,facing=north]"
+    },
+    {
+      "char": "q",
+      "block": "farmersdelight:straw_bale[axis=x]"
+    },
+    {
+      "char": "r",
+      "block": "biomesoplenty:fir_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "s",
+      "block": "create:horizontal_framed_glass"
+    },
+    {
+      "char": "t",
+      "block": "biomesoplenty:fir_planks"
+    },
+    {
+      "char": "u",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "w",
+      "block": "create:layered_limestone"
+    },
+    {
+      "char": "x",
+      "block": "minecraft:smooth_quartz_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "y",
+      "block": "minecraft:smooth_quartz_slab[type=bottom,waterlogged=false]"
+    }
+  ]
+}

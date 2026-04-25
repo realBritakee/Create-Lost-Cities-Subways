@@ -1,0 +1,177 @@
+{
+  "name": "multi_communitycenter_1_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:polished_paving"
+    },
+    {
+      "char": "b",
+      "block": "create:cut_calcite"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:birch_stairs[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "d",
+      "block": "redeco:red_fluffy_carpet[waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "another_furniture:dark_oak_chair[variant=6,waterlogged=false,facing=west,tucked=false]"
+    },
+    {
+      "char": "f",
+      "block": "another_furniture:dark_oak_chair[variant=6,waterlogged=false,facing=south,tucked=false]"
+    },
+    {
+      "char": "g",
+      "block": "create:white_seat[waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "another_furniture:dark_oak_chair[variant=6,waterlogged=false,facing=east,tucked=false]"
+    },
+    {
+      "char": "i",
+      "block": "another_furniture:dark_oak_table[leg_2=false,waterlogged=false,leg_4=true,leg_1=true,facing=east,update=false,leg_3=false]"
+    },
+    {
+      "char": "j",
+      "block": "another_furniture:dark_oak_table[leg_2=false,waterlogged=false,leg_4=true,leg_1=true,facing=west,update=false,leg_3=false]"
+    },
+    {
+      "char": "k",
+      "block": "another_furniture:dark_oak_table[leg_2=true,waterlogged=false,leg_4=false,leg_1=false,facing=east,update=false,leg_3=true]"
+    },
+    {
+      "char": "l",
+      "block": "another_furniture:dark_oak_table[leg_2=true,waterlogged=false,leg_4=false,leg_1=false,facing=west,update=false,leg_3=true]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:birch_planks"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:white_concrete"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:gray_wool"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:stripped_birch_log[axis=z]"
+    },
+    {
+      "char": "s",
+      "block": "minecraft:heavy_weighted_pressure_plate[power=0]"
+    },
+    {
+      "char": "t",
+      "block": "minecraft:stripped_dark_oak_log[axis=y]"
+    },
+    {
+      "char": "u",
+      "block": "minecraft:bookshelf"
+    },
+    {
+      "char": "w",
+      "block": "create:framed_glass"
+    },
+    {
+      "char": "x",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "y",
+      "block": "refueled:post[post_type=middle,facing=east]"
+    },
+    {
+      "char": "A",
+      "block": "redeco:light_gray_cushion[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "B",
+      "block": "create:vertical_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "C",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "D",
+      "block": "minecraft:lantern[waterlogged=false,hanging=true]"
+    },
+    {
+      "char": "E",
+      "block": "create:dark_oak_window"
+    },
+    {
+      "char": "F",
+      "block": "minecraft:soul_lantern[waterlogged=false,hanging=false]"
+    },
+    {
+      "char": "I",
+      "block": "minecraft:soul_torch"
+    },
+    {
+      "char": "J",
+      "block": "minecraft:end_rod[facing=up]"
+    },
+    {
+      "char": "K",
+      "block": "minecraft:brewing_stand[has_bottle_2=false,has_bottle_0=false,has_bottle_1=false]"
+    },
+    {
+      "char": "L",
+      "block": "minecraft:redstone_torch[lit=true]"
+    },
+    {
+      "char": "M",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "N",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "O",
+      "block": "minecraft:chain[waterlogged=false,axis=y]"
+    },
+    {
+      "char": "P",
+      "block": "minecraft:dark_oak_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "Q",
+      "block": "minecraft:dead_bush"
+    },
+    {
+      "char": "R",
+      "block": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "S",
+      "block": "create:vertical_framed_glass"
+    },
+    {
+      "char": "T",
+      "block": "create:cut_calcite_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "U",
+      "block": "minecraft:birch_slab[type=top,waterlogged=false]"
+    }
+  ]
+}

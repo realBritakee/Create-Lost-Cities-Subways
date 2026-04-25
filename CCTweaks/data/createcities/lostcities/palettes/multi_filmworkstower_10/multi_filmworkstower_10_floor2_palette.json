@@ -1,0 +1,112 @@
+{
+  "name": "multi_filmworkstower_10_floor2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "quark:calcite_pillar[axis=y]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:dark_oak_planks"
+    },
+    {
+      "char": "d",
+      "block": "buildersdelight:oak_planks_1"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:oak_planks"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:raw_gold_block"
+    },
+    {
+      "char": "g",
+      "block": "embellishcraft:gray_couch[waterlogged=false,right_end=false,facing=east,shape=straight,left_end=true]"
+    },
+    {
+      "char": "h",
+      "block": "embellishcraft:gray_couch[waterlogged=false,right_end=false,facing=east,shape=straight,left_end=false]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "j",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:polished_deepslate_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:polished_deepslate_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:polished_deepslate_stairs[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "n",
+      "block": "redeco:dark_oak_bench[waterlogged=false,upholstery=none,facing=north]"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:dark_oak_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:polished_deepslate_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "q",
+      "block": "moa_decor_art:premiooscar[facing=south]"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:polished_deepslate_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "s",
+      "block": "minecraft:note_block[powered=false,instrument=harp,note=0]"
+    },
+    {
+      "char": "t",
+      "block": "create:display_board[waterlogged=false,up=true,facing=south,down=false]"
+    },
+    {
+      "char": "u",
+      "block": "moa_decor_art:lienzo[facing=south]"
+    },
+    {
+      "char": "w",
+      "block": "minecraft:note_block[powered=false,instrument=bass,note=0]"
+    },
+    {
+      "char": "x",
+      "block": "create:display_board[waterlogged=false,up=true,facing=south,down=true]"
+    },
+    {
+      "char": "y",
+      "block": "quark:iron_rod[connected=true,facing=down]"
+    },
+    {
+      "char": "A",
+      "block": "create:display_board[waterlogged=false,up=false,facing=south,down=true]"
+    },
+    {
+      "char": "B",
+      "block": "create:shaft[waterlogged=false,axis=y]",
+      "tag": {
+        "id": "create:simple_kinetic"
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "building_residentialcpart2_ground_palette_180",
+  "palette": [
+    {
+      "char": "a",
+      "block": "quark:paper_wall[waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "create:dark_oak_window_pane[waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "create:framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "quark:paper_wall_big[waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:gray_carpet"
+    }
+  ]
+}

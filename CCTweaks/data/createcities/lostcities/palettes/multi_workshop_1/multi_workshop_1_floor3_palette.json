@@ -1,0 +1,135 @@
+{
+  "name": "multi_workshop_1_floor3_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "b",
+      "block": "apocalypsenow:concrete_bricks"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:stone_slab[type=double,waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "biomesoplenty:black_sandstone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "biomesoplenty:black_sandstone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "create:andesite_bars[waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:cauldron"
+    },
+    {
+      "char": "i",
+      "block": "embellishcraft:basalt_button[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "j",
+      "block": "embellishcraft:basalt_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "k",
+      "block": "apocalypsenow:pile_of_tires[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "l",
+      "block": "biomesoplenty:hellbark_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:gray_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:iron_block"
+    },
+    {
+      "char": "o",
+      "block": "apocalypsenow:gas_canister[facing=north]"
+    },
+    {
+      "char": "p",
+      "block": "apocalypsenow:trashcan_1[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "q",
+      "block": "create:depot[waterlogged=false]"
+    },
+    {
+      "char": "r",
+      "block": "immersiveengineering:razor_wire[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "s",
+      "block": "minecraft:stone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "t",
+      "block": "v_slab_compat:createdeco/corner_pearl_brick_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "u",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "w",
+      "block": "create:deployer[axis_along_first=true,facing=down]",
+      "tag": {
+        "id": "create:deployer"
+      }
+    },
+    {
+      "char": "x",
+      "block": "create:mechanical_press[facing=east]",
+      "tag": {
+        "id": "create:mechanical_press"
+      }
+    },
+    {
+      "char": "y",
+      "block": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "A",
+      "block": "buildersdelight:industrial_flat_2[state=off,waterlogged=false,facing=south,face=ceiling]"
+    },
+    {
+      "char": "B",
+      "block": "biomesoplenty:stripped_dead_log[axis=x]"
+    },
+    {
+      "char": "C",
+      "block": "embellishcraft:air_duct"
+    },
+    {
+      "char": "D",
+      "block": "embellishcraft:vent_air_duct[facing=south]"
+    },
+    {
+      "char": "E",
+      "block": "embellishcraft:grid_air_duct[facing=down]"
+    },
+    {
+      "char": "F",
+      "block": "buildersdelight:industrial_flat_2[state=off,waterlogged=false,facing=south,face=wall]"
+    },
+    {
+      "char": "I",
+      "block": "buildersdelight:industrial_flat_2[state=on,waterlogged=false,facing=south,face=wall]"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "name": "multi_flatlarge_3_top_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "buildersdelight:spruce_slab_3[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:polished_marble_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "f",
+      "block": "embellishcraft:polished_marble"
+    },
+    {
+      "char": "g",
+      "block": "v_slab_compat:embellishcraft/polished_marble_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "v_slab_compat:embellishcraft/polished_marble_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "v_slab_compat:embellishcraft/polished_marble_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "createdeco:andesite_catwalk_railing[waterlogged=false,west=false,east=false,south=true,north=false]"
+    },
+    {
+      "char": "k",
+      "block": "embellishcraft:polished_marble_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "l",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "m",
+      "block": "createdeco:andesite_mesh_fence[waterlogged=false,up=false]"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]"
+    }
+  ]
+}

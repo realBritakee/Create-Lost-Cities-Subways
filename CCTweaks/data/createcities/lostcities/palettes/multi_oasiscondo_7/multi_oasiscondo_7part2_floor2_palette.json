@@ -1,0 +1,21 @@
+{
+  "name": "multi_oasiscondo_7part2_floor2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "buildersdelight:oak_glass_pane_3[waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:smooth_marble_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:marble_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:gray_stained_glass_pane[waterlogged=false]"
+    }
+  ]
+}

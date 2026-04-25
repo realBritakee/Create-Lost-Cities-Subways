@@ -1,0 +1,37 @@
+{
+  "name": "fountain_deadzone_7_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "biomesoplenty:dead_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "b",
+      "block": "rocks:netherrack_rock[waterlogged=false,variation=small]"
+    },
+    {
+      "char": "c",
+      "block": "rocks:nether_geyser[active=false]"
+    },
+    {
+      "char": "d",
+      "block": "rocks:netherrack_rock[waterlogged=false,variation=tiny]"
+    },
+    {
+      "char": "e",
+      "block": "rocks:netherrack_rock[waterlogged=false,variation=medium]"
+    },
+    {
+      "char": "f",
+      "block": "biomesoplenty:dead_log[axis=y]"
+    },
+    {
+      "char": "g",
+      "block": "biomesoplenty:dead_sapling[stage=1]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:dead_bush"
+    }
+  ]
+}

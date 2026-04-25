@@ -1,0 +1,234 @@
+{
+  "name": "multi_hospitaldamaged_0_base2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "b",
+      "block": "quark:polished_calcite"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:iron_block"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:red_terracotta"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:light_gray_concrete"
+    },
+    {
+      "char": "h",
+      "block": "simplylight:illuminant_block[on=false]"
+    },
+    {
+      "char": "i",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:illuminant_block_on[on=false]"
+        },
+        {
+          "random": 42,
+          "block": "simplylight:illuminant_block_on[on=true]"
+        }
+      ]
+    },
+    {
+      "char": "j",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=south]",
+      "loot": "createcities:multi_hospitaldamaged_0/base2/white_kitchen_drawer"
+    },
+    {
+      "char": "k",
+      "block": "refurbished_furniture:white_kitchen_drawer[open=false,facing=north]",
+      "loot": "createcities:multi_hospitaldamaged_0/base2/white_kitchen_drawer"
+    },
+    {
+      "char": "l",
+      "block": "create:encased_chain_drive[axis_along_first=false,part=start,axis=z]"
+    },
+    {
+      "char": "m",
+      "block": "quark:quartz_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "n",
+      "block": "create:deployer[axis_along_first=true,facing=south]",
+      "tag": {
+        "id": "create:deployer"
+      }
+    },
+    {
+      "char": "o",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "p",
+      "block": "moa_decor_science:lectordesignosvitales[facing=east]"
+    },
+    {
+      "char": "q",
+      "block": "create:sequenced_gearshift[state=0,axis=x,vertical=true]"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:white_concrete"
+    },
+    {
+      "char": "s",
+      "block": "minecraft:quartz_stairs[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "t",
+      "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "u",
+      "block": "minecraft:command_block[facing=up,conditional=false]",
+      "tag": {
+        "conditionMet": 1,
+        "auto": 1,
+        "Command": "spawnTybergheinNPC"
+      }
+    },
+    {
+      "char": "w",
+      "block": "create:contraption_controls[waterlogged=false,open=false,virtual=false,facing=east]",
+      "tag": {
+        "id": "create:contraption_controls"
+      }
+    },
+    {
+      "char": "x",
+      "block": "create:basin[facing=down]"
+    },
+    {
+      "char": "y",
+      "block": "zombie_extreme:iron_table[facing=north]"
+    },
+    {
+      "char": "A",
+      "block": "moa_decor_science:suerogris[facing=east]"
+    },
+    {
+      "char": "B",
+      "block": "quark:quartz_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "C",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=north]",
+      "loot": "createcities:multi_hospitaldamaged_0/base2/white_kitchen_drawer"
+    },
+    {
+      "char": "D",
+      "block": "refurbished_furniture:white_kitchen_drawer[open=false,facing=south]",
+      "loot": "createcities:multi_hospitaldamaged_0/base2/white_kitchen_drawer"
+    },
+    {
+      "char": "E",
+      "block": "simplylight:illuminant_panel[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "F",
+      "block": "create:brown_toolbox[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "I",
+      "block": "moa_decor_science:jeringa[facing=south]"
+    },
+    {
+      "char": "J",
+      "block": "create:encased_chain_drive[axis_along_first=false,part=middle,axis=z]"
+    },
+    {
+      "char": "K",
+      "block": "create:piston_extension_pole[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "L",
+      "block": "buildersdelight:laboratory_3[axis=x]"
+    },
+    {
+      "char": "M",
+      "block": "createdeco:decal_electrical[facing=east,face=wall]"
+    },
+    {
+      "char": "N",
+      "block": "quark:blaze_lantern"
+    },
+    {
+      "char": "O",
+      "block": "create:mechanical_arm[ceiling=false]",
+      "tag": {
+        "id": "create:mechanical_arm"
+      }
+    },
+    {
+      "char": "P",
+      "block": "create:mechanical_saw[axis_along_first=true,facing=south,flipped=false]"
+    },
+    {
+      "char": "Q",
+      "block": "horror_element_mod:blood_6[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "R",
+      "block": "minecraft:detector_rail[waterlogged=false,powered=false,shape=east_west]"
+    },
+    {
+      "char": "S",
+      "block": "minecraft:rail[waterlogged=false,shape=east_west]"
+    },
+    {
+      "char": "T",
+      "block": "comforts:sleeping_bag_red[waterlogged=false,occupied=false,part=head,facing=west]",
+      "tag": {
+        "id": "comforts:sleeping_bag"
+      }
+    },
+    {
+      "char": "U",
+      "block": "comforts:sleeping_bag_red[waterlogged=false,occupied=false,part=foot,facing=west]",
+      "tag": {
+        "id": "comforts:sleeping_bag"
+      }
+    },
+    {
+      "char": "V",
+      "block": "horror_element_mod:rotten_body[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "W",
+      "block": "horror_element_mod:blood_4[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "X",
+      "block": "horror_element_mod:blood_1[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "Y",
+      "block": "createdeco:decal_warning[facing=east,face=wall]"
+    },
+    {
+      "char": "Z",
+      "block": "moa_decor_science:tubosensayorojo[facing=north]"
+    },
+    {
+      "char": "0",
+      "block": "moa_decor_science:microscopio[facing=north]"
+    }
+  ]
+}

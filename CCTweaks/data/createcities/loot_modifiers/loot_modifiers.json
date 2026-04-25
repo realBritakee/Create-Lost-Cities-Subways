@@ -1,0 +1,3543 @@
+{
+  "type": "fancytrinkets:trinket_loot",
+  "chance": 0.0,
+  "conditions": [
+    {
+      "condition": "minecraft:any_of",
+      "terms": [
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_residentiala/ground/dark_oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/fountain/ambulance/dead_body"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/front_suburb_residential/3/trashcann"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/street_highrise_office_all/police/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/front_highrise_office/vending/porpsi_vending_machine"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/front_highrise_office/vending/coke_vending_machine"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/scattered_cabin_1/floor1/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/scattered_cabin_2/floor1/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/scattered_treehouse_1/floor1/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/scattered_hideout_1/floor1/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_cabin1_1/floor1/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_cabin2_0/floor1/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_cabin2_1/floor1/light_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_cabin2_1/floor1/brown_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_cabin3_1/floor1/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_campsite1_0/floor1/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_farmhouse1_4/floor2/dark_oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_planecrash1_4/floor1/dark_oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_planecrash1_4/floor1/dead_body"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/scattered_foodtruck_1/floor1/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/scattered_foodtruck_1/floor1/cyan_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/scattered_foodtruck_1/floor1/cyan_cooler"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_residentiala/ground/light_gray_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_residentiala/ground/light_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_residentiala/ground/oak_crate"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_residentiala/ground/stripped_dark_oak_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_residentiala/floor1/dark_oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_residentiala/floor1/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_residentialb/ground/dark_oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_residentialb/ground/gray_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_residentialb/ground/light_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_residentialb/ground/oak_crate"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_residentialb/floor1/dark_oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_residentialb/floor1/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_residentialb/floor1/stripped_dark_oak_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_residentialb/floor1/brown_cooler"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_residentialc/ground/dark_oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_residentialc/ground/dark_oak_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_residentialc/ground/light_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_residentialc/ground/oak_crate"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_residentialc/ground/stripped_dark_oak_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_residentialc/ground/stripped_dark_oak_bedside_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_residentialc/floor1/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_residentiald/ground/dark_oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_residentiald/ground/light_gray_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_residentiald/ground/light_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_residentiald/ground/oak_crate"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_residentiald/ground/stripped_dark_oak_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_residentiald/floor1/safe"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_residentiald/floor2/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_residentiald/floor2/safe"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_residentiale_0/ground/dark_oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_residentiale_0/ground/light_gray_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_residentiale_0/ground/light_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_residentiale_0/ground/stripped_dark_oak_bedside_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_residentiale_0/ground/oak_crate"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_residentiale_0/floor1/stripped_dark_oak_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_residentiale_1/ground/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_residentialf_0/ground/oak_crate"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_residentialf_0/ground/light_gray_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_residentialf_0/ground/light_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_residentialf_1/ground/dark_oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_residentialf_1/ground/stripped_dark_oak_desk_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_residentialf_1/floor1/safe"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_residentialf_0/floor1/stripped_dark_oak_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_residentialsurvivor_0/ground/oak_crate"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_residentialsurvivor_0/ground/light_gray_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_residentialsurvivor_0/ground/fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_residentialsurvivor_0/ground/dark_oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_residentialsurvivor_1/ground/stripped_dark_oak_desk_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_residentialsurvivor_1/ground/safe"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_residentialsurvivor_1/ground/stripped_dark_oak_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_residentialsurvivor_1/floor1/medical_storage"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_residentialsurvivor_1/base1/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_policestation_0/ground/iron_locker"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_policestation_1/base1/safe"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_policestation_1/base1/iron_locker"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_policestation_1/base1/oak_storage_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_policestation_1/base1/metelshelvesfour"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_policestation_1/ground/medical_storage"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_polyclinic_0/ground/market_shelves"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_polyclinic_0/ground/oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_polyclinic_1/ground/market_shelves"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_polyclinic_1/ground/red_cooler"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_polyclinic_1/ground/oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_communitycenter_0/ground/oak_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_communitycenter_2/ground/birch_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_communitycenter_5/ground/birch_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_communitycenter_7/ground/light_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_communitycenter_7/ground/oak_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_communitycenter_8/ground/porpsi_vending_machine"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_communitycenter_8/ground/coke_vending_machine"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_gasstation/ground/marketfridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_gasstation/ground/market_shelves"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_gasstation/ground/large_shelves_fill"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_gasstation/ground/yellow_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_gasstation/ground/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_policeoffice1/base2/large_shelves_fill"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_policeoffice1/base2/iron_locker"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_policeoffice1/base2/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_policeoffice1/base2/oak_storage_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_policeoffice1/base1/safe"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_policeoffice1/ground/medical_storage"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_policeoffice1/floor1/oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_policeoffice1/floor1/light_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_policeoffice1/floor1/oak_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_policeoffice1/floor2/oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_policeoffice1/floor2/light_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_policeoffice1/floor2/oak_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_policeoffice1/floor3/iron_locker"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office1a/ground/spruce_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office1a/floor1/spruce_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office1a/floor1/wall_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office1a/floor3/spruce_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office1a/floor3/wall_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office1a/floor1/light_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office1a/floor1/spruce_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office1a/top/spruce_crate"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office1b/base1/metalshelvesone"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office1b/base1/safe"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office1b/base1/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office1b/ground/dark_oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office1b/floor1/dark_oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office1b/floor1/wall_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office1b/floor3/dark_oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office1b/floor3/wall_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office1b/floor1/dark_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office1b/floor1/black_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office1b/top/dark_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office2a/floor1/dark_oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office2a/floor1/dark_oak_storage_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office2a/floor1/dark_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office2a/floor1/dark_oak_kitchen_storage_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office2a/floor2/dark_oak_crate"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office2a/floor2/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office2a/floor3/dark_oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office2a/floor3/coke_vending_machine"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office2a/top/stripped_dark_oak_desk_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office2a/top/safe"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office2b/base1/oak_crate"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office2b/floor1/stripped_dark_oak_desk_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office2b/floor1/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office2b/floor1/light_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office2b/floor2/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office2b/floor3/dark_oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office2b/top/stripped_dark_oak_desk_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office3a/ground/large_shelves_fill"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office3a/ground/market_shelves"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office3a/ground/marketfridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office3a/ground/ice"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office3a/ground/coke_vending_machine"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office3a/ground/porpsi_vending_machine"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office3a/ground/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office3a/floor3/oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office3a/floor4/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office3a/floor3/dark_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office3a/floor3/black_kitchen_storage_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office3a/floor3/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office3a/top/iron_locker"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office3b/ground/vending_machine"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office3b/floor1/oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office3b/floor2/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office3b/floor1/light_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office3b/floor1/oak_kitchen_storage_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office3b/floor1/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office3b/floor3/oak_crate"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office3b/floor3/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office3b/top/safe"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office3b/top/oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office3c/ground/dark_oak_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office3c/ground/dark_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office3c/ground/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office3c/floor1/dark_oak_storage_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office3c/floor3/wall_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office3c/floor2/dark_oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office3c/floor4/dark_oak_crate"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office3c/top/safe"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office3c/top/dark_oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office4/base2/stripped_spruce_desk_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/dead/body/stripped_spruce_desk_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office4/floor2/spruce_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office4/floor2/light_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office5/floor1/dark_oak_storage_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office5/floor2/dark_oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office5/floor3/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office5/floor2/dark_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office5/floor2/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office5/floor4/safe"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_officebank/base2/safe"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_officebank/base2/cyan_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office5/floor2/spruce_storage_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_officebank/floor2/stripped_spruce_desk_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_officebank/top/spruce_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_officebank/top/iron_locker"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_workshop_0/base2/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_workshop_1/ground/iron_locker"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_workshop_0/floor1/light_gray_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_workshop_0/floor2/light_gray_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_workshop_0/floor3/light_gray_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_workshop_0/top/spruce_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_workshop_1/top/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_workshop_1/base2/iron_locker"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_officethefirst_0/base4/ironcrate"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_officethefirst_1/base4/corpsesack"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_officethefirst_3/base4/oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_officethefirst_0/base4/oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_officethefirst_0/base4/iron_locker"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_officethefirst_0/base4/tool_box"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_officethefirst_2/base4/safe"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_officethefirst_1/ground/cyan_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_officethefirst_0/floor2/dark_oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_officethefirst_0/floor3/dark_oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_officethefirst_1/floor3/dark_oak_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_officethefirst_3/floor6/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_officethefirst_2/floor6/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_officethefirst_1/floor6/dark_oak_kitchen_storage_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_officethefirst_1/floor6/dark_oak_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_officethefirst_1/floor7/dark_oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_officethefirst_1/floor8/iron_locker"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_officethefirst_3/floor8/metalshelvesone"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_officethefirst_1/floor11/dark_oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_filmworkstower_0/base2/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_filmworkstower_1/base2/dark_oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_filmworkstower_1/base2/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_filmworkstower_2/base2/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_filmworkstower_3/base2/dark_oak_crate"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_filmworkstower_6/base2/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_filmworkstower_4/base2/dark_oak_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_filmworkstower_8/base2/marketfridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_filmworkstower_8/base2/coke_vending_machine"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_filmworkstower_8/base2/porpsi_vending_machine"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_filmworkstower_8/base2/dark_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_filmworkstower_8/base2/dead_body"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_filmworkstower_12/base2/dark_oak_storage_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_filmworkstower_12/base2/medical_storage"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_filmworkstower_12/base2/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_filmworkstower_20/base2/market_shelves"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_filmworkstower_17/base3/dead_body"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_filmworkstower_18/base3/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_filmworkstower_13/base2/dark_oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_filmworkstower_13/base2/iron_locker"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_filmworkstower_13/base2/safe"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_filmworkstower_1/ground/dark_oak_storage_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_filmworkstower_5/floor2/dark_oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_filmworkstower_4/floor4/dark_oak_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_filmworkstower_4/floor4/dark_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_filmworkstower_4/floor4/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_filmworkstower_4/floor5/dark_oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_filmworkstower_4/floor5/black_kitchen_storage_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_filmworkstower_4/floor5/dark_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_filmworkstower_4/floor5/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_filmworkstower_4/floor5/dark_oak_crate"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_filmworkstower_4/floor8/dark_oak_crate"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_filmworkstower_4/floor8/dark_oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_filmworkstower_4/floor9/dark_oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_filmworkstower_5/floor11/magazine_boxes"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_filmworkstower_5/floor11/dark_oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_filmworkstower_5/floor11/dead_body"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_filmworkstower_5/floor11/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_filmworkstower_4/top/safe"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_filmworkstower_4/top/dark_oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_timbertower_0/ground/iron_locker"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_timbertower_0/ground/spruce_crate"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_timbertower_0/ground/medical_storage"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_timbertower_0/ground/cyan_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_timbertower_1/floor3/oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_timbertower_8/floor3/cyan_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_timbertower_5/floor3/light_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_timbertower_7/floor3/oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_timbertower_7/floor3/safe"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_timbertower_7/floor3/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_timbertower_7/floor3/dead_body"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_timbertower_3/floor6/light_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_timbertower_7/floor6/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_timbertower_4/floor6/cyan_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_timbertower_4/floor6/oak_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_timbertower_4/floor7/spruce_crate"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_timbertower_5/floor9/oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_timbertower_3/floor10/oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_timbertower_3/floor11/spruce_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_timbertower_3/floor11/cyan_cooler"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_timbertower_4/floor13/iron_locker"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_timbertower_1/floor14/orange_cooler"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_timbertower_4/floor14/medical_storage"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_courtyardofficetower_14/base1/iron_locker"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_courtyardofficetower_6/floor2/spruce_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_courtyardofficetower_6/floor4/birch_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_courtyardofficetower_9/floor4/spruce_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_courtyardofficetower_9/floor4/light_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_courtyardofficetower_9/floor5/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_courtyardofficetower_10/floor5/magazine_boxes"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_courtyardofficetower_10/floor5/medicine_boxes"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_courtyardofficetower_10/floor5/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_courtyardofficetower_6/floor7/dead_body"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_courtyardofficetower_6/floor8/spruce_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_courtyardofficetower_9/floor8/spruce_kitchen_storage_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_courtyardofficetower_6/floor13/spruce_crate"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_courtyardofficetower_6/floor15/spruce_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_courtyardofficetower_6/floor17/medicine_boxes"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_courtyardofficetower_6/floor17/magazine_boxes"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_courtyardofficetower_6/floor17/dead_body"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_courtyardofficetower_2/floor15/spruce_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_courtyardofficetower_2/floor15/safe"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_courtyardofficetower_2/floor15/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_courtyardofficetower_6/floor18/light_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_courtyardofficetower_6/floor18/dark_oak_storage_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_courtyardofficetower_6/floor18/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hotela/base2/dark_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hotela/base2/spruce_storage_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hotela/base2/ice"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hotela/base2/spruce_crate"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hotela/base2/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hotela/floor1/spruce_storage_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hotela/floor2/spruce_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hotela/floor2/light_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hotela/floor2/spruce_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hotela/floor2/spruce_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hotela/floor2/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hotela/floor2/dead_body"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hotelb/ground/dark_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hotelb/ground/black_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hotelb/ground/dark_oak_crate"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hotelb/ground/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hotelb/floor2/dark_oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hotelb/floor3/dark_oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hotelb/floor3/dark_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hotelb/floor3/dark_oak_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hotelb/floor3/dark_oak_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hotelb/floor3/safe"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hotelb/floor3/stripped_dark_oak_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hotelb/floor3/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hotelb/top/dead_body"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hotelc/base2/mechanics_tool_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hotelc/floor2/dark_oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hotelc/floor2/light_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hotelc/floor2/gray_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hotelc/floor2/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hotelc/top/dark_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hotelc/top/dark_oak_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hotelc/top/dark_oak_kitchen_storage_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hotelc/top/dark_oak_crate"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hotelc/top/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hoteld/base2/dark_oak_kitchen_storage_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hoteld/base2/ice"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hoteld/base2/dark_oak_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hoteld/base2/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hoteld/floor1/dark_oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hoteld/floor1/dark_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hoteld/floor1/spruce_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hoteld/floor1/dark_oak_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hoteld/floor1/cyan_cooler"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hoteld/floor1/safe"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hoteld/floor1/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hoteld/top/iron_locker"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hoteld/top/medical_storage"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hoteld/top/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_premiumclothstore/base1/dark_oak_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_premiumclothstore/base1/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_gasstation_0/ground/marketfridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_gasstation_0/ground/medical_storage"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_gasstation_0/ground/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_gasstation_1/ground/market_shelves"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_gasstation_1/ground/large_shelves_fill"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_gasstation_1/ground/red_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_gasstation_1/ground/porpsi_vending_machine"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_gasstation_1/ground/coke_vending_machine"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_gasstation_1/ground/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_gallery_5/floor1/purpur_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_gallery_4/floor1/nether_brick_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_gallery_7/base2/spruce_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_gallery_9/base2/iron_locker"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_gallery_9/base2/brown_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_sunkenclub_2/base1/spruce_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_sunkenclub_8/base1/porpsi_vending_machine"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_sunkenclub_8/base1/coke_vending_machine"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_sunkenclub_8/base1/light_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_sunkenclub_8/base1/spruce_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_sunkenclub_8/base1/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_sunkenclub_1/base2/spruce_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_5/base2/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_0/base2/dead_body"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_1/base1/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_2/base2/dark_oak_kitchen_storage_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_8/base2/large_shelves_fill"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_8/base2/market_shelves"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_8/base2/marketfridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_8/base2/ice"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_8/base2/coke_vending_machine"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_8/base2/porpsi_vending_machine"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_8/base2/cyan_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_8/base2/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_6/floor2/spruce_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_6/floor2/birch_kitchen_storage_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_6/floor2/safe"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_6/floor2/gray_cooler"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_6/floor2/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_16/floor5/iron_locker"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_16/floor5/oak_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_6/floor5/spruce_storage_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_8/floor5/birch_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_8/floor5/safe"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_8/floor5/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_6/floor9/cyan_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_6/floor9/ice"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_6/floor9/marketfridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_6/floor9/light_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_6/floor9/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_16/floor9/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_16/floor13/birch_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_16/floor13/safe"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_16/floor13/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_6/floor14/brown_cooler"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_6/floor14/dark_oak_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_6/floor14/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_6/floor16/light_gray_cooler"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_6/floor16/medical_storage"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_6/floor16/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_6/floor18/spruce_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_6/floor18/spruce_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_6/floor18/safe"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_6/floor18/labetosc"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_6/floor18/light_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_6/floor18/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_6/floor20/spruce_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_6/floor20/magazine_boxes"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_6/floor20/light_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_6/floor20/safe"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_6/floor20/dead_body"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_6/floor20/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_6/floor23/spruce_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_6/floor23/light_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_6/floor24/iron_locker"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_6/floor24/labetosc"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_6/floor26/dark_oak_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_6/floor26/ice"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_6/floor26/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_casino_9/base9/safe"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_casino_6/base9/safe"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_casino_2/base9/iron_locker"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_casino_2/base9/metalshelvesfive"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_casino_2/base9/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_casino_2/base9/brown_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_casino_5/base8/ice"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_casino_3/base1/medical_storage"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_casino_3/base8/medical_storage"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_casino_7/base7/iron_locker"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_casino_2/base7/dark_oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_casino_2/base7/safe"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_casino_2/base7/brown_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_casino_2/base7/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_casino_8/base6/dark_oak_storage_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_casino_5/base2/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_casino_7/floor6/dark_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_casino_7/floor6/dark_oak_storage_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_casino_7/floor6/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_casino_2/floor6/medical_storage"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_casino_2/floor8/metelshelvesfour"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_casino_2/floor8/safe"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_casino_2/floor8/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_casino_3/floor10/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_casino_6/floor16/dark_oak_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_casino_6/floor16/dark_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_casino_6/floor16/ice"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_casino_6/floor16/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_casino_2/floor18/dark_oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_casino_2/floor18/safe"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_casino_2/floor18/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_casino_2/floor18/dark_oak_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_casino_2/floor18/dark_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_casino_7/floor22/dark_oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_casino_6/floor23/dark_oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_casino_6/floor22/dark_oak_kitchen_storage_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_casino_6/floor22/dark_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_flowershop/ground/jungle_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_flowershop/ground/cherry_crate"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_flowershop/ground/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_restaurantsushi/ground/birch_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_restaurantsushi/ground/light_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_restaurantsushi/ground/birch_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_restaurantsushi/ground/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_fastfood/ground/dark_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_fastfood/ground/dark_oak_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_fastfood/ground/ice"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_fastfood/ground/wall_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_fastfood/ground/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_fastfood/ground/dark_oak_storage_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_cafe_3/ground/dark_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_cafe_3/ground/dark_oak_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_cafe_3/ground/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_cafe_2/ground/dark_oak_storage_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_cafe_2/floor1/dark_oak_crate"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_gunstore_3/base1/dark_oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_gunstore_3/base1/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_gunstore_2/base1/dark_oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_gunstore_2/base1/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_gunstore_1/base1/metal_shelvels_two"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_gunstore_0/base1/safe"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_4/ground/stripped_spruce_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_4/ground/spruce_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_4/ground/dark_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_11/ground/spruce_crate"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_4/ground/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_11/ground/stripped_dark_oak_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_3/ground/ice"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_3/ground/light_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_3/ground/spruce_crate"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_3/ground/brown_cooler"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_23/ground/market_shelves"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_23/ground/white_kitchen_storage_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_23/ground/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_30/ground/white_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_30/ground/medical_storage"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_31/ground/white_cooler"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_31/ground/lootr_chest_type_single_waterlogged_false_facing_north"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_31/ground/mangrove_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_31/ground/dark_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_31/ground/ice"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_31/ground/lootr_chest_type_single_waterlogged_false_facing_south"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_31/ground/lootr_chest_type_single_waterlogged_false_facing_east"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_24/ground/wall_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_25/ground/dark_oak_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_25/ground/light_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_25/ground/lootr_chest_type_single_waterlogged_false_facing_south"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_3/floor1/oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_10/floor1/oak_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_3/floor1/birch_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_10/floor2/birch_crate"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_2/floor1/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_2/floor1/oak_crate"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_2/floor1/birch_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_1/floor1/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_22/floor1/oak_crate"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_22/floor1/safe"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_30/floor1/metalshelvesfive"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_31/floor1/safe"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_31/floor1/dark_oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_24/floor2/dark_oak_crate"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_32/floor1/dark_oak_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_3/base2/large_shelves_fill"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_2/base2/wall_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_2/base2/dark_oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_1/base2/oak_crate"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_31/base2/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_32/base2/lootr_chest_type_single_waterlogged_false_facing_north"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_32/base2/lootr_chest_type_single_waterlogged_false_facing_west"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_33/base2/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_34/base2/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_24/base2/market_shelves_waterlogged_false_facing_west"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_24/base2/market_shelves_waterlogged_false_facing_south"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_24/base2/market_shelves_waterlogged_false_facing_east"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_24/base2/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_25/base2/market_shelves_waterlogged_false_facing_east"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_25/base2/market_shelves_waterlogged_false_facing_north"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_25/base2/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_26/base2/market_shelves_waterlogged_false_facing_east"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_26/base2/market_shelves_waterlogged_false_facing_south"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_26/base2/market_shelves_waterlogged_false_facing_west"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_26/base2/market_shelves_waterlogged_false_facing_north"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_26/base2/lootr_chest_type_single_waterlogged_false_facing_north"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_26/base2/lootr_chest_type_single_waterlogged_false_facing_south"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_26/base2/ice"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_26/base2/marketfridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_19/base2/ice"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_18/base2/coke_vending_machine"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_18/base2/porpsi_vending_machine"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_20/base2/dark_oak_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_20/base2/stripped_dark_oak_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_20/base2/light_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_3/base2/dark_oak_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_3/base2/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_5/base2/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_29/base2/cardboard_box"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_31/base2/safe"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_31/base2/brown_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_28/base2/iron_locker"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_8/floor3/safe"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_22/floor2/cardboard_box"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_8/floor4/dead_body"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_8/floor4/medical_storage"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_8/floor4/safe"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_1/base1/dark_oak_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_6/floor9/dark_oak_kitchen_storage_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office4/base2/dead_body"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmalla/ground/oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmalla/floor1/oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmalla/floor1/light_gray_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmalla/floor1/light_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmalla/floor1/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmalla/floor2/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmallabroken/ground/oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmallabroken/top/oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmallabroken/top/light_gray_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmallabroken/top/light_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmallabroken/top/oak_crate"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmallabroken/top/medical_storage"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmallabroken/top/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmallb/ground/oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmallb/floor1/birch_drawers"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmallb/floor1/birch_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmallb/floor1/light_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmallb/floor1/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmallb/floor2/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmallbbroken/ground/oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmallbbroken/top/birch_drawers"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmallbbroken/top/birch_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmallbbroken/top/light_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmallbbroken/top/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_flatapartment_1/ground/spruce_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_flatapartment_1/floor1/light_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_flatapartment_1/floor1/white_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_flatapartment_1/floor2/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_flatapartment_1/floor2/spruce_crate"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_flatapartment_1/floor1/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_flatapartment_0/floor1/spruce_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_flatapartment_0/floor1/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_flatapartment_0/floor2/magazine_boxes"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_flatapartment_0/floor2/medicine_boxes"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_flatapartment_0/floor2/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_flatmedium_0/ground/spruce_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_flatmedium_0/floor1/light_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_flatmedium_0/floor1/white_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_flatmedium_0/floor1/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_flatmedium_0/floor1/stripped_spruce_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_flatmedium_3/floor2/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_flatmedium_3/floor1/magazine_boxes"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_flatmedium_3/floor1/medicine_boxes"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_flatmedium_3/floor1/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_flatmedium_1/floor2/spruce_crate"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_flatmedium_1/floor3/spruce_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_flatmedium_3/floor4/spruce_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_flatmedium_0/top/spruce_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_taigaresidence_3/ground/stripped_spruce_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_taigaresidence_3/ground/light_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_taigaresidence_3/ground/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_taigaresidence_2/ground/spruce_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_taigaresidence_2/ground/marketfridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_taigaresidence_2/ground/white_cooler"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_taigaresidence_2/ground/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_taigaresidence_2/floor2/iron_locker"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_taigaresidence_0/floor2/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_taigaresidence_0/floor3/stripped_oak_bedside_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_taigaresidence_0/floor3/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_taigaresidence_0/floor3/oak_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_taigaresidence_0/floor3/light_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_taigaresidence_3/floor3/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_taigaresidence_0/floor4/stripped_oak_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_taigaresidence_0/floor4/safe"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_taigaresidence_0/floor4/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_taigaresidence_0/floor5/magazine_boxes"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_taigaresidence_0/floor5/medicine_boxes"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_taigaresidence_0/floor5/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_taigaresidence_0/floor6/stripped_oak_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_taigaresidence_0/floor6/safe"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_taigaresidence_0/floor6/stripped_oak_bedside_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_taigaresidence_3/floor6/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_taigaresidence_0/floor6/oak_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_taigaresidence_0/floor6/light_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_taigaresidence_0/floor6/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_policeapartment_0/ground/iron_locker"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_policeapartment_0/ground/tool_box"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_policeapartment_0/ground/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_policeapartment_1/ground/oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_policeapartment_0/floor2/black_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_policeapartment_0/floor2/dark_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_policeapartment_0/floor2/oak_drawers"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_policeapartment_0/floor2/oak_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_policeapartment_0/floor2/medical_storage"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_policeapartment_0/floor2/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_policeapartment_2/floor2/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_policeapartment_0/floor3/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_policeapartment_2/top/iron_locker"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_policeapartment_2/top/magazine_boxes"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_policeapartment_2/top/tool_box"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_policeapartment_2/top/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/fountain_highrise_residential/ambulance/medical_storage"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_8/base2/iron_locker"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_8/base2/cyan_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_8/base2/safe"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_8/base2/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_15/base2/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_16/ground/oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_12/floor2/spruce_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_6/floor5/iron_locker"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_6/floor5/medical_storage"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_6/floor5/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_2/floor7/medical_storage"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_8/floor7/jungle_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_17/floor7/iron_locker"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_17/floor7/dark_oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_17/floor7/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_8/floor9/iron_locker"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_16/floor11/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_8/floor12/porpsi_vending_machine"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_8/floor12/coke_vending_machine"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_8/floor12/marketfridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_8/floor12/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_11/floor13/market_shelves"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_11/floor13/white_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_11/floor13/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_11/floor13/medical_storage"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_0/floor13/large_shelves_fill"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_10/floor13/large_shelves_fill"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_1/floor13/oak_crate"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_17/floor13/iron_locker"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_8/floor15/oak_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_8/floor15/light_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_8/floor15/white_cooler"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_8/floor15/oak_crate"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_8/floor15/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_8/floor17/iron_locker"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_8/floor17/oak_crate"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_8/floor17/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_1/floor22/oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_6/floor23/stripped_jungle_bedside_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_8/floor25/oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_13/floor25/dark_oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_12/floor25/large_shelves_fill"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_11/floor25/oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_12/floor27/oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_12/floor27/dead_body"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_12/floor27/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_11/floor28/ice"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_11/floor28/oak_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_11/floor28/light_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_11/floor28/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_12/floor28/oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_13/floor28/oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_12/floor30/iron_locker"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_6/floor30/medical_storage"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_oasiscondo_0/floor2/oak_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_oasiscondo_1/floor2/oak_drawers"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_oasiscondo_1/floor2/oak_storage_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_oasiscondo_1/floor2/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_oasiscondo_1/floor2/stripped_oak_crate"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_oasiscondo_1/floor2/oak_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_oasiscondo_1/floor2/light_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_oasiscondo_0/floor2/iron_locker"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_oasiscondo_0/floor2/safe"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_oasiscondo_7/floor2/medical_storage"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_oasiscondo_7/floor2/metalshelvesone"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_oasiscondo_1/floor4/spruce_kitchen_storage_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_oasiscondo_1/floor4/ice"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_oasiscondo_1/floor4/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_oasiscondo_13/floor4/cardboard_box"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_oasiscondo_1/floor9/oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_oasiscondo_2/floor9/ice"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_oasiscondo_2/floor9/marketfridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_oasiscondo_2/floor9/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_oasiscondo_13/floor9/oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_oasiscondo_13/floor9/washing_machine"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_oasiscondo_3/floor10/large_shelves_fill"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_oasiscondo_3/floor10/porpsi_vending_machine"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_oasiscondo_3/floor10/coke_vending_machine"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_oasiscondo_3/floor10/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_oasiscondo_7/top/light_gray_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_oasiscondo_11/top/ice"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_oasiscondo_11/top/dark_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_oasiscondo_11/top/dark_oak_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_oasiscondo_7/top/light_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_oasiscondo_7/floor7/drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_oasiscondo_14/floor7/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_oasiscondo_7/floor6/oak_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmallc/ground/birch_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmallc/ground/porpsi_vending_machine"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmallc/ground/coke_vending_machine"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmallc/ground/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmallc/floor1/light_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmallc/floor1/light_gray_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmallc/floor1/birch_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmallc/floor1/light_gray_kitchen_storage_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmallc/floor1/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmallc/floor1/cardboard_box"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmallc/floor2/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmallc/top/light_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmallc/top/light_gray_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmallc/top/birch_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmallc/top/light_gray_kitchen_storage_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmallc/top/safe"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmalld/ground/jungle_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmalld/ground/porpsi_vending_machine"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmalld/ground/coke_vending_machine"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmalld/ground/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmalld/floor1/light_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmalld/floor1/jungle_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmalld/floor1/jungle_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmalld/floor1/jungle_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmalld/floor1/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmalld/floor2/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_hospitaldamaged_3/ground/medical_storage"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_hospitaldamaged_2/ground/market_shelves"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_hospitaldamaged_1/top/light_gray_kitchen_storage_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_hospitaldamaged_0/base2/white_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_hospitaldamaged_3/base2/birch_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hardwarestorece/ground/large_shelves_fill"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hardwarestorece/ground/cardboard_box"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hardwarestorece/ground/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hardwarestorecedamaged/ground/large_shelves_fill"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hardwarestorecedamaged/ground/cardboard_box"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hardwarestorecedamaged/ground/magazine_boxes"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hardwarestorecedamaged/ground/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hardwarestoreie/ground/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hardwarestoreie/base1/iron_locker"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hardwarestoreie/base2/iron_locker"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_hospitaldamaged_5/ground/medical_storage"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_hospital_1/ground/market_shelves"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_hospital_1/ground/porpsi_vending_machine"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_hospital_1/ground/coke_vending_machine"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_hospital_4/base2/white_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_hospital_4/base2/birch_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_hospital_0/base5/white_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_hospital_2/base4/market_shelves"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_hospital_3/base5/iron_locker"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_clothstore/ground/dark_oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_clothstore/ground/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_communitycenter_7/base1/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/fountain_highrise_residential/bus/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_policeapartment_1/base1/metal_shelvels_two"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_policeapartment_1/base1/oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_4/base2/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_convenientstore_1/ground/marketfridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_convenientstore_1/ground/ice"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_convenientstore_1/ground/market_shelves"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_convenientstore_1/ground/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_convenientstore_3/ground/oak_crate"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_convenientstore_2/ground/metalshelvesone"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_convenientstore_3/ground/dark_oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmallcbroken/ground/birch_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmallcbroken/ground/porpsi_vending_machine"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmallcbroken/ground/coke_vending_machine"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmallcbroken/ground/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmallcbroken/top/light_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmallcbroken/top/light_gray_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmallcbroken/top/birch_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmallcbroken/top/light_gray_kitchen_storage_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_apartmentsmallcbroken/top/safe"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office1b/floor3/dark_oak_storage_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_6/floor26/safe"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_6/floor28/iron_locker"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_workshop_0/top/safe"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_taigaresidence_4/ground/metal_shelves_three"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_office2a/top/medical_storage"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_officebank/ground/spruce_storage_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_officebank/floor1/stripped_spruce_desk_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_courtyardofficetower_9/floor5/medical_storage"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_gallery_0/base2/medical_storage"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_flatmedium_1/floor4/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_flatmedium_0/top/spruce_crate"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_taigaresidence_0/floor5/safe"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_27/base2/ice"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_27/base2/marketfridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_officethefirst_1/floor7/medical_storage"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hotelc/floor1/dark_oak_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hotelc/floor1/light_fridge"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hotelc/floor1/gray_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hotelc/floor1/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_verticalschool_7/floor30/iron_locker"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hotela/floor2/spruce_crate"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_timbertower_1/floor11/spruce_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_timbertower_1/floor11/cyan_cooler"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_timbertower_5/floor7/safe"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/building_hotela/floor2/safe"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_casino_2/floor24/safe"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_6/top/dark_oak_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_6/top/ice"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_thering_6/top/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_oasiscondo_7/floor11/market_shelves"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_hospitaldamaged_0/top/safe"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_hospitaldamaged_0/base1/cyan_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_hospital_5/ground/medical_storage"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_hospital_4/top/safe"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_hospital_2/top/light_gray_kitchen_storage_cabinet"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_hospital_4/base1/cyan_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_10/ground/stripped_dark_oak_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_19/base2/stripped_dark_oak_kitchen_drawer"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_8/floor4/tool_box"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_terraceplaza_32/ground/lootr_chest_type_single_waterlogged_false_facing_east"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_oasiscondo_14/floor3/safe"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_oasiscondo_2/floor6/lootr_chest"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "deceasedcraft:chests/multi_oasiscondo_2/floor6/safe"
+        }
+      ]
+    }
+  ],
+  "looting": 0.0,
+  "max": 1,
+  "maxquality": 10.0,
+  "min": 1,
+  "minquality": 5.0,
+  "tags": [
+    "pistol_ammo_loot",
+    "shotgun_ammo_loot",
+    "rifle_ammo_loot",
+    "sniper_ammo_loot",
+    "special_ammo_loot",
+    "chef_loot",
+    "medic_loot",
+    "miner_loot"
+  ],
+  "trinkets": []
+}

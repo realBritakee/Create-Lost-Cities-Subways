@@ -1,0 +1,73 @@
+{
+  "name": "multi_casino_6_floor17_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "immersiveengineering:slab_sheetmetal_constantan[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "immersiveengineering:sheetmetal_constantan"
+    },
+    {
+      "char": "c",
+      "block": "buildersdelight:dark_oak_glass_8"
+    },
+    {
+      "char": "d",
+      "block": "simplylight:illuminant_brown_block_on[on=true]"
+    },
+    {
+      "char": "e",
+      "block": "buildersdelight:dark_oak_glass_pane_8[waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "cfm:stripped_dark_oak_blinds[open=true,facing=south,extension=true]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:brown_stained_glass"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:brown_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "immersiveengineering:concrete_pillar"
+    },
+    {
+      "char": "j",
+      "block": "buildersdelight:chain_1[waterlogged=false,axis=y]"
+    },
+    {
+      "char": "k",
+      "block": "cfm:stripped_dark_oak_blinds[open=true,facing=west,extension=true]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:dark_oak_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "m",
+      "block": "cfm:stripped_dark_oak_blinds[open=true,facing=south,extension=false]"
+    },
+    {
+      "char": "n",
+      "block": "cfm:stripped_dark_oak_blinds[open=true,facing=west,extension=false]"
+    },
+    {
+      "char": "o",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "p",
+      "block": "quark:polished_calcite_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "q",
+      "block": "quark:polished_calcite"
+    }
+  ]
+}

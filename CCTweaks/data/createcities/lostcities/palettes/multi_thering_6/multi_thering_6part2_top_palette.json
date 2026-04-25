@@ -1,0 +1,26 @@
+{
+  "name": "multi_thering_6part2_top_palette",
+  "palette": [
+    {
+      "char": "a",
+      "blocks": [
+        {
+          "random": 22,
+          "block": "buildersdelight:lantern_4[waterlogged=false,facing=west,face=floor]"
+        },
+        {
+          "random": 106,
+          "block": "minecraft:air"
+        }
+      ]
+    },
+    {
+      "char": "b",
+      "block": "quark:spruce_leaf_carpet"
+    },
+    {
+      "char": "c",
+      "block": "simplylight:illuminant_panel[waterlogged=false,facing=up]"
+    }
+  ]
+}

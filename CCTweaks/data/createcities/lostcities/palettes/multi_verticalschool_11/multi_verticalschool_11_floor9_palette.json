@@ -1,0 +1,182 @@
+{
+  "name": "multi_verticalschool_11_floor9_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:gray_wool"
+    },
+    {
+      "char": "b",
+      "block": "buildersdelight:industrial_8"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:smooth_gneiss"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "f",
+      "block": "quark:polished_tuff"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:white_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "quark:jungle_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:dead_bush"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:polished_andesite_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "create:framed_glass"
+    },
+    {
+      "char": "l",
+      "block": "embellishcraft:gray_corrugated_metal_plate_pressure_plate[powered=false]"
+    },
+    {
+      "char": "m",
+      "block": "embellishcraft:polished_gneiss_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "n",
+      "block": "create:framed_glass_door[half=lower,powered=false,visible=true,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "o",
+      "block": "interiors:light_gray_floor_chair[waterlogged=false,armrests=both,facing=south,cropped_back=false]"
+    },
+    {
+      "char": "p",
+      "block": "interiors:orange_floor_chair[waterlogged=false,armrests=both,facing=south,cropped_back=false]"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "r",
+      "block": "interiors:light_gray_floor_chair[waterlogged=false,armrests=both,facing=east,cropped_back=false]"
+    },
+    {
+      "char": "s",
+      "block": "interiors:light_gray_floor_chair[waterlogged=false,armrests=both,facing=west,cropped_back=false]"
+    },
+    {
+      "char": "t",
+      "block": "refurbished_furniture:dark_oak_crate[open=false]",
+      "loot": "createcities:multi_verticalschool_8/floor2/spruce_drawer"
+    },
+    {
+      "char": "u",
+      "block": "interiors:orange_floor_chair[waterlogged=false,armrests=both,facing=west,cropped_back=false]"
+    },
+    {
+      "char": "w",
+      "block": "interiors:light_gray_floor_chair[waterlogged=false,armrests=both,facing=north,cropped_back=false]"
+    },
+    {
+      "char": "x",
+      "block": "minecraft:quartz_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "y",
+      "block": "create:framed_glass_door[half=lower,powered=false,visible=true,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "A",
+      "block": "refurbished_furniture:jungle_drawer[left=true,open=false,right=true,facing=south]",
+      "loot": "createcities:multi_verticalschool_8/floor2/spruce_drawer"
+    },
+    {
+      "char": "B",
+      "block": "refurbished_furniture:jungle_desk[left=true,right=true,facing=south]"
+    },
+    {
+      "char": "C",
+      "block": "refurbished_furniture:jungle_drawer[left=true,open=false,right=false,facing=south]",
+      "loot": "createcities:multi_verticalschool_8/floor2/spruce_drawer"
+    },
+    {
+      "char": "D",
+      "block": "refurbished_furniture:jungle_drawer[left=false,open=false,right=true,facing=south]",
+      "loot": "createcities:multi_verticalschool_8/floor2/spruce_drawer"
+    },
+    {
+      "char": "E",
+      "block": "quark:jungle_hedge[waterlogged=false,extend=true]"
+    },
+    {
+      "char": "F",
+      "block": "create:framed_glass_door[half=upper,powered=false,visible=true,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "I",
+      "block": "create:framed_glass_door[half=upper,powered=false,visible=true,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "J",
+      "block": "minecraft:dark_oak_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "K",
+      "block": "moa_decor_art:tocadiscos[facing=north]"
+    },
+    {
+      "char": "L",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=north]",
+      "loot": "createcities:multi_verticalschool_8/floor2/spruce_drawer"
+    },
+    {
+      "char": "M",
+      "block": "moa_decor_art:rollosdepelicula[facing=east]"
+    },
+    {
+      "char": "N",
+      "block": "moa_decor_art:rollodepelicula[facing=north]"
+    },
+    {
+      "char": "O",
+      "block": "apocalypsenow:broken_plasma_tv[facing=north]"
+    },
+    {
+      "char": "P",
+      "block": "moa_decor_art:claqueta[facing=north]"
+    },
+    {
+      "char": "Q",
+      "block": "simplylight:lightbulb[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "R",
+      "block": "quark:stripped_spruce_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=z,connect_south=other_post,connect_north=other_post,connect_east=none]"
+    },
+    {
+      "char": "S",
+      "block": "quark:stripped_spruce_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=z,connect_south=other_post,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "T",
+      "block": "quark:stripped_spruce_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=z,connect_south=none,connect_north=other_post,connect_east=none]"
+    },
+    {
+      "char": "U",
+      "block": "buildersdelight:jungle_planks_6"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "multi_oasiscondo_1_floor1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:tuff_pillar[axis=y]"
+    },
+    {
+      "char": "b",
+      "block": "cfm:spruce_hedge[waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "create:andesite_bars[waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:smooth_stone"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "name": "multi_timbertower_2_floor12_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "quark:spruce_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:birch_planks"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:spruce_fence[waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:spruce_planks"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:stripped_oak_log[axis=y]"
+    },
+    {
+      "char": "f",
+      "block": "quark:spruce_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "quark:polished_calcite_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "embellishcraft:white_spruce_fancy_bed[occupied=false,part=head,facing=west]",
+      "tag": {
+        "id": "embellishcraft:custom_bed"
+      }
+    },
+    {
+      "char": "i",
+      "block": "embellishcraft:white_spruce_fancy_bed[occupied=false,part=foot,facing=west]",
+      "tag": {
+        "id": "embellishcraft:custom_bed"
+      }
+    },
+    {
+      "char": "j",
+      "block": "cfm:stripped_spruce_coffee_table[waterlogged=false,tall=false]"
+    },
+    {
+      "char": "k",
+      "block": "quark:polished_calcite_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "l",
+      "block": "refurbished_furniture:light_lightswitch[enabled=false,powered=false,facing=east,face=wall]"
+    },
+    {
+      "char": "m",
+      "block": "another_furniture:gray_curtain[waterlogged=false,open=true,facing=north,horizontal=right,vertical=down]"
+    },
+    {
+      "char": "n",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=south]"
+    },
+    {
+      "char": "o",
+      "block": "another_furniture:gray_curtain[waterlogged=false,open=true,facing=north,horizontal=right,vertical=up]"
+    },
+    {
+      "char": "p",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=south]"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:stripped_oak_log[axis=z]"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:stripped_oak_log[axis=x]"
+    }
+  ]
+}

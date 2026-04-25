@@ -1,0 +1,29 @@
+{
+  "name": "street_suburb_straight_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:polished_paving"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:dirt_path"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "f",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=false]"
+    }
+  ]
+}

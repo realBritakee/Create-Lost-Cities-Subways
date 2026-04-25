@@ -1,0 +1,175 @@
+{
+  "name": "multi_timbertower_7_floor7_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:birch_planks"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:birch_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "quark:spruce_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "quark:spruce_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:stripped_oak_log[axis=y]"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:spruce_planks"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:spruce_fence[waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "quark:polished_calcite_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "biomesoplenty:stripped_dead_log[axis=x]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:spruce_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:crafting_table"
+    },
+    {
+      "char": "m",
+      "block": "another_furniture:spruce_chair[variant=2,waterlogged=false,facing=east,tucked=false]"
+    },
+    {
+      "char": "n",
+      "block": "another_furniture:spruce_table[leg_2=false,waterlogged=false,leg_4=true,leg_1=true,facing=west,update=false,leg_3=false]"
+    },
+    {
+      "char": "o",
+      "block": "another_furniture:spruce_table[leg_2=true,waterlogged=false,leg_4=false,leg_1=false,facing=west,update=false,leg_3=true]"
+    },
+    {
+      "char": "p",
+      "block": "another_furniture:spruce_drawer[open=false,facing=west]",
+      "loot": "createcities:multi_timbertower_4/floor7/spruce_crate"
+    },
+    {
+      "char": "q",
+      "block": "moa_decor_science:librosapilados[facing=north]"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "s",
+      "block": "minecraft:chiseled_bookshelf[slot_5_occupied=false,slot_4_occupied=false,facing=west,slot_2_occupied=false,slot_1_occupied=false,slot_3_occupied=false,slot_0_occupied=false]"
+    },
+    {
+      "char": "t",
+      "block": "minecraft:crying_obsidian"
+    },
+    {
+      "char": "u",
+      "block": "minecraft:lectern[powered=false,has_book=false,facing=west]"
+    },
+    {
+      "char": "w",
+      "block": "minecraft:oak_planks"
+    },
+    {
+      "char": "x",
+      "block": "minecraft:obsidian"
+    },
+    {
+      "char": "y",
+      "block": "biomesoplenty:dead_grass"
+    },
+    {
+      "char": "A",
+      "block": "quark:dirty_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "B",
+      "block": "cfm:stripped_spruce_blinds[open=true,facing=north,extension=true]"
+    },
+    {
+      "char": "C",
+      "block": "another_furniture:spruce_shelf[waterlogged=false,facing=west,horizontal=left]"
+    },
+    {
+      "char": "D",
+      "block": "another_furniture:spruce_shelf[waterlogged=false,facing=west,horizontal=right]"
+    },
+    {
+      "char": "E",
+      "block": "moa_decor_science:microscopio[facing=west]"
+    },
+    {
+      "char": "F",
+      "block": "redeco:dripleaf_terrarium[waterlogged=false]"
+    },
+    {
+      "char": "I",
+      "block": "quark:spruce_bookshelf"
+    },
+    {
+      "char": "J",
+      "block": "moa_decor_science:libro[facing=west]"
+    },
+    {
+      "char": "K",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=west]",
+      "loot": "createcities:multi_timbertower_4/floor7/spruce_crate"
+    },
+    {
+      "char": "L",
+      "block": "minecraft:oak_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "M",
+      "block": "redeco:azalea_terrarium[waterlogged=false]"
+    },
+    {
+      "char": "N",
+      "block": "redeco:jar[waterlogged=false]"
+    },
+    {
+      "char": "O",
+      "block": "minecraft:brewing_stand[has_bottle_2=false,has_bottle_0=false,has_bottle_1=false]"
+    },
+    {
+      "char": "P",
+      "block": "minecraft:cave_vines[age=25,berries=false]"
+    },
+    {
+      "char": "Q",
+      "block": "cfm:stripped_spruce_blinds[open=true,facing=north,extension=false]"
+    },
+    {
+      "char": "R",
+      "block": "minecraft:spruce_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "S",
+      "block": "minecraft:stripped_oak_log[axis=z]"
+    },
+    {
+      "char": "T",
+      "block": "minecraft:stripped_oak_log[axis=x]"
+    }
+  ]
+}

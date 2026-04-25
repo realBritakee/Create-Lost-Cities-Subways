@@ -1,0 +1,234 @@
+{
+  "name": "multi_courtyardofficetower_6_floor16_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:birch_planks"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:polished_basalt"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:gray_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "another_furniture:spruce_bench[waterlogged=false,back=true,horizontal_2=right,facing=north,horizontal_1=right]"
+    },
+    {
+      "char": "g",
+      "block": "another_furniture:spruce_bench[waterlogged=false,back=true,horizontal_2=middle,facing=north,horizontal_1=middle]"
+    },
+    {
+      "char": "h",
+      "block": "another_furniture:spruce_bench[waterlogged=false,back=true,horizontal_2=left,facing=north,horizontal_1=left]"
+    },
+    {
+      "char": "i",
+      "block": "refurbished_furniture:white_sofa[facing=south,shape=middle]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:stripped_spruce_log[axis=y]"
+    },
+    {
+      "char": "k",
+      "block": "buildersdelight:spruce_planks_3"
+    },
+    {
+      "char": "l",
+      "block": "refinedstorage:machine_casing"
+    },
+    {
+      "char": "m",
+      "block": "refinedstorage:disk_drive[direction=south]"
+    },
+    {
+      "char": "n",
+      "block": "immersiveengineering:sheetmetal_steel"
+    },
+    {
+      "char": "o",
+      "block": "refurbished_furniture:birch_drawer[left=false,open=false,right=false,facing=north]",
+      "loot": "createcities:multi_courtyardofficetower_6/floor15/spruce_drawer"
+    },
+    {
+      "char": "p",
+      "block": "refurbished_furniture:gray_sofa[facing=north,shape=default]"
+    },
+    {
+      "char": "q",
+      "block": "refurbished_furniture:birch_desk[left=false,right=true,facing=west]"
+    },
+    {
+      "char": "r",
+      "block": "refurbished_furniture:birch_desk[left=true,right=false,facing=east]"
+    },
+    {
+      "char": "s",
+      "block": "minecraft:stripped_birch_log[axis=y]"
+    },
+    {
+      "char": "t",
+      "block": "cfm:stripped_spruce_table[waterlogged=false]"
+    },
+    {
+      "char": "u",
+      "block": "refurbished_furniture:birch_desk[left=true,right=true,facing=west]"
+    },
+    {
+      "char": "w",
+      "block": "cfm:stripped_spruce_chair[facing=north]"
+    },
+    {
+      "char": "x",
+      "block": "cfm:stripped_spruce_chair[facing=west]"
+    },
+    {
+      "char": "y",
+      "block": "refurbished_furniture:birch_desk[left=true,right=true,facing=east]"
+    },
+    {
+      "char": "A",
+      "block": "cfm:stripped_spruce_chair[facing=east]"
+    },
+    {
+      "char": "B",
+      "block": "refurbished_furniture:gray_sofa[facing=east,shape=default]"
+    },
+    {
+      "char": "C",
+      "block": "refurbished_furniture:birch_desk[left=true,right=false,facing=west]"
+    },
+    {
+      "char": "D",
+      "block": "refurbished_furniture:birch_desk[left=false,right=true,facing=east]"
+    },
+    {
+      "char": "E",
+      "block": "embellishcraft:spruce_fancy_door[half=lower,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "F",
+      "block": "embellishcraft:spruce_fancy_door[half=lower,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "I",
+      "block": "minecraft:gray_stained_glass"
+    },
+    {
+      "char": "J",
+      "block": "minecraft:black_stained_glass"
+    },
+    {
+      "char": "K",
+      "block": "quark:spruce_bookshelf"
+    },
+    {
+      "char": "L",
+      "block": "refurbished_furniture:light_gray_sofa[facing=west,shape=default]"
+    },
+    {
+      "char": "M",
+      "block": "cfm:stripped_spruce_coffee_table[waterlogged=false,tall=false]"
+    },
+    {
+      "char": "N",
+      "block": "another_furniture:spruce_flower_box[attached=false,facing=north,horizontal=right]"
+    },
+    {
+      "char": "O",
+      "block": "another_furniture:spruce_flower_box[attached=false,facing=north,horizontal=middle]"
+    },
+    {
+      "char": "P",
+      "block": "moa_decor_science:documentos[facing=east]"
+    },
+    {
+      "char": "Q",
+      "block": "moa_decor_science:documentos[facing=north]"
+    },
+    {
+      "char": "R",
+      "block": "quark:potted_sugar_cane"
+    },
+    {
+      "char": "S",
+      "block": "moa_decor_science:libro[facing=west]"
+    },
+    {
+      "char": "T",
+      "block": "moa_decor_science:portapapeles[facing=east]"
+    },
+    {
+      "char": "U",
+      "block": "quark:birch_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "V",
+      "block": "quark:iron_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "W",
+      "block": "refinedstorage:orange_detector[powered=false]"
+    },
+    {
+      "char": "X",
+      "block": "quark:birch_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "Y",
+      "block": "refinedstorage:detector[powered=false]"
+    },
+    {
+      "char": "Z",
+      "block": "refinedstorage:orange_crafting_grid[direction=east,connected=false]"
+    },
+    {
+      "char": "0",
+      "block": "refinedstorage:magenta_crafting_grid[direction=west,connected=false]"
+    },
+    {
+      "char": "1",
+      "block": "refinedstorage:crafting_grid[direction=east,connected=false]"
+    },
+    {
+      "char": "2",
+      "block": "moa_decor_science:libros[facing=east]"
+    },
+    {
+      "char": "3",
+      "block": "embellishcraft:spruce_fancy_door[half=upper,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "4",
+      "block": "embellishcraft:spruce_fancy_door[half=upper,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "5",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=left,facing=west,vertical=single]"
+    },
+    {
+      "char": "6",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=right,facing=west,vertical=single]"
+    },
+    {
+      "char": "7",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "8",
+      "block": "simplylight:illuminant_slab[waterlogged=false,facing=down]"
+    }
+  ]
+}

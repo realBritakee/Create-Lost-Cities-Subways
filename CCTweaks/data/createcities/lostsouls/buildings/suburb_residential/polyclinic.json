@@ -1,0 +1,38 @@
+{
+  "buildings": [],
+  "multibuildings": ["createcities:multi_polyclinic"],
+  "mobs": [
+    {
+      "name": "minecraft:zombie",
+      "weight": 1
+    }
+  ],
+  "helmets": [],
+  "chestplates": [
+    {
+      "name": "apocalypsenow:nurse_chestplate",
+      "weight": 1
+    }
+  ],
+  "leggings": [
+    {
+      "name": "apocalypsenow:nurse_leggings",
+      "weight": 1
+    }
+  ],
+  "boots": [
+    {
+      "name": "apocalypsenow:nurse_boots",
+      "weight": 1
+    }
+  ],
+  "mobamounts": {
+    "min": 10,
+    "max": 15
+  },
+  "healthbonus": {
+    "min": 0.75,
+    "max": 0.75
+  },
+  "hauntedchance": 1.0
+}

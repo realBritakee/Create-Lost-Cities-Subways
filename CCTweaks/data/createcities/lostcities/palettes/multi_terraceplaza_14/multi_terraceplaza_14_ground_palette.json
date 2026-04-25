@@ -1,0 +1,37 @@
+{
+  "name": "multi_terraceplaza_14_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:gneiss_paving"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "c",
+      "block": "create:polished_cut_deepslate_slab[type=bottom,waterlogged=true]"
+    },
+    {
+      "char": "d",
+      "block": "quark:hollow_dark_oak_log[waterlogged=false,axis=y]"
+    },
+    {
+      "char": "e",
+      "block": "create:limestone_pillar[axis=y]"
+    },
+    {
+      "char": "f",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "g",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "h",
+      "block": "refueled:middle[color=white,facing=west]"
+    }
+  ]
+}

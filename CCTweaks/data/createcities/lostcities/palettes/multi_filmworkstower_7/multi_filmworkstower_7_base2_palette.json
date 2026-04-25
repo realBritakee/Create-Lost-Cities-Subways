@@ -1,0 +1,97 @@
+{
+  "name": "multi_filmworkstower_7_base2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:white_concrete"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:lime_concrete"
+    },
+    {
+      "char": "c",
+      "block": "quark:hollow_oak_log[waterlogged=false,axis=y]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:oak_planks"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:oak_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "f",
+      "block": "embellishcraft:smooth_slate"
+    },
+    {
+      "char": "g",
+      "block": "immersiveengineering:hempcrete"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "j",
+      "block": "quark:polished_andesite_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "moa_decor_art:silladedirector[facing=west]"
+    },
+    {
+      "char": "l",
+      "block": "embellishcraft:steel_terrace_table[waterlogged=false]"
+    },
+    {
+      "char": "m",
+      "block": "v_slab_compat:immersiveengineering/hempcrete_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "n",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=west,orientation=3]"
+    },
+    {
+      "char": "o",
+      "block": "createdeco:andesite_support[waterlogged=false,facing=up]"
+    },
+    {
+      "char": "p",
+      "block": "createdeco:industrial_iron_catwalk[waterlogged=false,bottom=false]"
+    },
+    {
+      "char": "q",
+      "block": "createdeco:industrial_iron_support[waterlogged=false,facing=up]"
+    },
+    {
+      "char": "r",
+      "block": "quark:smooth_stone_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "s",
+      "block": "moa_decor_science:documento[facing=north]"
+    },
+    {
+      "char": "t",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=north,orientation=1]"
+    },
+    {
+      "char": "u",
+      "block": "createdeco:andesite_support[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "w",
+      "block": "v_slab_compat:embellishcraft/smooth_slate_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "x",
+      "block": "refurbished_furniture:light_ceiling_light[powered=false,facing=west,face=wall]"
+    }
+  ]
+}

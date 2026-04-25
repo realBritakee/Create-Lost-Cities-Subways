@@ -1,0 +1,258 @@
+{
+  "name": "multi_terraceplaza_9_floor1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "v_slab_compat:embellishcraft/smooth_marble_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "c",
+      "block": "v_slab_compat:embellishcraft/smooth_marble_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "create:fluid_pipe[waterlogged=false,up=false,down=false]",
+      "tag": {
+        "id": "create:fluid_pipe"
+      }
+    },
+    {
+      "char": "e",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "char": "f",
+      "block": "create:fluid_pipe[waterlogged=false,up=true,down=false]",
+      "tag": {
+        "id": "create:fluid_pipe"
+      }
+    },
+    {
+      "char": "g",
+      "block": "create:limestone_pillar[axis=y]"
+    },
+    {
+      "char": "h",
+      "block": "buildersdelight:dark_oak_planks_3"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "j",
+      "block": "create:layered_limestone"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "l",
+      "block": "create:fluid_pipe[waterlogged=false,up=true,down=true]",
+      "tag": {
+        "id": "create:fluid_pipe"
+      }
+    },
+    {
+      "char": "m",
+      "block": "buildersdelight:dark_oak_planks_6"
+    },
+    {
+      "char": "n",
+      "block": "embellishcraft:marble_ornament"
+    },
+    {
+      "char": "o",
+      "block": "embellishcraft:polished_gneiss"
+    },
+    {
+      "char": "p",
+      "block": "create:polished_cut_diorite"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:dark_oak_planks"
+    },
+    {
+      "char": "r",
+      "block": "biomesoplenty:fir_planks"
+    },
+    {
+      "char": "s",
+      "block": "embellishcraft:terracotta_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "t",
+      "block": "minecraft:dark_oak_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "u",
+      "block": "embellishcraft:dark_oak_plain_door[half=lower,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "w",
+      "block": "quark:white_stool[waterlogged=false,big=false,sat_in=false]"
+    },
+    {
+      "char": "x",
+      "block": "v_slab_compat:embellishcraft/smooth_marble_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "y",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "A",
+      "block": "refurbished_furniture:white_toilet[facing=south]"
+    },
+    {
+      "char": "B",
+      "block": "buildersdelight:industrial_flat_5[waterlogged=false,facing=west,face=wall]"
+    },
+    {
+      "char": "C",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "D",
+      "block": "buildersdelight:industrial_flat_5[waterlogged=false,facing=east,face=wall]"
+    },
+    {
+      "char": "E",
+      "block": "another_furniture:birch_shutter[variant=3,waterlogged=false,powered=false,open=false,hinge=right,facing=east,vertical=bottom]"
+    },
+    {
+      "char": "F",
+      "block": "minecraft:birch_stairs[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "I",
+      "block": "create:framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "J",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "K",
+      "block": "quark:vertical_birch_planks"
+    },
+    {
+      "char": "L",
+      "block": "another_furniture:birch_shutter[variant=3,waterlogged=false,powered=false,open=false,hinge=left,facing=south,vertical=single]"
+    },
+    {
+      "char": "M",
+      "block": "buildersdelight:glass_pane_1[waterlogged=false]"
+    },
+    {
+      "char": "N",
+      "block": "quark:potted_large_fern"
+    },
+    {
+      "char": "O",
+      "block": "minecraft:potted_dark_oak_sapling"
+    },
+    {
+      "char": "P",
+      "block": "embellishcraft:dark_oak_plain_door[half=upper,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "Q",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "R",
+      "block": "moa_decor_bath:batacafe[facing=east]"
+    },
+    {
+      "char": "S",
+      "block": "moa_decor_bath:batagrisclara[facing=east]"
+    },
+    {
+      "char": "T",
+      "block": "moa_decor_bath:batablanca[facing=east]"
+    },
+    {
+      "char": "U",
+      "block": "moa_decor_bath:bataamarilla[facing=east]"
+    },
+    {
+      "char": "V",
+      "block": "another_furniture:birch_shutter[variant=3,waterlogged=false,powered=false,open=false,hinge=right,facing=east,vertical=middle]"
+    },
+    {
+      "char": "W",
+      "block": "minecraft:dark_oak_trapdoor[waterlogged=false,half=bottom,powered=false,open=false,facing=south]"
+    },
+    {
+      "char": "X",
+      "block": "moa_decor_art:esculturavenusdemilo[facing=east]"
+    },
+    {
+      "char": "Y",
+      "block": "minecraft:dark_oak_trapdoor[waterlogged=false,half=bottom,powered=false,open=false,facing=north]"
+    },
+    {
+      "char": "Z",
+      "block": "moa_decor_bath:toallasamarillas[facing=north]"
+    },
+    {
+      "char": "0",
+      "block": "moa_decor_bath:toallasblancas[facing=north]"
+    },
+    {
+      "char": "1",
+      "block": "moa_decor_bath:toallascafes[facing=north]"
+    },
+    {
+      "char": "2",
+      "block": "moa_decor_bath:toallasgrisesclaras[facing=north]"
+    },
+    {
+      "char": "3",
+      "block": "moa_decor_bath:toallascafes[facing=south]"
+    },
+    {
+      "char": "4",
+      "block": "moa_decor_bath:toallasamarillas[facing=south]"
+    },
+    {
+      "char": "5",
+      "block": "moa_decor_bath:toallasgrisesclaras[facing=south]"
+    },
+    {
+      "char": "6",
+      "block": "moa_decor_bath:toallasblancas[facing=south]"
+    },
+    {
+      "char": "7",
+      "block": "quark:dark_oak_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "8",
+      "block": "minecraft:dark_oak_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "9",
+      "block": "moa_decor_bath:c_tblancas[facing=south]"
+    },
+    {
+      "char": "#",
+      "block": "moa_decor_bath:c_tamarillas[facing=south]"
+    },
+    {
+      "char": "$",
+      "block": "moa_decor_bath:c_tgrisesclaras[facing=south]"
+    },
+    {
+      "char": "%",
+      "block": "another_furniture:birch_shutter[variant=3,waterlogged=false,powered=false,open=false,hinge=right,facing=east,vertical=top]"
+    }
+  ]
+}

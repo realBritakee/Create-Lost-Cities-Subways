@@ -1,0 +1,65 @@
+{
+  "name": "multi_farmhouse1_0_floor1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:air"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:dark_oak_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:coarse_dirt"
+    },
+    {
+      "char": "e",
+      "block": "biomesoplenty:barley[half=lower]"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:end_rod[facing=up]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:dark_oak_fence[waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:dark_oak_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "i",
+      "block": "biomesoplenty:barley[half=upper]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:end_rod[facing=down]"
+    },
+    {
+      "char": "k",
+      "block": "quark:acacia_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=x,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:hay_block[axis=y]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:carved_pumpkin[facing=south]"
+    },
+    {
+      "char": "n",
+      "block": "immersiveengineering:concrete_sheet"
+    },
+    {
+      "char": "o",
+      "block": "immersiveengineering:concrete_quarter"
+    }
+  ]
+}

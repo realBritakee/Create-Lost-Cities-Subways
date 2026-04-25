@@ -1,0 +1,217 @@
+{
+  "name": "building_office2a_ground_palette_270",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:polished_basalt"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:polished_basalt_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:polished_marble"
+    },
+    {
+      "char": "e",
+      "block": "v_slab_compat:create/cut_tuff_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "create:cut_tuff"
+    },
+    {
+      "char": "g",
+      "block": "v_slab_compat:create/cut_tuff_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "i",
+      "block": "create:vertical_framed_glass"
+    },
+    {
+      "char": "j",
+      "block": "v_slab_compat:create/cut_tuff_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:pink_tulip"
+    },
+    {
+      "char": "l",
+      "block": "embellishcraft:polished_basalt_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "m",
+      "block": "embellishcraft:polished_basalt_stairs[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:peony[half=lower]"
+    },
+    {
+      "char": "o",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=none,connect_up=other_post,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "p",
+      "block": "v_slab_compat:create/cut_tuff_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "q",
+      "block": "create:framed_glass_door[half=lower,powered=false,visible=true,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "r",
+      "block": "embellishcraft:basalt_ornament_pressure_plate[powered=false]"
+    },
+    {
+      "char": "s",
+      "block": "create:framed_glass_door[half=lower,powered=false,visible=true,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "t",
+      "block": "refurbished_furniture:white_stool"
+    },
+    {
+      "char": "u",
+      "block": "minecraft:gray_terracotta"
+    },
+    {
+      "char": "w",
+      "block": "cfm:gray_kitchen_counter[type=default,facing=west]"
+    },
+    {
+      "char": "x",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=north,vertical=single]"
+    },
+    {
+      "char": "y",
+      "block": "interiors:brown_floor_chair[waterlogged=false,armrests=both,facing=east,cropped_back=false]"
+    },
+    {
+      "char": "A",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=right,facing=south,vertical=single]"
+    },
+    {
+      "char": "B",
+      "block": "redeco:dark_oak_pedestal[waterlogged=false,upholstery=none,rotating=1,facing=south]"
+    },
+    {
+      "char": "C",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=right,facing=north,vertical=single]"
+    },
+    {
+      "char": "D",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=south,vertical=single]"
+    },
+    {
+      "char": "E",
+      "block": "redeco:dark_oak_pedestal[waterlogged=false,upholstery=none,rotating=1,facing=north]"
+    },
+    {
+      "char": "F",
+      "block": "minecraft:peony[half=upper]"
+    },
+    {
+      "char": "I",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=none,connect_up=other_post,connect_down=other_post,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "J",
+      "block": "create:framed_glass_door[half=upper,powered=false,visible=true,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "K",
+      "block": "create:framed_glass_door[half=upper,powered=false,visible=true,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "L",
+      "block": "minecraft:potted_dark_oak_sapling"
+    },
+    {
+      "char": "M",
+      "block": "zombie_extreme:computer_monitor[facing=west]"
+    },
+    {
+      "char": "N",
+      "block": "minecraft:potted_cactus"
+    },
+    {
+      "char": "O",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "P",
+      "block": "embellishcraft:polished_basalt_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "Q",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=other_post,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "R",
+      "block": "quark:black_corundum_pane[waterlogged=false]"
+    },
+    {
+      "char": "S",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=true]"
+    },
+    {
+      "char": "T",
+      "block": "create:cut_tuff_stairs[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "U",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=north]"
+    },
+    {
+      "char": "V",
+      "block": "simplylight:illuminant_panel[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "W",
+      "block": "create:cut_tuff_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "X",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "Y",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "Z",
+      "block": "create:cut_tuff_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "0",
+      "block": "quark:black_corundum_cluster[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "1",
+      "block": "simplylight:rodlamp[waterlogged=false,axis=y]"
+    },
+    {
+      "char": "2",
+      "block": "buildersdelight:industrial_flat_8[waterlogged=false,facing=north,face=wall]"
+    },
+    {
+      "char": "3",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "4",
+      "block": "quark:black_corundum"
+    }
+  ]
+}

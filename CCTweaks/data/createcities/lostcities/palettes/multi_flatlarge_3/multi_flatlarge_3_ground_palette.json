@@ -1,0 +1,121 @@
+{
+  "name": "multi_flatlarge_3_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "f",
+      "block": "refueled:zebra[color=white,facing=north]"
+    },
+    {
+      "char": "g",
+      "block": "refueled:zebra[color=white,facing=south]"
+    },
+    {
+      "char": "h",
+      "block": "refueled:zebra_cut[color=white,facing=south]"
+    },
+    {
+      "char": "i",
+      "block": "refueled:zebra_cut[color=white,facing=north]"
+    },
+    {
+      "char": "j",
+      "block": "refueled:corner_side_separated[color=white,facing=north]"
+    },
+    {
+      "char": "k",
+      "block": "refueled:corner_side_separated[color=white,facing=west]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:quartz_pillar[axis=y]"
+    },
+    {
+      "char": "m",
+      "block": "redeco:spruce_bench[waterlogged=false,upholstery=none,facing=east]"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:stripped_spruce_log[axis=z]"
+    },
+    {
+      "char": "o",
+      "block": "refueled:corner_side_separated[color=white,facing=east]"
+    },
+    {
+      "char": "p",
+      "block": "refueled:corner_side_separated[color=white,facing=south]"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "r",
+      "block": "refurbished_furniture:post_box[facing=west]"
+    },
+    {
+      "char": "s",
+      "block": "quark:spruce_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "t",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "u",
+      "block": "another_furniture:spruce_drawer[open=false,facing=east]"
+    },
+    {
+      "char": "w",
+      "block": "minecraft:smooth_quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "x",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "y",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "A",
+      "block": "minecraft:smooth_quartz_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "B",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "C",
+      "block": "minecraft:smooth_stone_slab[type=double,waterlogged=false]"
+    },
+    {
+      "char": "D",
+      "block": "simplylight:illuminant_slab[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "E",
+      "block": "embellishcraft:smooth_marble_slab[type=bottom,waterlogged=false]"
+    }
+  ]
+}

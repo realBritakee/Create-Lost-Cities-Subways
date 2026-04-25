@@ -1,0 +1,17 @@
+{
+  "name": "building_apartmentsmalldpart2_ground_palette_90",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:smooth_marble_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "b",
+      "block": "create:vertical_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:smooth_marble_wall[waterlogged=false,up=false]"
+    }
+  ]
+}

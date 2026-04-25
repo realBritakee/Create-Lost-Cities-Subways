@@ -1,0 +1,94 @@
+{
+  "name": "multi_filmworkstower_9_floor4_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:oak_planks"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:black_stained_glass"
+    },
+    {
+      "char": "c",
+      "block": "buildersdelight:glass_pane_1[waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "immersiveengineering:hempcrete"
+    },
+    {
+      "char": "e",
+      "block": "v_slab_compat:immersiveengineering/hempcrete_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "embellishcraft:gray_couch[waterlogged=false,right_end=true,facing=south,shape=straight,left_end=false]"
+    },
+    {
+      "char": "g",
+      "block": "embellishcraft:gray_couch[waterlogged=false,right_end=false,facing=south,shape=straight,left_end=false]"
+    },
+    {
+      "char": "h",
+      "block": "embellishcraft:gray_couch[waterlogged=false,right_end=false,facing=south,shape=straight,left_end=true]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:stripped_dark_oak_log[axis=y]"
+    },
+    {
+      "char": "j",
+      "block": "embellishcraft:gray_couch[waterlogged=false,right_end=false,facing=north,shape=straight,left_end=true]"
+    },
+    {
+      "char": "k",
+      "block": "embellishcraft:gray_couch[waterlogged=false,right_end=false,facing=north,shape=straight,left_end=false]"
+    },
+    {
+      "char": "l",
+      "block": "embellishcraft:gray_couch[waterlogged=false,right_end=true,facing=north,shape=straight,left_end=false]"
+    },
+    {
+      "char": "m",
+      "block": "refurbished_furniture:dark_oak_table[]"
+    },
+    {
+      "char": "n",
+      "block": "quark:gray_framed_glass"
+    },
+    {
+      "char": "o",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "p",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=north]",
+      "loot": "createcities:multi_filmworkstower_4/floor4/lootr_chest"
+    },
+    {
+      "char": "q",
+      "block": "displaydelight:pasta_with_meatballs[facing=south]"
+    },
+    {
+      "char": "r",
+      "block": "displaydelight:pasta_with_mutton_chop[facing=north]"
+    },
+    {
+      "char": "s",
+      "block": "displaydelight:squid_ink_pasta[facing=south]"
+    },
+    {
+      "char": "t",
+      "block": "embellishcraft:polished_basalt_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "u",
+      "block": "simplylight:illuminant_slab[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "w",
+      "block": "minecraft:polished_deepslate"
+    }
+  ]
+}

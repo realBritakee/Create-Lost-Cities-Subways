@@ -1,0 +1,191 @@
+{
+  "name": "multi_hospital_0_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:stone_slab[type=bottom,waterlogged=true]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:red_terracotta"
+    },
+    {
+      "char": "f",
+      "block": "embellishcraft:polished_paving"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:birch_planks"
+    },
+    {
+      "char": "h",
+      "block": "refueled:corner_side_separated[color=white,facing=west]"
+    },
+    {
+      "char": "i",
+      "block": "refueled:corner_side_separated[color=white,facing=north]"
+    },
+    {
+      "char": "j",
+      "block": "refueled:corner_side_separated[color=white,facing=south]"
+    },
+    {
+      "char": "k",
+      "block": "refueled:corner_side_separated[color=white,facing=east]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:command_block[facing=up,conditional=false]",
+      "tag": {
+        "conditionMet": 1,
+        "auto": 1,
+        "Command": "spawnCarBikeOrClassic"
+      }
+    },
+    {
+      "char": "m",
+      "block": "minecraft:command_block[facing=up,conditional=false]",
+      "tag": {
+        "conditionMet": 1,
+        "auto": 1,
+        "Command": "spawnCarBikeOrClassic"
+      }
+    },
+    {
+      "char": "n",
+      "block": "redeco:stone_stepping_stones[waterlogged=false,stones=3]"
+    },
+    {
+      "char": "o",
+      "block": "refurbished_furniture:oak_hedge[waterlogged=false]"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:oak_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:polished_andesite_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "r",
+      "block": "quark:polished_limestone_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "s",
+      "block": "quark:polished_limestone"
+    },
+    {
+      "char": "t",
+      "block": "refueled:post[post_type=side,facing=east]"
+    },
+    {
+      "char": "u",
+      "block": "minecraft:stone_slab[type=double,waterlogged=false]"
+    },
+    {
+      "char": "w",
+      "block": "quark:polished_calcite_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "x",
+      "block": "cfm:stripped_oak_chair[facing=north]"
+    },
+    {
+      "char": "y",
+      "block": "minecraft:iron_door[half=lower,powered=false,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "A",
+      "block": "minecraft:iron_door[half=lower,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "B",
+      "block": "quark:oak_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "C",
+      "block": "quark:polished_calcite"
+    },
+    {
+      "char": "D",
+      "block": "quark:polished_calcite_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "E",
+      "block": "quark:polished_calcite_stairs[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "F",
+      "block": "quark:polished_calcite_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "I",
+      "block": "quark:polished_calcite_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "J",
+      "block": "minecraft:iron_door[half=upper,powered=false,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "K",
+      "block": "minecraft:iron_door[half=upper,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "L",
+      "block": "embellishcraft:andesite_button[powered=false,facing=west,face=wall]"
+    },
+    {
+      "char": "M",
+      "block": "embellishcraft:andesite_button[powered=false,facing=east,face=wall]"
+    },
+    {
+      "char": "N",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "char": "O",
+      "block": "quark:polished_andesite_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "P",
+      "block": "quark:polished_andesite_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "Q",
+      "block": "createdeco:decal_ice[facing=east,face=wall]"
+    },
+    {
+      "char": "R",
+      "block": "create:display_board[waterlogged=false,up=false,facing=east,down=false]"
+    },
+    {
+      "char": "S",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "T",
+      "block": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "U",
+      "block": "minecraft:stone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "V",
+      "block": "minecraft:smooth_stone"
+    }
+  ]
+}

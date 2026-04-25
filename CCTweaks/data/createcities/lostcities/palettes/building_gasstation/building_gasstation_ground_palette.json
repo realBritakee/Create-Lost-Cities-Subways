@@ -1,0 +1,260 @@
+{
+  "name": "building_gasstation_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "d",
+      "block": "simplylight:illuminant_yellow_block[on=false]"
+    },
+    {
+      "char": "e",
+      "block": "refueled:side_corner[color=white,facing=west]"
+    },
+    {
+      "char": "f",
+      "block": "refueled:side_corner[color=white,facing=north]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "refueled:side_corner[color=white,facing=south]"
+    },
+    {
+      "char": "i",
+      "block": "refueled:side_corner[color=white,facing=east]"
+    },
+    {
+      "char": "j",
+      "block": "embellishcraft:smooth_marble_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "k",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "l",
+      "block": "refueled:side_corner[color=yellow,facing=west]"
+    },
+    {
+      "char": "m",
+      "block": "refueled:side_corner[color=yellow,facing=north]"
+    },
+    {
+      "char": "n",
+      "block": "refueled:gas_station[facing=west,gas_station_bottom=true]",
+      "tag": {
+        "FluidName": "createdieselgenerators:gasoline",
+        "Amount": 12000,
+        "id": "refueled:gas_station_block_entity"
+      }
+    },
+    {
+      "char": "o",
+      "block": "apocalypsenow:marketfridge[waterlogged=false,facing=south]",
+      "loot": "createcities:building_gasstation/ground/marketfridge"
+    },
+    {
+      "char": "p",
+      "block": "apocalypsenow:empty_market_shelves[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "q",
+      "block": "create:vertical_framed_glass"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "char": "s",
+      "block": "refueled:side_corner[color=yellow,facing=south]"
+    },
+    {
+      "char": "t",
+      "block": "refueled:side_corner[color=yellow,facing=east]"
+    },
+    {
+      "char": "u",
+      "block": "minecraft:stone_pressure_plate[powered=false]"
+    },
+    {
+      "char": "w",
+      "block": "create:framed_glass_door[half=lower,powered=false,visible=true,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "x",
+      "block": "apocalypsenow:large_shelves[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "y",
+      "block": "apocalypsenow:large_shelves_fill[waterlogged=false,facing=south]",
+      "loot": "createcities:building_gasstation/ground/large_shelves_fill"
+    },
+    {
+      "char": "A",
+      "block": "create:framed_glass_door[half=lower,powered=false,visible=true,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "B",
+      "block": "cfm:yellow_kitchen_drawer[open=false,facing=north]",
+      "loot": "createcities:building_gasstation/ground/yellow_kitchen_drawer"
+    },
+    {
+      "char": "C",
+      "block": "another_furniture:birch_shutter[variant=3,waterlogged=false,powered=false,open=false,hinge=right,facing=south,vertical=single]"
+    },
+    {
+      "char": "D",
+      "block": "embellishcraft:birch_plain_door[half=lower,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "E",
+      "block": "refueled:gas_station[facing=west,gas_station_bottom=true]",
+      "tag": {
+        "FluidName": "createdieselgenerators:gasoline",
+        "Amount": 12000,
+        "id": "refueled:gas_station_block_entity"
+      }
+    },
+    {
+      "char": "F",
+      "block": "cfm:yellow_kitchen_counter[type=default,facing=east]"
+    },
+    {
+      "char": "I",
+      "block": "apocalypsenow:metalshelvesone[waterlogged=false,facing=west]",
+      "loot": "createcities:building_gasstation/ground/large_shelves_fill"
+    },
+    {
+      "char": "J",
+      "block": "refurbished_furniture:birch_toilet[facing=west]"
+    },
+    {
+      "char": "K",
+      "block": "refurbished_furniture:birch_chair[facing=east,tucked=false]"
+    },
+    {
+      "char": "L",
+      "block": "apocalypsenow:metal_shelves[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "M",
+      "block": "moa_decor_bath:portapapelhigienico[facing=east]"
+    },
+    {
+      "char": "N",
+      "block": "refurbished_furniture:birch_basin[facing=south]"
+    },
+    {
+      "char": "O",
+      "block": "refueled:gas_station[facing=west,gas_station_bottom=false]",
+      "tag": {
+        "FluidName": "createdieselgenerators:gasoline",
+        "Amount": 12000,
+        "id": "refueled:gas_station_block_entity"
+      }
+    },
+    {
+      "char": "P",
+      "block": "apocalypsenow:market_shelves[waterlogged=false,facing=south]",
+      "loot": "createcities:building_gasstation/ground/market_shelves"
+    },
+    {
+      "char": "Q",
+      "block": "create:framed_glass_door[half=upper,powered=false,visible=true,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "R",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=south]",
+      "loot": "createcities:building_gasstation/ground/lootr_chest"
+    },
+    {
+      "char": "S",
+      "block": "create:framed_glass_door[half=upper,powered=false,visible=true,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "T",
+      "block": "another_furniture:service_bell[waterlogged=false,powered=false]"
+    },
+    {
+      "char": "U",
+      "block": "embellishcraft:birch_plain_door[half=upper,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "V",
+      "block": "refueled:gas_station[facing=west,gas_station_bottom=false]",
+      "tag": {
+        "FluidName": "createdieselgenerators:gasoline",
+        "Amount": 12000,
+        "id": "refueled:gas_station_block_entity"
+      }
+    },
+    {
+      "char": "W",
+      "block": "quark:framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "X",
+      "block": "apocalypsenow:metal_shelvels_two[waterlogged=false,facing=west]",
+      "loot": "createcities:building_gasstation/ground/large_shelves_fill"
+    },
+    {
+      "char": "Y",
+      "block": "simplylight:illuminant_yellow_block_on[on=true]"
+    },
+    {
+      "char": "Z",
+      "block": "minecraft:yellow_terracotta"
+    },
+    {
+      "char": "0",
+      "block": "another_furniture:oak_shelf[waterlogged=false,facing=south,horizontal=left]"
+    },
+    {
+      "char": "1",
+      "block": "another_furniture:oak_shelf[waterlogged=false,facing=south,horizontal=right]"
+    },
+    {
+      "char": "2",
+      "block": "create:vertical_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "3",
+      "block": "simplylight:illuminant_panel[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "4",
+      "block": "minecraft:redstone_torch[lit=true]"
+    },
+    {
+      "char": "5",
+      "block": "apocalypsenow:brokenoldradio[facing=south]"
+    },
+    {
+      "char": "6",
+      "block": "minecraft:chain[waterlogged=false,axis=y]"
+    },
+    {
+      "char": "7",
+      "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "8",
+      "block": "embellishcraft:gray_corrugated_metal_plate_slab[type=bottom,waterlogged=false]"
+    }
+  ]
+}

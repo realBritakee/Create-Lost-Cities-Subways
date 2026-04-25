@@ -1,0 +1,237 @@
+{
+  "name": "multi_policeapartment_2_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:smooth_slate"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "d",
+      "block": "buildersdelight:industrial_1[facing=north]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "f",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "g",
+      "block": "createdeco:industrial_iron_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=east]"
+    },
+    {
+      "char": "h",
+      "block": "createdeco:industrial_iron_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=west]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:polished_blackstone_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "j",
+      "block": "createbigcannons:cast_iron_cannon_barrel[facing=south]",
+      "tag": {
+        "id": "createbigcannons:cannon",
+        "Facing": "south"
+      }
+    },
+    {
+      "char": "k",
+      "block": "refueled:side_corner[color=yellow,facing=west]"
+    },
+    {
+      "char": "l",
+      "block": "refueled:side_corner[color=yellow,facing=north]"
+    },
+    {
+      "char": "m",
+      "block": "quark:iron_button[powered=false,facing=west,face=wall]"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:coal_block"
+    },
+    {
+      "char": "o",
+      "block": "immersiveengineering:generator"
+    },
+    {
+      "char": "p",
+      "block": "quark:iron_button[powered=false,facing=east,face=wall]"
+    },
+    {
+      "char": "q",
+      "block": "refueled:side_start[color=yellow,facing=south]"
+    },
+    {
+      "char": "r",
+      "block": "refueled:side_end[color=yellow,facing=north]"
+    },
+    {
+      "char": "s",
+      "block": "embellishcraft:steel_rungs[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "t",
+      "block": "minecraft:polished_diorite"
+    },
+    {
+      "char": "u",
+      "block": "embellishcraft:steel_rungs[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "w",
+      "block": "minecraft:polished_blackstone_button[powered=false,facing=west,face=wall]"
+    },
+    {
+      "char": "x",
+      "block": "interiors:black_floor_chair[waterlogged=false,armrests=both,facing=south,cropped_back=false]"
+    },
+    {
+      "char": "y",
+      "block": "minecraft:polished_blackstone_button[powered=false,facing=east,face=wall]"
+    },
+    {
+      "char": "A",
+      "block": "minecraft:polished_blackstone"
+    },
+    {
+      "char": "B",
+      "block": "minecraft:observer[powered=false,facing=north]"
+    },
+    {
+      "char": "C",
+      "block": "refueled:side_end[color=yellow,facing=south]"
+    },
+    {
+      "char": "D",
+      "block": "refueled:side_start[color=yellow,facing=north]"
+    },
+    {
+      "char": "E",
+      "block": "minecraft:anvil[facing=east]"
+    },
+    {
+      "char": "F",
+      "block": "refueled:side_corner[color=yellow,facing=south]"
+    },
+    {
+      "char": "I",
+      "block": "refueled:side_corner[color=yellow,facing=east]"
+    },
+    {
+      "char": "J",
+      "block": "embellishcraft:grid_air_duct[facing=south]"
+    },
+    {
+      "char": "K",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "L",
+      "block": "embellishcraft:steel_wall_ladder[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "M",
+      "block": "v_slab_compat:create/polished_cut_deepslate_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "N",
+      "block": "v_slab_compat:embellishcraft/smooth_slate_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "O",
+      "block": "v_slab_compat:embellishcraft/smooth_slate_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "P",
+      "block": "quark:oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "Q",
+      "block": "immersiveengineering:metal_ladder_none[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "R",
+      "block": "biomesoplenty:magic_button[powered=false,facing=north,face=wall]"
+    },
+    {
+      "char": "S",
+      "block": "biomesoplenty:redwood_button[powered=false,facing=north,face=wall]"
+    },
+    {
+      "char": "T",
+      "block": "minecraft:polished_blackstone_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "U",
+      "block": "minecraft:polished_blackstone_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "V",
+      "block": "minecraft:iron_trapdoor[waterlogged=false,half=top,powered=false,open=false,facing=north]"
+    },
+    {
+      "char": "W",
+      "block": "minecraft:polished_blackstone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "X",
+      "block": "minecraft:polished_blackstone_pressure_plate[powered=false]"
+    },
+    {
+      "char": "Y",
+      "block": "create:analog_lever[facing=north,face=wall]"
+    },
+    {
+      "char": "Z",
+      "block": "v_slab_compat:createdeco/corner_pearl_brick_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "0",
+      "block": "quark:oak_hedge[waterlogged=false,extend=true]"
+    },
+    {
+      "char": "1",
+      "block": "immersiveengineering:metal_ladder_steel[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "2",
+      "block": "embellishcraft:blue_pillow[waterlogged=false,occupied=false,part=head,facing=north]"
+    },
+    {
+      "char": "3",
+      "block": "embellishcraft:red_pillow[waterlogged=false,occupied=false,part=head,facing=north]"
+    },
+    {
+      "char": "4",
+      "block": "redeco:glowstone_light_bulb[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "5",
+      "block": "minecraft:oak_fence[waterlogged=false]"
+    },
+    {
+      "char": "6",
+      "block": "embellishcraft:smooth_slate_stairs[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "7",
+      "block": "embellishcraft:smooth_slate_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "8",
+      "block": "embellishcraft:smooth_slate_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    }
+  ]
+}

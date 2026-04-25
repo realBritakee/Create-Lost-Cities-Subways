@@ -1,0 +1,70 @@
+{
+  "name": "multi_verticalschool_6_floor4_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:smooth_gneiss"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "e",
+      "block": "vinery:grass_slab[type=bottom,waterlogged=false,snowy=false]"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:jungle_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "g",
+      "block": "quark:jungle_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:dead_bush"
+    },
+    {
+      "char": "i",
+      "block": "biomesoplenty:bramble_leaves[facing=up]"
+    },
+    {
+      "char": "j",
+      "block": "quark:jungle_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "k",
+      "block": "cfm:jungle_hedge[waterlogged=false]"
+    },
+    {
+      "char": "l",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:illuminant_block_on[on=false]"
+        },
+        {
+          "random": 42,
+          "block": "simplylight:illuminant_block_on[on=true]"
+        }
+      ]
+    },
+    {
+      "char": "m",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:smooth_red_sandstone_slab[type=top,waterlogged=false]"
+    }
+  ]
+}

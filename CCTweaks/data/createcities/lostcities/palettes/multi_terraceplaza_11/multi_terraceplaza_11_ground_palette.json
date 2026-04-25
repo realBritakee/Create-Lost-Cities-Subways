@@ -1,0 +1,205 @@
+{
+  "name": "multi_terraceplaza_11_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "biomesoplenty:fir_planks"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:marble_ornament"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:polished_gneiss"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:dark_oak_planks"
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "f",
+      "block": "create:limestone_pillar[axis=y]"
+    },
+    {
+      "char": "g",
+      "block": "biomesoplenty:dead_button[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "h",
+      "block": "zombie_extreme:wooden_barricades[facing=west]"
+    },
+    {
+      "char": "i",
+      "block": "buildersdelight:dark_oak_frame_7"
+    },
+    {
+      "char": "j",
+      "block": "create:framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "quark:white_stool[waterlogged=false,big=false,sat_in=false]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "m",
+      "block": "quark:smooth_stone_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "n",
+      "block": "buildersdelight:glass_pane_1[waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:dark_oak_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "p",
+      "block": "biomesoplenty:dead_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "q",
+      "block": "biomesoplenty:dead_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "r",
+      "block": "buildersdelight:industrial_flat_5[waterlogged=false,facing=north,face=wall]"
+    },
+    {
+      "char": "s",
+      "block": "buildersdelight:industrial_flat_5[waterlogged=false,facing=west,face=wall]"
+    },
+    {
+      "char": "t",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "u",
+      "block": "buildersdelight:industrial_flat_5[waterlogged=false,facing=east,face=wall]"
+    },
+    {
+      "char": "w",
+      "block": "refurbished_furniture:spruce_crate[open=false]",
+      "loot": "createcities:multi_terraceplaza_11/ground/spruce_crate"
+    },
+    {
+      "char": "x",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=south]",
+      "loot": "createcities:multi_terraceplaza_11/ground/spruce_crate"
+    },
+    {
+      "char": "y",
+      "block": "cfm:stripped_spruce_kitchen_counter[type=default,facing=east]"
+    },
+    {
+      "char": "A",
+      "block": "buildersdelight:industrial_flat_5[waterlogged=false,facing=south,face=wall]"
+    },
+    {
+      "char": "B",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=left,facing=west,vertical=single]"
+    },
+    {
+      "char": "C",
+      "block": "cfm:stripped_spruce_kitchen_drawer[open=false,facing=south]",
+      "loot": "createcities:multi_terraceplaza_4/ground/stripped_spruce_kitchen_drawer"
+    },
+    {
+      "char": "D",
+      "block": "cfm:stripped_spruce_kitchen_counter[type=default,facing=south]"
+    },
+    {
+      "char": "E",
+      "block": "cfm:stripped_spruce_kitchen_counter[type=left_corner,facing=south]"
+    },
+    {
+      "char": "F",
+      "block": "refurbished_furniture:white_stool"
+    },
+    {
+      "char": "I",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "J",
+      "block": "refurbished_furniture:light_lightswitch[enabled=false,powered=false,facing=south,face=wall]"
+    },
+    {
+      "char": "K",
+      "block": "another_furniture:service_bell[waterlogged=false,powered=false]"
+    },
+    {
+      "char": "L",
+      "block": "zombie_extreme:cash_register[facing=west]"
+    },
+    {
+      "char": "M",
+      "block": "refurbished_furniture:spruce_storage_jar[facing=north]"
+    },
+    {
+      "char": "N",
+      "block": "biomesoplenty:potted_flowering_oak_sapling"
+    },
+    {
+      "char": "O",
+      "block": "minecraft:dark_oak_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "P",
+      "block": "farmersdelight:spruce_cabinet[open=false,facing=north]",
+      "loot": "createcities:multi_terraceplaza_4/ground/spruce_cabinet"
+    },
+    {
+      "char": "Q",
+      "block": "buildersdelight:spruce_planks_5"
+    },
+    {
+      "char": "R",
+      "block": "embellishcraft:light_gray_corrugated_metal_plate"
+    },
+    {
+      "char": "S",
+      "block": "quark:stripped_spruce_post[waterlogged=false,connect_west=none,connect_up=other_post,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "T",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=west]"
+    },
+    {
+      "char": "U",
+      "block": "embellishcraft:gray_corrugated_metal_plate_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "V",
+      "block": "buildersdelight:dark_oak_planks_3"
+    },
+    {
+      "char": "W",
+      "block": "minecraft:stripped_dark_oak_log[axis=z]"
+    },
+    {
+      "char": "X",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=east,orientation=1]"
+    },
+    {
+      "char": "Y",
+      "block": "buildersdelight:industrial_flat_7[waterlogged=false,facing=east,face=wall,lit=false]"
+    },
+    {
+      "char": "Z",
+      "block": "quark:stripped_spruce_post[waterlogged=false,connect_west=none,connect_up=other_post,connect_down=other_post,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "0",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=east]"
+    }
+  ]
+}

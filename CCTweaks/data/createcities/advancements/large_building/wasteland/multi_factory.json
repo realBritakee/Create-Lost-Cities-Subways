@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "createcities:advancement_suburb_residential"
+    },
+    "title": {
+      "translate": "createcities.advancement.title.multi_factory"
+    },
+    "description": {
+      "translate": "createcities.advancement.description.multi_factory"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "multi_factory": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "createcities:large_building/wasteland"
+}

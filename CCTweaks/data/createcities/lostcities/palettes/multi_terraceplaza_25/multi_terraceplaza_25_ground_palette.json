@@ -1,0 +1,688 @@
+{
+  "name": "multi_terraceplaza_25_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:polished_gneiss"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:dark_oak_planks"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:marble_ornament"
+    },
+    {
+      "char": "d",
+      "block": "biomesoplenty:fir_planks"
+    },
+    {
+      "char": "e",
+      "block": "create:limestone_pillar[axis=y]"
+    },
+    {
+      "char": "f",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "h",
+      "block": "quark:white_stool[waterlogged=false,big=false,sat_in=false]"
+    },
+    {
+      "char": "i",
+      "block": "create:framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:dark_oak_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "buildersdelight:glass_pane_1[waterlogged=false]"
+    },
+    {
+      "char": "l",
+      "block": "embellishcraft:dark_oak_table[waterlogged=false,table_north=true,table_west=true,has_foot=true,table_south=false,table_east=false]"
+    },
+    {
+      "char": "m",
+      "block": "embellishcraft:dark_oak_table[waterlogged=false,table_north=false,table_west=false,has_foot=true,table_south=true,table_east=true]"
+    },
+    {
+      "char": "n",
+      "block": "another_furniture:dark_oak_table[leg_2=false,waterlogged=false,leg_4=true,leg_1=false,facing=north,update=false,leg_3=true]"
+    },
+    {
+      "char": "o",
+      "block": "another_furniture:dark_oak_table[leg_2=true,waterlogged=false,leg_4=false,leg_1=true,facing=north,update=false,leg_3=false]"
+    },
+    {
+      "char": "p",
+      "block": "another_furniture:dark_oak_table[leg_2=false,waterlogged=false,leg_4=true,leg_1=false,facing=south,update=false,leg_3=true]"
+    },
+    {
+      "char": "q",
+      "block": "another_furniture:dark_oak_table[leg_2=true,waterlogged=false,leg_4=false,leg_1=true,facing=south,update=false,leg_3=false]"
+    },
+    {
+      "char": "r",
+      "block": "refurbished_furniture:dark_oak_kitchen_cabinetry[facing=north,shape=default]"
+    },
+    {
+      "char": "s",
+      "block": "refurbished_furniture:dark_oak_kitchen_drawer[open=false,facing=north]",
+      "loot": "createcities:multi_terraceplaza_25/ground/dark_oak_kitchen_drawer"
+    },
+    {
+      "char": "t",
+      "block": "bakery:street_sign[facing=north]"
+    },
+    {
+      "char": "u",
+      "block": "another_furniture:dark_oak_table[leg_2=false,waterlogged=false,leg_4=true,leg_1=true,facing=east,update=false,leg_3=false]"
+    },
+    {
+      "char": "w",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=east,vertical=single]"
+    },
+    {
+      "char": "x",
+      "block": "refurbished_furniture:dark_oak_kitchen_cabinetry[facing=east,shape=default]"
+    },
+    {
+      "char": "y",
+      "block": "another_furniture:dark_oak_table[leg_2=false,waterlogged=false,leg_4=false,leg_1=false,facing=east,update=true,leg_3=false]"
+    },
+    {
+      "char": "A",
+      "block": "refurbished_furniture:dark_oak_kitchen_cabinetry[facing=west,shape=default]"
+    },
+    {
+      "char": "B",
+      "block": "buildersdelight:industrial_flat_5[waterlogged=false,facing=north,face=wall]"
+    },
+    {
+      "char": "C",
+      "block": "another_furniture:dark_oak_table[leg_2=true,waterlogged=false,leg_4=false,leg_1=false,facing=east,update=false,leg_3=true]"
+    },
+    {
+      "char": "D",
+      "block": "buildersdelight:industrial_flat_5[waterlogged=false,facing=west,face=wall]"
+    },
+    {
+      "char": "E",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "F",
+      "block": "buildersdelight:industrial_flat_5[waterlogged=false,facing=east,face=wall]"
+    },
+    {
+      "char": "I",
+      "block": "buildersdelight:industrial_flat_5[waterlogged=false,facing=south,face=wall]"
+    },
+    {
+      "char": "J",
+      "block": "refurbished_furniture:birch_kitchen_cabinetry[facing=east,shape=default]"
+    },
+    {
+      "char": "K",
+      "block": "refurbished_furniture:light_freezer[open=false,facing=west]"
+    },
+    {
+      "char": "L",
+      "block": "farmersdelight:stove[facing=south,lit=false]"
+    },
+    {
+      "char": "M",
+      "block": "farmersdelight:stove[facing=south,lit=true]"
+    },
+    {
+      "char": "N",
+      "block": "refurbished_furniture:recycle_bin[open=false,facing=west]"
+    },
+    {
+      "char": "O",
+      "block": "another_furniture:birch_shelf[waterlogged=false,facing=north,horizontal=single]"
+    },
+    {
+      "char": "P",
+      "block": "create:birch_window"
+    },
+    {
+      "char": "Q",
+      "block": "another_furniture:birch_shutter[variant=3,waterlogged=false,powered=false,open=false,hinge=right,facing=north,vertical=single]"
+    },
+    {
+      "char": "R",
+      "block": "another_furniture:birch_shutter[variant=3,waterlogged=false,powered=false,open=false,hinge=left,facing=north,vertical=single]"
+    },
+    {
+      "char": "S",
+      "block": "minecraft:birch_trapdoor[waterlogged=false,half=top,powered=false,open=false,facing=west]"
+    },
+    {
+      "char": "T",
+      "block": "buildersdelight:birch_planks_1"
+    },
+    {
+      "char": "U",
+      "block": "another_furniture:birch_shelf[waterlogged=false,facing=east,horizontal=right]"
+    },
+    {
+      "char": "V",
+      "block": "another_furniture:birch_chair[variant=3,waterlogged=false,facing=east,tucked=false]"
+    },
+    {
+      "char": "W",
+      "block": "another_furniture:birch_shelf[waterlogged=false,facing=west,horizontal=left]"
+    },
+    {
+      "char": "X",
+      "block": "farmersdelight:birch_cabinet[open=false,facing=east]"
+    },
+    {
+      "char": "Y",
+      "block": "another_furniture:birch_shelf[waterlogged=false,facing=east,horizontal=left]"
+    },
+    {
+      "char": "Z",
+      "block": "bakery:breadbox[facing=north]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "bakery:baguette",
+            "Count": 1
+          }
+        ],
+        "size": 4
+      }
+    },
+    {
+      "char": "0",
+      "block": "bakery:breadbox[facing=north]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [],
+        "size": 4
+      }
+    },
+    {
+      "char": "1",
+      "block": "bakery:breadbox[facing=north]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "bakery:sandwich",
+            "Count": 1
+          },
+          {
+            "Slot": 1,
+            "id": "bakery:sandwich",
+            "Count": 1
+          },
+          {
+            "Slot": 2,
+            "id": "bakery:sandwich",
+            "Count": 1
+          },
+          {
+            "Slot": 3,
+            "id": "bakery:sandwich",
+            "Count": 1
+          }
+        ],
+        "size": 4
+      }
+    },
+    {
+      "char": "2",
+      "block": "bakery:cake_display[type=left,facing=north]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "bakery:chocolate_tart_slice",
+            "Count": 1
+          },
+          {
+            "Slot": 1,
+            "id": "bakery:chocolate_tart_slice",
+            "Count": 1
+          },
+          {
+            "Slot": 3,
+            "id": "bakery:chocolate_tart_slice",
+            "Count": 1
+          },
+          {
+            "Slot": 5,
+            "id": "bakery:chocolate_tart_slice",
+            "Count": 1
+          }
+        ],
+        "size": 6
+      }
+    },
+    {
+      "char": "3",
+      "block": "bakery:breadbox[facing=south]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "minecraft:bread",
+            "Count": 1
+          },
+          {
+            "Slot": 1,
+            "id": "minecraft:bread",
+            "Count": 1
+          },
+          {
+            "Slot": 2,
+            "id": "minecraft:bread",
+            "Count": 1
+          },
+          {
+            "Slot": 3,
+            "id": "minecraft:bread",
+            "Count": 1
+          }
+        ],
+        "size": 4
+      }
+    },
+    {
+      "char": "4",
+      "block": "bakery:breadbox[facing=south]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "bakery:toast",
+            "Count": 1
+          }
+        ],
+        "size": 4
+      }
+    },
+    {
+      "char": "5",
+      "block": "bakery:breadbox[facing=south]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [],
+        "size": 4
+      }
+    },
+    {
+      "char": "6",
+      "block": "bakery:cake_display[type=right,facing=south]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [
+          {
+            "Slot": 1,
+            "id": "bakery:chocolate_gateau_slice",
+            "Count": 1
+          },
+          {
+            "Slot": 2,
+            "id": "bakery:chocolate_gateau_slice",
+            "Count": 1
+          },
+          {
+            "Slot": 3,
+            "id": "bakery:chocolate_gateau_slice",
+            "Count": 1
+          },
+          {
+            "Slot": 5,
+            "id": "bakery:chocolate_gateau_slice",
+            "Count": 1
+          }
+        ],
+        "size": 6
+      }
+    },
+    {
+      "char": "7",
+      "block": "zombie_extreme:cash_register[facing=south]"
+    },
+    {
+      "char": "8",
+      "block": "bakery:tray[facing=west]"
+    },
+    {
+      "char": "9",
+      "block": "bakery:cake_stand[facing=east]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "bakery:sweetberry_cake",
+            "Count": 1
+          }
+        ],
+        "size": 3
+      }
+    },
+    {
+      "char": "#",
+      "block": "bakery:wall_display[type=right,facing=west]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "bakery:braided_bread",
+            "Count": 1
+          },
+          {
+            "Slot": 1,
+            "id": "bakery:braided_bread",
+            "Count": 1
+          },
+          {
+            "Slot": 2,
+            "id": "bakery:braided_bread",
+            "Count": 1
+          },
+          {
+            "Slot": 3,
+            "id": "bakery:braided_bread",
+            "Count": 1
+          }
+        ],
+        "size": 6
+      }
+    },
+    {
+      "char": "$",
+      "block": "bakery:cake_stand[facing=north]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "bakery:chocolate_cake",
+            "Count": 1
+          }
+        ],
+        "size": 3
+      }
+    },
+    {
+      "char": "%",
+      "block": "bakery:wall_display[type=left,facing=west]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "bakery:toast",
+            "Count": 1
+          },
+          {
+            "Slot": 1,
+            "id": "bakery:toast",
+            "Count": 1
+          },
+          {
+            "Slot": 2,
+            "id": "bakery:toast",
+            "Count": 1
+          }
+        ],
+        "size": 6
+      }
+    },
+    {
+      "char": "^",
+      "block": "bakery:cake_stand[facing=east]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "bakery:strawberry_cake",
+            "Count": 1
+          }
+        ],
+        "size": 3
+      }
+    },
+    {
+      "char": "&",
+      "block": "refurbished_furniture:oak_storage_jar[facing=west]"
+    },
+    {
+      "char": "*",
+      "block": "refurbished_furniture:light_lightswitch[enabled=true,powered=false,facing=north,face=wall]"
+    },
+    {
+      "char": "(",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": ")",
+      "block": "farmersdelight:rice_roll_medley_block[servings=8,facing=west]"
+    },
+    {
+      "char": "+",
+      "block": "refurbished_furniture:light_fridge[open=false,facing=west]",
+      "loot": "createcities:multi_terraceplaza_25/ground/light_fridge"
+    },
+    {
+      "char": "-",
+      "block": "farmersdelight:cooking_pot[waterlogged=false,support=none,facing=west]"
+    },
+    {
+      "char": "[",
+      "block": "farmersdelight:cooking_pot[waterlogged=false,support=none,facing=east]"
+    },
+    {
+      "char": "]",
+      "block": "displaydelight:noodle_soup[facing=west]"
+    },
+    {
+      "char": "{",
+      "block": "minecraft:birch_trapdoor[waterlogged=false,half=top,powered=false,open=false,facing=north]"
+    },
+    {
+      "char": "}",
+      "block": "immersiveengineering:conveyor_vertical[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "|",
+      "block": "immersiveengineering:conveyor_basic[waterlogged=false,facing=north]",
+      "tag": {
+        "id": "immersiveengineering:basic",
+        "conveyorBeltSubtypeNBT": {
+          "direction": 0,
+          "cover": "minecraft:glass"
+        }
+      }
+    },
+    {
+      "char": ";",
+      "block": "zombie_extreme:cash_register[facing=east]"
+    },
+    {
+      "char": ":",
+      "block": "bakery:wall_display[type=right,facing=west]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [
+          {
+            "Slot": 1,
+            "id": "bakery:crusty_bread",
+            "Count": 1
+          },
+          {
+            "Slot": 2,
+            "id": "bakery:crusty_bread",
+            "Count": 1
+          },
+          {
+            "Slot": 3,
+            "id": "bakery:crusty_bread",
+            "Count": 1
+          }
+        ],
+        "size": 6
+      }
+    },
+    {
+      "char": "'",
+      "block": "bakery:wall_display[type=left,facing=west]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "bakery:baguette",
+            "Count": 1
+          },
+          {
+            "Slot": 1,
+            "id": "bakery:baguette",
+            "Count": 1
+          },
+          {
+            "Slot": 2,
+            "id": "bakery:baguette",
+            "Count": 1
+          }
+        ],
+        "size": 6
+      }
+    },
+    {
+      "char": "<",
+      "block": "minecraft:dark_oak_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": ">",
+      "block": "refurbished_furniture:light_range_hood[powered=false,facing=north]"
+    },
+    {
+      "char": ",",
+      "block": "immersiveengineering:conveyor_basic[waterlogged=false,facing=east]",
+      "tag": {
+        "id": "immersiveengineering:basic",
+        "conveyorBeltSubtypeNBT": {
+          "direction": 0
+        }
+      }
+    },
+    {
+      "char": ".",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "?",
+      "block": "embellishcraft:light_gray_corrugated_metal_plate"
+    },
+    {
+      "char": "/",
+      "block": "bakery:wall_display[type=right,facing=west]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [
+          {
+            "Slot": 1,
+            "id": "bakery:toast",
+            "Count": 1
+          },
+          {
+            "Slot": 2,
+            "id": "bakery:toast",
+            "Count": 1
+          },
+          {
+            "Slot": 3,
+            "id": "bakery:toast",
+            "Count": 1
+          }
+        ],
+        "size": 6
+      }
+    },
+    {
+      "char": "`",
+      "block": "bakery:wall_display[type=left,facing=west]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "bakery:bun",
+            "Count": 1
+          },
+          {
+            "Slot": 2,
+            "id": "bakery:bun",
+            "Count": 1
+          },
+          {
+            "Slot": 3,
+            "id": "bakery:bun",
+            "Count": 1
+          }
+        ],
+        "size": 6
+      }
+    },
+    {
+      "char": "\u0370",
+      "block": "embellishcraft:gray_corrugated_metal_plate_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "\u0371",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=east]"
+    },
+    {
+      "char": "\u0372",
+      "block": "buildersdelight:dark_oak_planks_3"
+    },
+    {
+      "char": "\u0373",
+      "block": "buildersdelight:industrial_flat_7[waterlogged=false,facing=west,face=wall,lit=false]"
+    },
+    {
+      "char": "\u0374",
+      "block": "minecraft:stripped_dark_oak_log[axis=z]"
+    },
+    {
+      "char": "\u0375",
+      "block": "buildersdelight:industrial_flat_7[waterlogged=false,facing=west,face=wall,lit=true]"
+    },
+    {
+      "char": "\u0376",
+      "block": "minecraft:dark_oak_trapdoor[waterlogged=false,half=bottom,powered=false,open=false,facing=east]"
+    },
+    {
+      "char": "\u0377",
+      "block": "create:birch_window_pane[waterlogged=false]"
+    },
+    {
+      "char": "\u037a",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=west]"
+    }
+  ]
+}

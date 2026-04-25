@@ -1,0 +1,11 @@
+{
+  "type": "nameless_trinkets:pocket_lightning_rod_loot",
+  "conditions": [
+    
+    {
+      "condition": "random_chance",
+      "chance": 0.00
+    }
+  ],
+  "item": "nameless_trinkets:pocket_lightning_rod"
+}

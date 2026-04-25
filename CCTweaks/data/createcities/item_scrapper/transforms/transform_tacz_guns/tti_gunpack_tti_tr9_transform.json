@@ -1,0 +1,11 @@
+{
+  "tacz:modern_kinetic_gun": [
+    {
+      "xLocation": 0.0,
+      "requiredNbt": "{GunId:\"tti_gunpack:tti_tr9\"}",
+      "zLocation": 0.0,
+      "layingRotation": 0.0,
+      "yLocation": 0.0
+    }
+  ]
+}

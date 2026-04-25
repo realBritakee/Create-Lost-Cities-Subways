@@ -1,0 +1,33 @@
+{
+  "name": "multi_gallery_10_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "c",
+      "block": "quark:bamboo_post[waterlogged=false,connect_west=none,connect_up=other_post,connect_down=other_post,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "d",
+      "block": "quark:bamboo_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=other_post,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:gray_wool"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:bamboo[leaves=large,age=1,stage=0]"
+    },
+    {
+      "char": "g",
+      "block": "embellishcraft:smooth_basalt_slab[type=top,waterlogged=false]"
+    }
+  ]
+}

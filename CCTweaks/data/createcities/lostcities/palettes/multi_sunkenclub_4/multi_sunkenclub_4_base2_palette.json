@@ -1,0 +1,85 @@
+{
+  "name": "multi_sunkenclub_4_base2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:dirt_path"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:moss_carpet"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "embellishcraft:andesite_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "i",
+      "block": "cfm:rock_path[waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "quark:spruce_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:peony[half=lower]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:fern"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:large_fern[half=lower]"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:dead_bush"
+    },
+    {
+      "char": "o",
+      "block": "cfm:spruce_park_bench[type=right,facing=west]"
+    },
+    {
+      "char": "p",
+      "block": "cfm:spruce_park_bench[type=left,facing=east]"
+    },
+    {
+      "char": "q",
+      "block": "cfm:spruce_park_bench[type=left,facing=west]"
+    },
+    {
+      "char": "r",
+      "block": "cfm:spruce_park_bench[type=right,facing=east]"
+    },
+    {
+      "char": "s",
+      "block": "minecraft:peony[half=upper]"
+    },
+    {
+      "char": "t",
+      "block": "minecraft:large_fern[half=upper]"
+    }
+  ]
+}

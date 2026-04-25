@@ -1,0 +1,357 @@
+{
+  "name": "multi_courtyardofficetower_10_floor18_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:spruce_planks"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:gray_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:black_stained_glass"
+    },
+    {
+      "char": "h",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=right,facing=south,vertical=top]"
+    },
+    {
+      "char": "i",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=right,facing=south,vertical=bottom]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:gray_stained_glass"
+    },
+    {
+      "char": "k",
+      "block": "cfm:stripped_dark_oak_coffee_table[waterlogged=false,tall=false]"
+    },
+    {
+      "char": "l",
+      "block": "refurbished_furniture:white_sofa[facing=east,shape=right]"
+    },
+    {
+      "char": "m",
+      "block": "refurbished_furniture:light_gray_sofa[facing=south,shape=right]"
+    },
+    {
+      "char": "n",
+      "block": "refurbished_furniture:light_gray_sofa[facing=south,shape=left]"
+    },
+    {
+      "char": "o",
+      "block": "cfm:stripped_dark_oak_table[waterlogged=false]"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:stripped_spruce_log[axis=y]"
+    },
+    {
+      "char": "q",
+      "block": "refurbished_furniture:dark_oak_kitchen_cabinetry[facing=south,shape=default]"
+    },
+    {
+      "char": "r",
+      "block": "refurbished_furniture:dark_oak_kitchen_cabinetry[facing=south,shape=outside_corner_left]"
+    },
+    {
+      "char": "s",
+      "block": "refurbished_furniture:dark_oak_kitchen_cabinetry[facing=west,shape=default]"
+    },
+    {
+      "char": "t",
+      "block": "minecraft:dark_oak_trapdoor[waterlogged=false,half=top,powered=false,open=false,facing=south]"
+    },
+    {
+      "char": "u",
+      "block": "bakery:street_sign[facing=east]"
+    },
+    {
+      "char": "w",
+      "block": "minecraft:spruce_button[powered=false,facing=north,face=wall]"
+    },
+    {
+      "char": "x",
+      "block": "create:andesite_door[half=lower,powered=false,visible=true,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "y",
+      "block": "create:andesite_door[half=lower,powered=false,visible=true,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "A",
+      "block": "minecraft:spruce_fence[waterlogged=false]"
+    },
+    {
+      "char": "B",
+      "block": "minecraft:spruce_pressure_plate[powered=false]"
+    },
+    {
+      "char": "C",
+      "block": "refurbished_furniture:light_stove[powered=false,open=false,facing=south,lit=false]"
+    },
+    {
+      "char": "D",
+      "block": "refurbished_furniture:white_kitchen_cabinetry[facing=south,shape=default]"
+    },
+    {
+      "char": "E",
+      "block": "refurbished_furniture:recycle_bin[open=false,facing=south]"
+    },
+    {
+      "char": "F",
+      "block": "quark:spruce_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "I",
+      "block": "bakery:cake_display[type=middle,facing=south]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "bakery:chocolate_glazed_cookie",
+            "Count": 1
+          },
+          {
+            "Slot": 1,
+            "id": "bakery:chocolate_glazed_cookie",
+            "Count": 1
+          },
+          {
+            "Slot": 2,
+            "id": "bakery:chocolate_glazed_cookie",
+            "Count": 1
+          },
+          {
+            "Slot": 3,
+            "id": "bakery:apple_cupcake",
+            "Count": 1
+          },
+          {
+            "Slot": 4,
+            "id": "bakery:apple_cupcake",
+            "Count": 1
+          },
+          {
+            "Slot": 5,
+            "id": "bakery:apple_cupcake",
+            "Count": 1
+          }
+        ],
+        "size": 6
+      }
+    },
+    {
+      "char": "J",
+      "block": "bakery:cake_display[type=middle,facing=south]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "bakery:strawberry_cupcake",
+            "Count": 1
+          },
+          {
+            "Slot": 1,
+            "id": "bakery:strawberry_cupcake",
+            "Count": 1
+          },
+          {
+            "Slot": 2,
+            "id": "bakery:strawberry_cupcake",
+            "Count": 1
+          },
+          {
+            "Slot": 3,
+            "id": "bakery:sweetberry_cupcake",
+            "Count": 1
+          },
+          {
+            "Slot": 4,
+            "id": "bakery:sweetberry_cupcake",
+            "Count": 1
+          },
+          {
+            "Slot": 5,
+            "id": "bakery:sweetberry_cupcake",
+            "Count": 1
+          }
+        ],
+        "size": 6
+      }
+    },
+    {
+      "char": "K",
+      "block": "bakery:cake_display[type=left,facing=south]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "bakery:jam_roll",
+            "Count": 1
+          },
+          {
+            "Slot": 1,
+            "id": "bakery:jam_roll",
+            "Count": 1
+          },
+          {
+            "Slot": 2,
+            "id": "bakery:jam_roll",
+            "Count": 1
+          },
+          {
+            "Slot": 3,
+            "id": "bakery:cornet",
+            "Count": 1
+          },
+          {
+            "Slot": 4,
+            "id": "bakery:cornet",
+            "Count": 1
+          },
+          {
+            "Slot": 5,
+            "id": "bakery:cornet",
+            "Count": 1
+          }
+        ],
+        "size": 6
+      }
+    },
+    {
+      "char": "L",
+      "block": "bakery:cake_stand[facing=east]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "bakery:chocolate_cake",
+            "Count": 1
+          }
+        ],
+        "size": 3
+      }
+    },
+    {
+      "char": "M",
+      "block": "bakery:cake_stand[facing=west]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "bakery:strawberry_cake",
+            "Count": 1
+          }
+        ],
+        "size": 3
+      }
+    },
+    {
+      "char": "N",
+      "block": "bakery:cake_stand[facing=west]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "bakery:sweetberry_cake",
+            "Count": 1
+          }
+        ],
+        "size": 3
+      }
+    },
+    {
+      "char": "O",
+      "block": "create:andesite_door[half=upper,powered=false,visible=true,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "P",
+      "block": "create:andesite_door[half=upper,powered=false,visible=true,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "Q",
+      "block": "refurbished_furniture:frying_pan[facing=west,lit=false]"
+    },
+    {
+      "char": "R",
+      "block": "farmersdelight:cooking_pot[waterlogged=false,support=none,facing=north]"
+    },
+    {
+      "char": "S",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=right,facing=north,vertical=single]"
+    },
+    {
+      "char": "T",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=left,facing=north,vertical=single]"
+    },
+    {
+      "char": "U",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=right,facing=north,vertical=single]"
+    },
+    {
+      "char": "V",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=north,vertical=single]"
+    },
+    {
+      "char": "W",
+      "block": "refurbished_furniture:dark_oak_storage_cabinet[open=false,hinge=left,facing=north]",
+      "loot": "createcities:multi_courtyardofficetower_6/floor18/dark_oak_storage_cabinet"
+    },
+    {
+      "char": "X",
+      "block": "refurbished_furniture:dark_oak_storage_cabinet[open=false,hinge=right,facing=north]",
+      "loot": "createcities:multi_courtyardofficetower_6/floor18/dark_oak_storage_cabinet"
+    },
+    {
+      "char": "Y",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=right,facing=east,vertical=single]"
+    },
+    {
+      "char": "Z",
+      "block": "buildersdelight:spruce_slab_6[type=top,waterlogged=false]"
+    },
+    {
+      "char": "0",
+      "block": "bakery:glowberry_jam[stack=2,facing=south]"
+    },
+    {
+      "char": "1",
+      "block": "bakery:sweetberry_jam[stack=3,facing=south]"
+    },
+    {
+      "char": "2",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=south]",
+      "loot": "createcities:multi_courtyardofficetower_6/floor18/lootr_chest"
+    },
+    {
+      "char": "3",
+      "block": "quark:stripped_spruce_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    }
+  ]
+}

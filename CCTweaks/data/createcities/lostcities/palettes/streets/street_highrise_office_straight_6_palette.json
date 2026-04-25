@@ -1,0 +1,66 @@
+{
+  "name": "street_highrise_office_straight_6_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:polished_deepslate_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:stone_brick_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "buildersdelight:cobblestone_slab_7[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "refueled:side[color=white,facing=west]"
+    },
+    {
+      "char": "h",
+      "block": "refueled:zebra[color=white,facing=east]"
+    },
+    {
+      "char": "i",
+      "block": "refueled:side[color=white,facing=east]"
+    },
+    {
+      "char": "j",
+      "block": "embellishcraft:gray_corrugated_metal_plate_fence[waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:edge_light_top[waterlogged=false]"
+        },
+        {
+          "random": 42,
+          "block": "minecraft:air"
+        }
+      ]
+    },
+    {
+      "char": "l",
+      "block": "minecraft:polished_deepslate_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:daylight_detector[power=0,inverted=true]"
+    }
+  ]
+}

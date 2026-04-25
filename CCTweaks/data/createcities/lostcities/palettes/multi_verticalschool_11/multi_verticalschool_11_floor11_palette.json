@@ -1,0 +1,86 @@
+{
+  "name": "multi_verticalschool_11_floor11_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:smooth_gneiss"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:white_stained_glass"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:potted_warped_fungus"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:potted_crimson_fungus"
+    },
+    {
+      "char": "e",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=0,facing=north,x_offset=0]",
+      "tag": {
+        "id": "fastpaintings:painting",
+        "variant": "darkpaintings:seavibe"
+      }
+    },
+    {
+      "char": "f",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "g",
+      "block": "createdeco:iron_support_wedge[waterlogged=false,facing=north,orientation=3]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:smooth_quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "j",
+      "block": "buildersdelight:industrial_8"
+    },
+    {
+      "char": "k",
+      "block": "embellishcraft:polished_basalt"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:white_concrete"
+    },
+    {
+      "char": "m",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:illuminant_block_on[on=false]"
+        },
+        {
+          "random": 42,
+          "block": "simplylight:illuminant_block_on[on=true]"
+        }
+      ]
+    },
+    {
+      "char": "n",
+      "block": "minecraft:smooth_quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "q",
+      "block": "create:cut_granite"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "name": "multi_taigaresidence_5_top_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "immersiveengineering:tank[facing=east,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:tank_dummy",
+        "posInMB": {
+          "Y": 4,
+          "Z": 2,
+          "X": 0
+        }
+      }
+    },
+    {
+      "char": "b",
+      "block": "immersiveengineering:tank[facing=east,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:tank_dummy",
+        "posInMB": {
+          "Y": 4,
+          "Z": 1,
+          "X": 0
+        }
+      }
+    },
+    {
+      "char": "c",
+      "block": "immersiveengineering:tank[facing=east,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:tank_dummy",
+        "posInMB": {
+          "Y": 4,
+          "Z": 0,
+          "X": 0
+        }
+      }
+    },
+    {
+      "char": "d",
+      "block": "immersiveengineering:tank[facing=east,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:tank_dummy",
+        "posInMB": {
+          "Y": 4,
+          "Z": 2,
+          "X": 1
+        }
+      }
+    },
+    {
+      "char": "e",
+      "block": "immersiveengineering:tank[facing=east,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:tank_dummy",
+        "posInMB": {
+          "Y": 4,
+          "Z": 1,
+          "X": 1
+        }
+      }
+    },
+    {
+      "char": "f",
+      "block": "immersiveengineering:tank[facing=east,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:tank_dummy",
+        "posInMB": {
+          "Y": 4,
+          "Z": 0,
+          "X": 1
+        }
+      }
+    },
+    {
+      "char": "g",
+      "block": "immersiveengineering:tank[facing=east,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:tank_dummy",
+        "posInMB": {
+          "Y": 4,
+          "Z": 2,
+          "X": 2
+        }
+      }
+    },
+    {
+      "char": "h",
+      "block": "immersiveengineering:tank[facing=east,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:tank_dummy",
+        "posInMB": {
+          "Y": 4,
+          "Z": 1,
+          "X": 2
+        }
+      }
+    },
+    {
+      "char": "i",
+      "block": "immersiveengineering:tank[facing=east,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:tank_dummy",
+        "posInMB": {
+          "Y": 4,
+          "Z": 0,
+          "X": 2
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "multi_filmworkstower_22_floor1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "immersiveengineering:slab_hempcrete[type=top,waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "immersiveengineering:hempcrete"
+    },
+    {
+      "char": "c",
+      "block": "immersiveengineering:stairs_hempcrete[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "d",
+      "block": "simplylight:lightbulb[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "e",
+      "block": "buildersdelight:glass_pane_1[waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:polished_deepslate_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:polished_deepslate"
+    }
+  ]
+}

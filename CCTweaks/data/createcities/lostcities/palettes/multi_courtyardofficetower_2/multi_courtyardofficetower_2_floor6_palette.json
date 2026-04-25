@@ -1,0 +1,73 @@
+{
+  "name": "multi_courtyardofficetower_2_floor6_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:birch_planks"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:gray_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:light_gray_wool"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:gray_wool"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:gray_stained_glass"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:black_stained_glass"
+    },
+    {
+      "char": "i",
+      "block": "buildersdelight:spruce_chair_2"
+    },
+    {
+      "char": "j",
+      "block": "embellishcraft:spruce_terrace_table[waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "quark:gray_stool[waterlogged=false,big=false,sat_in=false]"
+    },
+    {
+      "char": "l",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=north]"
+    },
+    {
+      "char": "m",
+      "block": "quark:white_stool[waterlogged=false,big=false,sat_in=false]"
+    },
+    {
+      "char": "n",
+      "block": "moa_decor_science:documento[facing=north]"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:spruce_fence[waterlogged=false]"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "q",
+      "block": "simplylight:illuminant_slab[waterlogged=false,facing=down]"
+    }
+  ]
+}

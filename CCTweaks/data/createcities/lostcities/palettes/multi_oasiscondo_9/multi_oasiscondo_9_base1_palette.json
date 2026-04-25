@@ -1,0 +1,219 @@
+{
+  "name": "multi_oasiscondo_9_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "immersiveengineering:hempcrete_pillar"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:stripped_spruce_log[axis=y]"
+    },
+    {
+      "char": "d",
+      "block": "immersiveengineering:stairs_hempcrete[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "g",
+      "block": "immersiveengineering:stairs_hempcrete[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:polished_andesite_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "j",
+      "block": "immersiveengineering:hempcrete"
+    },
+    {
+      "char": "k",
+      "block": "embellishcraft:smooth_basalt_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "l",
+      "block": "embellishcraft:smooth_basalt_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "m",
+      "block": "refueled:corner_side_separated[color=white,facing=south]"
+    },
+    {
+      "char": "n",
+      "block": "refueled:corner_side_separated[color=white,facing=east]"
+    },
+    {
+      "char": "o",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "p",
+      "block": "quark:spruce_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "r",
+      "block": "v_slab_compat:embellishcraft/smooth_marble_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "s",
+      "block": "createdeco:andesite_catwalk_railing[waterlogged=false,west=false,east=true,south=false,north=false]"
+    },
+    {
+      "char": "t",
+      "block": "quark:polished_andesite_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "u",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=east]"
+    },
+    {
+      "char": "w",
+      "block": "createdeco:andesite_catwalk_railing[waterlogged=false,west=false,east=false,south=false,north=true]"
+    },
+    {
+      "char": "x",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "y",
+      "block": "minecraft:command_block[facing=up,conditional=false]",
+      "tag": {
+        "conditionMet": 1,
+        "auto": 1,
+        "Command": "spawnCarBikeOrClassic"
+      }
+    },
+    {
+      "char": "A",
+      "block": "redeco:spruce_bench[waterlogged=false,upholstery=none,facing=west]"
+    },
+    {
+      "char": "B",
+      "block": "embellishcraft:andesite_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "C",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "D",
+      "block": "refueled:corner_side_separated[color=white,facing=west]"
+    },
+    {
+      "char": "E",
+      "block": "refueled:corner_side_separated[color=white,facing=north]"
+    },
+    {
+      "char": "F",
+      "block": "refueled:disabled[color=white,facing=east]"
+    },
+    {
+      "char": "I",
+      "block": "refueled:corner_stripes_right[color=white,facing=west]"
+    },
+    {
+      "char": "J",
+      "block": "refueled:edge_stripes_left[color=white,facing=east]"
+    },
+    {
+      "char": "K",
+      "block": "refueled:corner_stripes_left[color=white,facing=east]"
+    },
+    {
+      "char": "L",
+      "block": "apocalypsenow:glass_door[half=lower,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "M",
+      "block": "refueled:corner_stripes_left[color=white,facing=west]"
+    },
+    {
+      "char": "N",
+      "block": "refueled:edge_stripes_left[color=white,facing=west]"
+    },
+    {
+      "char": "O",
+      "block": "refueled:corner_stripes_right[color=white,facing=east]"
+    },
+    {
+      "char": "P",
+      "block": "minecraft:spruce_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "Q",
+      "block": "quark:spruce_hedge[waterlogged=false,extend=true]"
+    },
+    {
+      "char": "R",
+      "block": "apocalypsenow:glass_door[half=upper,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "S",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:edge_light_top[waterlogged=false]"
+        },
+        {
+          "random": 42,
+          "block": "minecraft:air"
+        }
+      ]
+    },
+    {
+      "char": "T",
+      "block": "immersiveengineering:hempcrete_chiseled"
+    },
+    {
+      "char": "U",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "V",
+      "block": "minecraft:stone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "W",
+      "block": "immersiveengineering:fluid_placer"
+    },
+    {
+      "char": "X",
+      "block": "minecraft:mud"
+    },
+    {
+      "char": "Y",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "Z",
+      "block": "minecraft:glowstone"
+    },
+    {
+      "char": "0",
+      "block": "minecraft:stone_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "1",
+      "block": "minecraft:stone_slab[type=double,waterlogged=false]"
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "name": "multi_casino_3_floor22_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:brown_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "buildersdelight:dark_oak_planks_3"
+    },
+    {
+      "char": "c",
+      "block": "buildersdelight:dark_oak_glass_pane_8[waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "apocalypsenow:safe[facing=east]"
+    },
+    {
+      "char": "e",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=north]"
+    },
+    {
+      "char": "f",
+      "block": "immersiveengineering:concrete_pillar"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:brown_stained_glass"
+    },
+    {
+      "char": "h",
+      "block": "another_furniture:dark_oak_flower_box[attached=false,facing=east,horizontal=right]",
+      "tag": {
+        "id": "another_furniture:planter_box",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "quark:dark_oak_hedge",
+            "Count": 1
+          },
+          {
+            "Slot": 1,
+            "id": "quark:dark_oak_hedge",
+            "Count": 1
+          }
+        ]
+      }
+    },
+    {
+      "char": "i",
+      "block": "create:polished_cut_calcite"
+    },
+    {
+      "char": "j",
+      "block": "create:polished_cut_calcite_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "k",
+      "block": "another_furniture:dark_oak_flower_box[attached=false,facing=east,horizontal=middle]",
+      "tag": {
+        "id": "another_furniture:planter_box",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "quark:dark_oak_hedge",
+            "Count": 1
+          }
+        ]
+      }
+    },
+    {
+      "char": "l",
+      "block": "redeco:black_ottoman[waterlogged=false]"
+    },
+    {
+      "char": "m",
+      "block": "another_furniture:dark_oak_flower_box[attached=false,facing=east,horizontal=middle]",
+      "tag": {
+        "id": "another_furniture:planter_box",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "quark:dark_oak_hedge",
+            "Count": 1
+          },
+          {
+            "Slot": 1,
+            "id": "quark:dark_oak_hedge",
+            "Count": 1
+          }
+        ]
+      }
+    },
+    {
+      "char": "n",
+      "block": "redeco:dark_oak_coffee_table[waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "another_furniture:dark_oak_flower_box[attached=false,facing=east,horizontal=left]",
+      "tag": {
+        "id": "another_furniture:planter_box",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "quark:dark_oak_hedge",
+            "Count": 1
+          },
+          {
+            "Slot": 1,
+            "id": "quark:dark_oak_hedge",
+            "Count": 1
+          }
+        ]
+      }
+    },
+    {
+      "char": "p",
+      "block": "another_furniture:dark_oak_flower_box[attached=false,facing=north,horizontal=right]",
+      "tag": {
+        "id": "another_furniture:planter_box",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "quark:dark_oak_hedge",
+            "Count": 1
+          },
+          {
+            "Slot": 1,
+            "id": "quark:dark_oak_hedge",
+            "Count": 1
+          }
+        ]
+      }
+    },
+    {
+      "char": "q",
+      "block": "another_furniture:dark_oak_flower_box[attached=false,facing=north,horizontal=middle]",
+      "tag": {
+        "id": "another_furniture:planter_box",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "quark:dark_oak_hedge",
+            "Count": 1
+          },
+          {
+            "Slot": 1,
+            "id": "quark:dark_oak_hedge",
+            "Count": 1
+          }
+        ]
+      }
+    },
+    {
+      "char": "r",
+      "block": "another_furniture:dark_oak_flower_box[attached=false,facing=north,horizontal=middle]",
+      "tag": {
+        "id": "another_furniture:planter_box",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "quark:dark_oak_hedge",
+            "Count": 1
+          }
+        ]
+      }
+    },
+    {
+      "char": "s",
+      "block": "another_furniture:dark_oak_flower_box[attached=false,facing=north,horizontal=left]",
+      "tag": {
+        "id": "another_furniture:planter_box",
+        "Items": [
+          {
+            "Slot": 1,
+            "id": "quark:dark_oak_hedge",
+            "Count": 1
+          }
+        ]
+      }
+    },
+    {
+      "char": "t",
+      "block": "minecraft:end_rod[facing=down]"
+    },
+    {
+      "char": "u",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=1,facing=west,x_offset=0]"
+    },
+    {
+      "char": "w",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=1,facing=west,x_offset=1]"
+    }
+  ]
+}

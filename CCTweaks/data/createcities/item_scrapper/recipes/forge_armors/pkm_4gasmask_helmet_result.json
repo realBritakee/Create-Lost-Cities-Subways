@@ -1,0 +1,17 @@
+{
+  "apocalypsenow:pkm_4gasmask_helmet": [
+    {
+      "roundingType": "STANDARD",
+      "requiredHits": 1.0,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "autoGenerateFromRecipe": true,
+        "recipeId": "apocalypsenow:pkm_4gasmask_helmet",
+        "returnAmount": {
+          "min": 30.0,
+          "max": 70.0
+        }
+      }
+    }
+  ]
+}

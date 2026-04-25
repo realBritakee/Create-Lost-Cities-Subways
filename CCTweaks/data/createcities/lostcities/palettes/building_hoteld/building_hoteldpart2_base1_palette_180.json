@@ -1,0 +1,13 @@
+{
+  "name": "building_hoteldpart2_base1_palette_180",
+  "palette": [
+    {
+      "char": "a",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=up]"
+    },
+    {
+      "char": "b",
+      "block": "redeco:black_paper_lantern[waterlogged=false,hanging=true]"
+    }
+  ]
+}

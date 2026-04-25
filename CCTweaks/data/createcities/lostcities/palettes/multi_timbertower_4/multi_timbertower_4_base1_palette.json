@@ -1,0 +1,129 @@
+{
+  "name": "multi_timbertower_4_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:stone_slab[type=double,waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "create:display_link[powered=false,facing=west]",
+      "tag": {
+        "id": "create:display_link"
+      }
+    },
+    {
+      "char": "c",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:observer[powered=false,facing=south]"
+    },
+    {
+      "char": "f",
+      "block": "biomesoplenty:black_sandstone_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "g",
+      "block": "biomesoplenty:black_sandstone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "embellishcraft:yellow_corrugated_metal_plate_pressure_plate[powered=false]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:observer[powered=false,facing=north]"
+    },
+    {
+      "char": "j",
+      "block": "quark:stone_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "embellishcraft:gray_corrugated_metal_plate_pressure_plate[powered=false]"
+    },
+    {
+      "char": "l",
+      "block": "refueled:side_corner[color=white,facing=west]"
+    },
+    {
+      "char": "m",
+      "block": "refueled:side_corner[color=white,facing=north]"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:command_block[facing=north,conditional=false]",
+      "tag": {
+        "conditionMet": 1,
+        "auto": 1,
+        "Command": "spawnCarBikeOrClassic"
+      }
+    },
+    {
+      "char": "o",
+      "block": "quark:stone_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "p",
+      "block": "quark:iron_button[powered=false,facing=south,face=wall]"
+    },
+    {
+      "char": "q",
+      "block": "embellishcraft:white_steel_door[half=lower,powered=false,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "r",
+      "block": "embellishcraft:white_steel_door[half=lower,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "s",
+      "block": "refueled:side_corner[color=white,facing=south]"
+    },
+    {
+      "char": "t",
+      "block": "refueled:side_corner[color=white,facing=east]"
+    },
+    {
+      "char": "u",
+      "block": "minecraft:stone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "w",
+      "block": "embellishcraft:white_steel_door[half=upper,powered=false,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "x",
+      "block": "embellishcraft:white_steel_door[half=upper,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "y",
+      "block": "create:nixie_tube[waterlogged=false,double_face=ceiling,facing=east]",
+      "tag": {
+        "id": "create:nixie_tube"
+      }
+    },
+    {
+      "char": "A",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:illuminant_block_on[on=false]"
+        },
+        {
+          "random": 42,
+          "block": "simplylight:illuminant_block_on[on=true]"
+        }
+      ]
+    },
+    {
+      "char": "B",
+      "block": "embellishcraft:polished_basalt"
+    }
+  ]
+}

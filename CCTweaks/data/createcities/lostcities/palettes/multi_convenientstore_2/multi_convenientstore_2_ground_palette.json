@@ -1,0 +1,153 @@
+{
+  "name": "multi_convenientstore_2_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:oak_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "e",
+      "block": "biomesoplenty:bramble_leaves[facing=up]"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "refueled:side_corner[color=white,facing=west]"
+    },
+    {
+      "char": "h",
+      "block": "refueled:side_corner[color=white,facing=north]"
+    },
+    {
+      "char": "i",
+      "block": "rocks:oak_stick[waterlogged=false,variation=small]"
+    },
+    {
+      "char": "j",
+      "block": "rocks:rock[waterlogged=false,variation=tiny]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:command_block[facing=up,conditional=false]",
+      "tag": {
+        "conditionMet": 1,
+        "auto": 1,
+        "Command": "spawnCarBikeOrClassic"
+      }
+    },
+    {
+      "char": "l",
+      "block": "minecraft:command_block[facing=up,conditional=false]",
+      "tag": {
+        "conditionMet": 1,
+        "auto": 1,
+        "Command": "spawnCarBikeOrClassic"
+      }
+    },
+    {
+      "char": "m",
+      "block": "rocks:rock[waterlogged=false,variation=small]"
+    },
+    {
+      "char": "n",
+      "block": "refueled:side_corner[color=white,facing=south]"
+    },
+    {
+      "char": "o",
+      "block": "refueled:side_corner[color=white,facing=east]"
+    },
+    {
+      "char": "p",
+      "block": "rocks:rock[waterlogged=false,variation=medium]"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:smooth_stone_slab[type=double,waterlogged=false]"
+    },
+    {
+      "char": "r",
+      "block": "create:polished_cut_limestone"
+    },
+    {
+      "char": "s",
+      "block": "embellishcraft:smooth_basalt_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "t",
+      "block": "biomesoplenty:black_sandstone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "u",
+      "block": "quark:limestone_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "w",
+      "block": "quark:smooth_quartz_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "x",
+      "block": "cfm:gray_picket_fence[waterlogged=false]"
+    },
+    {
+      "char": "y",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "A",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "B",
+      "block": "create:framed_glass"
+    },
+    {
+      "char": "C",
+      "block": "create:vertical_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "D",
+      "block": "embellishcraft:marble_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "E",
+      "block": "biomesoplenty:fir_planks"
+    },
+    {
+      "char": "F",
+      "block": "apocalypsenow:metalshelvesone[waterlogged=false,facing=south]",
+      "loot": "createcities:multi_convenientstore_2/ground/metalshelvesone"
+    },
+    {
+      "char": "I",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=south]",
+      "loot": "createcities:multi_convenientstore_2/ground/metalshelvesone"
+    },
+    {
+      "char": "J",
+      "block": "minecraft:crafting_table"
+    },
+    {
+      "char": "K",
+      "block": "minecraft:smooth_quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "L",
+      "block": "minecraft:smooth_quartz_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    }
+  ]
+}

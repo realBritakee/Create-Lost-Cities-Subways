@@ -1,0 +1,297 @@
+{
+  "name": "multi_taigaresidence_3_floor6_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:cut_limestone"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:smooth_quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:spruce_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "f",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "g",
+      "block": "embellishcraft:polished_gneiss"
+    },
+    {
+      "char": "h",
+      "block": "create:polished_cut_diorite"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:polished_andesite_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:spruce_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:spruce_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "l",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "m",
+      "block": "another_furniture:oak_bench[waterlogged=false,back=true,horizontal_2=single,facing=north,horizontal_1=single]"
+    },
+    {
+      "char": "n",
+      "block": "another_furniture:oak_shelf[waterlogged=false,facing=south,horizontal=single]"
+    },
+    {
+      "char": "o",
+      "block": "embellishcraft:oak_plain_door[half=lower,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "p",
+      "block": "embellishcraft:light_gray_oak_fancy_bed[occupied=false,part=foot,facing=south]",
+      "tag": {
+        "id": "embellishcraft:custom_bed"
+      }
+    },
+    {
+      "char": "q",
+      "block": "cfm:stripped_oak_bedside_cabinet[open=false,facing=north]",
+      "tag": {
+        "id": "cfm:bedside_cabinet",
+        "Items": []
+      },
+      "loot": "createcities:multi_taigaresidence_0/floor6/stripped_oak_bedside_cabinet"
+    },
+    {
+      "char": "r",
+      "block": "another_furniture:oak_shelf[waterlogged=false,facing=east,horizontal=single]"
+    },
+    {
+      "char": "s",
+      "block": "biomesoplenty:smooth_white_sandstone"
+    },
+    {
+      "char": "t",
+      "block": "cfm:stripped_oak_bedside_cabinet[open=false,facing=south]",
+      "tag": {
+        "id": "cfm:bedside_cabinet",
+        "Items": []
+      },
+      "loot": "createcities:multi_taigaresidence_0/floor6/stripped_oak_bedside_cabinet"
+    },
+    {
+      "char": "u",
+      "block": "embellishcraft:light_gray_oak_fancy_bed[occupied=false,part=head,facing=south]",
+      "tag": {
+        "id": "embellishcraft:custom_bed"
+      }
+    },
+    {
+      "char": "w",
+      "block": "quark:oak_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "x",
+      "block": "minecraft:oak_planks"
+    },
+    {
+      "char": "y",
+      "block": "cfm:stripped_oak_coffee_table[waterlogged=false,tall=false]"
+    },
+    {
+      "char": "A",
+      "block": "refurbished_furniture:light_gray_sofa[facing=east,shape=left]"
+    },
+    {
+      "char": "B",
+      "block": "embellishcraft:oak_plain_door[half=lower,powered=false,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "C",
+      "block": "cfm:stripped_oak_desk[type=left,facing=east]"
+    },
+    {
+      "char": "D",
+      "block": "refurbished_furniture:light_gray_sofa[facing=east,shape=right]"
+    },
+    {
+      "char": "E",
+      "block": "cfm:stripped_oak_cabinet[open=false,facing=west]",
+      "loot": "createcities:multi_taigaresidence_0/floor6/stripped_oak_cabinet"
+    },
+    {
+      "char": "F",
+      "block": "refurbished_furniture:white_stool"
+    },
+    {
+      "char": "I",
+      "block": "cfm:stripped_oak_desk[type=middle,facing=east]"
+    },
+    {
+      "char": "J",
+      "block": "cfm:stripped_oak_desk_cabinet[type=right,open=false,facing=east]"
+    },
+    {
+      "char": "K",
+      "block": "another_furniture:oak_drawer[open=false,facing=north]",
+      "loot": "createcities:multi_taigaresidence_0/floor6/stripped_oak_bedside_cabinet"
+    },
+    {
+      "char": "L",
+      "block": "createdeco:andesite_door[half=lower,powered=false,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "M",
+      "block": "embellishcraft:oak_plain_door[half=lower,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "N",
+      "block": "quark:vertical_spruce_planks"
+    },
+    {
+      "char": "O",
+      "block": "refurbished_furniture:white_toilet[facing=west]"
+    },
+    {
+      "char": "P",
+      "block": "moa_decor_bath:toallablancacolg[facing=south]"
+    },
+    {
+      "char": "Q",
+      "block": "refurbished_furniture:white_bath[type=bottom,facing=south]"
+    },
+    {
+      "char": "R",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "S",
+      "block": "quark:oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "T",
+      "block": "refurbished_furniture:television[powered=false,facing=north]"
+    },
+    {
+      "char": "U",
+      "block": "embellishcraft:oak_plain_door[half=upper,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "V",
+      "block": "apocalypsenow:broken_plasma_tv[facing=south]"
+    },
+    {
+      "char": "W",
+      "block": "refurbished_furniture:light_lightswitch[enabled=false,powered=false,facing=east,face=wall]"
+    },
+    {
+      "char": "X",
+      "block": "embellishcraft:oak_plain_door[half=upper,powered=false,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "Y",
+      "block": "moa_decor_bath:esp_b[facing=west]"
+    },
+    {
+      "char": "Z",
+      "block": "minecraft:flower_pot"
+    },
+    {
+      "char": "0",
+      "block": "another_furniture:oak_shelf[waterlogged=false,facing=north,horizontal=single]"
+    },
+    {
+      "char": "1",
+      "block": "apocalypsenow:brokenoldradio[facing=north]"
+    },
+    {
+      "char": "2",
+      "block": "apocalypsenow:safe[facing=west]",
+      "loot": "createcities:multi_taigaresidence_0/floor6/safe"
+    },
+    {
+      "char": "3",
+      "block": "createdeco:andesite_door[half=upper,powered=false,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "4",
+      "block": "embellishcraft:oak_plain_door[half=upper,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "5",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "6",
+      "block": "quark:oak_hedge[waterlogged=false,extend=true]"
+    },
+    {
+      "char": "7",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=east]",
+      "loot": "createcities:multi_taigaresidence_3/floor6/lootr_chest"
+    },
+    {
+      "char": "8",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=west]",
+      "loot": "createcities:multi_taigaresidence_3/floor6/lootr_chest"
+    },
+    {
+      "char": "9",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "#",
+      "block": "minecraft:smooth_quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "$",
+      "block": "refurbished_furniture:oak_light_ceiling_fan[powered=false,facing=up,lit=false]",
+      "tag": {
+        "id": "refurbished_furniture:ceiling_fan"
+      }
+    },
+    {
+      "char": "%",
+      "block": "refurbished_furniture:light_ceiling_light[powered=false,facing=south,face=ceiling]"
+    },
+    {
+      "char": "^",
+      "block": "refurbished_furniture:light_ceiling_light[powered=false,facing=east,face=ceiling]"
+    },
+    {
+      "char": "&",
+      "block": "cfm:spruce_hedge[waterlogged=false]"
+    },
+    {
+      "char": "*",
+      "block": "buildersdelight:industrial_flat_8[waterlogged=false,facing=south,face=ceiling]"
+    },
+    {
+      "char": "(",
+      "block": "create:andesite_bars[waterlogged=false]"
+    },
+    {
+      "char": ")",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "+",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    }
+  ]
+}

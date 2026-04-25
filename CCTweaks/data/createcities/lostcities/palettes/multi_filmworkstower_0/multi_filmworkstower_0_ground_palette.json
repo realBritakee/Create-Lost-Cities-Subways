@@ -1,0 +1,37 @@
+{
+  "name": "multi_filmworkstower_0_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "b",
+      "block": "immersiveengineering:hempcrete"
+    },
+    {
+      "char": "c",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:oak_planks"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:dark_oak_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "refurbished_furniture:dark_oak_lattice_fence_gate[in_wall=false,powered=false,open=false,facing=south]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:black_stained_glass"
+    },
+    {
+      "char": "h",
+      "block": "quark:gray_framed_glass"
+    }
+  ]
+}

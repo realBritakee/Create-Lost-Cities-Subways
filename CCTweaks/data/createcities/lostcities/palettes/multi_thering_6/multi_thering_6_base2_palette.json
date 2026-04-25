@@ -1,0 +1,214 @@
+{
+  "name": "multi_thering_6_base2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "b",
+      "block": "create:deepslate_pillar[axis=y]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:dark_oak_planks"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:light_gray_wool"
+    },
+    {
+      "char": "h",
+      "block": "buildersdelight:dark_oak_planks_1"
+    },
+    {
+      "char": "i",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:illuminant_block_on[on=false]"
+        },
+        {
+          "random": 42,
+          "block": "simplylight:illuminant_block_on[on=true]"
+        }
+      ]
+    },
+    {
+      "char": "j",
+      "block": "buildersdelight:spruce_planks_1"
+    },
+    {
+      "char": "k",
+      "block": "embellishcraft:polished_basalt"
+    },
+    {
+      "char": "l",
+      "block": "create:redstone_contact[powered=false,facing=south]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:quartz_bricks"
+    },
+    {
+      "char": "n",
+      "block": "create:calcite_pillar[axis=y]"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:gray_stained_glass"
+    },
+    {
+      "char": "p",
+      "block": "redeco:light_gray_fluffy_carpet[waterlogged=false]"
+    },
+    {
+      "char": "q",
+      "block": "refurbished_furniture:white_sofa[facing=west,shape=right]"
+    },
+    {
+      "char": "r",
+      "block": "quark:polished_tuff"
+    },
+    {
+      "char": "s",
+      "block": "refurbished_furniture:white_sofa[facing=west,shape=middle]"
+    },
+    {
+      "char": "t",
+      "block": "redeco:dark_oak_coffee_table[waterlogged=false]"
+    },
+    {
+      "char": "u",
+      "block": "create:white_seat[waterlogged=false]"
+    },
+    {
+      "char": "w",
+      "block": "redeco:dark_oak_pedestal[waterlogged=false,upholstery=none,rotating=1,facing=north]"
+    },
+    {
+      "char": "x",
+      "block": "refurbished_furniture:white_sofa[facing=west,shape=left]"
+    },
+    {
+      "char": "y",
+      "block": "redeco:dark_oak_pedestal[waterlogged=false,upholstery=none,rotating=1,facing=east]"
+    },
+    {
+      "char": "A",
+      "block": "refurbished_furniture:brown_sofa[facing=south,shape=default]"
+    },
+    {
+      "char": "B",
+      "block": "create:andesite_door[half=lower,powered=false,visible=true,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "C",
+      "block": "create:andesite_door[half=lower,powered=false,visible=true,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "D",
+      "block": "minecraft:spruce_button[powered=false,facing=north,face=wall]"
+    },
+    {
+      "char": "E",
+      "block": "quark:polished_tuff_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "F",
+      "block": "buildersdelight:spruce_stairs_1[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "I",
+      "block": "embellishcraft:basalt_ornament_pressure_plate[powered=false]"
+    },
+    {
+      "char": "J",
+      "block": "refurbished_furniture:dark_oak_drawer[left=false,open=false,right=true,facing=south]"
+    },
+    {
+      "char": "K",
+      "block": "refurbished_furniture:dark_oak_drawer[left=true,open=false,right=true,facing=south]"
+    },
+    {
+      "char": "L",
+      "block": "refurbished_furniture:dark_oak_drawer[left=true,open=false,right=false,facing=south]"
+    },
+    {
+      "char": "M",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=east,vertical=bottom]"
+    },
+    {
+      "char": "N",
+      "block": "minecraft:quartz_pillar[axis=y]"
+    },
+    {
+      "char": "O",
+      "block": "simplylight:illuminant_panel[waterlogged=false,facing=up]"
+    },
+    {
+      "char": "P",
+      "block": "moa_decor_bath:esp_cder[facing=west]"
+    },
+    {
+      "char": "Q",
+      "block": "another_furniture:dark_oak_table[leg_2=false,waterlogged=false,leg_4=false,leg_1=false,facing=south,update=true,leg_3=true]"
+    },
+    {
+      "char": "R",
+      "block": "another_furniture:dark_oak_table[leg_2=false,waterlogged=false,leg_4=false,leg_1=false,facing=south,update=false,leg_3=false]"
+    },
+    {
+      "char": "S",
+      "block": "another_furniture:dark_oak_table[leg_2=true,waterlogged=false,leg_4=false,leg_1=false,facing=south,update=true,leg_3=false]"
+    },
+    {
+      "char": "T",
+      "block": "moa_decor_bath:esp_cizq[facing=east]"
+    },
+    {
+      "char": "U",
+      "block": "moa_decor_bath:toallagriscolg[facing=south]"
+    },
+    {
+      "char": "V",
+      "block": "moa_decor_bath:toallagrisclaracolg[facing=south]"
+    },
+    {
+      "char": "W",
+      "block": "moa_decor_bath:toallacafecolg[facing=south]"
+    },
+    {
+      "char": "X",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "Y",
+      "block": "create:andesite_door[half=upper,powered=false,visible=true,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "Z",
+      "block": "create:andesite_door[half=upper,powered=false,visible=true,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "0",
+      "block": "quark:dark_oak_bookshelf"
+    },
+    {
+      "char": "1",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=east,vertical=middle]"
+    }
+  ]
+}

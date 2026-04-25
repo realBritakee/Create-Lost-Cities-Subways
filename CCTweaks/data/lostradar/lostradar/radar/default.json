@@ -1,0 +1,1647 @@
+{
+  "palette": [
+    {
+      "name": "city",
+      "color": 11184810,
+      "translatableKey": "lostradar.city",
+      "usage": 0,
+      "commands": [],
+      "u": 0,
+      "v": 32,
+      "buildings": []
+    },
+    {
+      "name": "highway",
+      "color": 11184810,
+      "translatableKey": "lostradar.highway",
+      "usage": 0,
+      "commands": [],
+      "u": 0,
+      "v": 32,
+      "buildings": []
+    },
+    {
+      "name": "building_residentiala",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.building_residentiala",
+      "u": 0,
+      "v": 0,
+      "usage": 1000,
+      "commands": [
+        "advancement grant @s only createcities:building/suburb_residential/building_residentiala"
+      ],
+      "buildings": [
+        "createcities:building_residentiala/building_residentiala",
+        "createcities:building_residentiala/building_residentiala_90",
+        "createcities:building_residentiala/building_residentiala_180",
+        "createcities:building_residentiala/building_residentiala_270"
+      ]
+    },
+    {
+      "name": "building_residentialb",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.building_residentialb",
+      "u": 0,
+      "v": 0,
+      "usage": 1000,
+      "commands": [
+        "advancement grant @s only createcities:building/suburb_residential/building_residentialb"
+      ],
+      "buildings": [
+        "createcities:building_residentialb/building_residentialb",
+        "createcities:building_residentialb/building_residentialb_90",
+        "createcities:building_residentialb/building_residentialb_180",
+        "createcities:building_residentialb/building_residentialb_270"
+      ]
+    },
+    {
+      "name": "building_residentialc",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.building_residentialc",
+      "u": 0,
+      "v": 0,
+      "usage": 1000,
+      "commands": [
+        "advancement grant @s only createcities:building/suburb_residential/building_residentialc"
+      ],
+      "buildings": [
+        "createcities:building_residentialc/building_residentialc",
+        "createcities:building_residentialc/building_residentialc_90",
+        "createcities:building_residentialc/building_residentialc_180",
+        "createcities:building_residentialc/building_residentialc_270"
+      ]
+    },
+    {
+      "name": "building_residentiald",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.building_residentiald",
+      "u": 0,
+      "v": 0,
+      "usage": 1000,
+      "commands": [
+        "advancement grant @s only createcities:building/suburb_residential/building_residentiald"
+      ],
+      "buildings": [
+        "createcities:building_residentiald/building_residentiald",
+        "createcities:building_residentiald/building_residentiald_90",
+        "createcities:building_residentiald/building_residentiald_180",
+        "createcities:building_residentiald/building_residentiald_270"
+      ]
+    },
+    {
+      "name": "building_gasstation",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.building_gasstation",
+      "u": 0,
+      "v": 0,
+      "usage": 1000,
+      "commands": [
+        "advancement grant @s only createcities:building/suburb_residential/building_gasstation"
+      ],
+      "buildings": [
+        "createcities:building_gasstation/building_gasstation",
+        "createcities:building_gasstation/building_gasstation_90",
+        "createcities:building_gasstation/building_gasstation_180",
+        "createcities:building_gasstation/building_gasstation_270"
+      ]
+    },
+    {
+      "name": "building_office1a",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.building_office1a",
+      "u": 32,
+      "v": 0,
+      "usage": 1000,
+      "commands": [
+        "advancement grant @s only createcities:building/highrise_office/building_office1a"
+      ],
+      "buildings": [
+        "createcities:building_office1a/building_office1a",
+        "createcities:building_office1a/building_office1a_90",
+        "createcities:building_office1a/building_office1a_180",
+        "createcities:building_office1a/building_office1a_270"
+      ]
+    },
+    {
+      "name": "building_office1b",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.building_office1b",
+      "u": 32,
+      "v": 0,
+      "usage": 1000,
+      "commands": [
+        "advancement grant @s only createcities:building/highrise_office/building_office1b"
+      ],
+      "buildings": [
+        "createcities:building_office1b/building_office1b",
+        "createcities:building_office1b/building_office1b_90",
+        "createcities:building_office1b/building_office1b_180",
+        "createcities:building_office1b/building_office1b_270"
+      ]
+    },
+    {
+      "name": "building_office2a",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.building_office2a",
+      "u": 32,
+      "v": 0,
+      "usage": 1000,
+      "commands": [
+        "advancement grant @s only createcities:building/highrise_office/building_office2a"
+      ],
+      "buildings": [
+        "createcities:building_office2a/building_office2a",
+        "createcities:building_office2a/building_office2a_90",
+        "createcities:building_office2a/building_office2a_180",
+        "createcities:building_office2a/building_office2a_270"
+      ]
+    },
+    {
+      "name": "building_office2b",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.building_office2b",
+      "u": 32,
+      "v": 0,
+      "usage": 1000,
+      "commands": [
+        "advancement grant @s only createcities:building/highrise_office/building_office2b"
+      ],
+      "buildings": [
+        "createcities:building_office2b/building_office2b",
+        "createcities:building_office2b/building_office2b_90",
+        "createcities:building_office2b/building_office2b_180",
+        "createcities:building_office2b/building_office2b_270"
+      ]
+    },
+    {
+      "name": "building_office3a",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.building_office3a",
+      "u": 32,
+      "v": 0,
+      "usage": 1000,
+      "commands": [
+        "advancement grant @s only createcities:building/highrise_office/building_office3a"
+      ],
+      "buildings": [
+        "createcities:building_office3a/building_office3a",
+        "createcities:building_office3a/building_office3a_90",
+        "createcities:building_office3a/building_office3a_180",
+        "createcities:building_office3a/building_office3a_270"
+      ]
+    },
+    {
+      "name": "building_office3b",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.building_office3b",
+      "u": 32,
+      "v": 0,
+      "usage": 1000,
+      "commands": [
+        "advancement grant @s only createcities:building/highrise_office/building_office3b"
+      ],
+      "buildings": [
+        "createcities:building_office3b/building_office3b",
+        "createcities:building_office3b/building_office3b_90",
+        "createcities:building_office3b/building_office3b_180",
+        "createcities:building_office3b/building_office3b_270"
+      ]
+    },
+    {
+      "name": "building_office3c",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.building_office3c",
+      "u": 32,
+      "v": 0,
+      "usage": 1000,
+      "commands": [
+        "advancement grant @s only createcities:building/highrise_office/building_office3c"
+      ],
+      "buildings": [
+        "createcities:building_office3c/building_office3c",
+        "createcities:building_office3c/building_office3c_90",
+        "createcities:building_office3c/building_office3c_180",
+        "createcities:building_office3c/building_office3c_270"
+      ]
+    },
+    {
+      "name": "building_office4",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.building_office4",
+      "u": 32,
+      "v": 0,
+      "usage": 1000,
+      "commands": [
+        "advancement grant @s only createcities:building/highrise_office/building_office4"
+      ],
+      "buildings": [
+        "createcities:building_office4/building_office4",
+        "createcities:building_office4/building_office4_90",
+        "createcities:building_office4/building_office4_180",
+        "createcities:building_office4/building_office4_270"
+      ]
+    },
+    {
+      "name": "building_office5",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.building_office5",
+      "u": 32,
+      "v": 0,
+      "usage": 1000,
+      "commands": [
+        "advancement grant @s only createcities:building/highrise_office/building_office5"
+      ],
+      "buildings": [
+        "createcities:building_office5/building_office5",
+        "createcities:building_office5/building_office5_90",
+        "createcities:building_office5/building_office5_180",
+        "createcities:building_office5/building_office5_270"
+      ]
+    },
+    {
+      "name": "building_officebank",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.building_officebank",
+      "u": 32,
+      "v": 0,
+      "usage": 1000,
+      "commands": [
+        "advancement grant @s only createcities:building/highrise_office/building_officebank"
+      ],
+      "buildings": [
+        "createcities:building_officebank/building_officebank",
+        "createcities:building_officebank/building_officebank_90",
+        "createcities:building_officebank/building_officebank_180",
+        "createcities:building_officebank/building_officebank_270"
+      ]
+    },
+    {
+      "name": "building_policeoffice1",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.building_policeoffice1",
+      "u": 32,
+      "v": 0,
+      "usage": 1000,
+      "commands": [
+        "advancement grant @s only createcities:building/highrise_office/building_policeoffice1"
+      ],
+      "buildings": [
+        "createcities:building_policeoffice1/building_policeoffice1",
+        "createcities:building_policeoffice1/building_policeoffice1_90",
+        "createcities:building_policeoffice1/building_policeoffice1_180",
+        "createcities:building_policeoffice1/building_policeoffice1_270"
+      ]
+    },
+    {
+      "name": "building_hotela",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.building_hotela",
+      "u": 96,
+      "v": 0,
+      "usage": 1000,
+      "commands": [
+        "advancement grant @s only createcities:building/highrise_hotel/building_hotela"
+      ],
+      "buildings": [
+        "createcities:building_hotela/building_hotela",
+        "createcities:building_hotela/building_hotela_90",
+        "createcities:building_hotela/building_hotela_180",
+        "createcities:building_hotela/building_hotela_270"
+      ]
+    },
+    {
+      "name": "building_hotelb",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.building_hotelb",
+      "u": 96,
+      "v": 0,
+      "usage": 1000,
+      "commands": [
+        "advancement grant @s only createcities:building/highrise_hotel/building_hotelb"
+      ],
+      "buildings": [
+        "createcities:building_hotelb/building_hotelb",
+        "createcities:building_hotelb/building_hotelb_90",
+        "createcities:building_hotelb/building_hotelb_180",
+        "createcities:building_hotelb/building_hotelb_270"
+      ]
+    },
+    {
+      "name": "building_hotelc",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.building_hotelc",
+      "u": 96,
+      "v": 0,
+      "usage": 1000,
+      "commands": [
+        "advancement grant @s only createcities:building/highrise_hotel/building_hotelc"
+      ],
+      "buildings": [
+        "createcities:building_hotelc/building_hotelc",
+        "createcities:building_hotelc/building_hotelc_90",
+        "createcities:building_hotelc/building_hotelc_180",
+        "createcities:building_hotelc/building_hotelc_270"
+      ]
+    },
+    {
+      "name": "building_hoteld",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.building_hoteld",
+      "u": 96,
+      "v": 0,
+      "usage": 1000,
+      "commands": [
+        "advancement grant @s only createcities:building/highrise_hotel/building_hoteld"
+      ],
+      "buildings": [
+        "createcities:building_hoteld/building_hoteld",
+        "createcities:building_hoteld/building_hoteld_90",
+        "createcities:building_hoteld/building_hoteld_180",
+        "createcities:building_hoteld/building_hoteld_270"
+      ]
+    },
+    {
+      "name": "building_premiumclothstore",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.building_premiumclothstore",
+      "u": 96,
+      "v": 0,
+      "usage": 1000,
+      "commands": [
+        "advancement grant @s only createcities:building/highrise_hotel/building_premiumclothstore"
+      ],
+      "buildings": [
+        "createcities:building_premiumclothstore/building_premiumclothstore",
+        "createcities:building_premiumclothstore/building_premiumclothstore_90",
+        "createcities:building_premiumclothstore/building_premiumclothstore_180",
+        "createcities:building_premiumclothstore/building_premiumclothstore_270"
+      ]
+    },
+    {
+      "name": "building_apartmentsmalla",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.building_apartmentsmalla",
+      "u": 64,
+      "v": 0,
+      "usage": 1000,
+      "commands": [
+        "advancement grant @s only createcities:building/highrise_residential/building_apartmentsmalla"
+      ],
+      "buildings": [
+        "createcities:building_apartmentsmalla/building_apartmentsmalla",
+        "createcities:building_apartmentsmalla/building_apartmentsmalla_90",
+        "createcities:building_apartmentsmalla/building_apartmentsmalla_180",
+        "createcities:building_apartmentsmalla/building_apartmentsmalla_270"
+      ]
+    },
+    {
+      "name": "building_apartmentsmallabroken",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.building_apartmentsmallabroken",
+      "u": 64,
+      "v": 0,
+      "usage": 1000,
+      "commands": [
+        "advancement grant @s only createcities:building/highrise_residential/building_apartmentsmallabroken"
+      ],
+      "buildings": [
+        "createcities:building_apartmentsmallabroken/building_apartmentsmallabroken",
+        "createcities:building_apartmentsmallabroken/building_apartmentsmallabroken_90",
+        "createcities:building_apartmentsmallabroken/building_apartmentsmallabroken_180",
+        "createcities:building_apartmentsmallabroken/building_apartmentsmallabroken_270"
+      ]
+    },
+    {
+      "name": "building_apartmentsmallb",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.building_apartmentsmallb",
+      "u": 64,
+      "v": 0,
+      "usage": 1000,
+      "commands": [
+        "advancement grant @s only createcities:building/highrise_residential/building_apartmentsmallb"
+      ],
+      "buildings": [
+        "createcities:building_apartmentsmallb/building_apartmentsmallb",
+        "createcities:building_apartmentsmallb/building_apartmentsmallb_90",
+        "createcities:building_apartmentsmallb/building_apartmentsmallb_180",
+        "createcities:building_apartmentsmallb/building_apartmentsmallb_270"
+      ]
+    },
+    {
+      "name": "building_apartmentsmallbbroken",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.building_apartmentsmallbbroken",
+      "u": 64,
+      "v": 0,
+      "usage": 1000,
+      "commands": [
+        "advancement grant @s only createcities:building/highrise_residential/building_apartmentsmallbbroken"
+      ],
+      "buildings": [
+        "createcities:building_apartmentsmallbbroken/building_apartmentsmallbbroken",
+        "createcities:building_apartmentsmallbbroken/building_apartmentsmallbbroken_90",
+        "createcities:building_apartmentsmallbbroken/building_apartmentsmallbbroken_180",
+        "createcities:building_apartmentsmallbbroken/building_apartmentsmallbbroken_270"
+      ]
+    },
+    {
+      "name": "building_apartmentsmallc",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.building_apartmentsmallc",
+      "u": 64,
+      "v": 0,
+      "usage": 1000,
+      "commands": [
+        "advancement grant @s only createcities:building/highrise_residential/building_apartmentsmallc"
+      ],
+      "buildings": [
+        "createcities:building_apartmentsmallc/building_apartmentsmallc",
+        "createcities:building_apartmentsmallc/building_apartmentsmallc_90",
+        "createcities:building_apartmentsmallc/building_apartmentsmallc_180",
+        "createcities:building_apartmentsmallc/building_apartmentsmallc_270"
+      ]
+    },
+    {
+      "name": "building_apartmentsmallcbroken",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.building_apartmentsmallcbroken",
+      "u": 64,
+      "v": 0,
+      "usage": 1000,
+      "commands": [
+        "advancement grant @s only createcities:building/highrise_residential/building_apartmentsmallcbroken"
+      ],
+      "buildings": [
+        "createcities:building_apartmentsmallcbroken/building_apartmentsmallcbroken",
+        "createcities:building_apartmentsmallcbroken/building_apartmentsmallcbroken_90",
+        "createcities:building_apartmentsmallcbroken/building_apartmentsmallcbroken_180",
+        "createcities:building_apartmentsmallcbroken/building_apartmentsmallcbroken_270"
+      ]
+    },
+    {
+      "name": "building_apartmentsmalld",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.building_apartmentsmalld",
+      "u": 64,
+      "v": 0,
+      "usage": 1000,
+      "commands": [
+        "advancement grant @s only createcities:building/highrise_residential/building_apartmentsmalld"
+      ],
+      "buildings": [
+        "createcities:building_apartmentsmalld/building_apartmentsmalld",
+        "createcities:building_apartmentsmalld/building_apartmentsmalld_90",
+        "createcities:building_apartmentsmalld/building_apartmentsmalld_180",
+        "createcities:building_apartmentsmalld/building_apartmentsmalld_270"
+      ]
+    },
+    {
+      "name": "building_restaurantsushi",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.building_restaurantsushi",
+      "u": 128,
+      "v": 0,
+      "usage": 1000,
+      "commands": [
+        "advancement grant @s only createcities:building/retail_district/building_restaurantsushi"
+      ],
+      "buildings": [
+        "createcities:building_restaurantsushi/building_restaurantsushi",
+        "createcities:building_restaurantsushi/building_restaurantsushi_90",
+        "createcities:building_restaurantsushi/building_restaurantsushi_180",
+        "createcities:building_restaurantsushi/building_restaurantsushi_270"
+      ]
+    },
+    {
+      "name": "building_flowershop",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.building_flowershop",
+      "u": 128,
+      "v": 0,
+      "usage": 1000,
+      "commands": [
+        "advancement grant @s only createcities:building/retail_district/building_flowershop"
+      ],
+      "buildings": [
+        "createcities:building_flowershop/building_flowershop",
+        "createcities:building_flowershop/building_flowershop_90",
+        "createcities:building_flowershop/building_flowershop_180",
+        "createcities:building_flowershop/building_flowershop_270"
+      ]
+    },
+    {
+      "name": "building_fastfood",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.building_fastfood",
+      "u": 128,
+      "v": 0,
+      "usage": 1000,
+      "commands": [
+        "advancement grant @s only createcities:building/retail_district/building_fastfood"
+      ],
+      "buildings": [
+        "createcities:building_fastfood/building_fastfood",
+        "createcities:building_fastfood/building_fastfood_90",
+        "createcities:building_fastfood/building_fastfood_180",
+        "createcities:building_fastfood/building_fastfood_270"
+      ]
+    },
+    {
+      "name": "building_hardwarestorece",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.building_hardwarestorece",
+      "u": 128,
+      "v": 0,
+      "usage": 1000,
+      "commands": [
+        "advancement grant @s only createcities:building/retail_district/building_hardwarestorece"
+      ],
+      "buildings": [
+        "createcities:building_hardwarestorece/building_hardwarestorece",
+        "createcities:building_hardwarestorece/building_hardwarestorece_90",
+        "createcities:building_hardwarestorece/building_hardwarestorece_180",
+        "createcities:building_hardwarestorece/building_hardwarestorece_270"
+      ]
+    },
+    {
+      "name": "building_hardwarestorecedamaged",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.building_hardwarestorecedamaged",
+      "u": 128,
+      "v": 0,
+      "usage": 1000,
+      "commands": [
+        "advancement grant @s only createcities:building/retail_district/building_hardwarestorecedamaged"
+      ],
+      "buildings": [
+        "createcities:building_hardwarestorecedamaged/building_hardwarestorecedamaged",
+        "createcities:building_hardwarestorecedamaged/building_hardwarestorecedamaged_90",
+        "createcities:building_hardwarestorecedamaged/building_hardwarestorecedamaged_180",
+        "createcities:building_hardwarestorecedamaged/building_hardwarestorecedamaged_270"
+      ]
+    },
+    {
+      "name": "building_hardwarestoreie",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.building_hardwarestoreie",
+      "u": 128,
+      "v": 0,
+      "usage": 1000,
+      "commands": [
+        "advancement grant @s only createcities:building/retail_district/building_hardwarestoreie"
+      ],
+      "buildings": [
+        "createcities:building_hardwarestoreie/building_hardwarestoreie",
+        "createcities:building_hardwarestoreie/building_hardwarestoreie_90",
+        "createcities:building_hardwarestoreie/building_hardwarestoreie_180",
+        "createcities:building_hardwarestoreie/building_hardwarestoreie_270"
+      ]
+    },
+    {
+      "name": "building_clothstore",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.building_clothstore",
+      "u": 128,
+      "v": 0,
+      "usage": 1000,
+      "commands": [
+        "advancement grant @s only createcities:building/retail_district/building_clothstore"
+      ],
+      "buildings": [
+        "createcities:building_clothstore/building_clothstore",
+        "createcities:building_clothstore/building_clothstore_90",
+        "createcities:building_clothstore/building_clothstore_180",
+        "createcities:building_clothstore/building_clothstore_270"
+      ]
+    },
+    {
+      "name": "building_warehouse1",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.building_warehouse1",
+      "u": -1,
+      "v": -1,
+      "usage": 1000,
+      "commands": [
+        "advancement grant @s only createcities:building/wasteland/building_warehouse1"
+      ],
+      "buildings": [
+        "createcities:building_warehouse1/building_warehouse1",
+        "createcities:building_warehouse1/building_warehouse1_90",
+        "createcities:building_warehouse1/building_warehouse1_180",
+        "createcities:building_warehouse1/building_warehouse1_270"
+      ]
+    },
+    {
+      "name": "building_warehouse2",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.building_warehouse2",
+      "u": -1,
+      "v": -1,
+      "usage": 1000,
+      "commands": [
+        "advancement grant @s only createcities:building/wasteland/building_warehouse2"
+      ],
+      "buildings": [
+        "createcities:building_warehouse2/building_warehouse2",
+        "createcities:building_warehouse2/building_warehouse2_90",
+        "createcities:building_warehouse2/building_warehouse2_180",
+        "createcities:building_warehouse2/building_warehouse2_270"
+      ]
+    },
+    {
+      "name": "building_factory1",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.building_factory1",
+      "u": -1,
+      "v": -1,
+      "usage": 1000,
+      "commands": [
+        "advancement grant @s only createcities:building/wasteland/building_factory1"
+      ],
+      "buildings": [
+        "createcities:building_factory1/building_factory1",
+        "createcities:building_factory1/building_factory1_90",
+        "createcities:building_factory1/building_factory1_180",
+        "createcities:building_factory1/building_factory1_270"
+      ]
+    },
+    {
+      "name": "building_factory2",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.building_factory2",
+      "u": -1,
+      "v": -1,
+      "usage": 1000,
+      "commands": [
+        "advancement grant @s only createcities:building/wasteland/building_factory2"
+      ],
+      "buildings": [
+        "createcities:building_factory2/building_factory2",
+        "createcities:building_factory2/building_factory2_90",
+        "createcities:building_factory2/building_factory2_180",
+        "createcities:building_factory2/building_factory2_270"
+      ]
+    },
+    {
+      "name": "building_lab1",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.building_lab1",
+      "u": -1,
+      "v": -1,
+      "usage": 1000,
+      "commands": [
+        "advancement grant @s only createcities:building/wasteland/building_lab1"
+      ],
+      "buildings": [
+        "createcities:building_lab1/building_lab1",
+        "createcities:building_lab1/building_lab1_90",
+        "createcities:building_lab1/building_lab1_180",
+        "createcities:building_lab1/building_lab1_270"
+      ]
+    },
+    {
+      "name": "building_bunker1",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.building_bunker1",
+      "u": -1,
+      "v": -1,
+      "usage": 1000,
+      "commands": [
+        "advancement grant @s only createcities:building/wasteland/building_bunker1"
+      ],
+      "buildings": [
+        "createcities:building_bunker1/building_bunker1",
+        "createcities:building_bunker1/building_bunker1_90",
+        "createcities:building_bunker1/building_bunker1_180",
+        "createcities:building_bunker1/building_bunker1_270"
+      ]
+    },
+    {
+      "name": "building_abyssresidentiala",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.building_abyssresidentiala",
+      "u": -1,
+      "v": -1,
+      "usage": 1000,
+      "commands": [
+        "advancement grant @s only createcities:building/abyss_district/building_abyssresidentiala"
+      ],
+      "buildings": [
+        "createcities:building_abyssresidentiala/building_abyssresidentiala",
+        "createcities:building_abyssresidentiala/building_abyssresidentiala_90",
+        "createcities:building_abyssresidentiala/building_abyssresidentiala_180",
+        "createcities:building_abyssresidentiala/building_abyssresidentiala_270"
+      ]
+    },
+    {
+      "name": "building_abyssresidentialb",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.building_abyssresidentialb",
+      "u": -1,
+      "v": -1,
+      "usage": 1000,
+      "commands": [
+        "advancement grant @s only createcities:building/abyss_district/building_abyssresidentialb"
+      ],
+      "buildings": [
+        "createcities:building_abyssresidentialb/building_abyssresidentialb",
+        "createcities:building_abyssresidentialb/building_abyssresidentialb_90",
+        "createcities:building_abyssresidentialb/building_abyssresidentialb_180",
+        "createcities:building_abyssresidentialb/building_abyssresidentialb_270"
+      ]
+    },
+    {
+      "name": "building_abyssentrance",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.building_abyssentrance",
+      "u": -1,
+      "v": -1,
+      "usage": 1000,
+      "commands": [
+        "advancement grant @s only createcities:building/abyss_district/building_abyssentrance"
+      ],
+      "buildings": [
+        "createcities:building_abyssentrance/building_abyssentrance",
+        "createcities:building_abyssentrance/building_abyssentrance_90",
+        "createcities:building_abyssentrance/building_abyssentrance_180",
+        "createcities:building_abyssentrance/building_abyssentrance_270"
+      ]
+    },
+    {
+      "name": "building_abyssempty",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.building_abyssempty",
+      "u": -1,
+      "v": -1,
+      "usage": 1000,
+      "commands": [
+        "advancement grant @s only createcities:building/abyss_district/building_abyssempty"
+      ],
+      "buildings": [
+        "createcities:building_abyssempty/building_abyssempty",
+        "createcities:building_abyssempty/building_abyssempty_90",
+        "createcities:building_abyssempty/building_abyssempty_180",
+        "createcities:building_abyssempty/building_abyssempty_270"
+      ]
+    },
+    {
+      "name": "multi_residentiale",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.multi_residentiale",
+      "u": 0,
+      "v": 0,
+      "usage": 2000,
+      "commands": [
+        "advancement grant @s only createcities:large_building/suburb_residential/multi_residentiale"
+      ],
+      "buildings": [
+        "createcities:multi_residentiale/multi_residentiale_0",
+        "createcities:multi_residentiale/multi_residentiale_1"
+      ]
+    },
+    {
+      "name": "multi_residentialf",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.multi_residentialf",
+      "u": 0,
+      "v": 0,
+      "usage": 2000,
+      "commands": [
+        "advancement grant @s only createcities:large_building/suburb_residential/multi_residentialf"
+      ],
+      "buildings": [
+        "createcities:multi_residentialf/multi_residentialf_0",
+        "createcities:multi_residentialf/multi_residentialf_1"
+      ]
+    },
+    {
+      "name": "multi_residentialsurvivor",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.multi_residentialsurvivor",
+      "u": 0,
+      "v": 0,
+      "usage": 2000,
+      "commands": [
+        "advancement grant @s only createcities:large_building/suburb_residential/multi_residentialsurvivor"
+      ],
+      "buildings": [
+        "createcities:multi_residentialsurvivor/multi_residentialsurvivor_0",
+        "createcities:multi_residentialsurvivor/multi_residentialsurvivor_1"
+      ]
+    },
+    {
+      "name": "multi_policestation",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.multi_policestation",
+      "u": 0,
+      "v": 0,
+      "usage": 2000,
+      "commands": [
+        "advancement grant @s only createcities:large_building/suburb_residential/multi_policestation"
+      ],
+      "buildings": [
+        "createcities:multi_policestation/multi_policestation_0",
+        "createcities:multi_policestation/multi_policestation_1"
+      ]
+    },
+    {
+      "name": "multi_polyclinic",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.multi_polyclinic",
+      "u": 0,
+      "v": 0,
+      "usage": 2000,
+      "commands": [
+        "advancement grant @s only createcities:large_building/suburb_residential/multi_polyclinic"
+      ],
+      "buildings": [
+        "createcities:multi_polyclinic/multi_polyclinic_0",
+        "createcities:multi_polyclinic/multi_polyclinic_1"
+      ]
+    },
+    {
+      "name": "multi_communitycenter",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.multi_communitycenter",
+      "u": 0,
+      "v": 0,
+      "usage": 2000,
+      "commands": [
+        "advancement grant @s only createcities:large_building/suburb_residential/multi_communitycenter"
+      ],
+      "buildings": [
+        "createcities:multi_communitycenter/multi_communitycenter_0",
+        "createcities:multi_communitycenter/multi_communitycenter_1",
+        "createcities:multi_communitycenter/multi_communitycenter_2",
+        "createcities:multi_communitycenter/multi_communitycenter_3",
+        "createcities:multi_communitycenter/multi_communitycenter_4",
+        "createcities:multi_communitycenter/multi_communitycenter_5",
+        "createcities:multi_communitycenter/multi_communitycenter_6",
+        "createcities:multi_communitycenter/multi_communitycenter_7",
+        "createcities:multi_communitycenter/multi_communitycenter_8"
+      ]
+    },
+    {
+      "name": "multi_gasstation",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.multi_gasstation",
+      "u": 128,
+      "v": 0,
+      "usage": 2000,
+      "commands": [
+        "advancement grant @s only createcities:large_building/retail_district/multi_gasstation"
+      ],
+      "buildings": [
+        "createcities:multi_gasstation/multi_gasstation_0",
+        "createcities:multi_gasstation/multi_gasstation_1"
+      ]
+    },
+    {
+      "name": "multi_workshop",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.multi_workshop",
+      "u": 32,
+      "v": 0,
+      "usage": 2000,
+      "commands": [
+        "advancement grant @s only createcities:large_building/highrise_office/multi_workshop"
+      ],
+      "buildings": [
+        "createcities:multi_workshop/multi_workshop_0",
+        "createcities:multi_workshop/multi_workshop_1"
+      ]
+    },
+    {
+      "name": "multi_timbertower",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.multi_timbertower",
+      "u": 32,
+      "v": 0,
+      "usage": 2000,
+      "commands": [
+        "advancement grant @s only createcities:large_building/highrise_office/multi_timbertower"
+      ],
+      "buildings": [
+        "createcities:multi_timbertower/multi_timbertower_0",
+        "createcities:multi_timbertower/multi_timbertower_1",
+        "createcities:multi_timbertower/multi_timbertower_2",
+        "createcities:multi_timbertower/multi_timbertower_3",
+        "createcities:multi_timbertower/multi_timbertower_4",
+        "createcities:multi_timbertower/multi_timbertower_5",
+        "createcities:multi_timbertower/multi_timbertower_6",
+        "createcities:multi_timbertower/multi_timbertower_7",
+        "createcities:multi_timbertower/multi_timbertower_8"
+      ]
+    },
+    {
+      "name": "multi_officethefirst",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.multi_officethefirst",
+      "u": 32,
+      "v": 0,
+      "usage": 2000,
+      "commands": [
+        "advancement grant @s only createcities:large_building/highrise_office/multi_officethefirst"
+      ],
+      "buildings": [
+        "createcities:multi_officethefirst/multi_officethefirst_0",
+        "createcities:multi_officethefirst/multi_officethefirst_1",
+        "createcities:multi_officethefirst/multi_officethefirst_2",
+        "createcities:multi_officethefirst/multi_officethefirst_3"
+      ]
+    },
+    {
+      "name": "multi_filmworkstower",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.multi_filmworkstower",
+      "u": 32,
+      "v": 0,
+      "usage": 2000,
+      "commands": [
+        "advancement grant @s only createcities:large_building/highrise_office/multi_filmworkstower"
+      ],
+      "buildings": [
+        "createcities:multi_filmworkstower/multi_filmworkstower_0",
+        "createcities:multi_filmworkstower/multi_filmworkstower_1",
+        "createcities:multi_filmworkstower/multi_filmworkstower_2",
+        "createcities:multi_filmworkstower/multi_filmworkstower_3",
+        "createcities:multi_filmworkstower/multi_filmworkstower_4",
+        "createcities:multi_filmworkstower/multi_filmworkstower_5",
+        "createcities:multi_filmworkstower/multi_filmworkstower_6",
+        "createcities:multi_filmworkstower/multi_filmworkstower_7",
+        "createcities:multi_filmworkstower/multi_filmworkstower_8",
+        "createcities:multi_filmworkstower/multi_filmworkstower_9",
+        "createcities:multi_filmworkstower/multi_filmworkstower_10",
+        "createcities:multi_filmworkstower/multi_filmworkstower_11",
+        "createcities:multi_filmworkstower/multi_filmworkstower_12",
+        "createcities:multi_filmworkstower/multi_filmworkstower_13",
+        "createcities:multi_filmworkstower/multi_filmworkstower_14",
+        "createcities:multi_filmworkstower/multi_filmworkstower_15",
+        "createcities:multi_filmworkstower/multi_filmworkstower_16",
+        "createcities:multi_filmworkstower/multi_filmworkstower_17",
+        "createcities:multi_filmworkstower/multi_filmworkstower_18",
+        "createcities:multi_filmworkstower/multi_filmworkstower_19",
+        "createcities:multi_filmworkstower/multi_filmworkstower_20",
+        "createcities:multi_filmworkstower/multi_filmworkstower_21",
+        "createcities:multi_filmworkstower/multi_filmworkstower_22",
+        "createcities:multi_filmworkstower/multi_filmworkstower_23"
+      ]
+    },
+    {
+      "name": "multi_courtyardofficetower",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.multi_courtyardofficetower",
+      "u": 32,
+      "v": 0,
+      "usage": 2000,
+      "commands": [
+        "advancement grant @s only createcities:large_building/highrise_office/multi_courtyardofficetower"
+      ],
+      "buildings": [
+        "createcities:multi_courtyardofficetower/multi_courtyardofficetower_0",
+        "createcities:multi_courtyardofficetower/multi_courtyardofficetower_1",
+        "createcities:multi_courtyardofficetower/multi_courtyardofficetower_2",
+        "createcities:multi_courtyardofficetower/multi_courtyardofficetower_3",
+        "createcities:multi_courtyardofficetower/multi_courtyardofficetower_4",
+        "createcities:multi_courtyardofficetower/multi_courtyardofficetower_5",
+        "createcities:multi_courtyardofficetower/multi_courtyardofficetower_6",
+        "createcities:multi_courtyardofficetower/multi_courtyardofficetower_7",
+        "createcities:multi_courtyardofficetower/multi_courtyardofficetower_8",
+        "createcities:multi_courtyardofficetower/multi_courtyardofficetower_9",
+        "createcities:multi_courtyardofficetower/multi_courtyardofficetower_10",
+        "createcities:multi_courtyardofficetower/multi_courtyardofficetower_11",
+        "createcities:multi_courtyardofficetower/multi_courtyardofficetower_12",
+        "createcities:multi_courtyardofficetower/multi_courtyardofficetower_13",
+        "createcities:multi_courtyardofficetower/multi_courtyardofficetower_14",
+        "createcities:multi_courtyardofficetower/multi_courtyardofficetower_15"
+      ]
+    },
+    {
+      "name": "multi_sunkenclub",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.multi_sunkenclub",
+      "u": 96,
+      "v": 0,
+      "usage": 2000,
+      "commands": [
+        "advancement grant @s only createcities:large_building/highrise_hotel/multi_sunkenclub"
+      ],
+      "buildings": [
+        "createcities:multi_sunkenclub/multi_sunkenclub_0",
+        "createcities:multi_sunkenclub/multi_sunkenclub_1",
+        "createcities:multi_sunkenclub/multi_sunkenclub_2",
+        "createcities:multi_sunkenclub/multi_sunkenclub_3",
+        "createcities:multi_sunkenclub/multi_sunkenclub_4",
+        "createcities:multi_sunkenclub/multi_sunkenclub_5",
+        "createcities:multi_sunkenclub/multi_sunkenclub_6",
+        "createcities:multi_sunkenclub/multi_sunkenclub_7",
+        "createcities:multi_sunkenclub/multi_sunkenclub_8"
+      ]
+    },
+    {
+      "name": "multi_sunkenmonumentpark",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.multi_sunkenmonumentpark",
+      "u": 96,
+      "v": 0,
+      "usage": 2000,
+      "commands": [
+        "advancement grant @s only createcities:large_building/highrise_hotel/multi_sunkenmonumentpark"
+      ],
+      "buildings": [
+        "createcities:multi_sunkenmonumentpark/multi_sunkenmonumentpark_0",
+        "createcities:multi_sunkenmonumentpark/multi_sunkenmonumentpark_1",
+        "createcities:multi_sunkenmonumentpark/multi_sunkenmonumentpark_2",
+        "createcities:multi_sunkenmonumentpark/multi_sunkenmonumentpark_3",
+        "createcities:multi_sunkenmonumentpark/multi_sunkenmonumentpark_4",
+        "createcities:multi_sunkenmonumentpark/multi_sunkenmonumentpark_5",
+        "createcities:multi_sunkenmonumentpark/multi_sunkenmonumentpark_6",
+        "createcities:multi_sunkenmonumentpark/multi_sunkenmonumentpark_7",
+        "createcities:multi_sunkenmonumentpark/multi_sunkenmonumentpark_8",
+        "createcities:multi_sunkenmonumentpark/multi_sunkenmonumentpark_9",
+        "createcities:multi_sunkenmonumentpark/multi_sunkenmonumentpark_10",
+        "createcities:multi_sunkenmonumentpark/multi_sunkenmonumentpark_11",
+        "createcities:multi_sunkenmonumentpark/multi_sunkenmonumentpark_12",
+        "createcities:multi_sunkenmonumentpark/multi_sunkenmonumentpark_13",
+        "createcities:multi_sunkenmonumentpark/multi_sunkenmonumentpark_14",
+        "createcities:multi_sunkenmonumentpark/multi_sunkenmonumentpark_15"
+      ]
+    },
+    {
+      "name": "multi_gallery",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.multi_gallery",
+      "u": 96,
+      "v": 0,
+      "usage": 2000,
+      "commands": [
+        "advancement grant @s only createcities:large_building/highrise_hotel/multi_gallery"
+      ],
+      "buildings": [
+        "createcities:multi_gallery/multi_gallery_0",
+        "createcities:multi_gallery/multi_gallery_1",
+        "createcities:multi_gallery/multi_gallery_2",
+        "createcities:multi_gallery/multi_gallery_3",
+        "createcities:multi_gallery/multi_gallery_4",
+        "createcities:multi_gallery/multi_gallery_5",
+        "createcities:multi_gallery/multi_gallery_6",
+        "createcities:multi_gallery/multi_gallery_7",
+        "createcities:multi_gallery/multi_gallery_8",
+        "createcities:multi_gallery/multi_gallery_9",
+        "createcities:multi_gallery/multi_gallery_10",
+        "createcities:multi_gallery/multi_gallery_11"
+      ]
+    },
+    {
+      "name": "multi_casino",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.multi_casino",
+      "u": 96,
+      "v": 0,
+      "usage": 2000,
+      "commands": [
+        "advancement grant @s only createcities:large_building/highrise_hotel/multi_casino"
+      ],
+      "buildings": [
+        "createcities:multi_casino/multi_casino_0",
+        "createcities:multi_casino/multi_casino_1",
+        "createcities:multi_casino/multi_casino_2",
+        "createcities:multi_casino/multi_casino_3",
+        "createcities:multi_casino/multi_casino_4",
+        "createcities:multi_casino/multi_casino_5",
+        "createcities:multi_casino/multi_casino_6",
+        "createcities:multi_casino/multi_casino_7",
+        "createcities:multi_casino/multi_casino_8",
+        "createcities:multi_casino/multi_casino_9",
+        "createcities:multi_casino/multi_casino_10",
+        "createcities:multi_casino/multi_casino_11",
+        "createcities:multi_casino/multi_casino_12",
+        "createcities:multi_casino/multi_casino_13",
+        "createcities:multi_casino/multi_casino_14",
+        "createcities:multi_casino/multi_casino_15"
+      ]
+    },
+    {
+      "name": "multi_thering",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.multi_thering",
+      "u": 96,
+      "v": 0,
+      "usage": 2000,
+      "commands": [
+        "advancement grant @s only createcities:large_building/highrise_hotel/multi_thering"
+      ],
+      "buildings": [
+        "createcities:multi_thering/multi_thering_0",
+        "createcities:multi_thering/multi_thering_1",
+        "createcities:multi_thering/multi_thering_2",
+        "createcities:multi_thering/multi_thering_3",
+        "createcities:multi_thering/multi_thering_4",
+        "createcities:multi_thering/multi_thering_5",
+        "createcities:multi_thering/multi_thering_6",
+        "createcities:multi_thering/multi_thering_7",
+        "createcities:multi_thering/multi_thering_8",
+        "createcities:multi_thering/multi_thering_9",
+        "createcities:multi_thering/multi_thering_10",
+        "createcities:multi_thering/multi_thering_11",
+        "createcities:multi_thering/multi_thering_12",
+        "createcities:multi_thering/multi_thering_13",
+        "createcities:multi_thering/multi_thering_14",
+        "createcities:multi_thering/multi_thering_15",
+        "createcities:multi_thering/multi_thering_16",
+        "createcities:multi_thering/multi_thering_17",
+        "createcities:multi_thering/multi_thering_18",
+        "createcities:multi_thering/multi_thering_19",
+        "createcities:multi_thering/multi_thering_20",
+        "createcities:multi_thering/multi_thering_21",
+        "createcities:multi_thering/multi_thering_22",
+        "createcities:multi_thering/multi_thering_23",
+        "createcities:multi_thering/multi_thering_24"
+      ]
+    },
+    {
+      "name": "multi_taigaresidence",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.multi_taigaresidence",
+      "u": 64,
+      "v": 0,
+      "usage": 2000,
+      "commands": [
+        "advancement grant @s only createcities:large_building/highrise_residential/multi_taigaresidence"
+      ],
+      "buildings": [
+        "createcities:multi_taigaresidence/multi_taigaresidence_0",
+        "createcities:multi_taigaresidence/multi_taigaresidence_1",
+        "createcities:multi_taigaresidence/multi_taigaresidence_2",
+        "createcities:multi_taigaresidence/multi_taigaresidence_3",
+        "createcities:multi_taigaresidence/multi_taigaresidence_4",
+        "createcities:multi_taigaresidence/multi_taigaresidence_5"
+      ]
+    },
+    {
+      "name": "multi_oasiscondo",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.multi_oasiscondo",
+      "u": 64,
+      "v": 0,
+      "usage": 2000,
+      "commands": [
+        "advancement grant @s only createcities:large_building/highrise_residential/multi_oasiscondo"
+      ],
+      "buildings": [
+        "createcities:multi_oasiscondo/multi_oasiscondo_0",
+        "createcities:multi_oasiscondo/multi_oasiscondo_1",
+        "createcities:multi_oasiscondo/multi_oasiscondo_2",
+        "createcities:multi_oasiscondo/multi_oasiscondo_3",
+        "createcities:multi_oasiscondo/multi_oasiscondo_4",
+        "createcities:multi_oasiscondo/multi_oasiscondo_5",
+        "createcities:multi_oasiscondo/multi_oasiscondo_6",
+        "createcities:multi_oasiscondo/multi_oasiscondo_7",
+        "createcities:multi_oasiscondo/multi_oasiscondo_8",
+        "createcities:multi_oasiscondo/multi_oasiscondo_9",
+        "createcities:multi_oasiscondo/multi_oasiscondo_10",
+        "createcities:multi_oasiscondo/multi_oasiscondo_11",
+        "createcities:multi_oasiscondo/multi_oasiscondo_12",
+        "createcities:multi_oasiscondo/multi_oasiscondo_13",
+        "createcities:multi_oasiscondo/multi_oasiscondo_14",
+        "createcities:multi_oasiscondo/multi_oasiscondo_15"
+      ]
+    },
+    {
+      "name": "multi_verticalschool",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.multi_verticalschool",
+      "u": 64,
+      "v": 0,
+      "usage": 2000,
+      "commands": [
+        "advancement grant @s only createcities:large_building/highrise_residential/multi_verticalschool"
+      ],
+      "buildings": [
+        "createcities:multi_verticalschool/multi_verticalschool_0",
+        "createcities:multi_verticalschool/multi_verticalschool_1",
+        "createcities:multi_verticalschool/multi_verticalschool_2",
+        "createcities:multi_verticalschool/multi_verticalschool_3",
+        "createcities:multi_verticalschool/multi_verticalschool_4",
+        "createcities:multi_verticalschool/multi_verticalschool_5",
+        "createcities:multi_verticalschool/multi_verticalschool_6",
+        "createcities:multi_verticalschool/multi_verticalschool_7",
+        "createcities:multi_verticalschool/multi_verticalschool_8",
+        "createcities:multi_verticalschool/multi_verticalschool_9",
+        "createcities:multi_verticalschool/multi_verticalschool_10",
+        "createcities:multi_verticalschool/multi_verticalschool_11",
+        "createcities:multi_verticalschool/multi_verticalschool_12",
+        "createcities:multi_verticalschool/multi_verticalschool_13",
+        "createcities:multi_verticalschool/multi_verticalschool_14",
+        "createcities:multi_verticalschool/multi_verticalschool_15",
+        "createcities:multi_verticalschool/multi_verticalschool_16",
+        "createcities:multi_verticalschool/multi_verticalschool_17",
+        "createcities:multi_verticalschool/multi_verticalschool_18",
+        "createcities:multi_verticalschool/multi_verticalschool_19",
+        "createcities:multi_verticalschool/multi_verticalschool_20",
+        "createcities:multi_verticalschool/multi_verticalschool_21",
+        "createcities:multi_verticalschool/multi_verticalschool_22",
+        "createcities:multi_verticalschool/multi_verticalschool_23",
+        "createcities:multi_verticalschool/multi_verticalschool_24"
+      ]
+    },
+    {
+      "name": "multi_flatapartment",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.multi_flatapartment",
+      "u": 64,
+      "v": 0,
+      "usage": 2000,
+      "commands": [
+        "advancement grant @s only createcities:large_building/highrise_residential/multi_flatapartment"
+      ],
+      "buildings": [
+        "createcities:multi_flatapartment/multi_flatapartment_0",
+        "createcities:multi_flatapartment/multi_flatapartment_1",
+        "createcities:multi_flatapartment/multi_flatapartment_2"
+      ]
+    },
+    {
+      "name": "multi_policeapartment",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.multi_policeapartment",
+      "u": 64,
+      "v": 0,
+      "usage": 2000,
+      "commands": [
+        "advancement grant @s only createcities:large_building/highrise_residential/multi_policeapartment"
+      ],
+      "buildings": [
+        "createcities:multi_policeapartment/multi_policeapartment_0",
+        "createcities:multi_policeapartment/multi_policeapartment_1",
+        "createcities:multi_policeapartment/multi_policeapartment_2",
+        "createcities:multi_policeapartment/multi_policeapartment_3",
+        "createcities:multi_policeapartment/multi_policeapartment_4",
+        "createcities:multi_policeapartment/multi_policeapartment_5"
+      ]
+    },
+    {
+      "name": "multi_flatmedium",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.multi_flatmedium",
+      "u": 64,
+      "v": 0,
+      "usage": 2000,
+      "commands": [
+        "advancement grant @s only createcities:large_building/highrise_residential/multi_flatmedium"
+      ],
+      "buildings": [
+        "createcities:multi_flatmedium/multi_flatmedium_0",
+        "createcities:multi_flatmedium/multi_flatmedium_1",
+        "createcities:multi_flatmedium/multi_flatmedium_2",
+        "createcities:multi_flatmedium/multi_flatmedium_3"
+      ]
+    },
+    {
+      "name": "multi_flatlarge",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.multi_flatlarge",
+      "u": 64,
+      "v": 0,
+      "usage": 2000,
+      "commands": [
+        "advancement grant @s only createcities:large_building/highrise_residential/multi_flatlarge"
+      ],
+      "buildings": [
+        "createcities:multi_flatlarge/multi_flatlarge_0",
+        "createcities:multi_flatlarge/multi_flatlarge_1",
+        "createcities:multi_flatlarge/multi_flatlarge_2",
+        "createcities:multi_flatlarge/multi_flatlarge_3",
+        "createcities:multi_flatlarge/multi_flatlarge_4",
+        "createcities:multi_flatlarge/multi_flatlarge_5",
+        "createcities:multi_flatlarge/multi_flatlarge_6",
+        "createcities:multi_flatlarge/multi_flatlarge_7",
+        "createcities:multi_flatlarge/multi_flatlarge_8",
+        "createcities:multi_flatlarge/multi_flatlarge_9"
+      ]
+    },
+    {
+      "name": "multi_hospitaldamaged",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.multi_hospitaldamaged",
+      "u": 64,
+      "v": 0,
+      "usage": 2000,
+      "commands": [
+        "advancement grant @s only createcities:large_building/highrise_residential/multi_hospitaldamaged"
+      ],
+      "buildings": [
+        "createcities:multi_hospitaldamaged/multi_hospitaldamaged_0",
+        "createcities:multi_hospitaldamaged/multi_hospitaldamaged_1",
+        "createcities:multi_hospitaldamaged/multi_hospitaldamaged_2",
+        "createcities:multi_hospitaldamaged/multi_hospitaldamaged_3",
+        "createcities:multi_hospitaldamaged/multi_hospitaldamaged_4",
+        "createcities:multi_hospitaldamaged/multi_hospitaldamaged_5"
+      ]
+    },
+    {
+      "name": "multi_cafe",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.multi_cafe",
+      "u": 128,
+      "v": 0,
+      "usage": 2000,
+      "commands": [
+        "advancement grant @s only createcities:large_building/retail_district/multi_cafe"
+      ],
+      "buildings": [
+        "createcities:multi_cafe/multi_cafe_0",
+        "createcities:multi_cafe/multi_cafe_1",
+        "createcities:multi_cafe/multi_cafe_2",
+        "createcities:multi_cafe/multi_cafe_3"
+      ]
+    },
+    {
+      "name": "multi_convenientstore",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.multi_convenientstore",
+      "u": 128,
+      "v": 0,
+      "usage": 2000,
+      "commands": [
+        "advancement grant @s only createcities:large_building/retail_district/multi_convenientstore"
+      ],
+      "buildings": [
+        "createcities:multi_convenientstore/multi_convenientstore_0",
+        "createcities:multi_convenientstore/multi_convenientstore_1",
+        "createcities:multi_convenientstore/multi_convenientstore_2",
+        "createcities:multi_convenientstore/multi_convenientstore_3"
+      ]
+    },
+    {
+      "name": "multi_gunstore",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.multi_gunstore",
+      "u": 128,
+      "v": 0,
+      "usage": 2000,
+      "commands": [
+        "advancement grant @s only createcities:large_building/retail_district/multi_gunstore"
+      ],
+      "buildings": [
+        "createcities:multi_gunstore/multi_gunstore_0",
+        "createcities:multi_gunstore/multi_gunstore_1",
+        "createcities:multi_gunstore/multi_gunstore_2",
+        "createcities:multi_gunstore/multi_gunstore_3"
+      ]
+    },
+    {
+      "name": "multi_hospital",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.multi_hospital",
+      "u": 128,
+      "v": 0,
+      "usage": 2000,
+      "commands": [
+        "advancement grant @s only createcities:large_building/retail_district/multi_hospital"
+      ],
+      "buildings": [
+        "createcities:multi_hospital/multi_hospital_0",
+        "createcities:multi_hospital/multi_hospital_1",
+        "createcities:multi_hospital/multi_hospital_2",
+        "createcities:multi_hospital/multi_hospital_3",
+        "createcities:multi_hospital/multi_hospital_4",
+        "createcities:multi_hospital/multi_hospital_5"
+      ]
+    },
+    {
+      "name": "multi_terraceplaza",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.multi_terraceplaza",
+      "u": 128,
+      "v": 0,
+      "usage": 2000,
+      "commands": [
+        "advancement grant @s only createcities:large_building/retail_district/multi_terraceplaza"
+      ],
+      "buildings": [
+        "createcities:multi_terraceplaza/multi_terraceplaza_0",
+        "createcities:multi_terraceplaza/multi_terraceplaza_1",
+        "createcities:multi_terraceplaza/multi_terraceplaza_2",
+        "createcities:multi_terraceplaza/multi_terraceplaza_3",
+        "createcities:multi_terraceplaza/multi_terraceplaza_4",
+        "createcities:multi_terraceplaza/multi_terraceplaza_5",
+        "createcities:multi_terraceplaza/multi_terraceplaza_6",
+        "createcities:multi_terraceplaza/multi_terraceplaza_7",
+        "createcities:multi_terraceplaza/multi_terraceplaza_8",
+        "createcities:multi_terraceplaza/multi_terraceplaza_9",
+        "createcities:multi_terraceplaza/multi_terraceplaza_10",
+        "createcities:multi_terraceplaza/multi_terraceplaza_11",
+        "createcities:multi_terraceplaza/multi_terraceplaza_12",
+        "createcities:multi_terraceplaza/multi_terraceplaza_13",
+        "createcities:multi_terraceplaza/multi_terraceplaza_14",
+        "createcities:multi_terraceplaza/multi_terraceplaza_15",
+        "createcities:multi_terraceplaza/multi_terraceplaza_16",
+        "createcities:multi_terraceplaza/multi_terraceplaza_17",
+        "createcities:multi_terraceplaza/multi_terraceplaza_18",
+        "createcities:multi_terraceplaza/multi_terraceplaza_19",
+        "createcities:multi_terraceplaza/multi_terraceplaza_20",
+        "createcities:multi_terraceplaza/multi_terraceplaza_21",
+        "createcities:multi_terraceplaza/multi_terraceplaza_22",
+        "createcities:multi_terraceplaza/multi_terraceplaza_23",
+        "createcities:multi_terraceplaza/multi_terraceplaza_24",
+        "createcities:multi_terraceplaza/multi_terraceplaza_25",
+        "createcities:multi_terraceplaza/multi_terraceplaza_26",
+        "createcities:multi_terraceplaza/multi_terraceplaza_27",
+        "createcities:multi_terraceplaza/multi_terraceplaza_28",
+        "createcities:multi_terraceplaza/multi_terraceplaza_29",
+        "createcities:multi_terraceplaza/multi_terraceplaza_30",
+        "createcities:multi_terraceplaza/multi_terraceplaza_31",
+        "createcities:multi_terraceplaza/multi_terraceplaza_32",
+        "createcities:multi_terraceplaza/multi_terraceplaza_33",
+        "createcities:multi_terraceplaza/multi_terraceplaza_34"
+      ]
+    },
+    {
+      "name": "multi_factory",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.multi_factory",
+      "u": -1,
+      "v": -1,
+      "usage": 2000,
+      "commands": [
+        "advancement grant @s only createcities:large_building/wasteland/multi_factory"
+      ],
+      "buildings": [
+        "createcities:multi_factory/multi_factory_0",
+        "createcities:multi_factory/multi_factory_1"
+      ]
+    },
+    {
+      "name": "multi_pumpjack",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.multi_pumpjack",
+      "u": -1,
+      "v": -1,
+      "usage": 2000,
+      "commands": [
+        "advancement grant @s only createcities:large_building/wasteland/multi_pumpjack"
+      ],
+      "buildings": [
+        "createcities:multi_pumpjack/multi_pumpjack_0",
+        "createcities:multi_pumpjack/multi_pumpjack_1",
+        "createcities:multi_pumpjack/multi_pumpjack_2",
+        "createcities:multi_pumpjack/multi_pumpjack_3"
+      ]
+    },
+    {
+      "name": "multi_militarybase",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.multi_militarybase",
+      "u": -1,
+      "v": -1,
+      "usage": 2000,
+      "commands": [
+        "advancement grant @s only createcities:large_building/wasteland/multi_militarybase"
+      ],
+      "buildings": [
+        "createcities:multi_militarybase/multi_militarybase_0",
+        "createcities:multi_militarybase/multi_militarybase_1",
+        "createcities:multi_militarybase/multi_militarybase_2",
+        "createcities:multi_militarybase/multi_militarybase_3",
+        "createcities:multi_militarybase/multi_militarybase_4",
+        "createcities:multi_militarybase/multi_militarybase_5"
+      ]
+    },
+    {
+      "name": "multi_militarycamp",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.multi_militarycamp",
+      "u": -1,
+      "v": -1,
+      "usage": 2000,
+      "commands": [
+        "advancement grant @s only createcities:large_building/wasteland/multi_militarycamp"
+      ],
+      "buildings": [
+        "createcities:multi_militarycamp/multi_militarycamp_0",
+        "createcities:multi_militarycamp/multi_militarycamp_1"
+      ]
+    },
+    {
+      "name": "multi_laboratory",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.multi_laboratory",
+      "u": -1,
+      "v": -1,
+      "usage": 2000,
+      "commands": [
+        "advancement grant @s only createcities:large_building/wasteland/multi_laboratory"
+      ],
+      "buildings": [
+        "createcities:multi_laboratory/multi_laboratory_0",
+        "createcities:multi_laboratory/multi_laboratory_1",
+        "createcities:multi_laboratory/multi_laboratory_2",
+        "createcities:multi_laboratory/multi_laboratory_3",
+        "createcities:multi_laboratory/multi_laboratory_4",
+        "createcities:multi_laboratory/multi_laboratory_5",
+        "createcities:multi_laboratory/multi_laboratory_6",
+        "createcities:multi_laboratory/multi_laboratory_7",
+        "createcities:multi_laboratory/multi_laboratory_8",
+        "createcities:multi_laboratory/multi_laboratory_9",
+        "createcities:multi_laboratory/multi_laboratory_10",
+        "createcities:multi_laboratory/multi_laboratory_11",
+        "createcities:multi_laboratory/multi_laboratory_12",
+        "createcities:multi_laboratory/multi_laboratory_13",
+        "createcities:multi_laboratory/multi_laboratory_14"
+      ]
+    },
+    {
+      "name": "multi_alienresearch",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.multi_alienresearch",
+      "u": -1,
+      "v": -1,
+      "usage": 2000,
+      "commands": [
+        "advancement grant @s only createcities:large_building/wasteland/multi_alienresearch"
+      ],
+      "buildings": [
+        "createcities:multi_alienresearch/multi_alienresearch_0",
+        "createcities:multi_alienresearch/multi_alienresearch_1",
+        "createcities:multi_alienresearch/multi_alienresearch_2",
+        "createcities:multi_alienresearch/multi_alienresearch_3",
+        "createcities:multi_alienresearch/multi_alienresearch_4",
+        "createcities:multi_alienresearch/multi_alienresearch_5",
+        "createcities:multi_alienresearch/multi_alienresearch_6",
+        "createcities:multi_alienresearch/multi_alienresearch_7",
+        "createcities:multi_alienresearch/multi_alienresearch_8",
+        "createcities:multi_alienresearch/multi_alienresearch_9",
+        "createcities:multi_alienresearch/multi_alienresearch_10",
+        "createcities:multi_alienresearch/multi_alienresearch_11",
+        "createcities:multi_alienresearch/multi_alienresearch_12",
+        "createcities:multi_alienresearch/multi_alienresearch_13",
+        "createcities:multi_alienresearch/multi_alienresearch_14",
+        "createcities:multi_alienresearch/multi_alienresearch_15"
+      ]
+    },
+    {
+      "name": "multi_airforcebase",
+      "color": 16711680,
+      "translatableKey": "createcities.advancement.title.multi_airforcebase",
+      "u": -1,
+      "v": -1,
+      "usage": 2000,
+      "commands": [
+        "advancement grant @s only createcities:large_building/wasteland/multi_airforcebase"
+      ],
+      "buildings": [
+        "createcities:multi_airforcebase/multi_airforcebase_0",
+        "createcities:multi_airforcebase/multi_airforcebase_1",
+        "createcities:multi_airforcebase/multi_airforcebase_2",
+        "createcities:multi_airforcebase/multi_airforcebase_3",
+        "createcities:multi_airforcebase/multi_airforcebase_4",
+        "createcities:multi_airforcebase/multi_airforcebase_5",
+        "createcities:multi_airforcebase/multi_airforcebase_6",
+        "createcities:multi_airforcebase/multi_airforcebase_7",
+        "createcities:multi_airforcebase/multi_airforcebase_8",
+        "createcities:multi_airforcebase/multi_airforcebase_9",
+        "createcities:multi_airforcebase/multi_airforcebase_10",
+        "createcities:multi_airforcebase/multi_airforcebase_11",
+        "createcities:multi_airforcebase/multi_airforcebase_12",
+        "createcities:multi_airforcebase/multi_airforcebase_13",
+        "createcities:multi_airforcebase/multi_airforcebase_14",
+        "createcities:multi_airforcebase/multi_airforcebase_15",
+        "createcities:multi_airforcebase/multi_airforcebase_16",
+        "createcities:multi_airforcebase/multi_airforcebase_17",
+        "createcities:multi_airforcebase/multi_airforcebase_18",
+        "createcities:multi_airforcebase/multi_airforcebase_19",
+        "createcities:multi_airforcebase/multi_airforcebase_20",
+        "createcities:multi_airforcebase/multi_airforcebase_21",
+        "createcities:multi_airforcebase/multi_airforcebase_22",
+        "createcities:multi_airforcebase/multi_airforcebase_23",
+        "createcities:multi_airforcebase/multi_airforcebase_24",
+        "createcities:multi_airforcebase/multi_airforcebase_25",
+        "createcities:multi_airforcebase/multi_airforcebase_26",
+        "createcities:multi_airforcebase/multi_airforcebase_27",
+        "createcities:multi_airforcebase/multi_airforcebase_28",
+        "createcities:multi_airforcebase/multi_airforcebase_29",
+        "createcities:multi_airforcebase/multi_airforcebase_30",
+        "createcities:multi_airforcebase/multi_airforcebase_31",
+        "createcities:multi_airforcebase/multi_airforcebase_32",
+        "createcities:multi_airforcebase/multi_airforcebase_33",
+        "createcities:multi_airforcebase/multi_airforcebase_34",
+        "createcities:multi_airforcebase/multi_airforcebase_35",
+        "createcities:multi_airforcebase/multi_airforcebase_36",
+        "createcities:multi_airforcebase/multi_airforcebase_37",
+        "createcities:multi_airforcebase/multi_airforcebase_38",
+        "createcities:multi_airforcebase/multi_airforcebase_39",
+        "createcities:multi_airforcebase/multi_airforcebase_40",
+        "createcities:multi_airforcebase/multi_airforcebase_41",
+        "createcities:multi_airforcebase/multi_airforcebase_42",
+        "createcities:multi_airforcebase/multi_airforcebase_43",
+        "createcities:multi_airforcebase/multi_airforcebase_44",
+        "createcities:multi_airforcebase/multi_airforcebase_45",
+        "createcities:multi_airforcebase/multi_airforcebase_46",
+        "createcities:multi_airforcebase/multi_airforcebase_47",
+        "createcities:multi_airforcebase/multi_airforcebase_48"
+      ]
+    }
+  ]
+}

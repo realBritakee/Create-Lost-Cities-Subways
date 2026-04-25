@@ -1,0 +1,207 @@
+{
+  "name": "multi_verticalschool_12_floor29_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "buildersdelight:industrial_8"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:smooth_gneiss"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "e",
+      "block": "refurbished_furniture:andesite_stepping_stones[facing=south]"
+    },
+    {
+      "char": "f",
+      "block": "refurbished_furniture:oak_drawer[left=true,open=false,right=false,facing=north]",
+      "loot": "createcities:multi_verticalschool_12/floor28/oak_drawer"
+    },
+    {
+      "char": "g",
+      "block": "refurbished_furniture:oak_drawer[left=false,open=false,right=true,facing=north]",
+      "loot": "createcities:multi_verticalschool_12/floor28/oak_drawer"
+    },
+    {
+      "char": "h",
+      "block": "createdeco:zinc_door[half=lower,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "i",
+      "block": "createdeco:zinc_door[half=lower,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "j",
+      "block": "moa_decor_art:guitarraelectricacafe[facing=north]"
+    },
+    {
+      "char": "k",
+      "block": "cfm:stripped_dark_oak_chair[facing=east]"
+    },
+    {
+      "char": "l",
+      "block": "moa_decor_art:guitarra[facing=west]"
+    },
+    {
+      "char": "m",
+      "block": "moa_decor_art:guitarraelectricablanca[facing=west]"
+    },
+    {
+      "char": "n",
+      "block": "another_furniture:dark_oak_chair[variant=6,waterlogged=false,facing=south,tucked=false]"
+    },
+    {
+      "char": "o",
+      "block": "moa_decor_art:guitarraelectricanaranja[facing=south]"
+    },
+    {
+      "char": "p",
+      "block": "moa_decor_art:guitarraelectricacafe[facing=west]"
+    },
+    {
+      "char": "q",
+      "block": "moa_decor_art:microfonoenpedestal[facing=north]"
+    },
+    {
+      "char": "r",
+      "block": "refurbished_furniture:oak_drawer[left=false,open=false,right=true,facing=south]",
+      "loot": "createcities:multi_verticalschool_12/floor28/oak_drawer"
+    },
+    {
+      "char": "s",
+      "block": "refurbished_furniture:oak_drawer[left=true,open=false,right=false,facing=south]",
+      "loot": "createcities:multi_verticalschool_12/floor28/oak_drawer"
+    },
+    {
+      "char": "t",
+      "block": "minecraft:jukebox[has_record=false]"
+    },
+    {
+      "char": "u",
+      "block": "moa_decor_art:tecladomusical[facing=north]"
+    },
+    {
+      "char": "w",
+      "block": "biomesoplenty:smooth_white_sandstone"
+    },
+    {
+      "char": "x",
+      "block": "minecraft:spruce_button[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "y",
+      "block": "another_furniture:spruce_shelf[waterlogged=false,facing=south,horizontal=single]"
+    },
+    {
+      "char": "A",
+      "block": "moa_decor_bath:esp_cizq[facing=south]"
+    },
+    {
+      "char": "B",
+      "block": "moa_decor_bath:esp_ccent[facing=south]"
+    },
+    {
+      "char": "C",
+      "block": "moa_decor_bath:esp_cder[facing=south]"
+    },
+    {
+      "char": "D",
+      "block": "moa_decor_art:microfono[facing=south]"
+    },
+    {
+      "char": "E",
+      "block": "createdeco:zinc_door[half=upper,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "F",
+      "block": "createdeco:zinc_door[half=upper,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "I",
+      "block": "createdeco:zinc_window_pane[waterlogged=false]"
+    },
+    {
+      "char": "J",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=up]"
+    },
+    {
+      "char": "K",
+      "block": "moa_decor_art:tocadiscos[facing=north]"
+    },
+    {
+      "char": "L",
+      "block": "moa_decor_science:pizarra[facing=north]"
+    },
+    {
+      "char": "M",
+      "block": "moa_decor_art:amplificador[facing=north]"
+    },
+    {
+      "char": "N",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=north]",
+      "loot": "createcities:multi_verticalschool_12/floor28/oak_drawer"
+    },
+    {
+      "char": "O",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=left,facing=west,vertical=bottom]"
+    },
+    {
+      "char": "P",
+      "block": "minecraft:note_block[powered=false,instrument=bass,note=0]"
+    },
+    {
+      "char": "Q",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=right,facing=east,vertical=bottom]"
+    },
+    {
+      "char": "R",
+      "block": "createdeco:zinc_support_wedge[waterlogged=false,facing=north,orientation=1]"
+    },
+    {
+      "char": "S",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=left,facing=west,vertical=top]"
+    },
+    {
+      "char": "T",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=right,facing=east,vertical=top]"
+    },
+    {
+      "char": "U",
+      "block": "minecraft:note_block[powered=false,instrument=harp,note=0]"
+    },
+    {
+      "char": "V",
+      "block": "quark:polished_tuff_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "W",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "X",
+      "block": "simplylight:illuminant_block[on=false]"
+    },
+    {
+      "char": "Y",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:illuminant_block_on[on=false]"
+        },
+        {
+          "random": 42,
+          "block": "simplylight:illuminant_block_on[on=true]"
+        }
+      ]
+    }
+  ]
+}

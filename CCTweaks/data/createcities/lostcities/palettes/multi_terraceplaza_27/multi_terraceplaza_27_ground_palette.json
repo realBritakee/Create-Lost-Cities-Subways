@@ -1,0 +1,77 @@
+{
+  "name": "multi_terraceplaza_27_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:gneiss_paving"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:marble_ornament"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "f",
+      "block": "refurbished_furniture:dark_oak_hedge[waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "createdeco:yellow_industrial_iron_lamp[waterlogged=false,inverted=true,facing=north,lit=true]"
+    },
+    {
+      "char": "h",
+      "block": "create:polished_cut_deepslate_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "i",
+      "block": "create:vertical_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:dark_oak_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "k",
+      "block": "create:polished_cut_deepslate_wall[waterlogged=false,up=false]"
+    },
+    {
+      "char": "l",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=other_post,connect_up=none,connect_down=none,axis=x,connect_south=none,connect_north=none,connect_east=other_post]"
+    },
+    {
+      "char": "m",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=other_post,connect_up=none,connect_down=none,axis=x,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "n",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=other_post,connect_up=none,connect_down=none,axis=z,connect_south=other_post,connect_north=none,connect_east=other_post]"
+    },
+    {
+      "char": "o",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=x,connect_south=none,connect_north=none,connect_east=other_post]"
+    },
+    {
+      "char": "p",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=other_post,connect_up=none,connect_down=none,axis=z,connect_south=other_post,connect_north=other_post,connect_east=other_post]"
+    },
+    {
+      "char": "q",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=other_post,connect_up=none,connect_down=none,axis=z,connect_south=none,connect_north=other_post,connect_east=other_post]"
+    },
+    {
+      "char": "r",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=other_post,connect_up=none,connect_down=none,axis=x,connect_south=none,connect_north=other_post,connect_east=other_post]"
+    }
+  ]
+}

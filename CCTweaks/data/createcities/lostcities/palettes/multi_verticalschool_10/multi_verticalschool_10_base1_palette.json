@@ -1,0 +1,25 @@
+{
+  "name": "multi_verticalschool_10_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "biomesoplenty:smooth_white_sandstone"
+    },
+    {
+      "char": "b",
+      "block": "quark:polished_tuff"
+    },
+    {
+      "char": "c",
+      "block": "quark:polished_tuff_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "buildersdelight:industrial_8"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:smooth_stone"
+    }
+  ]
+}

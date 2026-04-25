@@ -1,0 +1,405 @@
+{
+  "name": "building_apartmentsmallc_floor2_palette_270",
+  "palette": [
+    {
+      "char": "a",
+      "block": "biomesoplenty:fir_planks"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:smooth_quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "f",
+      "block": "create:polished_cut_limestone"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "h",
+      "block": "create:vertical_framed_glass"
+    },
+    {
+      "char": "i",
+      "block": "create:polished_cut_diorite"
+    },
+    {
+      "char": "j",
+      "block": "biomesoplenty:fir_stairs[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "k",
+      "block": "biomesoplenty:fir_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "m",
+      "block": "refurbished_furniture:light_gray_kitchen_cabinetry[facing=east,shape=default]"
+    },
+    {
+      "char": "n",
+      "block": "refurbished_furniture:light_gray_kitchen_sink[facing=east]"
+    },
+    {
+      "char": "o",
+      "block": "refurbished_furniture:light_gray_kitchen_drawer[open=false,facing=east]",
+      "loot": "createcities:building_apartmentsmallc/floor1/light_gray_kitchen_drawer"
+    },
+    {
+      "char": "p",
+      "block": "refurbished_furniture:light_stove[powered=false,open=false,facing=east,lit=false]"
+    },
+    {
+      "char": "q",
+      "block": "refurbished_furniture:light_freezer[open=false,facing=east]"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:dark_oak_door[half=lower,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "s",
+      "block": "buildersdelight:birch_chair_2"
+    },
+    {
+      "char": "t",
+      "block": "refurbished_furniture:birch_desk[left=true,right=false,facing=east]"
+    },
+    {
+      "char": "u",
+      "block": "refurbished_furniture:birch_drawer[left=false,open=false,right=true,facing=east]",
+      "loot": "createcities:building_apartmentsmallc/floor1/birch_drawer"
+    },
+    {
+      "char": "w",
+      "block": "quark:polished_andesite_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "x",
+      "block": "redeco:light_gray_sofa[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "y",
+      "block": "refurbished_furniture:plate"
+    },
+    {
+      "char": "A",
+      "block": "embellishcraft:birch_fancy_door[half=lower,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "B",
+      "block": "refurbished_furniture:light_gray_stool"
+    },
+    {
+      "char": "C",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "char": "D",
+      "block": "another_furniture:birch_table[leg_2=false,waterlogged=false,leg_4=true,leg_1=false,facing=east,update=false,leg_3=true]"
+    },
+    {
+      "char": "E",
+      "block": "another_furniture:birch_table[leg_2=true,waterlogged=false,leg_4=false,leg_1=true,facing=east,update=false,leg_3=false]"
+    },
+    {
+      "char": "F",
+      "block": "horror_element_mod:blood_1[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "I",
+      "block": "another_furniture:birch_drawer[open=false,facing=north]",
+      "loot": "createcities:building_apartmentsmallc/floor1/birch_drawer"
+    },
+    {
+      "char": "J",
+      "block": "another_furniture:birch_shelf[waterlogged=false,facing=east,horizontal=right]"
+    },
+    {
+      "char": "K",
+      "block": "another_furniture:birch_shelf[waterlogged=false,facing=east,horizontal=middle]"
+    },
+    {
+      "char": "L",
+      "block": "another_furniture:birch_shelf[waterlogged=false,facing=east,horizontal=left]"
+    },
+    {
+      "char": "M",
+      "block": "embellishcraft:light_gray_birch_fancy_bed[occupied=false,part=foot,facing=south]",
+      "tag": {
+        "id": "embellishcraft:custom_bed"
+      }
+    },
+    {
+      "char": "N",
+      "block": "embellishcraft:light_gray_birch_fancy_bed[occupied=false,part=head,facing=south]",
+      "tag": {
+        "id": "embellishcraft:custom_bed"
+      }
+    },
+    {
+      "char": "O",
+      "block": "embellishcraft:birch_fancy_door[half=lower,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "P",
+      "block": "refurbished_furniture:birch_drawer[left=true,open=false,right=false,facing=east]",
+      "loot": "createcities:building_apartmentsmallc/floor1/birch_drawer"
+    },
+    {
+      "char": "Q",
+      "block": "refurbished_furniture:birch_desk[left=true,right=true,facing=east]"
+    },
+    {
+      "char": "R",
+      "block": "refurbished_furniture:birch_desk[left=false,right=true,facing=east]"
+    },
+    {
+      "char": "S",
+      "block": "minecraft:birch_door[half=lower,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "T",
+      "block": "minecraft:birch_door[half=lower,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "U",
+      "block": "minecraft:birch_door[half=lower,powered=false,open=true,hinge=right,facing=west]"
+    },
+    {
+      "char": "V",
+      "block": "embellishcraft:light_gray_birch_fancy_bed[occupied=false,part=foot,facing=west]",
+      "tag": {
+        "id": "embellishcraft:custom_bed"
+      }
+    },
+    {
+      "char": "W",
+      "block": "refurbished_furniture:light_gray_toilet[facing=south]"
+    },
+    {
+      "char": "X",
+      "block": "horror_element_mod:blood_1[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "Y",
+      "block": "refurbished_furniture:light_gray_kitchen_storage_cabinet[open=false,hinge=left,facing=south]",
+      "loot": "createcities:building_apartmentsmallc/floor1/light_gray_kitchen_storage_cabinet"
+    },
+    {
+      "char": "Z",
+      "block": "another_furniture:birch_drawer[open=false,facing=east]",
+      "loot": "createcities:building_apartmentsmallc/floor1/birch_drawer"
+    },
+    {
+      "char": "0",
+      "block": "embellishcraft:light_gray_birch_fancy_bed[occupied=false,part=head,facing=west]",
+      "tag": {
+        "id": "embellishcraft:custom_bed"
+      }
+    },
+    {
+      "char": "1",
+      "block": "biomesoplenty:fir_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "2",
+      "block": "biomesoplenty:fir_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "3",
+      "block": "create:vertical_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "4",
+      "block": "refurbished_furniture:doorbell[enabled=false,facing=west]"
+    },
+    {
+      "char": "5",
+      "block": "biomesoplenty:fir_stairs[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "6",
+      "block": "create:polished_cut_limestone_wall[waterlogged=false,up=false]"
+    },
+    {
+      "char": "7",
+      "block": "farmersdelight:cooking_pot[waterlogged=false,support=none,facing=west]"
+    },
+    {
+      "char": "8",
+      "block": "refurbished_furniture:light_fridge[open=false,facing=east]",
+      "loot": "createcities:building_apartmentsmallc/floor1/light_fridge"
+    },
+    {
+      "char": "9",
+      "block": "minecraft:dark_oak_door[half=upper,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "#",
+      "block": "refurbished_furniture:light_lightswitch[enabled=false,powered=false,facing=north,face=wall]"
+    },
+    {
+      "char": "$",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=west]",
+      "loot": "createcities:building_apartmentsmallc/floor2/lootr_chest"
+    },
+    {
+      "char": "%",
+      "block": "quark:potted_sugar_cane"
+    },
+    {
+      "char": "^",
+      "block": "embellishcraft:birch_fancy_door[half=upper,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "&",
+      "block": "displaydelight:roasted_mutton_chops[facing=east]"
+    },
+    {
+      "char": "*",
+      "block": "refurbished_furniture:light_lightswitch[enabled=true,powered=false,facing=south,face=wall]"
+    },
+    {
+      "char": "(",
+      "block": "another_furniture:light_gray_lamp[waterlogged=false,powered=false,facing=up,base=true,lit=true,level=3]"
+    },
+    {
+      "char": ")",
+      "block": "apocalypsenow:broken_plasma_tv[facing=east]"
+    },
+    {
+      "char": "+",
+      "block": "refurbished_furniture:light_lightswitch[enabled=false,powered=false,facing=east,face=wall]"
+    },
+    {
+      "char": "-",
+      "block": "v_slab_compat:create/polished_cut_limestone_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "[",
+      "block": "embellishcraft:birch_fancy_door[half=upper,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "]",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=west]",
+      "loot": "createcities:building_apartmentsmallc/floor2/lootr_chest"
+    },
+    {
+      "char": "{",
+      "block": "apocalypsenow:brokenoldradio[facing=west]"
+    },
+    {
+      "char": "}",
+      "block": "minecraft:birch_door[half=upper,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "|",
+      "block": "another_furniture:light_gray_lamp[waterlogged=false,powered=false,facing=up,base=true,lit=false,level=3]"
+    },
+    {
+      "char": ";",
+      "block": "minecraft:birch_door[half=upper,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": ":",
+      "block": "moa_decor_bath:lavabo[facing=north]"
+    },
+    {
+      "char": "'",
+      "block": "minecraft:birch_door[half=upper,powered=false,open=true,hinge=right,facing=west]"
+    },
+    {
+      "char": "<",
+      "block": "moa_decor_bath:batablanca[facing=south]"
+    },
+    {
+      "char": ">",
+      "block": "moa_decor_bath:bataroja[facing=south]"
+    },
+    {
+      "char": ",",
+      "block": "moa_decor_bath:llavesderegadera[facing=north]"
+    },
+    {
+      "char": ".",
+      "block": "moa_decor_bath:llavesderegadera[facing=east]"
+    },
+    {
+      "char": "?",
+      "block": "create:polished_cut_limestone_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "/",
+      "block": "v_slab_compat:create/polished_cut_limestone_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "`",
+      "block": "biomesoplenty:fir_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "\u0370",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "\u0371",
+      "block": "v_slab_compat:create/polished_cut_limestone_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "\u0372",
+      "block": "refurbished_furniture:light_microwave[open=false,facing=east]"
+    },
+    {
+      "char": "\u0373",
+      "block": "minecraft:smooth_quartz_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "\u0374",
+      "block": "minecraft:smooth_quartz_stairs[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "\u0375",
+      "block": "moa_decor_bath:esp_b[facing=north]"
+    },
+    {
+      "char": "\u0376",
+      "block": "moa_decor_bath:regadera[facing=north]"
+    },
+    {
+      "char": "\u0377",
+      "block": "moa_decor_bath:regadera[facing=east]"
+    },
+    {
+      "char": "\u037a",
+      "block": "refurbished_furniture:birch_light_ceiling_fan[powered=false,facing=up,lit=false]",
+      "tag": {
+        "id": "refurbished_furniture:ceiling_fan"
+      }
+    },
+    {
+      "char": "\u037b",
+      "block": "minecraft:chain[waterlogged=false,axis=y]"
+    },
+    {
+      "char": "\u037c",
+      "block": "minecraft:smooth_stone"
+    }
+  ]
+}

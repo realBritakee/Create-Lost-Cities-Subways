@@ -1,0 +1,185 @@
+{
+  "name": "multi_oasiscondo_5_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "c",
+      "block": "create:tuff_pillar[axis=y]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:spruce_planks"
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "g",
+      "block": "embellishcraft:smooth_marble_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "h",
+      "block": "buildersdelight:industrial_flat_3[waterlogged=false,facing=north,face=floor]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:polished_andesite_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "buildersdelight:industrial_flat_3[waterlogged=false,facing=west,face=floor]"
+    },
+    {
+      "char": "k",
+      "block": "quark:hollow_oak_log[waterlogged=false,axis=y]"
+    },
+    {
+      "char": "l",
+      "block": "biomesoplenty:bramble_leaves[facing=up]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:oak_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "o",
+      "block": "quark:flowering_azalea_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "p",
+      "block": "quark:polished_andesite_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "q",
+      "block": "createdeco:andesite_catwalk_railing[waterlogged=false,west=false,east=false,south=false,north=true]"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:stripped_spruce_log[axis=y]"
+    },
+    {
+      "char": "s",
+      "block": "v_slab_compat:create/polished_cut_limestone_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "t",
+      "block": "minecraft:flowering_azalea_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "u",
+      "block": "cfm:spruce_park_bench[type=right,facing=west]"
+    },
+    {
+      "char": "w",
+      "block": "cfm:spruce_park_bench[type=middle,facing=west]"
+    },
+    {
+      "char": "x",
+      "block": "biomesoplenty:bramble_leaves[facing=west]"
+    },
+    {
+      "char": "y",
+      "block": "cfm:spruce_park_bench[type=left,facing=west]"
+    },
+    {
+      "char": "A",
+      "block": "embellishcraft:smooth_basalt_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "B",
+      "block": "embellishcraft:smooth_basalt_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "C",
+      "block": "create:framed_glass"
+    },
+    {
+      "char": "D",
+      "block": "apocalypsenow:glass_door[half=lower,powered=false,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "E",
+      "block": "apocalypsenow:glass_door[half=lower,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "F",
+      "block": "createdeco:andesite_catwalk_railing[waterlogged=false,west=false,east=false,south=true,north=false]"
+    },
+    {
+      "char": "I",
+      "block": "quark:oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "J",
+      "block": "create:andesite_bars[waterlogged=false]"
+    },
+    {
+      "char": "K",
+      "block": "quark:spruce_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "L",
+      "block": "minecraft:gray_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "M",
+      "block": "apocalypsenow:glass_door[half=upper,powered=false,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "N",
+      "block": "apocalypsenow:glass_door[half=upper,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "O",
+      "block": "cfm:oak_hedge[waterlogged=false]"
+    },
+    {
+      "char": "P",
+      "block": "minecraft:spruce_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "Q",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=south]"
+    },
+    {
+      "char": "R",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=left,facing=north,vertical=single]"
+    },
+    {
+      "char": "S",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "T",
+      "block": "v_slab_compat:create/polished_cut_limestone_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "U",
+      "block": "buildersdelight:spruce_stairs_1[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "V",
+      "block": "minecraft:polished_andesite_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "W",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=left,facing=south,vertical=single]"
+    }
+  ]
+}

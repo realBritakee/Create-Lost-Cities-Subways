@@ -1,0 +1,141 @@
+{
+  "name": "multi_oasiscondo_11_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:spruce_planks"
+    },
+    {
+      "char": "b",
+      "block": "buildersdelight:spruce_planks_3"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:light_gray_wool"
+    },
+    {
+      "char": "d",
+      "block": "create:polished_cut_limestone"
+    },
+    {
+      "char": "e",
+      "block": "create:tuff_pillar[axis=y]"
+    },
+    {
+      "char": "f",
+      "block": "create:small_limestone_bricks"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "i",
+      "block": "redeco:gray_cushion[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "j",
+      "block": "redeco:oak_coffee_table[waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "redeco:oak_pedestal[waterlogged=false,upholstery=none,rotating=1,facing=north]"
+    },
+    {
+      "char": "l",
+      "block": "refurbished_furniture:gray_sofa[facing=south,shape=middle]"
+    },
+    {
+      "char": "m",
+      "block": "refurbished_furniture:gray_sofa[facing=south,shape=left]"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:gray_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "create:framed_glass_door[half=lower,powered=false,visible=true,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "p",
+      "block": "create:framed_glass_door[half=lower,powered=false,visible=true,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "q",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=up]"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "s",
+      "block": "minecraft:heavy_weighted_pressure_plate[power=0]"
+    },
+    {
+      "char": "t",
+      "block": "biomesoplenty:bramble_leaves[facing=up]"
+    },
+    {
+      "char": "u",
+      "block": "minecraft:oak_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "w",
+      "block": "quark:spruce_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "x",
+      "block": "vinery:grass_slab[type=bottom,waterlogged=false,snowy=false]"
+    },
+    {
+      "char": "y",
+      "block": "redeco:spruce_bench[waterlogged=false,upholstery=none,facing=east]"
+    },
+    {
+      "char": "A",
+      "block": "quark:azalea_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "B",
+      "block": "create:framed_glass_door[half=upper,powered=false,visible=true,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "C",
+      "block": "create:framed_glass_door[half=upper,powered=false,visible=true,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "D",
+      "block": "quark:spruce_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "E",
+      "block": "quark:azalea_hedge[waterlogged=false,extend=true]"
+    },
+    {
+      "char": "F",
+      "block": "quark:flowering_azalea_hedge[waterlogged=false,extend=true]"
+    },
+    {
+      "char": "I",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=north]"
+    },
+    {
+      "char": "J",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=south]"
+    },
+    {
+      "char": "K",
+      "block": "minecraft:spruce_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "L",
+      "block": "cfm:spruce_hedge[waterlogged=false]"
+    }
+  ]
+}

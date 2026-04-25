@@ -1,0 +1,181 @@
+{
+  "name": "multi_terraceplaza_11_floor1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "buildersdelight:dark_oak_frame_7"
+    },
+    {
+      "char": "b",
+      "block": "buildersdelight:dark_oak_planks_3"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "d",
+      "block": "create:limestone_pillar[axis=y]"
+    },
+    {
+      "char": "e",
+      "block": "refueled:post[post_type=middle,facing=east]"
+    },
+    {
+      "char": "f",
+      "block": "embellishcraft:light_gray_corrugated_metal_plate"
+    },
+    {
+      "char": "g",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=west]"
+    },
+    {
+      "char": "h",
+      "block": "embellishcraft:gray_corrugated_metal_plate_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "i",
+      "block": "quark:stripped_spruce_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=other_post,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "j",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=east]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "l",
+      "block": "create:layered_limestone"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:chain[waterlogged=false,axis=y]"
+    },
+    {
+      "char": "o",
+      "block": "embellishcraft:light_gray_corrugated_metal_plate_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "p",
+      "block": "biomesoplenty:fir_planks"
+    },
+    {
+      "char": "q",
+      "block": "embellishcraft:marble_ornament"
+    },
+    {
+      "char": "r",
+      "block": "embellishcraft:polished_gneiss"
+    },
+    {
+      "char": "s",
+      "block": "quark:dark_oak_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "t",
+      "block": "embellishcraft:gray_corrugated_metal_plate"
+    },
+    {
+      "char": "u",
+      "block": "minecraft:dirt_path"
+    },
+    {
+      "char": "w",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "x",
+      "block": "create:framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "y",
+      "block": "create:vertical_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "A",
+      "block": "moa_decor_art:caballeteserenatamexicana[facing=east]"
+    },
+    {
+      "char": "B",
+      "block": "moa_decor_art:caballetegoticoestadounidense[facing=east]"
+    },
+    {
+      "char": "C",
+      "block": "moa_decor_art:caballeteelgrito[facing=east]"
+    },
+    {
+      "char": "D",
+      "block": "minecraft:stone_button[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "E",
+      "block": "moa_decor_art:caballetelanocheestrellada[facing=east]"
+    },
+    {
+      "char": "F",
+      "block": "moa_decor_art:pincelesenagua[facing=east]"
+    },
+    {
+      "char": "I",
+      "block": "refurbished_furniture:dark_ceiling_light[powered=false,facing=west,face=wall]"
+    },
+    {
+      "char": "J",
+      "block": "moa_decor_art:caballetelienzo[facing=north]"
+    },
+    {
+      "char": "K",
+      "block": "moa_decor_science:globoterraqueo[facing=east]"
+    },
+    {
+      "char": "L",
+      "block": "moa_decor_art:pinturablanca[facing=south]"
+    },
+    {
+      "char": "M",
+      "block": "moa_decor_science:lupa[facing=east]"
+    },
+    {
+      "char": "N",
+      "block": "moa_decor_art:pinturacafe[facing=west]"
+    },
+    {
+      "char": "O",
+      "block": "minecraft:stone_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "P",
+      "block": "moa_decor_art:acuarelas[facing=west]"
+    },
+    {
+      "char": "Q",
+      "block": "moa_decor_art:martilloycincel[facing=east]"
+    },
+    {
+      "char": "R",
+      "block": "biomesoplenty:fir_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "S",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=other_post,connect_up=none,connect_down=none,axis=x,connect_south=none,connect_north=none,connect_east=other_post]"
+    },
+    {
+      "char": "T",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=other_post,connect_up=none,connect_down=none,axis=x,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "U",
+      "block": "biomesoplenty:fir_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "V",
+      "block": "biomesoplenty:fir_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    }
+  ]
+}

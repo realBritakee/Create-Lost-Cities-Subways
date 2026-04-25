@@ -1,0 +1,345 @@
+{
+  "name": "multi_residentialsurvivor_1_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:dirt_path"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:coarse_dirt"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:iron_trapdoor[waterlogged=false,half=bottom,powered=false,open=false,facing=south]"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "g",
+      "block": "quark:dark_oak_ladder[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "h",
+      "block": "biomesoplenty:black_sandstone_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "i",
+      "block": "biomesoplenty:black_sandstone_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "j",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "k",
+      "block": "quark:dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "l",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=none,connect_up=other_post,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "m",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "n",
+      "block": "refurbished_furniture:dark_oak_desk[left=true,right=false,facing=north]"
+    },
+    {
+      "char": "o",
+      "block": "refurbished_furniture:dark_oak_desk[left=true,right=true,facing=north]"
+    },
+    {
+      "char": "p",
+      "block": "refurbished_furniture:dark_oak_desk[left=false,right=true,facing=north]"
+    },
+    {
+      "char": "q",
+      "block": "immersiveengineering:craftingtable[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "r",
+      "block": "immersiveengineering:thermoelectric_generator"
+    },
+    {
+      "char": "s",
+      "block": "minecraft:dead_bush"
+    },
+    {
+      "char": "t",
+      "block": "minecraft:stone_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "u",
+      "block": "embellishcraft:basalt_button[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "w",
+      "block": "cfm:stripped_dark_oak_desk[type=right,facing=west]"
+    },
+    {
+      "char": "x",
+      "block": "minecraft:stone_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "y",
+      "block": "apocalypsenow:trashbag"
+    },
+    {
+      "char": "A",
+      "block": "minecraft:iron_door[half=lower,powered=false,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "B",
+      "block": "cfm:stripped_dark_oak_desk[type=middle,facing=west]"
+    },
+    {
+      "char": "C",
+      "block": "immersiveengineering:metal_barrel"
+    },
+    {
+      "char": "D",
+      "block": "embellishcraft:basalt_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "E",
+      "block": "embellishcraft:basalt_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "F",
+      "block": "minecraft:iron_door[half=lower,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "I",
+      "block": "cfm:stripped_dark_oak_desk_cabinet[type=left,open=false,facing=west]",
+      "loot": "createcities:multi_residentialsurvivor_1/ground/stripped_dark_oak_desk_cabinet"
+    },
+    {
+      "char": "J",
+      "block": "minecraft:dark_oak_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "K",
+      "block": "immersiveengineering:light_engineering"
+    },
+    {
+      "char": "L",
+      "block": "minecraft:dark_oak_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "M",
+      "block": "cfm:stripped_dark_oak_desk_cabinet[type=right,open=false,facing=south]",
+      "loot": "createcities:multi_residentialsurvivor_1/ground/stripped_dark_oak_desk_cabinet"
+    },
+    {
+      "char": "N",
+      "block": "cfm:stripped_dark_oak_desk[type=middle,facing=south]"
+    },
+    {
+      "char": "O",
+      "block": "cfm:stripped_dark_oak_desk[type=left,facing=south]"
+    },
+    {
+      "char": "P",
+      "block": "immersiveengineering:heavy_engineering"
+    },
+    {
+      "char": "Q",
+      "block": "quark:smooth_stone_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "R",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=none,connect_up=other_post,connect_down=other_post,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "S",
+      "block": "refueled:post[post_type=middle,facing=north]"
+    },
+    {
+      "char": "T",
+      "block": "quark:dark_oak_ladder[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "U",
+      "block": "immersiveengineering:charging_station[facing=south]"
+    },
+    {
+      "char": "V",
+      "block": "immersiveengineering:breaker_switch[waterlogged=false,active=false,facing=north]"
+    },
+    {
+      "char": "W",
+      "block": "create:chute[waterlogged=false,facing=down,shape=normal]"
+    },
+    {
+      "char": "X",
+      "block": "farmersdelight:dark_oak_cabinet[open=false,facing=east]",
+      "loot": "createcities:multi_residentialsurvivor_1/ground/stripped_dark_oak_desk_cabinet"
+    },
+    {
+      "char": "Y",
+      "block": "minecraft:iron_door[half=upper,powered=false,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "Z",
+      "block": "minecraft:iron_door[half=upper,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "0",
+      "block": "cfm:stripped_dark_oak_chair[facing=west]"
+    },
+    {
+      "char": "1",
+      "block": "refueled:post[post_type=middle,facing=south]"
+    },
+    {
+      "char": "2",
+      "block": "create:cuckoo_clock[facing=north]"
+    },
+    {
+      "char": "3",
+      "block": "cfm:stripped_dark_oak_bedside_cabinet[open=false,facing=east]",
+      "tag": {
+        "id": "cfm:bedside_cabinet",
+        "Items": []
+      }
+    },
+    {
+      "char": "4",
+      "block": "cfm:stripped_dark_oak_cabinet[open=false,facing=south]",
+      "loot": "createcities:multi_residentialsurvivor_1/ground/stripped_dark_oak_cabinet"
+    },
+    {
+      "char": "5",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "6",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=other_post,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "7",
+      "block": "minecraft:cobblestone_wall[waterlogged=false,up=false]"
+    },
+    {
+      "char": "8",
+      "block": "zombie_extreme:wooden_barricades[facing=north]"
+    },
+    {
+      "char": "9",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "#",
+      "block": "minecraft:stripped_birch_log[axis=x]"
+    },
+    {
+      "char": "$",
+      "block": "refurbished_furniture:light_ceiling_light[powered=false,facing=west,face=ceiling]"
+    },
+    {
+      "char": "%",
+      "block": "refurbished_furniture:light_ceiling_light[powered=false,facing=south,face=ceiling]"
+    },
+    {
+      "char": "^",
+      "block": "minecraft:stripped_dark_oak_log[axis=x]"
+    },
+    {
+      "char": "&",
+      "block": "minecraft:dark_oak_trapdoor[waterlogged=false,half=bottom,powered=false,open=false,facing=south]"
+    },
+    {
+      "char": "*",
+      "block": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "(",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": ")",
+      "block": "create:cut_calcite"
+    },
+    {
+      "char": "+",
+      "block": "zombie_extreme:radio_installation[facing=south]"
+    },
+    {
+      "char": "-",
+      "block": "refurbished_furniture:computer[powered=false,facing=north]"
+    },
+    {
+      "char": "[",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=south]",
+      "loot": "createcities:multi_residentialsurvivor_1/ground/safe"
+    },
+    {
+      "char": "]",
+      "block": "embellishcraft:diorite_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "{",
+      "block": "minecraft:dark_oak_fence_gate[in_wall=false,powered=false,open=false,facing=east]"
+    },
+    {
+      "char": "}",
+      "block": "embellishcraft:diorite_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "|",
+      "block": "create:cut_calcite_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": ";",
+      "block": "apocalypsenow:safe[facing=north]",
+      "loot": "createcities:multi_residentialsurvivor_1/ground/safe"
+    },
+    {
+      "char": ":",
+      "block": "minecraft:brown_bed[occupied=false,part=foot,facing=east]",
+      "tag": {
+        "id": "minecraft:bed"
+      }
+    },
+    {
+      "char": "'",
+      "block": "minecraft:brown_bed[occupied=false,part=head,facing=east]",
+      "tag": {
+        "id": "minecraft:bed"
+      }
+    },
+    {
+      "char": "<",
+      "block": "immersiveengineering:stairs_steel_scaffolding_standard[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": ">",
+      "block": "immersiveengineering:stairs_steel_scaffolding_standard[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": ",",
+      "block": "immersiveengineering:steel_scaffolding_standard[waterlogged=false]"
+    },
+    {
+      "char": ".",
+      "block": "immersiveengineering:stairs_steel_scaffolding_standard[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "?",
+      "block": "immersiveengineering:stairs_steel_scaffolding_standard[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    }
+  ]
+}

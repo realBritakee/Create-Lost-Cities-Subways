@@ -1,0 +1,21 @@
+{
+  "dimx": 3,
+  "dimz": 3,
+  "buildings": [
+    [
+      "createcities:multi_timbertower/multi_timbertower_0",
+      "createcities:multi_timbertower/multi_timbertower_1",
+      "createcities:multi_timbertower/multi_timbertower_2"
+    ],
+    [
+      "createcities:multi_timbertower/multi_timbertower_3",
+      "createcities:multi_timbertower/multi_timbertower_4",
+      "createcities:multi_timbertower/multi_timbertower_5"
+    ],
+    [
+      "createcities:multi_timbertower/multi_timbertower_6",
+      "createcities:multi_timbertower/multi_timbertower_7",
+      "createcities:multi_timbertower/multi_timbertower_8"
+    ]
+  ]
+}

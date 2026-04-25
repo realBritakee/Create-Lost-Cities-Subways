@@ -1,0 +1,138 @@
+{
+  "name": "multi_thering_15_base2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "b",
+      "block": "create:deepslate_pillar[axis=y]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:dark_oak_planks"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "g",
+      "block": "createdeco:iron_support[waterlogged=false,facing=up]"
+    },
+    {
+      "char": "h",
+      "block": "redeco:dark_oak_pedestal[waterlogged=false,upholstery=none,rotating=1,facing=south]"
+    },
+    {
+      "char": "i",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=south]",
+      "loot": "createcities:multi_thering_5/base2/lootr_chest"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:quartz_bricks"
+    },
+    {
+      "char": "k",
+      "block": "create:calcite_pillar[axis=y]"
+    },
+    {
+      "char": "l",
+      "block": "moa_decor_bath:c_tnegras[facing=west]"
+    },
+    {
+      "char": "m",
+      "block": "moa_decor_bath:c_tgrises[facing=west]"
+    },
+    {
+      "char": "n",
+      "block": "moa_decor_bath:c_tgrisesclaras[facing=west]"
+    },
+    {
+      "char": "o",
+      "block": "moa_decor_bath:c_tblancas[facing=west]"
+    },
+    {
+      "char": "p",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "q",
+      "block": "moa_decor_bath:bataroja[facing=south]"
+    },
+    {
+      "char": "r",
+      "block": "moa_decor_bath:batamagenta[facing=south]"
+    },
+    {
+      "char": "s",
+      "block": "moa_decor_bath:batamorada[facing=south]"
+    },
+    {
+      "char": "t",
+      "block": "moa_decor_bath:toallasgrisesclaras[facing=west]"
+    },
+    {
+      "char": "u",
+      "block": "moa_decor_bath:toallasblancas[facing=west]"
+    },
+    {
+      "char": "w",
+      "block": "moa_decor_bath:toallasblancas[facing=east]"
+    },
+    {
+      "char": "x",
+      "block": "moa_decor_bath:toallasgrisesclaras[facing=east]"
+    },
+    {
+      "char": "y",
+      "block": "moa_decor_bath:esp_cizq[facing=west]"
+    },
+    {
+      "char": "A",
+      "block": "moa_decor_bath:esp_ccent[facing=west]"
+    },
+    {
+      "char": "B",
+      "block": "moa_decor_bath:esp_cder[facing=west]"
+    },
+    {
+      "char": "C",
+      "block": "moa_decor_bath:toallasazules[facing=west]"
+    },
+    {
+      "char": "D",
+      "block": "moa_decor_bath:toallascian[facing=west]"
+    },
+    {
+      "char": "E",
+      "block": "moa_decor_bath:toallaszulesclaras[facing=west]"
+    },
+    {
+      "char": "F",
+      "block": "moa_decor_bath:toallasverdes[facing=east]"
+    },
+    {
+      "char": "I",
+      "block": "moa_decor_bath:toallascafes[facing=east]"
+    },
+    {
+      "char": "J",
+      "block": "moa_decor_bath:toallasgrises[facing=east]"
+    },
+    {
+      "char": "K",
+      "block": "moa_decor_bath:esp_cder[facing=east]"
+    }
+  ]
+}

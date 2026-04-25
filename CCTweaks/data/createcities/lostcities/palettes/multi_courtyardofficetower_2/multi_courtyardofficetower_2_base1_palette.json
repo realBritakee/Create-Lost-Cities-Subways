@@ -1,0 +1,70 @@
+{
+  "name": "multi_courtyardofficetower_2_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "d",
+      "block": "buildersdelight:spruce_planks_6"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:dirt"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:spruce_planks"
+    },
+    {
+      "char": "g",
+      "block": "refueled:side_corner[color=white,facing=west]"
+    },
+    {
+      "char": "h",
+      "block": "refueled:side_corner[color=white,facing=north]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:stone_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "j",
+      "block": "embellishcraft:marble_large_bricks"
+    },
+    {
+      "char": "k",
+      "block": "refueled:side_corner[color=white,facing=south]"
+    },
+    {
+      "char": "l",
+      "block": "refueled:side_corner[color=white,facing=east]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:command_block[facing=west,conditional=false]",
+      "tag": {
+        "conditionMet": 1,
+        "auto": 1,
+        "Command": "spawnCarBikeOrClassic"
+      }
+    },
+    {
+      "char": "n",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "simplylight:illuminant_slab[waterlogged=false,facing=down]"
+    }
+  ]
+}

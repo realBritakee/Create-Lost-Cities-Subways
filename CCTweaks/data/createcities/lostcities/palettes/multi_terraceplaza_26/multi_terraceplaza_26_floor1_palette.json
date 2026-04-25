@@ -1,0 +1,97 @@
+{
+  "name": "multi_terraceplaza_26_floor1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "buildersdelight:dark_oak_planks_3"
+    },
+    {
+      "char": "b",
+      "block": "quark:iron_rod[connected=true,facing=up]"
+    },
+    {
+      "char": "c",
+      "block": "create:limestone_pillar[axis=y]"
+    },
+    {
+      "char": "d",
+      "block": "biomesoplenty:fir_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "biomesoplenty:fir_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "f",
+      "block": "biomesoplenty:fir_planks"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "h",
+      "block": "create:layered_limestone"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "j",
+      "block": "quark:iron_rod[connected=true,facing=down]"
+    },
+    {
+      "char": "k",
+      "block": "biomesoplenty:fir_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "l",
+      "block": "buildersdelight:dark_oak_glass_6[facing=north]"
+    },
+    {
+      "char": "m",
+      "block": "biomesoplenty:fir_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:smooth_quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "embellishcraft:marble_ornament"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "q",
+      "block": "create:vertical_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:sweet_berry_bush[age=3]"
+    },
+    {
+      "char": "s",
+      "block": "minecraft:dead_bush"
+    },
+    {
+      "char": "t",
+      "block": "embellishcraft:polished_gneiss"
+    },
+    {
+      "char": "u",
+      "block": "minecraft:smooth_quartz_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "w",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=x,connect_south=none,connect_north=none,connect_east=other_post]"
+    },
+    {
+      "char": "x",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=other_post,connect_up=none,connect_down=none,axis=x,connect_south=none,connect_north=none,connect_east=other_post]"
+    }
+  ]
+}

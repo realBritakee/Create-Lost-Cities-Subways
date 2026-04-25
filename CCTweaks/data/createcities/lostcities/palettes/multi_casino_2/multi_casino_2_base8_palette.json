@@ -1,0 +1,149 @@
+{
+  "name": "multi_casino_2_base8_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:stone_slab[type=double,waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:polished_diorite"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:black_wool"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:quartz_pillar[axis=y]"
+    },
+    {
+      "char": "h",
+      "block": "immersiveengineering:concrete_pillar"
+    },
+    {
+      "char": "i",
+      "block": "create:cut_limestone"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:quartz_pillar[axis=z]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:dark_oak_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "l",
+      "block": "buildersdelight:dark_oak_chair_1[facing=south]"
+    },
+    {
+      "char": "m",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "n",
+      "block": "immersiveengineering:concrete_chiseled"
+    },
+    {
+      "char": "o",
+      "block": "embellishcraft:andesite_button[powered=false,facing=east,face=wall]"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:heavy_weighted_pressure_plate[power=0]"
+    },
+    {
+      "char": "q",
+      "block": "create:brass_door[half=lower,powered=false,visible=true,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "r",
+      "block": "create:brass_door[half=lower,powered=false,visible=true,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "s",
+      "block": "quark:smooth_quartz_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "t",
+      "block": "embellishcraft:dark_oak_plain_door[half=lower,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "u",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "w",
+      "block": "refurbished_furniture:white_toilet[facing=south]"
+    },
+    {
+      "char": "x",
+      "block": "createdeco:andesite_catwalk_railing[waterlogged=false,west=true,east=false,south=false,north=false]"
+    },
+    {
+      "char": "y",
+      "block": "quark:smooth_quartz_vertical_slab[type=double,waterlogged=false]"
+    },
+    {
+      "char": "A",
+      "block": "createdeco:andesite_catwalk_stairs[waterlogged=false,railing_left=false,railing_right=true,facing=north]"
+    },
+    {
+      "char": "B",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "C",
+      "block": "create:brass_door[half=upper,powered=false,visible=true,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "D",
+      "block": "create:brass_door[half=upper,powered=false,visible=true,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "E",
+      "block": "embellishcraft:dark_oak_plain_door[half=upper,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "F",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=true]"
+    },
+    {
+      "char": "I",
+      "block": "simplylight:illuminant_slab[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "J",
+      "block": "quark:polished_andesite_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "K",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "L",
+      "block": "embellishcraft:vent_air_duct[facing=down]"
+    },
+    {
+      "char": "M",
+      "block": "embellishcraft:air_duct"
+    },
+    {
+      "char": "N",
+      "block": "minecraft:cobweb"
+    }
+  ]
+}

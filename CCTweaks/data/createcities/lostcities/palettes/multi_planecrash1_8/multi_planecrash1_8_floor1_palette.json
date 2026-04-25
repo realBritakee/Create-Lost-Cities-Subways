@@ -1,0 +1,53 @@
+{
+  "name": "multi_planecrash1_8_floor1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:air"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:structure_void"
+    },
+    {
+      "char": "c",
+      "block": "quark:polished_calcite"
+    },
+    {
+      "char": "d",
+      "block": "create:polished_cut_calcite"
+    },
+    {
+      "char": "e",
+      "block": "create:polished_cut_calcite_slab[type=bottom,waterlogged=true]"
+    },
+    {
+      "char": "f",
+      "block": "quark:polished_calcite_vertical_slab[type=west,waterlogged=true]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:smooth_basalt"
+    },
+    {
+      "char": "h",
+      "block": "v_slab_compat:create/polished_cut_calcite_vertical_slab[type=east,waterlogged=true]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:basalt[axis=z]"
+    },
+    {
+      "char": "j",
+      "block": "immersiveengineering:coke"
+    },
+    {
+      "char": "k",
+      "block": "buildersdelight:industrial_flat_6[waterlogged=false,facing=north,face=wall]"
+    },
+    {
+      "char": "l",
+      "block": "v_slab_compat:create/polished_cut_calcite_vertical_slab[type=north,waterlogged=false]"
+    }
+  ]
+}

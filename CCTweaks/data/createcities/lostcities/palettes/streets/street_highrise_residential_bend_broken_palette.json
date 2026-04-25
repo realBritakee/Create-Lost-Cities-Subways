@@ -1,0 +1,162 @@
+{
+  "name": "street_highrise_residential_bend_broken_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:polished_paving"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "e",
+      "block": "biomesoplenty:black_sandstone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:dirt"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:netherrack"
+    },
+    {
+      "char": "h",
+      "block": "embellishcraft:polished_paving_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:hay_block[axis=z]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:nether_bricks"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:spruce_fence[waterlogged=false]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:dark_oak_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "m",
+      "block": "create:polished_cut_deepslate_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "n",
+      "block": "refueled:side[color=white,facing=south]"
+    },
+    {
+      "char": "o",
+      "block": "refueled:side[color=white,facing=north]"
+    },
+    {
+      "char": "p",
+      "block": "quark:vertical_spruce_planks"
+    },
+    {
+      "char": "q",
+      "block": "embellishcraft:basalt_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "r",
+      "block": "embellishcraft:basalt_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "s",
+      "block": "refueled:side_corner[color=white,facing=west]"
+    },
+    {
+      "char": "t",
+      "block": "refueled:corner[color=white,facing=east]"
+    },
+    {
+      "char": "u",
+      "block": "minecraft:fire[up=false,age=0]"
+    },
+    {
+      "char": "w",
+      "block": "refueled:side[color=white,facing=west]"
+    },
+    {
+      "char": "x",
+      "block": "quark:dark_oak_leaf_carpet"
+    },
+    {
+      "char": "y",
+      "block": "horror_element_mod:blood_7[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "A",
+      "block": "embellishcraft:gneiss_button[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "B",
+      "block": "horror_element_mod:blood_5[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "C",
+      "block": "refueled:side[color=white,facing=east]"
+    },
+    {
+      "char": "D",
+      "block": "embellishcraft:basalt_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "E",
+      "block": "embellishcraft:gneiss_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "F",
+      "block": "embellishcraft:gneiss_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "I",
+      "block": "minecraft:campfire[waterlogged=false,signal_fire=true,facing=south,lit=true]"
+    },
+    {
+      "char": "J",
+      "block": "horror_element_mod:sliced_body[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "K",
+      "block": "horror_element_mod:blood_7[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "L",
+      "block": "rocks:gravel_rock[waterlogged=false,variation=small]"
+    },
+    {
+      "char": "M",
+      "block": "embellishcraft:gneiss_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "N",
+      "blocks": [
+        {
+          "random": 74,
+          "block": "createdeco:yellow_andesite_lamp[waterlogged=false,inverted=true,facing=up,lit=false]"
+        },
+        {
+          "random": 12,
+          "block": "createdeco:yellow_andesite_lamp[waterlogged=false,inverted=true,facing=up,lit=true]"
+        },
+        {
+          "random": 42,
+          "block": "minecraft:air"
+        }
+      ]
+    }
+  ]
+}

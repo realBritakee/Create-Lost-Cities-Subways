@@ -1,0 +1,202 @@
+{
+  "name": "multi_courtyardofficetower_9_floor18_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:spruce_planks"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "c",
+      "block": "create:polished_cut_diorite"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:gray_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "buildersdelight:spruce_planks_6"
+    },
+    {
+      "char": "g",
+      "block": "buildersdelight:spruce_planks_3"
+    },
+    {
+      "char": "h",
+      "block": "refurbished_furniture:gray_basin[facing=south]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:white_wool"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:birch_planks"
+    },
+    {
+      "char": "k",
+      "block": "refurbished_furniture:gray_toilet[facing=north]"
+    },
+    {
+      "char": "l",
+      "block": "quark:birch_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:gray_stained_glass"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:stripped_birch_log[axis=y]"
+    },
+    {
+      "char": "o",
+      "block": "moa_decor_bath:cubetadeagua[facing=east]"
+    },
+    {
+      "char": "p",
+      "block": "refurbished_furniture:gray_basin[facing=west]"
+    },
+    {
+      "char": "q",
+      "block": "moa_decor_bath:letreropisomojado[facing=east]"
+    },
+    {
+      "char": "r",
+      "block": "embellishcraft:birch_plain_door[half=lower,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "s",
+      "block": "minecraft:black_stained_glass"
+    },
+    {
+      "char": "t",
+      "block": "embellishcraft:spruce_plain_door[half=lower,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "u",
+      "block": "embellishcraft:spruce_plain_door[half=lower,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "w",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=north]"
+    },
+    {
+      "char": "x",
+      "block": "minecraft:stripped_spruce_log[axis=y]"
+    },
+    {
+      "char": "y",
+      "block": "buildersdelight:spruce_slab_6[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "A",
+      "block": "refurbished_furniture:light_gray_sofa[facing=north,shape=left]"
+    },
+    {
+      "char": "B",
+      "block": "refurbished_furniture:light_gray_sofa[facing=north,shape=right]"
+    },
+    {
+      "char": "C",
+      "block": "cfm:stripped_dark_oak_table[waterlogged=false]"
+    },
+    {
+      "char": "D",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=south]"
+    },
+    {
+      "char": "E",
+      "block": "cfm:stripped_dark_oak_coffee_table[waterlogged=false,tall=false]"
+    },
+    {
+      "char": "F",
+      "block": "refurbished_furniture:white_sofa[facing=east,shape=left]"
+    },
+    {
+      "char": "I",
+      "block": "refurbished_furniture:white_sofa[facing=east,shape=middle]"
+    },
+    {
+      "char": "J",
+      "block": "moa_decor_bath:toallasblancas[facing=north]"
+    },
+    {
+      "char": "K",
+      "block": "moa_decor_bath:jabon[facing=north]"
+    },
+    {
+      "char": "L",
+      "block": "moa_decor_bath:jaboneradepared[facing=east]"
+    },
+    {
+      "char": "M",
+      "block": "moa_decor_bath:papelhigienico[facing=east]"
+    },
+    {
+      "char": "N",
+      "block": "embellishcraft:birch_plain_door[half=upper,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "O",
+      "block": "embellishcraft:spruce_plain_door[half=upper,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "P",
+      "block": "embellishcraft:spruce_plain_door[half=upper,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "Q",
+      "block": "quark:spruce_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "R",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=west]"
+    },
+    {
+      "char": "S",
+      "block": "moa_decor_bath:esp_b[facing=north]"
+    },
+    {
+      "char": "T",
+      "block": "moa_decor_bath:esp_b[facing=east]"
+    },
+    {
+      "char": "U",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=right,facing=north,vertical=single]"
+    },
+    {
+      "char": "V",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=left,facing=north,vertical=single]"
+    },
+    {
+      "char": "W",
+      "block": "minecraft:birch_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "X",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:edge_light_top[waterlogged=false]"
+        },
+        {
+          "random": 42,
+          "block": "minecraft:air"
+        }
+      ]
+    },
+    {
+      "char": "Y",
+      "block": "minecraft:quartz_block"
+    }
+  ]
+}

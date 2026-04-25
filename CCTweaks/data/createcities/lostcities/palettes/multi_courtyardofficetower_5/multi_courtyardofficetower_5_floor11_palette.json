@@ -1,0 +1,17 @@
+{
+  "name": "multi_courtyardofficetower_5_floor11_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "b",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "c",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=east]"
+    }
+  ]
+}

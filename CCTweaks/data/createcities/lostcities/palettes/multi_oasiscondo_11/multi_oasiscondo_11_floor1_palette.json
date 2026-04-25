@@ -1,0 +1,41 @@
+{
+  "name": "multi_oasiscondo_11_floor1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:gray_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "create:tuff_pillar[axis=y]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:end_rod[facing=down]"
+    },
+    {
+      "char": "d",
+      "block": "refueled:post[post_type=middle,facing=south]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "quark:black_corundum_pane[waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "h",
+      "block": "quark:waxed_black_corundum"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:smooth_quartz"
+    }
+  ]
+}

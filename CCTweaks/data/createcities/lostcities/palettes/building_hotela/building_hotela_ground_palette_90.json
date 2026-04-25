@@ -1,0 +1,238 @@
+{
+  "name": "building_hotela_ground_palette_90",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "b",
+      "block": "create:cut_calcite"
+    },
+    {
+      "char": "c",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:illuminant_block_on[on=false]"
+        },
+        {
+          "random": 42,
+          "block": "simplylight:illuminant_block_on[on=true]"
+        }
+      ]
+    },
+    {
+      "char": "d",
+      "block": "minecraft:spruce_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "e",
+      "block": "redeco:polished_dark_oak_planks"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:gray_terracotta"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:spruce_stairs[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:spruce_planks"
+    },
+    {
+      "char": "i",
+      "block": "embellishcraft:gneiss_paving"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:yellow_glazed_terracotta[facing=north]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:yellow_glazed_terracotta[facing=west]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:yellow_glazed_terracotta[facing=east]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:yellow_glazed_terracotta[facing=south]"
+    },
+    {
+      "char": "n",
+      "block": "embellishcraft:gneiss_ornament"
+    },
+    {
+      "char": "o",
+      "block": "embellishcraft:polished_gneiss"
+    },
+    {
+      "char": "p",
+      "block": "create:limestone_pillar[axis=y]"
+    },
+    {
+      "char": "q",
+      "block": "v_slab_compat:immersiveengineering/concrete_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "r",
+      "block": "refurbished_furniture:yellow_sofa[facing=west,shape=left]"
+    },
+    {
+      "char": "s",
+      "block": "refurbished_furniture:yellow_sofa[facing=west,shape=right]"
+    },
+    {
+      "char": "t",
+      "block": "redeco:dark_oak_pedestal[waterlogged=false,upholstery=none,rotating=1,facing=east]"
+    },
+    {
+      "char": "u",
+      "block": "minecraft:black_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "w",
+      "block": "minecraft:spruce_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "x",
+      "block": "redeco:spruce_bench[waterlogged=false,upholstery=none,facing=north]"
+    },
+    {
+      "char": "y",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=none,connect_up=other_post,connect_down=other_post,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "A",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=none,connect_up=other_post,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "B",
+      "block": "redeco:dark_oak_pedestal[waterlogged=false,upholstery=none,rotating=1,facing=north]"
+    },
+    {
+      "char": "C",
+      "block": "quark:spruce_bookshelf"
+    },
+    {
+      "char": "D",
+      "block": "quark:spruce_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "E",
+      "block": "redeco:spruce_chair[waterlogged=false,upholstery=white,back=0,facing=north]"
+    },
+    {
+      "char": "F",
+      "block": "cfm:gray_kitchen_counter[type=default,facing=south]"
+    },
+    {
+      "char": "I",
+      "block": "refurbished_furniture:white_stool"
+    },
+    {
+      "char": "J",
+      "block": "minecraft:black_stained_glass"
+    },
+    {
+      "char": "K",
+      "block": "minecraft:dark_oak_door[half=lower,powered=false,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "L",
+      "block": "minecraft:dark_oak_pressure_plate[powered=false]"
+    },
+    {
+      "char": "M",
+      "block": "minecraft:dark_oak_door[half=lower,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "N",
+      "block": "v_slab_compat:immersiveengineering/concrete_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "O",
+      "block": "minecraft:spruce_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "P",
+      "block": "refurbished_furniture:spruce_hedge[waterlogged=false]"
+    },
+    {
+      "char": "Q",
+      "block": "minecraft:dark_oak_trapdoor[waterlogged=false,half=bottom,powered=false,open=false,facing=north]"
+    },
+    {
+      "char": "R",
+      "block": "another_furniture:service_bell[waterlogged=false,powered=false]"
+    },
+    {
+      "char": "S",
+      "block": "quark:spruce_hedge[waterlogged=false,extend=true]"
+    },
+    {
+      "char": "T",
+      "block": "moa_decor_science:portapapeles[facing=north]"
+    },
+    {
+      "char": "U",
+      "block": "minecraft:dark_oak_door[half=upper,powered=false,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "V",
+      "block": "minecraft:dark_oak_door[half=upper,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "W",
+      "block": "moa_decor_science:portapapeles[facing=south]"
+    },
+    {
+      "char": "X",
+      "block": "minecraft:spruce_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "Y",
+      "block": "cfm:spruce_hedge[waterlogged=false]"
+    },
+    {
+      "char": "Z",
+      "block": "buildersdelight:chain_2[waterlogged=false,axis=y]"
+    },
+    {
+      "char": "0",
+      "block": "minecraft:iron_trapdoor[waterlogged=false,half=top,powered=false,open=false,facing=east]"
+    },
+    {
+      "char": "1",
+      "block": "minecraft:iron_trapdoor[waterlogged=false,half=top,powered=false,open=false,facing=north]"
+    },
+    {
+      "char": "2",
+      "block": "minecraft:iron_trapdoor[waterlogged=false,half=top,powered=false,open=false,facing=south]"
+    },
+    {
+      "char": "3",
+      "block": "minecraft:iron_trapdoor[waterlogged=false,half=top,powered=false,open=false,facing=west]"
+    },
+    {
+      "char": "4",
+      "block": "quark:polished_calcite"
+    },
+    {
+      "char": "5",
+      "block": "immersiveengineering:concrete_quarter"
+    },
+    {
+      "char": "6",
+      "block": "quark:yellow_corundum"
+    },
+    {
+      "char": "7",
+      "block": "minecraft:ochre_froglight[axis=y]"
+    }
+  ]
+}

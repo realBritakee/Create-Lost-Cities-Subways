@@ -1,0 +1,13 @@
+{
+  "name": "multi_filmworkstower_4part2_floor1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "buildersdelight:glass_pane_1[waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=down]"
+    }
+  ]
+}

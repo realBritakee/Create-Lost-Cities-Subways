@@ -1,0 +1,25 @@
+{
+  "name": "building_apartmentsmallcbrokenpart2_ground_palette_90",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:polished_cut_limestone_wall[waterlogged=false,up=false]"
+    },
+    {
+      "char": "b",
+      "block": "quark:limestone_wall[waterlogged=false,up=false]"
+    },
+    {
+      "char": "c",
+      "block": "create:polished_cut_limestone_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "d",
+      "block": "quark:limestone_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "e",
+      "block": "create:vertical_framed_glass_pane[waterlogged=false]"
+    }
+  ]
+}

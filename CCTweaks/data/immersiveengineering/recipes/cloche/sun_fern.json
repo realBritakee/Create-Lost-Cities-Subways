@@ -1,0 +1,20 @@
+{
+    "type": "immersiveengineering:cloche",
+    "input": {
+        "item": "legendarysurvivaloverhaul:sun_fern_seeds"
+    },
+    "render": {
+        "type": "crop",
+        "block": "legendarysurvivaloverhaul:sun_fern_crop"
+    },
+    "results": [
+        {
+            "count": 2,
+            "item": "legendarysurvivaloverhaul:sun_fern_leaf"
+        }
+    ],
+    "soil": {
+        "item": "minecraft:dirt"
+    },
+    "time": 800
+}

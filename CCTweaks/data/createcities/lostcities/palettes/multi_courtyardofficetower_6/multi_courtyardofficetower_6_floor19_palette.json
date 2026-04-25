@@ -1,0 +1,65 @@
+{
+  "name": "multi_courtyardofficetower_6_floor19_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=north]"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "c",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=south]"
+    },
+    {
+      "char": "d",
+      "block": "quark:stripped_spruce_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=z,connect_south=other_post,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "e",
+      "block": "quark:stripped_spruce_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=z,connect_south=other_post,connect_north=other_post,connect_east=none]"
+    },
+    {
+      "char": "f",
+      "block": "quark:stripped_spruce_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=other_post,axis=z,connect_south=other_post,connect_north=other_post,connect_east=none]"
+    },
+    {
+      "char": "g",
+      "block": "quark:stripped_spruce_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=z,connect_south=none,connect_north=other_post,connect_east=none]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:gray_stained_glass"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:black_stained_glass"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:gray_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=west]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "m",
+      "block": "buildersdelight:spruce_slab_6[type=top,waterlogged=false]"
+    },
+    {
+      "char": "n",
+      "block": "simplylight:illuminant_slab[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "o",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=north]"
+    }
+  ]
+}

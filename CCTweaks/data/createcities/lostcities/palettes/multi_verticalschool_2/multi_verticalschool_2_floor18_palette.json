@@ -1,0 +1,65 @@
+{
+  "name": "multi_verticalschool_2_floor18_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:white_stained_glass"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:jungle_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:smooth_quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "quark:polished_tuff_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "f",
+      "block": "buildersdelight:industrial_8"
+    },
+    {
+      "char": "g",
+      "block": "buildersdelight:jungle_planks_6"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:smooth_quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "refurbished_furniture:jungle_lattice_fence_gate[in_wall=false,powered=false,open=false,facing=south]"
+    },
+    {
+      "char": "k",
+      "block": "biomesoplenty:bramble_leaves[facing=up]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:flowering_azalea_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "m",
+      "block": "quark:jungle_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:azalea_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "o",
+      "block": "quark:jungle_hedge[waterlogged=false,extend=false]"
+    }
+  ]
+}

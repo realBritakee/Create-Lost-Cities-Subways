@@ -1,0 +1,13 @@
+{
+  "name": "multi_sunkenclub_8part2_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:vertical_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:white_carpet"
+    }
+  ]
+}

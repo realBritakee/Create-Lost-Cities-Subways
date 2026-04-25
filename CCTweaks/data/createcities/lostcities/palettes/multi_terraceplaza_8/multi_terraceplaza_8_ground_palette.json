@@ -1,0 +1,125 @@
+{
+  "name": "multi_terraceplaza_8_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "b",
+      "block": "create:limestone_pillar[axis=y]"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:gneiss_paving"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:marble_ornament"
+    },
+    {
+      "char": "f",
+      "block": "create:polished_cut_diorite"
+    },
+    {
+      "char": "g",
+      "block": "embellishcraft:polished_gneiss"
+    },
+    {
+      "char": "h",
+      "block": "create:andesite_bars[waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=north]"
+    },
+    {
+      "char": "j",
+      "block": "create:framed_glass"
+    },
+    {
+      "char": "k",
+      "block": "embellishcraft:marble_ornament_pressure_plate[powered=false]"
+    },
+    {
+      "char": "l",
+      "block": "v_slab_compat:embellishcraft/smooth_marble_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "m",
+      "block": "refurbished_furniture:white_toilet[facing=north]"
+    },
+    {
+      "char": "n",
+      "block": "create:framed_glass_door[half=lower,powered=false,visible=true,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "o",
+      "block": "create:framed_glass_door[half=lower,powered=false,visible=true,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "p",
+      "block": "embellishcraft:polished_gneiss_pressure_plate[powered=false]"
+    },
+    {
+      "char": "q",
+      "block": "v_slab_compat:embellishcraft/smooth_marble_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "r",
+      "block": "embellishcraft:dark_oak_plain_door[half=lower,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "s",
+      "block": "create:framed_glass_door[half=upper,powered=false,visible=true,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "t",
+      "block": "create:framed_glass_door[half=upper,powered=false,visible=true,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "u",
+      "block": "embellishcraft:dark_oak_plain_door[half=upper,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "w",
+      "block": "create:display_board[waterlogged=false,up=true,facing=north,down=false]"
+    },
+    {
+      "char": "x",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=north,vertical=single]"
+    },
+    {
+      "char": "y",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=right,facing=north,vertical=single]"
+    },
+    {
+      "char": "A",
+      "block": "buildersdelight:industrial_flat_7[waterlogged=false,facing=south,face=wall,lit=false]"
+    },
+    {
+      "char": "B",
+      "block": "buildersdelight:industrial_flat_7[waterlogged=false,facing=south,face=wall,lit=true]"
+    },
+    {
+      "char": "C",
+      "block": "quark:dark_oak_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "D",
+      "block": "create:display_board[waterlogged=false,up=true,facing=north,down=true]"
+    },
+    {
+      "char": "E",
+      "block": "create:display_board[waterlogged=false,up=false,facing=north,down=true]"
+    },
+    {
+      "char": "F",
+      "block": "minecraft:quartz_block"
+    }
+  ]
+}

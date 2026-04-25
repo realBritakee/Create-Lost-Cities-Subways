@@ -1,0 +1,12 @@
+{
+  "bonustable": "createcities:empty",
+  "description": "item.createcities.chef_badge.description",
+  "effects": [
+    {
+      "hidden": false,
+      "id": "createcities:chef_loot"
+    }
+  ],
+  "item": "createcities:chef_badge",
+  "name": "item.createcities.chef_badge"
+}

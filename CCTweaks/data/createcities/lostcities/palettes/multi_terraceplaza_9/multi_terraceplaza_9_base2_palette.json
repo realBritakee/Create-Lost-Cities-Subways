@@ -1,0 +1,137 @@
+{
+  "name": "multi_terraceplaza_9_base2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "c",
+      "block": "biomesoplenty:fir_planks"
+    },
+    {
+      "char": "d",
+      "block": "create:limestone_pillar[axis=y]"
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:marble_ornament"
+    },
+    {
+      "char": "f",
+      "block": "embellishcraft:polished_gneiss"
+    },
+    {
+      "char": "g",
+      "block": "apocalypsenow:trashbag"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:iron_door[half=lower,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:iron_door[half=lower,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "j",
+      "block": "apocalypsenow:trashbagblueplastic"
+    },
+    {
+      "char": "k",
+      "block": "apocalypsenow:trashcann[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "l",
+      "block": "create:framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "m",
+      "block": "buildersdelight:glass_pane_1[waterlogged=false]"
+    },
+    {
+      "char": "n",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=east,vertical=single]"
+    },
+    {
+      "char": "o",
+      "block": "refurbished_furniture:dark_oak_lattice_fence_gate[in_wall=false,powered=false,open=false,facing=west]"
+    },
+    {
+      "char": "p",
+      "block": "apocalypsenow:trash_bin"
+    },
+    {
+      "char": "q",
+      "block": "refurbished_furniture:recycle_bin[open=false,facing=south]"
+    },
+    {
+      "char": "r",
+      "block": "refurbished_furniture:dark_electricity_generator[powered=false,facing=south]"
+    },
+    {
+      "char": "s",
+      "block": "refurbished_furniture:light_electricity_generator[powered=false,facing=south]"
+    },
+    {
+      "char": "t",
+      "block": "minecraft:hopper[enabled=true,facing=down]"
+    },
+    {
+      "char": "u",
+      "block": "zombie_extreme:trash_bucket[facing=south]"
+    },
+    {
+      "char": "w",
+      "block": "immersiveengineering:generator"
+    },
+    {
+      "char": "x",
+      "block": "immersiveengineering:thermoelectric_generator"
+    },
+    {
+      "char": "y",
+      "block": "minecraft:iron_door[half=upper,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "A",
+      "block": "minecraft:iron_door[half=upper,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "B",
+      "block": "immersiveengineering:connector_lv[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "C",
+      "block": "immersiveengineering:connector_mv_relay[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "D",
+      "block": "immersiveengineering:sheetmetal_iron"
+    },
+    {
+      "char": "E",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "F",
+      "block": "create:layered_limestone"
+    },
+    {
+      "char": "I",
+      "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "J",
+      "block": "securitycraft:security_camera[waterlogged=false,powered=false,facing=south,being_viewed=false]"
+    },
+    {
+      "char": "K",
+      "block": "minecraft:stripped_dark_oak_log[axis=x]"
+    }
+  ]
+}

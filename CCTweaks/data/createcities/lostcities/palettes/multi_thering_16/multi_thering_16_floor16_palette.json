@@ -1,0 +1,41 @@
+{
+  "name": "multi_thering_16_floor16_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "quark:polished_tuff"
+    },
+    {
+      "char": "b",
+      "block": "quark:polished_tuff_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:skyblue_tiles"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:skyblue_tiles_stairs[waterlogged=true,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:sea_lantern"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:water[level=0]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:light_gray_stained_glass"
+    },
+    {
+      "char": "h",
+      "block": "refurbished_furniture:dark_oak_lattice_fence_gate[in_wall=false,powered=false,open=false,facing=north]"
+    },
+    {
+      "char": "i",
+      "block": "refurbished_furniture:dark_oak_lattice_fence[waterlogged=false]"
+    }
+  ]
+}

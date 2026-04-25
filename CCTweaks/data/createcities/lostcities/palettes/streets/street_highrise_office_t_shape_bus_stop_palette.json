@@ -1,0 +1,126 @@
+{
+  "name": "street_highrise_office_t_shape_bus_stop_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:stone_brick_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "refueled:side[color=white,facing=south]"
+    },
+    {
+      "char": "f",
+      "block": "refueled:side[color=white,facing=north]"
+    },
+    {
+      "char": "g",
+      "block": "buildersdelight:cobblestone_slab_7[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "buildersdelight:industrial_flat_3[waterlogged=false,facing=north,face=floor]"
+    },
+    {
+      "char": "i",
+      "block": "refueled:side[color=white,facing=west]"
+    },
+    {
+      "char": "j",
+      "block": "refueled:corner[color=white,facing=east]"
+    },
+    {
+      "char": "k",
+      "block": "refueled:corner[color=white,facing=south]"
+    },
+    {
+      "char": "l",
+      "block": "refueled:side[color=white,facing=east]"
+    },
+    {
+      "char": "m",
+      "block": "refueled:side_end[color=white,facing=west]"
+    },
+    {
+      "char": "n",
+      "block": "refueled:side_start[color=white,facing=west]"
+    },
+    {
+      "char": "o",
+      "block": "refueled:corner[color=white,facing=west]"
+    },
+    {
+      "char": "p",
+      "block": "refueled:corner[color=white,facing=north]"
+    },
+    {
+      "char": "q",
+      "block": "refueled:side_corner[color=white,facing=east]"
+    },
+    {
+      "char": "r",
+      "block": "refueled:side_corner[color=white,facing=south]"
+    },
+    {
+      "char": "s",
+      "block": "immersiveengineering:steel_fence[waterlogged=false]"
+    },
+    {
+      "char": "t",
+      "block": "minecraft:void_air"
+    },
+    {
+      "char": "u",
+      "block": "simplylight:illuminant_panel[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "w",
+      "block": "quark:ancient_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "x",
+      "block": "simplylight:illuminant_panel[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "y",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=south]"
+    },
+    {
+      "char": "A",
+      "block": "createdeco:industrial_iron_trapdoor[waterlogged=false,half=bottom,powered=false,open=false,facing=north]"
+    },
+    {
+      "char": "B",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:edge_light_top[waterlogged=false]"
+        },
+        {
+          "random": 42,
+          "block": "minecraft:air"
+        }
+      ]
+    },
+    {
+      "char": "C",
+      "block": "immersiveengineering:concrete_quarter"
+    },
+    {
+      "char": "D",
+      "block": "immersiveengineering:slab_concrete[type=bottom,waterlogged=false]"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "multi_verticalschool_11_floor16_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:smooth_gneiss"
+    },
+    {
+      "char": "b",
+      "block": "quark:polished_tuff_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "quark:polished_tuff"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "e",
+      "block": "refurbished_furniture:jungle_dark_ceiling_fan[powered=false,facing=up,lit=true]",
+      "tag": {
+        "id": "refurbished_furniture:ceiling_fan"
+      }
+    }
+  ]
+}

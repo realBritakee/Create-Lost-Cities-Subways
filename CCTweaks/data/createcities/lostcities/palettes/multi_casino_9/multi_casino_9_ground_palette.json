@@ -1,0 +1,81 @@
+{
+  "name": "multi_casino_9_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:polished_andesite_slab[type=bottom,waterlogged=true]"
+    },
+    {
+      "char": "f",
+      "block": "immersiveengineering:concrete_pillar"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:polished_deepslate_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:flowering_azalea"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:azalea"
+    },
+    {
+      "char": "k",
+      "block": "create:vertical_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "l",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "m",
+      "block": "refueled:side_corner[color=white,facing=north]"
+    },
+    {
+      "char": "n",
+      "block": "refueled:side[color=white,facing=north]"
+    },
+    {
+      "char": "o",
+      "block": "refueled:corner[color=white,facing=south]"
+    },
+    {
+      "char": "p",
+      "block": "refueled:side[color=white,facing=west]"
+    },
+    {
+      "char": "q",
+      "block": "refueled:corner[color=white,facing=north]"
+    },
+    {
+      "char": "r",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=up]"
+    },
+    {
+      "char": "s",
+      "block": "simplylight:edge_light[waterlogged=false,west=true,east=true,south=true,north=true]"
+    }
+  ]
+}

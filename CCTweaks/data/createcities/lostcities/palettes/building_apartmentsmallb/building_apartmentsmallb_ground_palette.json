@@ -1,0 +1,197 @@
+{
+  "name": "building_apartmentsmallb_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:oak_planks"
+    },
+    {
+      "char": "c",
+      "block": "create:polished_cut_limestone"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:dirt_path"
+    },
+    {
+      "char": "g",
+      "block": "create:polished_cut_limestone_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "h",
+      "block": "refurbished_furniture:post_box[facing=north]"
+    },
+    {
+      "char": "i",
+      "block": "buildersdelight:oak_planks_6"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:iron_door[half=lower,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "l",
+      "block": "zombie_extreme:vending_machine[facing=east]"
+    },
+    {
+      "char": "m",
+      "block": "vinery:flower_box[facing=north]",
+      "tag": {
+        "id": "vinery:storage",
+        "Items": [],
+        "size": 2
+      }
+    },
+    {
+      "char": "n",
+      "block": "refurbished_furniture:recycle_bin[open=false,facing=west]"
+    },
+    {
+      "char": "o",
+      "block": "zombie_extreme:empty_cans[facing=east]"
+    },
+    {
+      "char": "p",
+      "block": "vinery:flower_box[facing=west]",
+      "tag": {
+        "id": "vinery:storage",
+        "Items": [],
+        "size": 2
+      }
+    },
+    {
+      "char": "q",
+      "block": "quark:flowering_azalea_leaf_carpet"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:birch_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "s",
+      "block": "quark:flowering_azalea_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "t",
+      "block": "create:vertical_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "u",
+      "block": "redeco:oak_bench[waterlogged=false,upholstery=none,facing=east]"
+    },
+    {
+      "char": "w",
+      "block": "minecraft:birch_sapling[stage=1]"
+    },
+    {
+      "char": "x",
+      "block": "quark:birch_leaf_carpet"
+    },
+    {
+      "char": "y",
+      "block": "quark:birch_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "A",
+      "block": "create:framed_glass_door[half=lower,powered=false,visible=true,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "B",
+      "block": "create:framed_glass_door[half=lower,powered=false,visible=true,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "C",
+      "block": "v_slab_compat:create/polished_cut_limestone_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "D",
+      "block": "minecraft:stone_pressure_plate[powered=false]"
+    },
+    {
+      "char": "E",
+      "block": "another_furniture:oak_drawer[open=false,facing=south]",
+      "loot": "createcities:building_apartmentsmallb/ground/oak_drawer"
+    },
+    {
+      "char": "F",
+      "block": "minecraft:iron_door[half=upper,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "I",
+      "block": "minecraft:tripwire[powered=false,attached=false,disarmed=false]"
+    },
+    {
+      "char": "J",
+      "block": "quark:birch_hedge[waterlogged=false,extend=true]"
+    },
+    {
+      "char": "K",
+      "block": "create:framed_glass_door[half=upper,powered=false,visible=true,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "L",
+      "block": "create:framed_glass_door[half=upper,powered=false,visible=true,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "M",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "N",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=south]",
+      "loot": "createcities:building_apartmentsmallb/ground/oak_drawer"
+    },
+    {
+      "char": "O",
+      "block": "quark:smooth_stone_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "P",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=0,facing=south,x_offset=0]",
+      "tag": {
+        "id": "fastpaintings:painting",
+        "variant": "minecraft:sea"
+      }
+    },
+    {
+      "char": "Q",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=0,facing=south,x_offset=1]"
+    },
+    {
+      "char": "R",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=south]"
+    },
+    {
+      "char": "S",
+      "block": "minecraft:oak_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "T",
+      "block": "create:polished_cut_limestone_wall[waterlogged=false,up=false]"
+    },
+    {
+      "char": "U",
+      "block": "create:polished_cut_limestone_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "V",
+      "block": "create:polished_cut_limestone_slab[type=top,waterlogged=false]"
+    }
+  ]
+}

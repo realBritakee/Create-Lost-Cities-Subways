@@ -1,0 +1,182 @@
+{
+  "name": "multi_verticalschool_13_floor15_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "buildersdelight:dark_oak_slab_3[type=top,waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "buildersdelight:dark_oak_stairs_3[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "c",
+      "block": "quark:polished_tuff"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:smooth_gneiss"
+    },
+    {
+      "char": "e",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:illuminant_block_on[on=false]"
+        },
+        {
+          "random": 42,
+          "block": "simplylight:illuminant_block_on[on=true]"
+        }
+      ]
+    },
+    {
+      "char": "f",
+      "block": "buildersdelight:dark_oak_planks_3"
+    },
+    {
+      "char": "g",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=z,connect_south=other_post,connect_north=other_post,connect_east=none]"
+    },
+    {
+      "char": "h",
+      "block": "buildersdelight:jungle_planks_6"
+    },
+    {
+      "char": "i",
+      "block": "simplylight:illuminant_slab[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:dirt"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:mud"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:dirt_path"
+    },
+    {
+      "char": "n",
+      "block": "buildersdelight:industrial_flat_5[waterlogged=false,facing=east,face=wall]"
+    },
+    {
+      "char": "o",
+      "block": "buildersdelight:dark_oak_chair_2"
+    },
+    {
+      "char": "p",
+      "block": "cfm:stripped_dark_oak_table[waterlogged=false]"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:stripped_dark_oak_log[axis=y]"
+    },
+    {
+      "char": "r",
+      "block": "another_furniture:dark_oak_chair[variant=6,waterlogged=false,facing=south,tucked=false]"
+    },
+    {
+      "char": "s",
+      "block": "another_furniture:dark_oak_chair[variant=6,waterlogged=false,facing=east,tucked=false]"
+    },
+    {
+      "char": "t",
+      "block": "another_furniture:dark_oak_chair[variant=6,waterlogged=false,facing=west,tucked=false]"
+    },
+    {
+      "char": "u",
+      "block": "another_furniture:dark_oak_chair[variant=6,waterlogged=false,facing=north,tucked=false]"
+    },
+    {
+      "char": "w",
+      "block": "another_furniture:dark_oak_shelf[waterlogged=false,facing=south,horizontal=single]",
+      "tag": {
+        "id": "another_furniture:shelf",
+        "Items": []
+      }
+    },
+    {
+      "char": "x",
+      "block": "another_furniture:dark_oak_shelf[waterlogged=false,facing=north,horizontal=single]",
+      "tag": {
+        "id": "another_furniture:shelf",
+        "Items": []
+      }
+    },
+    {
+      "char": "y",
+      "block": "buildersdelight:industrial_flat_5[waterlogged=false,facing=south,face=wall]"
+    },
+    {
+      "char": "A",
+      "block": "biomesoplenty:bramble_leaves[facing=up]"
+    },
+    {
+      "char": "B",
+      "block": "displaydelight:roast_chicken[facing=east]"
+    },
+    {
+      "char": "C",
+      "block": "displaydelight:stuffed_pumpkin[facing=south]"
+    },
+    {
+      "char": "D",
+      "block": "minecraft:dark_oak_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "E",
+      "block": "quark:dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "F",
+      "block": "minecraft:azalea_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "I",
+      "block": "displaydelight:roast_chicken[facing=north]"
+    },
+    {
+      "char": "J",
+      "block": "displaydelight:honey_glazed_ham[facing=north]"
+    },
+    {
+      "char": "K",
+      "block": "minecraft:dead_bush"
+    },
+    {
+      "char": "L",
+      "block": "displaydelight:stuffed_pumpkin[facing=east]"
+    },
+    {
+      "char": "M",
+      "block": "displaydelight:hot_cocoa[facing=west]"
+    },
+    {
+      "char": "N",
+      "block": "displaydelight:fried_rice[facing=south]"
+    },
+    {
+      "char": "O",
+      "block": "displaydelight:roast_chicken[facing=west]"
+    },
+    {
+      "char": "P",
+      "block": "displaydelight:melon_juice[facing=north]"
+    },
+    {
+      "char": "Q",
+      "block": "displaydelight:shepherds_pie[facing=north]"
+    },
+    {
+      "char": "R",
+      "block": "displaydelight:fried_rice[facing=north]"
+    }
+  ]
+}

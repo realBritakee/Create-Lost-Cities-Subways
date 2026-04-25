@@ -1,0 +1,138 @@
+{
+  "name": "multi_verticalschool_3_floor7_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:smooth_quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "quark:polished_tuff_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "simplylight:illuminant_slab[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:smooth_quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "g",
+      "block": "buildersdelight:jungle_planks_6"
+    },
+    {
+      "char": "h",
+      "block": "buildersdelight:industrial_8"
+    },
+    {
+      "char": "i",
+      "block": "create:polished_cut_diorite"
+    },
+    {
+      "char": "j",
+      "block": "refurbished_furniture:white_basin[facing=west]"
+    },
+    {
+      "char": "k",
+      "block": "quark:smooth_quartz_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "l",
+      "block": "quark:smooth_quartz_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "m",
+      "block": "embellishcraft:jungle_plain_door[half=lower,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "n",
+      "block": "refurbished_furniture:white_toilet[facing=east]"
+    },
+    {
+      "char": "o",
+      "block": "quark:smooth_quartz_vertical_slab[type=double,waterlogged=false]"
+    },
+    {
+      "char": "p",
+      "block": "embellishcraft:jungle_fancy_door[half=lower,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "q",
+      "block": "another_furniture:jungle_bench[waterlogged=false,back=true,horizontal_2=left,facing=west,horizontal_1=left]"
+    },
+    {
+      "char": "r",
+      "block": "another_furniture:jungle_bench[waterlogged=false,back=true,horizontal_2=right,facing=west,horizontal_1=right]"
+    },
+    {
+      "char": "s",
+      "block": "embellishcraft:jungle_fancy_door[half=lower,powered=false,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "t",
+      "block": "quark:smooth_quartz_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "u",
+      "block": "embellishcraft:jungle_plain_door[half=lower,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "w",
+      "block": "embellishcraft:polished_gneiss_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "x",
+      "block": "embellishcraft:spruce_terrace_table[waterlogged=false]"
+    },
+    {
+      "char": "y",
+      "block": "create:brown_seat[waterlogged=false]"
+    },
+    {
+      "char": "A",
+      "block": "biomesoplenty:smooth_white_sandstone"
+    },
+    {
+      "char": "B",
+      "block": "embellishcraft:jungle_plain_door[half=upper,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "C",
+      "block": "minecraft:white_stained_glass"
+    },
+    {
+      "char": "D",
+      "block": "embellishcraft:jungle_fancy_door[half=upper,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "E",
+      "block": "embellishcraft:jungle_fancy_door[half=upper,powered=false,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "F",
+      "block": "embellishcraft:jungle_plain_door[half=upper,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "I",
+      "block": "quark:jungle_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "J",
+      "block": "apocalypsenow:medical_storage[waterlogged=false,facing=north]",
+      "loot": "createcities:multi_verticalschool_2/floor7/medical_storage"
+    },
+    {
+      "char": "K",
+      "block": "minecraft:stone_button[powered=false,facing=east,face=floor]"
+    }
+  ]
+}

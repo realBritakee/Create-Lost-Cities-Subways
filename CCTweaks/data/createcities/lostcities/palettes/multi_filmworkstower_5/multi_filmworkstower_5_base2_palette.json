@@ -1,0 +1,113 @@
+{
+  "name": "multi_filmworkstower_5_base2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:white_concrete"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:lime_concrete"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:oak_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:oak_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:oak_planks"
+    },
+    {
+      "char": "f",
+      "block": "refurbished_furniture:oak_storage_cabinet[open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "g",
+      "block": "immersiveengineering:hempcrete"
+    },
+    {
+      "char": "h",
+      "block": "refurbished_furniture:dark_oak_drawer[left=true,open=false,right=false,facing=north]"
+    },
+    {
+      "char": "i",
+      "block": "refurbished_furniture:dark_oak_desk[left=true,right=true,facing=north]"
+    },
+    {
+      "char": "j",
+      "block": "refurbished_furniture:dark_oak_desk[left=false,right=true,facing=north]"
+    },
+    {
+      "char": "k",
+      "block": "refurbished_furniture:dark_oak_drawer[left=false,open=false,right=true,facing=south]"
+    },
+    {
+      "char": "l",
+      "block": "refurbished_furniture:dark_oak_desk[left=true,right=true,facing=south]"
+    },
+    {
+      "char": "m",
+      "block": "refurbished_furniture:dark_oak_desk[left=true,right=false,facing=south]"
+    },
+    {
+      "char": "n",
+      "block": "v_slab_compat:immersiveengineering/hempcrete_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=west,orientation=3]"
+    },
+    {
+      "char": "p",
+      "block": "createdeco:andesite_support[waterlogged=false,facing=up]"
+    },
+    {
+      "char": "q",
+      "block": "moa_decor_art:claqueta[facing=south]"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:oak_stairs[waterlogged=false,half=bottom,facing=west,shape=outer_left]"
+    },
+    {
+      "char": "s",
+      "block": "minecraft:oak_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "t",
+      "block": "minecraft:oak_stairs[waterlogged=false,half=bottom,facing=west,shape=outer_right]"
+    },
+    {
+      "char": "u",
+      "block": "quark:polished_andesite_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "w",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=south,orientation=1]"
+    },
+    {
+      "char": "x",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=north,orientation=1]"
+    },
+    {
+      "char": "y",
+      "block": "minecraft:daylight_detector[power=15,inverted=true]"
+    },
+    {
+      "char": "A",
+      "block": "quark:smooth_stone_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "B",
+      "block": "createdeco:andesite_support[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "C",
+      "block": "refurbished_furniture:light_ceiling_light[powered=false,facing=west,face=wall]"
+    }
+  ]
+}

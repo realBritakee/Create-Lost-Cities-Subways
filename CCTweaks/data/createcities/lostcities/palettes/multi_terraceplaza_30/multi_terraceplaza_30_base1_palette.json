@@ -1,0 +1,125 @@
+{
+  "name": "multi_terraceplaza_30_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "buildersdelight:dark_oak_planks_6"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "d",
+      "block": "apocalypsenow:cardboard_box"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "h",
+      "block": "embellishcraft:marble_ornament"
+    },
+    {
+      "char": "i",
+      "block": "createdeco:industrial_iron_support[waterlogged=false,facing=up]"
+    },
+    {
+      "char": "j",
+      "block": "create:limestone_pillar[axis=y]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:dark_oak_pressure_plate[powered=false]"
+    },
+    {
+      "char": "l",
+      "block": "embellishcraft:dark_oak_fancy_door[half=lower,powered=false,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "m",
+      "block": "buildersdelight:dark_oak_planks_3"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "o",
+      "block": "create:framed_glass_door[half=lower,powered=false,visible=true,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "p",
+      "block": "embellishcraft:dark_oak_fancy_door[half=upper,powered=false,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "q",
+      "block": "create:framed_glass_door[half=upper,powered=false,visible=true,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "s",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "t",
+      "block": "embellishcraft:vent_air_duct[facing=down]"
+    },
+    {
+      "char": "u",
+      "block": "buildersdelight:dark_oak_slab_6[type=top,waterlogged=false]"
+    },
+    {
+      "char": "w",
+      "block": "embellishcraft:air_duct"
+    },
+    {
+      "char": "x",
+      "block": "buildersdelight:oak_slab_6[type=top,waterlogged=false]"
+    },
+    {
+      "char": "y",
+      "block": "buildersdelight:glass_1"
+    },
+    {
+      "char": "A",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "B",
+      "block": "create:layered_limestone"
+    },
+    {
+      "char": "C",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "D",
+      "block": "simplylight:illuminant_orange_block_on[on=true]"
+    },
+    {
+      "char": "E",
+      "block": "minecraft:oak_planks"
+    },
+    {
+      "char": "F",
+      "block": "minecraft:glowstone"
+    }
+  ]
+}

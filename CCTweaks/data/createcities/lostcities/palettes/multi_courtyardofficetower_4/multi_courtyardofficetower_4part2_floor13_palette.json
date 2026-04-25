@@ -1,0 +1,18 @@
+{
+  "name": "multi_courtyardofficetower_4part2_floor13_palette",
+  "palette": [
+    {
+      "char": "a",
+      "blocks": [
+        {
+          "random": 22,
+          "block": "buildersdelight:lantern_4[waterlogged=false,facing=south,face=ceiling]"
+        },
+        {
+          "random": 106,
+          "block": "minecraft:air"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "multi_flatlarge_0_top_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "v_slab_compat:embellishcraft/polished_marble_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "c",
+      "block": "v_slab_compat:embellishcraft/polished_marble_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:polished_marble"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "f",
+      "block": "embellishcraft:polished_marble_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "g",
+      "block": "buildersdelight:spruce_slab_3[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "embellishcraft:polished_marble_wall[waterlogged=false,up=true]"
+    }
+  ]
+}

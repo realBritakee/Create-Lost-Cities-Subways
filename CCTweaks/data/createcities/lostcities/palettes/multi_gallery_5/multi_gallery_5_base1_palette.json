@@ -1,0 +1,89 @@
+{
+  "name": "multi_gallery_5_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "buildersdelight:dark_oak_planks_3"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:white_stained_glass"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:sea_lantern"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:oak_fence[waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "buildersdelight:spruce_slab_6[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "buildersdelight:spruce_planks_6"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:water[level=6]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:water[level=5]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:water[level=4]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:water[level=3]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:water[level=2]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:water[level=1]"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:water[level=8]"
+    },
+    {
+      "char": "o",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:deepslate[axis=y]"
+    },
+    {
+      "char": "q",
+      "block": "another_furniture:oak_bench[waterlogged=false,back=true,horizontal_2=left,facing=south,horizontal_1=left]"
+    },
+    {
+      "char": "r",
+      "block": "another_furniture:oak_bench[waterlogged=false,back=true,horizontal_2=right,facing=south,horizontal_1=right]"
+    },
+    {
+      "char": "s",
+      "block": "securitycraft:security_camera[waterlogged=false,powered=false,facing=north,being_viewed=false]"
+    },
+    {
+      "char": "t",
+      "block": "minecraft:white_concrete"
+    },
+    {
+      "char": "u",
+      "block": "minecraft:smooth_stone"
+    }
+  ]
+}

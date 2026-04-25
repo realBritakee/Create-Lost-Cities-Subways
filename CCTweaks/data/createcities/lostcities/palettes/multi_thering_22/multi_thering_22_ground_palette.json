@@ -1,0 +1,69 @@
+{
+  "name": "multi_thering_22_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:polished_gneiss"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:gneiss_paving"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:mud"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "f",
+      "block": "create:calcite_pillar[axis=y]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "vinery:grass_slab[type=bottom,waterlogged=false,snowy=false]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:dark_oak_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "j",
+      "block": "quark:dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "k",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "l",
+      "block": "cfm:stripped_dark_oak_park_bench[type=left,facing=east]"
+    },
+    {
+      "char": "m",
+      "block": "cfm:stripped_dark_oak_park_bench[type=middle,facing=east]"
+    },
+    {
+      "char": "n",
+      "block": "cfm:stripped_dark_oak_park_bench[type=right,facing=east]"
+    },
+    {
+      "char": "o",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "p",
+      "block": "redeco:glowstone_light_bulb[waterlogged=false,facing=up]"
+    }
+  ]
+}

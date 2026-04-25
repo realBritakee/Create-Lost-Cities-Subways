@@ -1,0 +1,17 @@
+{
+  "name": "multi_casino_6_floor9_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "b",
+      "block": "immersiveengineering:concrete_pillar"
+    },
+    {
+      "char": "c",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=down]"
+    }
+  ]
+}

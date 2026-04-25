@@ -1,0 +1,22 @@
+{
+    "type": "block",
+    "target": {
+      "type": "ammo",
+      "values": [
+        "tacz:57x28"
+      ]
+    },
+    "block_break": {
+      "type": "dynamic_damage",
+      "modifier": 0,
+      "multiplier": 0.0125,
+      "accumulate": true,
+      "drop": false
+    },
+    "pierce": {
+      "type": "damage",
+      "conditional": true,
+      "damage_falloff": 0.0,
+      "damage_multiplier": 0.0125
+    }
+  }

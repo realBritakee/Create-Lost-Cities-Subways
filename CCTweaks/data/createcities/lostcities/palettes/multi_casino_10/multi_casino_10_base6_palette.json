@@ -1,0 +1,85 @@
+{
+  "name": "multi_casino_10_base6_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:blue_wool"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "c",
+      "block": "immersiveengineering:concrete_pillar"
+    },
+    {
+      "char": "d",
+      "block": "refurbished_furniture:light_gray_sofa[facing=north,shape=left]"
+    },
+    {
+      "char": "e",
+      "block": "refurbished_furniture:light_gray_sofa[facing=north,shape=middle]"
+    },
+    {
+      "char": "f",
+      "block": "refurbished_furniture:light_gray_sofa[facing=north,shape=right]"
+    },
+    {
+      "char": "g",
+      "block": "buildersdelight:dark_oak_chair_2"
+    },
+    {
+      "char": "h",
+      "block": "quark:gold_button[powered=false,facing=north,face=wall]"
+    },
+    {
+      "char": "i",
+      "block": "buildersdelight:dark_oak_glass_pane_8[waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "create:andesite_alloy_block"
+    },
+    {
+      "char": "k",
+      "block": "refurbished_furniture:light_gray_sofa[facing=west,shape=right]"
+    },
+    {
+      "char": "l",
+      "block": "create:andesite_casing"
+    },
+    {
+      "char": "m",
+      "block": "refurbished_furniture:light_gray_sofa[facing=west,shape=middle]"
+    },
+    {
+      "char": "n",
+      "block": "quark:gold_button[powered=false,facing=west,face=wall]"
+    },
+    {
+      "char": "o",
+      "block": "refurbished_furniture:light_gray_sofa[facing=west,shape=left]"
+    },
+    {
+      "char": "p",
+      "block": "quark:gold_button[powered=false,facing=south,face=wall]"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:daylight_detector[power=0,inverted=false]"
+    },
+    {
+      "char": "r",
+      "block": "immersiveengineering:concrete_quarter"
+    },
+    {
+      "char": "s",
+      "block": "create:large_cogwheel[waterlogged=false,axis=y]"
+    },
+    {
+      "char": "t",
+      "block": "minecraft:heavy_weighted_pressure_plate[power=0]"
+    }
+  ]
+}

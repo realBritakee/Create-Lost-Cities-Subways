@@ -1,0 +1,13 @@
+{
+  "name": "multi_courtyardofficetower_14_floor2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "b",
+      "block": "v_slab_compat:embellishcraft/smooth_marble_vertical_slab[type=east,waterlogged=false]"
+    }
+  ]
+}

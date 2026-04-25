@@ -1,0 +1,440 @@
+{
+  "name": "multi_oasiscondo_7_floor7_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "b",
+      "block": "create:tuff_pillar[axis=y]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:spruce_planks"
+    },
+    {
+      "char": "d",
+      "block": "create:polished_cut_limestone"
+    },
+    {
+      "char": "e",
+      "block": "v_slab_compat:create/polished_cut_limestone_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:dark_oak_door[half=lower,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:dark_oak_door[half=lower,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "h",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=south]",
+      "loot": "createcities:multi_oasiscondo_7/floor7/drawer"
+    },
+    {
+      "char": "i",
+      "block": "bakery:drawer[open=false,facing=west]",
+      "loot": "createcities:multi_oasiscondo_7/floor7/drawer"
+    },
+    {
+      "char": "j",
+      "block": "refurbished_furniture:light_freezer[open=false,facing=west]"
+    },
+    {
+      "char": "k",
+      "block": "bakery:kitchen_sink[half=lower,filled=true,facing=west]"
+    },
+    {
+      "char": "l",
+      "block": "refurbished_furniture:light_stove[powered=false,open=false,facing=west,lit=false]"
+    },
+    {
+      "char": "m",
+      "block": "another_furniture:oak_shutter[variant=1,waterlogged=false,powered=false,open=false,hinge=left,facing=north,vertical=bottom]"
+    },
+    {
+      "char": "n",
+      "block": "another_furniture:oak_shutter[variant=1,waterlogged=false,powered=false,open=false,hinge=right,facing=north,vertical=bottom]"
+    },
+    {
+      "char": "o",
+      "block": "v_slab_compat:embellishcraft/smooth_marble_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "p",
+      "block": "refurbished_furniture:oak_kitchen_drawer[open=false,facing=west]",
+      "loot": "createcities:multi_oasiscondo_1/floor2/oak_kitchen_drawer"
+    },
+    {
+      "char": "q",
+      "block": "buildersdelight:oak_chair_2"
+    },
+    {
+      "char": "r",
+      "block": "another_furniture:oak_table[leg_2=false,waterlogged=false,leg_4=true,leg_1=true,facing=west,update=false,leg_3=false]"
+    },
+    {
+      "char": "s",
+      "block": "minecraft:stripped_oak_log[axis=y]"
+    },
+    {
+      "char": "t",
+      "block": "embellishcraft:light_gray_couch[waterlogged=false,right_end=true,facing=west,shape=straight,left_end=false]"
+    },
+    {
+      "char": "u",
+      "block": "cfm:stripped_oak_desk_cabinet[type=left,open=false,facing=east]",
+      "loot": "createcities:multi_oasiscondo_1/floor2/oak_drawers"
+    },
+    {
+      "char": "w",
+      "block": "refurbished_furniture:oak_desk[left=false,right=true,facing=west]"
+    },
+    {
+      "char": "x",
+      "block": "refurbished_furniture:oak_chair[facing=east,tucked=false]"
+    },
+    {
+      "char": "y",
+      "block": "embellishcraft:oak_fancy_door[half=lower,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "A",
+      "block": "bakery:baker_station[facing=west]"
+    },
+    {
+      "char": "B",
+      "block": "refurbished_furniture:oak_kitchen_sink[facing=west]"
+    },
+    {
+      "char": "C",
+      "block": "another_furniture:oak_table[leg_2=false,waterlogged=false,leg_4=false,leg_1=false,facing=west,update=true,leg_3=false]"
+    },
+    {
+      "char": "D",
+      "block": "embellishcraft:light_gray_couch[waterlogged=false,right_end=false,facing=west,shape=straight,left_end=false]"
+    },
+    {
+      "char": "E",
+      "block": "cfm:stripped_oak_desk[type=middle,facing=east]"
+    },
+    {
+      "char": "F",
+      "block": "refurbished_furniture:oak_desk[left=true,right=false,facing=west]"
+    },
+    {
+      "char": "I",
+      "block": "v_slab_compat:embellishcraft/smooth_marble_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "J",
+      "block": "bakery:oat_crate"
+    },
+    {
+      "char": "K",
+      "block": "embellishcraft:light_gray_couch[waterlogged=false,right_end=false,facing=west,shape=straight,left_end=true]"
+    },
+    {
+      "char": "L",
+      "block": "cfm:stripped_oak_desk_cabinet[type=right,open=false,facing=east]",
+      "loot": "createcities:multi_oasiscondo_1/floor2/oak_drawers"
+    },
+    {
+      "char": "M",
+      "block": "refurbished_furniture:oak_storage_cabinet[open=false,hinge=right,facing=west]",
+      "loot": "createcities:multi_oasiscondo_1/floor2/oak_storage_cabinet"
+    },
+    {
+      "char": "N",
+      "block": "minecraft:gray_bed[occupied=false,part=foot,facing=south]",
+      "tag": {
+        "id": "minecraft:bed"
+      }
+    },
+    {
+      "char": "O",
+      "block": "embellishcraft:oak_plain_door[half=lower,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "P",
+      "block": "embellishcraft:marble_slab[type=double,waterlogged=false]"
+    },
+    {
+      "char": "Q",
+      "block": "refurbished_furniture:recycle_bin[open=false,facing=south]"
+    },
+    {
+      "char": "R",
+      "block": "another_furniture:oak_table[leg_2=true,waterlogged=false,leg_4=false,leg_1=false,facing=west,update=false,leg_3=true]"
+    },
+    {
+      "char": "S",
+      "block": "embellishcraft:oak_terrace_table[waterlogged=false]"
+    },
+    {
+      "char": "T",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "char": "U",
+      "block": "cfm:stripped_oak_crate[open=false,facing=east]",
+      "loot": "createcities:multi_oasiscondo_1/floor2/stripped_oak_crate"
+    },
+    {
+      "char": "V",
+      "block": "refurbished_furniture:oak_storage_cabinet[open=false,hinge=left,facing=west]",
+      "loot": "createcities:multi_oasiscondo_1/floor2/oak_storage_cabinet"
+    },
+    {
+      "char": "W",
+      "block": "moa_decor_bath:toallagriscolg[facing=north]"
+    },
+    {
+      "char": "X",
+      "block": "minecraft:gray_bed[occupied=false,part=head,facing=south]",
+      "tag": {
+        "id": "minecraft:bed"
+      }
+    },
+    {
+      "char": "Y",
+      "block": "redeco:oak_drawers[waterlogged=false,open=false,facing=north]",
+      "loot": "createcities:multi_oasiscondo_1/floor2/oak_drawers"
+    },
+    {
+      "char": "Z",
+      "block": "embellishcraft:smooth_marble_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "0",
+      "block": "create:cut_tuff"
+    },
+    {
+      "char": "1",
+      "block": "minecraft:dark_oak_door[half=upper,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "2",
+      "block": "minecraft:dark_oak_door[half=upper,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "3",
+      "block": "moa_decor_science:bascula[facing=west]"
+    },
+    {
+      "char": "4",
+      "block": "refurbished_furniture:light_fridge[open=false,facing=west]",
+      "loot": "createcities:multi_oasiscondo_1/floor2/light_fridge"
+    },
+    {
+      "char": "5",
+      "block": "bakery:kitchen_sink[half=upper,filled=false,facing=west]"
+    },
+    {
+      "char": "6",
+      "block": "another_furniture:oak_shutter[variant=1,waterlogged=false,powered=false,open=false,hinge=left,facing=north,vertical=middle]"
+    },
+    {
+      "char": "7",
+      "block": "another_furniture:oak_shutter[variant=1,waterlogged=false,powered=false,open=false,hinge=right,facing=north,vertical=middle]"
+    },
+    {
+      "char": "8",
+      "block": "refurbished_furniture:light_microwave[open=false,facing=east]"
+    },
+    {
+      "char": "9",
+      "block": "farmersdelight:cooking_pot[waterlogged=false,support=none,facing=east]"
+    },
+    {
+      "char": "#",
+      "block": "displaydelight:bacon_and_eggs[facing=west]"
+    },
+    {
+      "char": "$",
+      "block": "minecraft:bookshelf"
+    },
+    {
+      "char": "%",
+      "block": "moa_decor_science:documento[facing=west]"
+    },
+    {
+      "char": "^",
+      "block": "v_slab_compat:embellishcraft/smooth_marble_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "&",
+      "block": "embellishcraft:oak_fancy_door[half=upper,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "*",
+      "block": "bakery:cake_stand[facing=west]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "bakery:chocolate_cake",
+            "Count": 1
+          }
+        ],
+        "size": 3
+      }
+    },
+    {
+      "char": "(",
+      "block": "moa_decor_science:libroabierto[facing=west]"
+    },
+    {
+      "char": ")",
+      "block": "apocalypsenow:broken_plasma_tv[facing=west]"
+    },
+    {
+      "char": "+",
+      "block": "displaydelight:stuffed_pumpkin[facing=east]"
+    },
+    {
+      "char": "-",
+      "block": "embellishcraft:oak_plain_door[half=upper,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "[",
+      "block": "minecraft:potted_dead_bush"
+    },
+    {
+      "char": "]",
+      "block": "another_furniture:oak_shelf[waterlogged=false,facing=west,horizontal=single]"
+    },
+    {
+      "char": "{",
+      "block": "minecraft:gray_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "}",
+      "block": "v_slab_compat:immersiveengineering/sheetmetal_colored_gray_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "|",
+      "block": "quark:dark_oak_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": ";",
+      "block": "bakery:wall_display[type=right,facing=west]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [],
+        "size": 6
+      }
+    },
+    {
+      "char": ":",
+      "block": "refurbished_furniture:oak_crate[open=false]",
+      "loot": "createcities:multi_oasiscondo_1/floor2/stripped_oak_crate"
+    },
+    {
+      "char": "'",
+      "block": "bakery:wall_display[type=middle,facing=west]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [],
+        "size": 6
+      }
+    },
+    {
+      "char": "<",
+      "block": "refurbished_furniture:light_range_hood[powered=false,facing=west]"
+    },
+    {
+      "char": ">",
+      "block": "refurbished_furniture:oak_kitchen_storage_cabinet[open=false,hinge=left,facing=west]",
+      "loot": "createcities:multi_oasiscondo_1/floor2/oak_kitchen_drawer"
+    },
+    {
+      "char": ",",
+      "block": "another_furniture:oak_shutter[variant=1,waterlogged=false,powered=false,open=false,hinge=left,facing=west,vertical=single]"
+    },
+    {
+      "char": ".",
+      "block": "bakery:wall_display[type=left,facing=west]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [],
+        "size": 6
+      }
+    },
+    {
+      "char": "?",
+      "block": "bakery:strawberry_crate"
+    },
+    {
+      "char": "/",
+      "block": "another_furniture:oak_shutter[variant=1,waterlogged=false,powered=false,open=false,hinge=right,facing=west,vertical=single]"
+    },
+    {
+      "char": "`",
+      "block": "another_furniture:oak_shutter[variant=1,waterlogged=false,powered=false,open=false,hinge=left,facing=north,vertical=top]"
+    },
+    {
+      "char": "\u0370",
+      "block": "another_furniture:oak_shutter[variant=1,waterlogged=false,powered=false,open=false,hinge=right,facing=north,vertical=top]"
+    },
+    {
+      "char": "\u0371",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=east]",
+      "loot": "createcities:multi_oasiscondo_7/floor7/drawer"
+    },
+    {
+      "char": "\u0372",
+      "block": "refurbished_furniture:oak_lattice_fence_gate[in_wall=false,powered=false,open=false,facing=east]"
+    },
+    {
+      "char": "\u0373",
+      "block": "bakery:small_cooking_pot[cooking=false,damage=0,facing=west,lit=false]"
+    },
+    {
+      "char": "\u0374",
+      "block": "refurbished_furniture:light_ceiling_light[powered=false,facing=south,face=ceiling]"
+    },
+    {
+      "char": "\u0375",
+      "block": "refurbished_furniture:oak_light_ceiling_fan[powered=false,facing=up,lit=false]",
+      "tag": {
+        "id": "refurbished_furniture:ceiling_fan"
+      }
+    },
+    {
+      "char": "\u0376",
+      "block": "bakery:strawberry_jam[stack=2,facing=west]"
+    },
+    {
+      "char": "\u0377",
+      "block": "bakery:cake_stand[facing=east]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "bakery:chocolate_gateau",
+            "Count": 1
+          }
+        ],
+        "size": 3
+      }
+    },
+    {
+      "char": "\u037a",
+      "block": "embellishcraft:marble_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "\u037b",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "\u037c",
+      "block": "embellishcraft:marble_cobblestone"
+    }
+  ]
+}

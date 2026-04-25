@@ -1,0 +1,11 @@
+{
+  "type": "nameless_trinkets:moon_stone_loot",
+  "conditions": [
+    
+    {
+      "condition": "random_chance",
+      "chance": 0.00
+    }
+  ],
+  "item": "nameless_trinkets:moon_stone"
+}

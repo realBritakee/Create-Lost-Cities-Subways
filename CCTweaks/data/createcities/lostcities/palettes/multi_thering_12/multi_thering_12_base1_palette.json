@@ -1,0 +1,17 @@
+{
+  "name": "multi_thering_12_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:calcite_pillar[axis=y]"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:gneiss_paving_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:gneiss_paving"
+    }
+  ]
+}

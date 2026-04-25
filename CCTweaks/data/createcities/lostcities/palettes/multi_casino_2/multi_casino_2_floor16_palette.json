@@ -1,0 +1,137 @@
+{
+  "name": "multi_casino_2_floor16_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "buildersdelight:dark_oak_glass_pane_8[waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:brown_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "immersiveengineering:concrete_pillar"
+    },
+    {
+      "char": "d",
+      "block": "create:cut_limestone"
+    },
+    {
+      "char": "e",
+      "block": "buildersdelight:dark_oak_planks_3"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:quartz_pillar[axis=z]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:brown_stained_glass"
+    },
+    {
+      "char": "h",
+      "block": "immersiveengineering:concrete_chiseled"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:dark_oak_button[powered=false,facing=east,face=wall]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:heavy_weighted_pressure_plate[power=0]"
+    },
+    {
+      "char": "k",
+      "block": "create:brass_door[half=lower,powered=false,visible=true,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "l",
+      "block": "create:brass_door[half=lower,powered=false,visible=true,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "m",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=right,facing=north,vertical=single]"
+    },
+    {
+      "char": "n",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=north,vertical=single]"
+    },
+    {
+      "char": "o",
+      "block": "refurbished_furniture:dark_oak_chair[facing=north,tucked=false]"
+    },
+    {
+      "char": "p",
+      "block": "redeco:red_sofa[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "q",
+      "block": "cfm:stripped_dark_oak_table[waterlogged=false]"
+    },
+    {
+      "char": "r",
+      "block": "redeco:red_sofa[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "s",
+      "block": "minecraft:stripped_dark_oak_log[axis=y]"
+    },
+    {
+      "char": "t",
+      "block": "refurbished_furniture:dark_oak_chair[facing=west,tucked=false]"
+    },
+    {
+      "char": "u",
+      "block": "refurbished_furniture:dark_oak_chair[facing=south,tucked=false]"
+    },
+    {
+      "char": "w",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=south,vertical=single]"
+    },
+    {
+      "char": "x",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=right,facing=south,vertical=single]"
+    },
+    {
+      "char": "y",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "A",
+      "block": "create:brass_door[half=upper,powered=false,visible=true,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "B",
+      "block": "create:brass_door[half=upper,powered=false,visible=true,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "C",
+      "block": "displaydelight:melon_juice[facing=east]"
+    },
+    {
+      "char": "D",
+      "block": "displaydelight:pasta_with_mutton_chop[facing=east]"
+    },
+    {
+      "char": "E",
+      "block": "cfm:stripped_dark_oak_blinds[open=true,facing=south,extension=true]"
+    },
+    {
+      "char": "F",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=true]"
+    },
+    {
+      "char": "I",
+      "block": "cfm:stripped_dark_oak_blinds[open=true,facing=east,extension=true]"
+    },
+    {
+      "char": "J",
+      "block": "simplylight:illuminant_slab[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "K",
+      "block": "quark:dark_oak_vertical_slab[type=east,waterlogged=false]"
+    }
+  ]
+}

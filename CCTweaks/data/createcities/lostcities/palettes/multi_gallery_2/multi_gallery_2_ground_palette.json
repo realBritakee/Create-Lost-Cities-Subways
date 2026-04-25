@@ -1,0 +1,113 @@
+{
+  "name": "multi_gallery_2_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:polished_paving"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:polished_paving_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:polished_marble"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:water[level=0]"
+    },
+    {
+      "char": "h",
+      "block": "v_slab_compat:embellishcraft/smooth_basalt_vertical_slab[type=west,waterlogged=true]"
+    },
+    {
+      "char": "i",
+      "block": "v_slab_compat:embellishcraft/smooth_basalt_vertical_slab[type=east,waterlogged=true]"
+    },
+    {
+      "char": "j",
+      "block": "buildersdelight:glass_pane_1[waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "quark:spruce_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "l",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=none,connect_up=other_post,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:lily_pad"
+    },
+    {
+      "char": "n",
+      "block": "v_slab_compat:embellishcraft/smooth_basalt_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "v_slab_compat:embellishcraft/smooth_basalt_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "p",
+      "block": "buildersdelight:dark_oak_glass_pane_6[waterlogged=false]"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:white_tulip"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:lily_of_the_valley"
+    },
+    {
+      "char": "s",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=none,connect_up=other_post,connect_down=other_post,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "t",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "u",
+      "block": "minecraft:polished_deepslate_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "w",
+      "block": "biomesoplenty:fir_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "x",
+      "block": "embellishcraft:smooth_basalt_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "y",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=other_post,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "A",
+      "block": "embellishcraft:smooth_basalt_stairs[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "B",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "C",
+      "block": "minecraft:polished_deepslate_slab[type=bottom,waterlogged=false]"
+    }
+  ]
+}

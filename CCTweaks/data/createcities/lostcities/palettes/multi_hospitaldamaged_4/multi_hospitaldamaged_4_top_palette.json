@@ -1,0 +1,655 @@
+{
+  "name": "multi_hospitaldamaged_4_top_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:birch_planks"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "c",
+      "block": "create:redstone_contact[powered=false,facing=east]"
+    },
+    {
+      "char": "d",
+      "block": "cfm:gray_picket_fence[waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:observer[powered=false,facing=south]"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:redstone_wire[power=0]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "i",
+      "block": "create:horizontal_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:quartz_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "l",
+      "block": "create:framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "n",
+      "block": "quark:calcite_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "quark:polished_calcite"
+    },
+    {
+      "char": "p",
+      "block": "quark:calcite_slab[type=double,waterlogged=false]"
+    },
+    {
+      "char": "q",
+      "block": "moa_decor_science:lectordesignosvitales[facing=west]"
+    },
+    {
+      "char": "r",
+      "block": "biomesoplenty:willow_planks"
+    },
+    {
+      "char": "s",
+      "block": "moa_decor_science:lectordesignosvitales[facing=east]"
+    },
+    {
+      "char": "t",
+      "block": "redeco:oak_stool[waterlogged=false,upholstery=brown,facing=south]"
+    },
+    {
+      "char": "u",
+      "block": "redeco:brown_ottoman[waterlogged=false]"
+    },
+    {
+      "char": "w",
+      "block": "create:vertical_framed_glass"
+    },
+    {
+      "char": "x",
+      "block": "moa_decor_science:camahcafe[facing=east]"
+    },
+    {
+      "char": "y",
+      "block": "redeco:brown_sofa[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "A",
+      "block": "moa_decor_science:sueroblanco[facing=west]"
+    },
+    {
+      "char": "B",
+      "block": "moa_decor_science:sueroblanco[facing=east]"
+    },
+    {
+      "char": "C",
+      "block": "minecraft:iron_door[half=lower,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "D",
+      "block": "quark:smooth_stone_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "E",
+      "block": "embellishcraft:white_steel_door[half=lower,powered=false,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "F",
+      "block": "embellishcraft:white_steel_door[half=lower,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "I",
+      "block": "horror_element_mod:blood_1[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "J",
+      "block": "apocalypsenow:spike_barrier[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "K",
+      "block": "embellishcraft:basalt_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "L",
+      "block": "quark:iron_button[powered=false,facing=south,face=wall]"
+    },
+    {
+      "char": "M",
+      "block": "embellishcraft:basalt_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "N",
+      "block": "quark:polished_andesite_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "O",
+      "block": "horror_element_mod:spiked_body[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "P",
+      "block": "apocalypsenow:bear_trap"
+    },
+    {
+      "char": "Q",
+      "block": "minecraft:stone_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "R",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "char": "S",
+      "block": "horror_element_mod:blood_1[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "T",
+      "block": "redeco:oak_pedestal[waterlogged=false,upholstery=none,rotating=1,facing=east]"
+    },
+    {
+      "char": "U",
+      "block": "embellishcraft:basalt_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "V",
+      "block": "zombie_extreme:vending_machine[facing=east]"
+    },
+    {
+      "char": "W",
+      "block": "minecraft:stone_button[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "X",
+      "block": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "Y",
+      "block": "minecraft:stone_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "Z",
+      "block": "v_slab_compat:biomesoplenty/willow_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "0",
+      "block": "redeco:oak_bench[waterlogged=false,upholstery=none,facing=west]"
+    },
+    {
+      "char": "1",
+      "block": "minecraft:stone_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "2",
+      "block": "create:vertical_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "3",
+      "block": "horror_element_mod:blood_1[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "4",
+      "block": "minecraft:quartz_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "5",
+      "block": "moa_decor_bath:toallablancacolg[facing=north]"
+    },
+    {
+      "char": "6",
+      "block": "refurbished_furniture:light_gray_kitchen_storage_cabinet[open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "7",
+      "block": "quark:polished_calcite_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "8",
+      "block": "createdeco:andesite_door[half=lower,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "9",
+      "block": "create:framed_glass"
+    },
+    {
+      "char": "#",
+      "block": "apocalypsenow:glass_door[half=lower,powered=false,open=true,hinge=left,facing=south]"
+    },
+    {
+      "char": "$",
+      "block": "createdeco:iron_support_wedge[waterlogged=false,facing=west,orientation=1]"
+    },
+    {
+      "char": "%",
+      "block": "another_furniture:white_curtain[waterlogged=false,open=false,facing=north,horizontal=left,vertical=down]"
+    },
+    {
+      "char": "^",
+      "block": "another_furniture:white_curtain[waterlogged=false,open=true,facing=north,horizontal=right,vertical=down]"
+    },
+    {
+      "char": "&",
+      "block": "another_furniture:white_curtain[waterlogged=false,open=true,facing=north,horizontal=left,vertical=down]"
+    },
+    {
+      "char": "*",
+      "block": "minecraft:iron_door[half=upper,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "(",
+      "block": "embellishcraft:white_steel_door[half=upper,powered=false,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": ")",
+      "block": "embellishcraft:white_steel_door[half=upper,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "+",
+      "block": "quark:oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "-",
+      "block": "horror_element_mod:impaled_soldier[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "[",
+      "block": "quark:polished_calcite_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "]",
+      "block": "moa_decor_bath:llavesderegadera[facing=west]"
+    },
+    {
+      "char": "{",
+      "block": "minecraft:quartz_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "}",
+      "block": "moa_decor_bath:lavabo[facing=south]"
+    },
+    {
+      "char": "|",
+      "block": "createdeco:andesite_door[half=upper,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": ";",
+      "block": "apocalypsenow:glass_door[half=upper,powered=false,open=true,hinge=left,facing=south]"
+    },
+    {
+      "char": ":",
+      "block": "apocalypsenow:broken_plasma_tv[facing=west]"
+    },
+    {
+      "char": "'",
+      "block": "another_furniture:white_curtain[waterlogged=false,open=false,facing=north,horizontal=left,vertical=up]"
+    },
+    {
+      "char": "<",
+      "block": "another_furniture:white_curtain[waterlogged=false,open=true,facing=north,horizontal=right,vertical=up]"
+    },
+    {
+      "char": ">",
+      "block": "another_furniture:white_curtain[waterlogged=false,open=true,facing=north,horizontal=left,vertical=up]"
+    },
+    {
+      "char": ",",
+      "block": "quark:polished_andesite_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": ".",
+      "block": "minecraft:basalt[axis=y]"
+    },
+    {
+      "char": "?",
+      "block": "createdeco:red_iron_lamp[waterlogged=false,inverted=false,facing=south,lit=false]"
+    },
+    {
+      "char": "/",
+      "block": "quark:oak_hedge[waterlogged=false,extend=true]"
+    },
+    {
+      "char": "`",
+      "block": "moa_decor_bath:regadera[facing=west]"
+    },
+    {
+      "char": "\u0370",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=1,facing=west,x_offset=0]"
+    },
+    {
+      "char": "\u0371",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=1,facing=west,x_offset=1]"
+    },
+    {
+      "char": "\u0372",
+      "block": "moa_decor_bath:esp_bder[facing=south]"
+    },
+    {
+      "char": "\u0373",
+      "block": "quark:limestone_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "\u0374",
+      "block": "minecraft:basalt[axis=x]"
+    },
+    {
+      "char": "\u0375",
+      "block": "minecraft:basalt[axis=z]"
+    },
+    {
+      "char": "\u0376",
+      "block": "minecraft:polished_basalt[axis=y]"
+    },
+    {
+      "char": "\u0377",
+      "block": "quark:polished_calcite_stairs[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "\u037a",
+      "block": "quark:polished_calcite_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "\u037b",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=0,facing=west,x_offset=0]",
+      "tag": {
+        "id": "fastpaintings:painting",
+        "variant": "minecraft:skull_and_roses"
+      }
+    },
+    {
+      "char": "\u037c",
+      "block": "quark:polished_calcite_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "\u037d",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=0,facing=west,x_offset=1]"
+    },
+    {
+      "char": "\u037e",
+      "block": "minecraft:magma_block"
+    },
+    {
+      "char": "\u037f",
+      "block": "immersiveengineering:steel_scaffolding_standard[waterlogged=false]"
+    },
+    {
+      "char": "\u0384",
+      "block": "minecraft:cauldron"
+    },
+    {
+      "char": "\u0385",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "\u0386",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "\u0387",
+      "block": "quark:charcoal_block"
+    },
+    {
+      "char": "\u0388",
+      "block": "minecraft:polished_basalt[axis=z]"
+    },
+    {
+      "char": "\u0389",
+      "block": "minecraft:lava[level=0]"
+    },
+    {
+      "char": "\u038a",
+      "block": "refueled:post[post_type=middle,facing=west]"
+    },
+    {
+      "char": "\u038c",
+      "block": "quark:polished_limestone"
+    },
+    {
+      "char": "\u038e",
+      "block": "createdeco:industrial_iron_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=south]"
+    },
+    {
+      "char": "\u038f",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "\u0390",
+      "block": "buildersdelight:calcite_stairs_8[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "\u0391",
+      "block": "moa_decor_science:camahblanca[facing=south]"
+    },
+    {
+      "char": "\u0392",
+      "block": "horror_element_mod:colonial_marine_body[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "\u0393",
+      "block": "moa_decor_science:suerogrisclaro[facing=west]"
+    },
+    {
+      "char": "\u0394",
+      "block": "apocalypsenow:medical_storage[waterlogged=false,facing=up]",
+      "loot": "createcities:multi_hospitaldamaged_2/ground/market_shelves"
+    },
+    {
+      "char": "\u0395",
+      "block": "zombie_extreme:dead_body[facing=west]",
+      "loot": "createcities:multi_hospitaldamaged_2/ground/market_shelves"
+    },
+    {
+      "char": "\u0396",
+      "block": "horror_element_mod:blood_5[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "\u0397",
+      "block": "horror_element_mod:blood_2[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "\u0398",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=west]",
+      "loot": "createcities:multi_hospitaldamaged_2/ground/market_shelves"
+    },
+    {
+      "char": "\u0399",
+      "block": "moa_decor_science:camahblanca[facing=west]"
+    },
+    {
+      "char": "\u039a",
+      "block": "minecraft:tnt[unstable=false]"
+    },
+    {
+      "char": "\u039b",
+      "block": "moa_decor_science:suerogrisclaro[facing=north]"
+    },
+    {
+      "char": "\u039c",
+      "block": "embellishcraft:smooth_basalt_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "\u039d",
+      "block": "embellishcraft:white_steel_door[half=lower,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "\u039e",
+      "block": "horror_element_mod:blood_6[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "\u039f",
+      "block": "horror_element_mod:colonial_marine_body[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "\u03a0",
+      "block": "moa_decor_science:camahblanca[facing=north]"
+    },
+    {
+      "char": "\u03a1",
+      "block": "minecraft:fire[up=false,age=0]"
+    },
+    {
+      "char": "\u03a3",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=false,facing=north]"
+    },
+    {
+      "char": "\u03a4",
+      "block": "horror_element_mod:blood_7[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "\u03a5",
+      "block": "minecraft:campfire[waterlogged=false,signal_fire=false,facing=east,lit=true]"
+    },
+    {
+      "char": "\u03a6",
+      "block": "apocalypsenow:glass_door[half=lower,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "\u03a7",
+      "block": "immersiveengineering:razor_wire[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "\u03a8",
+      "block": "buildersdelight:industrial_flat_5[waterlogged=false,facing=north,face=wall]"
+    },
+    {
+      "char": "\u03a9",
+      "block": "createdeco:industrial_iron_catwalk_railing[waterlogged=false,west=false,east=false,south=false,north=true]"
+    },
+    {
+      "char": "\u03aa",
+      "block": "immersiveengineering:capacitor_mv"
+    },
+    {
+      "char": "\u03ab",
+      "block": "buildersdelight:industrial_flat_5[waterlogged=false,facing=east,face=wall]"
+    },
+    {
+      "char": "\u03ac",
+      "block": "buildersdelight:industrial_flat_5[waterlogged=false,facing=south,face=wall]"
+    },
+    {
+      "char": "\u03ad",
+      "block": "minecraft:chain[waterlogged=false,axis=y]"
+    },
+    {
+      "char": "\u03ae",
+      "block": "horror_element_mod:blood_7[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "\u03af",
+      "block": "embellishcraft:white_steel_door[half=upper,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "\u03b0",
+      "block": "immersiveengineering:razor_wire[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "\u03b1",
+      "block": "immersiveengineering:razor_wire[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "\u03b2",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=south]"
+    },
+    {
+      "char": "\u03b3",
+      "block": "apocalypsenow:glass_door[half=upper,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "\u03b4",
+      "block": "embellishcraft:basalt_button[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "\u03b5",
+      "block": "buildersdelight:industrial_flat_2[state=off,waterlogged=false,facing=east,face=floor]"
+    },
+    {
+      "char": "\u03b6",
+      "block": "refueled:post[post_type=middle,facing=south]"
+    },
+    {
+      "char": "\u03b7",
+      "block": "buildersdelight:industrial_flat_2[state=on,waterlogged=false,facing=east,face=floor]"
+    },
+    {
+      "char": "\u03b8",
+      "block": "create:andesite_casing"
+    },
+    {
+      "char": "\u03b9",
+      "block": "create:gearshift[powered=false,axis=x]"
+    },
+    {
+      "char": "\u03ba",
+      "block": "create:elevator_pulley[facing=north]",
+      "tag": {
+        "id": "create:elevator_pulley"
+      }
+    },
+    {
+      "char": "\u03bb",
+      "block": "create:clutch[powered=false,axis=x]"
+    },
+    {
+      "char": "\u03bc",
+      "block": "minecraft:stone_slab[type=double,waterlogged=false]"
+    },
+    {
+      "char": "\u03bd",
+      "block": "minecraft:stone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "\u03be",
+      "block": "buildersdelight:industrial_flat_6[waterlogged=false,facing=south,face=wall]"
+    },
+    {
+      "char": "\u03bf",
+      "block": "embellishcraft:basalt_slab[type=double,waterlogged=false]"
+    },
+    {
+      "char": "\u03c0",
+      "block": "buildersdelight:industrial_flat_6[waterlogged=false,facing=east,face=ceiling]"
+    },
+    {
+      "char": "\u03c1",
+      "block": "embellishcraft:basalt_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "\u03c2",
+      "block": "embellishcraft:basalt_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "\u03c3",
+      "block": "createdeco:industrial_iron_trapdoor[waterlogged=false,half=bottom,powered=false,open=false,facing=west]"
+    },
+    {
+      "char": "\u03c4",
+      "block": "buildersdelight:industrial_flat_6[waterlogged=false,facing=north,face=floor]"
+    },
+    {
+      "char": "\u03c5",
+      "block": "buildersdelight:industrial_flat_6[waterlogged=false,facing=west,face=floor]"
+    }
+  ]
+}

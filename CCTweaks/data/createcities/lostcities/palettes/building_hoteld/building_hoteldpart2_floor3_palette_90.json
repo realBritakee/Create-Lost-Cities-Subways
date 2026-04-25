@@ -1,0 +1,13 @@
+{
+  "name": "building_hoteldpart2_floor3_palette_90",
+  "palette": [
+    {
+      "char": "a",
+      "block": "redeco:light_gray_fluffy_carpet[waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "redeco:light_gray_paper_lantern[waterlogged=false,hanging=true]"
+    }
+  ]
+}

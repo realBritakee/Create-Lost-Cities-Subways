@@ -1,0 +1,175 @@
+{
+  "name": "multi_thering_2_base2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "b",
+      "block": "create:deepslate_pillar[axis=y]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "e",
+      "block": "create:polished_cut_calcite"
+    },
+    {
+      "char": "f",
+      "block": "buildersdelight:dark_oak_planks_1"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:dark_oak_planks"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:iron_block"
+    },
+    {
+      "char": "i",
+      "block": "refurbished_furniture:dark_oak_kitchen_storage_cabinet[open=false,hinge=left,facing=east]",
+      "loot": "createcities:multi_thering_2/base2/dark_oak_kitchen_storage_cabinet"
+    },
+    {
+      "char": "j",
+      "block": "redeco:dark_oak_bench[waterlogged=false,upholstery=none,facing=east]"
+    },
+    {
+      "char": "k",
+      "block": "create:calcite_pillar[axis=y]"
+    },
+    {
+      "char": "l",
+      "block": "refurbished_furniture:dark_oak_kitchen_storage_cabinet[open=false,hinge=right,facing=east]",
+      "loot": "createcities:multi_thering_2/base2/dark_oak_kitchen_storage_cabinet"
+    },
+    {
+      "char": "m",
+      "block": "refurbished_furniture:light_gray_sofa[facing=east,shape=left]"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:gray_stained_glass"
+    },
+    {
+      "char": "o",
+      "block": "refurbished_furniture:light_gray_sofa[facing=east,shape=middle]"
+    },
+    {
+      "char": "p",
+      "block": "quark:dark_oak_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "q",
+      "block": "quark:dark_oak_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "r",
+      "block": "embellishcraft:dark_oak_plain_door[half=lower,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "s",
+      "block": "refurbished_furniture:dark_oak_toilet[facing=east]"
+    },
+    {
+      "char": "t",
+      "block": "refurbished_furniture:light_gray_sofa[facing=east,shape=right]"
+    },
+    {
+      "char": "u",
+      "block": "cfm:cyan_kitchen_counter[type=default,facing=west]"
+    },
+    {
+      "char": "w",
+      "block": "redeco:dark_oak_stool[waterlogged=false,upholstery=gray,facing=east]"
+    },
+    {
+      "char": "x",
+      "block": "refurbished_furniture:light_gray_stool"
+    },
+    {
+      "char": "y",
+      "block": "quark:polished_tuff_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "A",
+      "block": "embellishcraft:dark_oak_plain_door[half=lower,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "B",
+      "block": "quark:polished_tuff_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "C",
+      "block": "moa_decor_bath:cubetadeagua[facing=south]"
+    },
+    {
+      "char": "D",
+      "block": "quark:dark_oak_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "E",
+      "block": "embellishcraft:dark_oak_plain_door[half=lower,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "F",
+      "block": "moa_decor_bath:trap[facing=south]"
+    },
+    {
+      "char": "I",
+      "block": "moa_decor_bath:letreropisomojado[facing=south]"
+    },
+    {
+      "char": "J",
+      "block": "moa_decor_bath:lavabo[facing=west]"
+    },
+    {
+      "char": "K",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=right,facing=east,vertical=bottom]"
+    },
+    {
+      "char": "L",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=east,vertical=bottom]"
+    },
+    {
+      "char": "M",
+      "block": "embellishcraft:dark_oak_plain_door[half=upper,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "N",
+      "block": "another_furniture:service_bell[waterlogged=false,powered=false]"
+    },
+    {
+      "char": "O",
+      "block": "zombie_extreme:computer_monitor[facing=west]"
+    },
+    {
+      "char": "P",
+      "block": "moa_decor_science:portapapeles[facing=west]"
+    },
+    {
+      "char": "Q",
+      "block": "embellishcraft:dark_oak_plain_door[half=upper,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "R",
+      "block": "moa_decor_science:documento[facing=west]"
+    },
+    {
+      "char": "S",
+      "block": "embellishcraft:dark_oak_plain_door[half=upper,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "T",
+      "block": "moa_decor_science:tintero[facing=west]"
+    }
+  ]
+}

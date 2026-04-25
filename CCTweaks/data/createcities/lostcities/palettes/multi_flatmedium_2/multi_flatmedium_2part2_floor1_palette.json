@@ -1,0 +1,21 @@
+{
+  "name": "multi_flatmedium_2part2_floor1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:polished_marble_wall[waterlogged=false,up=false]"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:marble_cobblestone_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "c",
+      "block": "create:spruce_window_pane[waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:polished_marble_wall[waterlogged=false,up=true]"
+    }
+  ]
+}

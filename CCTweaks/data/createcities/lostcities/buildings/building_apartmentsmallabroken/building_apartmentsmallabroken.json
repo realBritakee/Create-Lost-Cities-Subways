@@ -1,0 +1,35 @@
+{
+  "filler": "G",
+  "rubber": " ",
+  "allowDoors": false,
+  "allowFillers": false,
+  "overrideFloors": true,
+  "minfloors": 1,
+  "maxfloors": 1,
+  "mincellars": 0,
+  "maxcellars": 0,
+  "parts": [
+    {
+      "top": false,
+      "cellar": false,
+      "ground": true,
+      "part": "createcities:building_apartmentsmallabroken/building_apartmentsmallabroken_ground"
+    },
+    {
+      "top": true,
+      "cellar": false,
+      "ground": false,
+      "part": "createcities:building_apartmentsmallabroken/building_apartmentsmallabroken_top"
+    }
+  ],
+  "parts2": [
+    {
+      "inpart": "createcities:building_apartmentsmallabroken/building_apartmentsmallabroken_ground",
+      "part": "createcities:building_apartmentsmallabroken/building_apartmentsmallabrokenpart2_ground"
+    },
+    {
+      "inpart": "createcities:building_apartmentsmallabroken/building_apartmentsmallabroken_top",
+      "part": "createcities:building_apartmentsmallabroken/building_apartmentsmallabrokenpart2_top"
+    }
+  ]
+}

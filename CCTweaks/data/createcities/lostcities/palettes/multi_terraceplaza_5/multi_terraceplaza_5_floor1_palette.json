@@ -1,0 +1,137 @@
+{
+  "name": "multi_terraceplaza_5_floor1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:white_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:white_stained_glass"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:iron_trapdoor[waterlogged=false,half=top,powered=false,open=false,facing=west]"
+    },
+    {
+      "char": "d",
+      "block": "cfm:stripped_dark_oak_blinds[open=true,facing=west,extension=false]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:light_gray_stained_glass"
+    },
+    {
+      "char": "f",
+      "block": "refueled:post[post_type=middle,facing=west]"
+    },
+    {
+      "char": "g",
+      "block": "create:limestone_pillar[axis=y]"
+    },
+    {
+      "char": "h",
+      "block": "embellishcraft:white_corrugated_metal_plate_fence[waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "createdeco:iron_window"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:smooth_quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "biomesoplenty:fir_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:smooth_quartz_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "m",
+      "block": "biomesoplenty:fir_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "o",
+      "block": "biomesoplenty:fir_planks"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:dark_oak_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=west]"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "r",
+      "block": "create:layered_limestone"
+    },
+    {
+      "char": "s",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "t",
+      "block": "simplylight:illuminant_orange_block_on[on=true]"
+    },
+    {
+      "char": "u",
+      "block": "minecraft:dark_oak_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=south]"
+    },
+    {
+      "char": "w",
+      "block": "biomesoplenty:fir_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "x",
+      "block": "buildersdelight:dark_oak_glass_6[facing=north]"
+    },
+    {
+      "char": "y",
+      "block": "biomesoplenty:fir_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "A",
+      "block": "minecraft:smooth_quartz_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "B",
+      "block": "minecraft:smooth_quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "C",
+      "block": "biomesoplenty:fir_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "D",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "E",
+      "block": "biomesoplenty:fir_pressure_plate[powered=false]"
+    },
+    {
+      "char": "F",
+      "block": "minecraft:sweet_berry_bush[age=3]"
+    },
+    {
+      "char": "I",
+      "block": "embellishcraft:polished_gneiss"
+    },
+    {
+      "char": "J",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=x,connect_south=none,connect_north=none,connect_east=other_post]"
+    },
+    {
+      "char": "K",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=other_post,connect_up=none,connect_down=none,axis=x,connect_south=none,connect_north=none,connect_east=other_post]"
+    }
+  ]
+}

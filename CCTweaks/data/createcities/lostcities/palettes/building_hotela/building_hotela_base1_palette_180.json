@@ -1,0 +1,359 @@
+{
+  "name": "building_hotela_base1_palette_180",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:cut_calcite"
+    },
+    {
+      "char": "b",
+      "block": "refurbished_furniture:spruce_crate[open=false]",
+      "loot": "createcities:building_hotela/base2/spruce_crate"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:spruce_plain_door[half=upper,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "d",
+      "block": "redeco:white_cushion[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "e",
+      "block": "immersiveengineering:concrete_three_quarter"
+    },
+    {
+      "char": "f",
+      "block": "refurbished_furniture:spruce_storage_cabinet[open=false,hinge=left,facing=west]",
+      "loot": "createcities:building_hotela/base2/spruce_storage_cabinet"
+    },
+    {
+      "char": "g",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=west]",
+      "loot": "createcities:building_hotela/base2/lootr_chest"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:lantern[waterlogged=false,hanging=false]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:spruce_planks"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:spruce_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "k",
+      "block": "refurbished_furniture:spruce_storage_cabinet[open=false,hinge=right,facing=west]",
+      "loot": "createcities:building_hotela/base2/spruce_storage_cabinet"
+    },
+    {
+      "char": "l",
+      "block": "cfm:stripped_spruce_kitchen_sink_dark[facing=west]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:bricks"
+    },
+    {
+      "char": "n",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "o",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=false,facing=east]"
+    },
+    {
+      "char": "p",
+      "block": "another_furniture:spruce_shelf[waterlogged=false,facing=east,horizontal=left]"
+    },
+    {
+      "char": "q",
+      "block": "another_furniture:spruce_shelf[waterlogged=false,facing=east,horizontal=right]"
+    },
+    {
+      "char": "r",
+      "block": "vinery:bottle_mojang_noir[facing=south,fake_model=true]",
+      "tag": {
+        "id": "vinery:storage",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "vinery:bottle_mojang_noir",
+            "tag": {},
+            "Count": 1
+          }
+        ],
+        "size": 3
+      }
+    },
+    {
+      "char": "s",
+      "block": "vinery:noir_wine[facing=north,fake_model=true]",
+      "tag": {
+        "id": "vinery:storage",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "vinery:noir_wine",
+            "tag": {},
+            "Count": 1
+          }
+        ],
+        "size": 3
+      }
+    },
+    {
+      "char": "t",
+      "block": "moa_decor_art:fonografo[facing=north]"
+    },
+    {
+      "char": "u",
+      "block": "buildersdelight:spruce_planks_3"
+    },
+    {
+      "char": "w",
+      "block": "vinery:spruce_wine_rack_small[facing=east]"
+    },
+    {
+      "char": "x",
+      "block": "quark:brick_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "y",
+      "block": "refurbished_furniture:dark_fridge[open=false,facing=east]",
+      "loot": "createcities:building_hotela/base2/dark_fridge"
+    },
+    {
+      "char": "A",
+      "block": "displaydelight:ratatouille[facing=north]"
+    },
+    {
+      "char": "B",
+      "block": "vinery:bottle_mojang_noir[facing=north,fake_model=true]",
+      "tag": {
+        "id": "vinery:storage",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "vinery:bottle_mojang_noir",
+            "tag": {},
+            "Count": 1
+          }
+        ],
+        "size": 3
+      }
+    },
+    {
+      "char": "C",
+      "block": "bakery:chocolate_jam[stack=1,facing=west]"
+    },
+    {
+      "char": "D",
+      "block": "farmersdelight:cooking_pot[waterlogged=false,support=none,facing=east]"
+    },
+    {
+      "char": "E",
+      "block": "bakery:chocolate_cake[cuts=0,facing=west]"
+    },
+    {
+      "char": "F",
+      "block": "bakery:small_cooking_pot[cooking=false,damage=0,facing=south,lit=false]"
+    },
+    {
+      "char": "I",
+      "block": "bakery:jar[stack=3,facing=west]"
+    },
+    {
+      "char": "J",
+      "block": "bakery:kitchen_sink[half=upper,filled=false,facing=south]"
+    },
+    {
+      "char": "K",
+      "block": "refurbished_furniture:plate"
+    },
+    {
+      "char": "L",
+      "block": "bakery:cake_stand[facing=west]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [],
+        "size": 3
+      }
+    },
+    {
+      "char": "M",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=right,facing=west,vertical=single]"
+    },
+    {
+      "char": "N",
+      "block": "minecraft:brewing_stand[has_bottle_2=false,has_bottle_0=false,has_bottle_1=false]"
+    },
+    {
+      "char": "O",
+      "block": "vinery:fermentation_barrel[facing=west]"
+    },
+    {
+      "char": "P",
+      "block": "moa_decor_science:matrazb[facing=east]"
+    },
+    {
+      "char": "Q",
+      "block": "refurbished_furniture:dark_range_hood[powered=false,facing=west]"
+    },
+    {
+      "char": "R",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=east]"
+    },
+    {
+      "char": "S",
+      "block": "vinery:spruce_wine_rack_mid[open=false,facing=east]"
+    },
+    {
+      "char": "T",
+      "block": "vinery:spruce_wine_rack_big[facing=east]"
+    },
+    {
+      "char": "U",
+      "block": "buildersdelight:chain_2[waterlogged=false,axis=y]"
+    },
+    {
+      "char": "V",
+      "blocks": [
+        {
+          "random": 22,
+          "block": "buildersdelight:lantern_4[waterlogged=false,facing=south,face=ceiling]"
+        },
+        {
+          "random": 106,
+          "block": "minecraft:air"
+        }
+      ]
+    },
+    {
+      "char": "W",
+      "blocks": [
+        {
+          "random": 22,
+          "block": "buildersdelight:lantern_4[waterlogged=false,facing=west,face=ceiling]"
+        },
+        {
+          "random": 106,
+          "block": "minecraft:air"
+        }
+      ]
+    },
+    {
+      "char": "X",
+      "block": "vinery:bottle_mojang_noir[facing=east,fake_model=true]",
+      "tag": {
+        "id": "vinery:storage",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "vinery:bottle_mojang_noir",
+            "tag": {},
+            "Count": 1
+          }
+        ],
+        "size": 3
+      }
+    },
+    {
+      "char": "Y",
+      "block": "vinery:lilitu_wine[facing=east,fake_model=true]",
+      "tag": {
+        "id": "vinery:storage",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "vinery:lilitu_wine",
+            "tag": {},
+            "Count": 1
+          }
+        ],
+        "size": 1
+      }
+    },
+    {
+      "char": "Z",
+      "block": "vinery:noir_wine[facing=east,fake_model=true]",
+      "tag": {
+        "id": "vinery:storage",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "vinery:noir_wine",
+            "tag": {},
+            "Count": 1
+          },
+          {
+            "Slot": 1,
+            "id": "vinery:noir_wine",
+            "tag": {},
+            "Count": 1
+          }
+        ],
+        "size": 3
+      }
+    },
+    {
+      "char": "0",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=chain,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "1",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "2",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "3",
+      "block": "embellishcraft:vent_air_duct[facing=down]"
+    },
+    {
+      "char": "4",
+      "block": "minecraft:spruce_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "5",
+      "block": "minecraft:spruce_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "6",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=z,connect_south=other_post,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "7",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=z,connect_south=other_post,connect_north=other_post,connect_east=none]"
+    },
+    {
+      "char": "8",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=other_post,axis=z,connect_south=other_post,connect_north=other_post,connect_east=none]"
+    },
+    {
+      "char": "9",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=z,connect_south=none,connect_north=other_post,connect_east=none]"
+    },
+    {
+      "char": "#",
+      "block": "embellishcraft:air_duct"
+    },
+    {
+      "char": "$",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "char": "%",
+      "block": "minecraft:spruce_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "^",
+      "block": "minecraft:polished_andesite"
+    }
+  ]
+}

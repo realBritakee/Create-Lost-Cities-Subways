@@ -1,0 +1,101 @@
+{
+  "name": "multi_oasiscondo_12_floor10_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:polished_cut_limestone"
+    },
+    {
+      "char": "b",
+      "block": "v_slab_compat:create/polished_cut_limestone_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "create:tuff_pillar[axis=y]"
+    },
+    {
+      "char": "d",
+      "block": "v_slab_compat:create/polished_cut_limestone_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "f",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "g",
+      "block": "v_slab_compat:embellishcraft/smooth_marble_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "moa_decor_bath:tabladeplanchar[facing=south]"
+    },
+    {
+      "char": "i",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=south]",
+      "loot": "createcities:multi_oasiscondo_13/floor9/washing_machine"
+    },
+    {
+      "char": "j",
+      "block": "embellishcraft:marble_slab[type=double,waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "apocalypsenow:washing_machine[facing=south]",
+      "loot": "createcities:multi_oasiscondo_13/floor9/washing_machine"
+    },
+    {
+      "char": "l",
+      "block": "redeco:oak_bench[waterlogged=false,upholstery=none,facing=east]"
+    },
+    {
+      "char": "m",
+      "block": "apocalypsenow:washing_machine[facing=west]",
+      "loot": "createcities:multi_oasiscondo_13/floor9/washing_machine"
+    },
+    {
+      "char": "n",
+      "block": "v_slab_compat:embellishcraft/smooth_marble_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=west]",
+      "loot": "createcities:multi_oasiscondo_13/floor9/washing_machine"
+    },
+    {
+      "char": "p",
+      "block": "embellishcraft:smooth_andesite_pressure_plate[powered=false]"
+    },
+    {
+      "char": "q",
+      "block": "redeco:oak_bench[waterlogged=false,upholstery=none,facing=north]"
+    },
+    {
+      "char": "r",
+      "block": "moa_decor_bath:tabladeplanchar[facing=west]"
+    },
+    {
+      "char": "s",
+      "block": "minecraft:gray_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "t",
+      "block": "moa_decor_bath:planch[facing=north]"
+    },
+    {
+      "char": "u",
+      "block": "moa_decor_bath:planch[facing=south]"
+    },
+    {
+      "char": "w",
+      "block": "create:framed_glass"
+    },
+    {
+      "char": "x",
+      "block": "minecraft:smooth_stone"
+    }
+  ]
+}

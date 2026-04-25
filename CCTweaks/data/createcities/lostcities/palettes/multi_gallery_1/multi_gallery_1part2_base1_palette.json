@@ -1,0 +1,9 @@
+{
+  "name": "multi_gallery_1part2_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "buildersdelight:dark_oak_glass_pane_6[waterlogged=false]"
+    }
+  ]
+}

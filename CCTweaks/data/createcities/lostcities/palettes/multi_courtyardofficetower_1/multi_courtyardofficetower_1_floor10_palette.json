@@ -1,0 +1,73 @@
+{
+  "name": "multi_courtyardofficetower_1_floor10_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:gray_stained_glass"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "c",
+      "block": "buildersdelight:spruce_planks_6"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:black_stained_glass"
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:mud"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:gray_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:spruce_fence[waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=west]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:black_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "quark:hollow_spruce_log[waterlogged=false,axis=y]"
+    },
+    {
+      "char": "l",
+      "block": "cfm:spruce_park_bench[type=left,facing=east]"
+    },
+    {
+      "char": "m",
+      "block": "cfm:spruce_park_bench[type=middle,facing=east]"
+    },
+    {
+      "char": "n",
+      "block": "cfm:spruce_park_bench[type=right,facing=east]"
+    },
+    {
+      "char": "o",
+      "block": "quark:spruce_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "p",
+      "block": "quark:spruce_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:spruce_leaves[waterlogged=false,persistent=true]"
+    }
+  ]
+}

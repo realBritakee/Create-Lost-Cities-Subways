@@ -1,0 +1,239 @@
+{
+  "name": "multi_oasiscondo_4_top_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:polished_cut_limestone"
+    },
+    {
+      "char": "b",
+      "block": "v_slab_compat:create/polished_cut_limestone_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:spruce_planks"
+    },
+    {
+      "char": "d",
+      "block": "create:tuff_pillar[axis=y]"
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:smooth_quartz_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:smooth_quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "embellishcraft:smooth_marble_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "j",
+      "block": "embellishcraft:oak_fancy_table[waterlogged=false,table_north=false,table_west=false,has_foot=false,table_south=false,table_east=false]"
+    },
+    {
+      "char": "k",
+      "block": "embellishcraft:oak_fancy_table[waterlogged=false,table_north=false,table_west=false,has_foot=true,table_south=true,table_east=true]"
+    },
+    {
+      "char": "l",
+      "block": "embellishcraft:oak_fancy_table[waterlogged=false,table_north=true,table_west=true,has_foot=true,table_south=false,table_east=false]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:stripped_spruce_log[axis=y]"
+    },
+    {
+      "char": "n",
+      "block": "redeco:oak_bench[waterlogged=false,upholstery=none,facing=east]"
+    },
+    {
+      "char": "o",
+      "block": "apocalypsenow:iron_locker[waterlogged=false,facing=west]",
+      "loot": "createcities:multi_oasiscondo_13/floor9/washing_machine"
+    },
+    {
+      "char": "p",
+      "block": "refurbished_furniture:oak_basin[facing=west]"
+    },
+    {
+      "char": "q",
+      "block": "redeco:oak_stool[waterlogged=false,upholstery=white,facing=south]"
+    },
+    {
+      "char": "r",
+      "block": "horror_element_mod:blood_1[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "s",
+      "block": "horror_element_mod:blood_5[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "t",
+      "block": "horror_element_mod:blood_2[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "u",
+      "block": "horror_element_mod:blood_2[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "w",
+      "block": "create:andesite_bars[waterlogged=false]"
+    },
+    {
+      "char": "x",
+      "block": "minecraft:gray_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "y",
+      "block": "displaydelight:melon_juice[facing=south]"
+    },
+    {
+      "char": "A",
+      "block": "displaydelight:roast_chicken[facing=south]"
+    },
+    {
+      "char": "B",
+      "block": "refurbished_furniture:plate"
+    },
+    {
+      "char": "C",
+      "block": "horror_element_mod:blood_6[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "D",
+      "block": "quark:spruce_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "E",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=west]",
+      "loot": "createcities:multi_oasiscondo_13/floor9/washing_machine"
+    },
+    {
+      "char": "F",
+      "block": "moa_decor_bath:toallasblancas[facing=north]"
+    },
+    {
+      "char": "I",
+      "block": "moa_decor_bath:esp_b[facing=east]"
+    },
+    {
+      "char": "J",
+      "block": "moa_decor_bath:toallasnegras[facing=south]"
+    },
+    {
+      "char": "K",
+      "block": "refurbished_furniture:oak_lattice_fence_gate[in_wall=false,powered=false,open=false,facing=north]"
+    },
+    {
+      "char": "L",
+      "block": "refueled:post[post_type=side,facing=west]"
+    },
+    {
+      "char": "M",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "N",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "O",
+      "block": "minecraft:oak_fence[waterlogged=false]"
+    },
+    {
+      "char": "P",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=up]"
+    },
+    {
+      "char": "Q",
+      "block": "moa_decor_bath:toallagriscolg[facing=south]"
+    },
+    {
+      "char": "R",
+      "block": "v_slab_compat:embellishcraft/smooth_marble_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "S",
+      "block": "refurbished_furniture:oak_toilet[facing=west]"
+    },
+    {
+      "char": "T",
+      "block": "embellishcraft:oak_plain_door[half=lower,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "U",
+      "block": "v_slab_compat:embellishcraft/smooth_marble_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "V",
+      "block": "embellishcraft:oak_plain_door[half=upper,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "W",
+      "block": "moa_decor_bath:barradebanohorizontal[facing=south]"
+    },
+    {
+      "char": "X",
+      "block": "cfm:stripped_oak_blinds[open=true,facing=south,extension=false]"
+    },
+    {
+      "char": "Y",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "Z",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "0",
+      "block": "minecraft:cauldron"
+    },
+    {
+      "char": "1",
+      "block": "create:layered_tuff"
+    },
+    {
+      "char": "2",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "3",
+      "block": "createdeco:industrial_iron_mesh_fence[waterlogged=false,up=false]"
+    },
+    {
+      "char": "4",
+      "block": "buildersdelight:industrial_flat_3[waterlogged=false,facing=north,face=floor]"
+    },
+    {
+      "char": "5",
+      "block": "createdeco:industrial_iron_support_wedge[waterlogged=false,facing=north,orientation=3]"
+    },
+    {
+      "char": "6",
+      "block": "embellishcraft:air_duct"
+    },
+    {
+      "char": "7",
+      "block": "createdeco:industrial_iron_support_wedge[waterlogged=false,facing=south,orientation=3]"
+    },
+    {
+      "char": "8",
+      "block": "immersiveengineering:slab_steel_scaffolding_standard[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "9",
+      "block": "immersiveengineering:stairs_steel_scaffolding_standard[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    }
+  ]
+}

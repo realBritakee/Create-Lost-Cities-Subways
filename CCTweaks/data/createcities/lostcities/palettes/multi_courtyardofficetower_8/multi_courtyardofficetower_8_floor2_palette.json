@@ -1,0 +1,61 @@
+{
+  "name": "multi_courtyardofficetower_8_floor2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:gray_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:gray_stained_glass"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:black_stained_glass"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:spruce_planks"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:light_gray_wool"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:gray_wool"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:stripped_spruce_log[axis=y]"
+    },
+    {
+      "char": "j",
+      "block": "quark:white_stool[waterlogged=false,big=false,sat_in=false]"
+    },
+    {
+      "char": "k",
+      "block": "quark:light_gray_stool[waterlogged=false,big=false,sat_in=false]"
+    },
+    {
+      "char": "l",
+      "block": "quark:gray_stool[waterlogged=false,big=false,sat_in=false]"
+    },
+    {
+      "char": "m",
+      "block": "quark:spruce_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:spruce_leaves[waterlogged=false,persistent=true]"
+    }
+  ]
+}

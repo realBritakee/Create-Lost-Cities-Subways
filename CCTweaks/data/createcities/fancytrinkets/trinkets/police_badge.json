@@ -1,0 +1,12 @@
+{
+  "bonustable": "createcities:empty",
+  "description": "item.createcities.police_badge.description",
+  "effects": [
+    {
+      "hidden": false,
+      "id": "createcities:pistol_ammo_loot"
+    }
+  ],
+  "item": "createcities:police_badge",
+  "name": "item.createcities.police_badge"
+}

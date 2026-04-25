@@ -1,0 +1,202 @@
+{
+  "name": "building_officebank_floor3_palette_270",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:smooth_marble_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "d",
+      "block": "create:polished_cut_deepslate"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:birch_planks"
+    },
+    {
+      "char": "f",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "g",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:birch_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:birch_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "j",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "k",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:black_stained_glass"
+    },
+    {
+      "char": "m",
+      "block": "cfm:stripped_spruce_desk_cabinet[type=left,open=false,facing=south]",
+      "loot": "createcities:building_officebank/floor1/stripped_spruce_desk_cabinet"
+    },
+    {
+      "char": "n",
+      "block": "cfm:stripped_spruce_table[waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=north]",
+      "loot": "createcities:building_officebank/floor1/stripped_spruce_desk_cabinet"
+    },
+    {
+      "char": "p",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "q",
+      "block": "interiors:white_floor_chair[waterlogged=false,armrests=both,facing=south,cropped_back=false]"
+    },
+    {
+      "char": "r",
+      "block": "cfm:stripped_spruce_desk[type=right,facing=south]"
+    },
+    {
+      "char": "s",
+      "block": "refurbished_furniture:spruce_chair[facing=south,tucked=false]"
+    },
+    {
+      "char": "t",
+      "block": "cfm:stripped_spruce_desk_cabinet[type=right,open=false,facing=north]",
+      "loot": "createcities:building_officebank/floor1/stripped_spruce_desk_cabinet"
+    },
+    {
+      "char": "u",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "w",
+      "block": "refurbished_furniture:spruce_chair[facing=west,tucked=false]"
+    },
+    {
+      "char": "x",
+      "block": "refurbished_furniture:spruce_chair[facing=north,tucked=false]"
+    },
+    {
+      "char": "y",
+      "block": "cfm:stripped_spruce_desk[type=left,facing=north]"
+    },
+    {
+      "char": "A",
+      "block": "interiors:white_floor_chair[waterlogged=false,armrests=both,facing=west,cropped_back=false]"
+    },
+    {
+      "char": "B",
+      "block": "quark:stripped_spruce_post[waterlogged=false,connect_west=none,connect_up=other_post,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "C",
+      "block": "refurbished_furniture:white_sofa[facing=north,shape=right]"
+    },
+    {
+      "char": "D",
+      "block": "minecraft:birch_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "E",
+      "block": "refurbished_furniture:white_sofa[facing=north,shape=left]"
+    },
+    {
+      "char": "F",
+      "block": "cfm:stripped_spruce_desk[type=right,facing=west]"
+    },
+    {
+      "char": "I",
+      "block": "cfm:stripped_spruce_desk_cabinet[type=left,open=false,facing=west]",
+      "loot": "createcities:building_officebank/floor1/stripped_spruce_desk_cabinet"
+    },
+    {
+      "char": "J",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "K",
+      "block": "refurbished_furniture:computer[powered=false,facing=south]"
+    },
+    {
+      "char": "L",
+      "block": "moa_decor_science:tintero[facing=south]"
+    },
+    {
+      "char": "M",
+      "block": "moa_decor_science:documentos[facing=north]"
+    },
+    {
+      "char": "N",
+      "block": "moa_decor_science:documento[facing=south]"
+    },
+    {
+      "char": "O",
+      "block": "refurbished_furniture:computer[powered=false,facing=north]"
+    },
+    {
+      "char": "P",
+      "block": "moa_decor_science:portapapeles[facing=west]"
+    },
+    {
+      "char": "Q",
+      "block": "moa_decor_science:calculadora[facing=south]"
+    },
+    {
+      "char": "R",
+      "block": "quark:stripped_spruce_post[waterlogged=false,connect_west=none,connect_up=other_post,connect_down=other_post,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "S",
+      "block": "moa_decor_science:documento[facing=east]"
+    },
+    {
+      "char": "T",
+      "block": "refurbished_furniture:computer[powered=false,facing=west]"
+    },
+    {
+      "char": "U",
+      "block": "moa_decor_science:calculadora[facing=east]"
+    },
+    {
+      "char": "V",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=north]",
+      "loot": "createcities:building_officebank/floor1/stripped_spruce_desk_cabinet"
+    },
+    {
+      "char": "W",
+      "block": "minecraft:birch_stairs[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "X",
+      "block": "minecraft:birch_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "Y",
+      "block": "quark:stripped_spruce_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=other_post,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "Z",
+      "block": "minecraft:birch_slab[type=top,waterlogged=false]"
+    }
+  ]
+}

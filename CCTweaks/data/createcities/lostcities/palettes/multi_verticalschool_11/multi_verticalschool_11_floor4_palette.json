@@ -1,0 +1,57 @@
+{
+  "name": "multi_verticalschool_11_floor4_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "vinery:grass_slab[type=bottom,waterlogged=false,snowy=false]"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:smooth_gneiss"
+    },
+    {
+      "char": "d",
+      "block": "another_furniture:jungle_bench[waterlogged=false,back=true,horizontal_2=left,facing=west,horizontal_1=left]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:acacia_fence[waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "another_furniture:jungle_bench[waterlogged=false,back=true,horizontal_2=right,facing=west,horizontal_1=right]"
+    },
+    {
+      "char": "g",
+      "block": "another_furniture:jungle_bench[waterlogged=false,back=true,horizontal_2=right,facing=east,horizontal_1=right]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:jungle_sapling[stage=0]"
+    },
+    {
+      "char": "i",
+      "block": "another_furniture:jungle_bench[waterlogged=false,back=true,horizontal_2=middle,facing=east,horizontal_1=middle]"
+    },
+    {
+      "char": "j",
+      "block": "another_furniture:jungle_bench[waterlogged=false,back=true,horizontal_2=left,facing=east,horizontal_1=left]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:jungle_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "l",
+      "block": "quark:jungle_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "m",
+      "block": "quark:jungle_hedge[waterlogged=false,extend=false]"
+    }
+  ]
+}

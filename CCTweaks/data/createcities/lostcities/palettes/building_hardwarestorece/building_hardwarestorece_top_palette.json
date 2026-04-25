@@ -1,0 +1,57 @@
+{
+  "name": "building_hardwarestorece_top_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:andesite_casing"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:polished_andesite_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "d",
+      "block": "biomesoplenty:smooth_white_sandstone"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:polished_andesite_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "embellishcraft:vent_air_duct[facing=down]"
+    },
+    {
+      "char": "g",
+      "block": "biomesoplenty:smooth_white_sandstone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=north,orientation=2]"
+    },
+    {
+      "char": "i",
+      "block": "create:andesite_scaffolding[waterlogged=false,bottom=false]"
+    },
+    {
+      "char": "j",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=east,orientation=2]"
+    },
+    {
+      "char": "k",
+      "block": "createdeco:andesite_hull[facing=down]"
+    },
+    {
+      "char": "l",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=west,orientation=4]"
+    },
+    {
+      "char": "m",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=south,orientation=4]"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "createcities:advancement_highrise_office"
+    },
+    "title": {
+      "translate": "createcities.advancement.title.multi_filmworkstower"
+    },
+    "description": {
+      "translate": "createcities.advancement.description.multi_filmworkstower"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "multi_filmworkstower": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "createcities:large_building/highrise_office"
+}

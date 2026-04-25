@@ -1,0 +1,85 @@
+{
+  "name": "street_highrise_office_t_shape_adboard_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "buildersdelight:cobblestone_slab_7[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:stone_brick_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "refueled:side[color=white,facing=south]"
+    },
+    {
+      "char": "g",
+      "block": "refueled:side[color=white,facing=north]"
+    },
+    {
+      "char": "h",
+      "block": "buildersdelight:industrial_flat_3[waterlogged=false,facing=north,face=floor]"
+    },
+    {
+      "char": "i",
+      "block": "refueled:side[color=white,facing=west]"
+    },
+    {
+      "char": "j",
+      "block": "refueled:corner[color=white,facing=east]"
+    },
+    {
+      "char": "k",
+      "block": "refueled:corner[color=white,facing=south]"
+    },
+    {
+      "char": "l",
+      "block": "refueled:side[color=white,facing=east]"
+    },
+    {
+      "char": "m",
+      "block": "refueled:side_end[color=white,facing=west]"
+    },
+    {
+      "char": "n",
+      "block": "refueled:side_start[color=white,facing=west]"
+    },
+    {
+      "char": "o",
+      "block": "refueled:corner[color=white,facing=west]"
+    },
+    {
+      "char": "p",
+      "block": "refueled:corner[color=white,facing=north]"
+    },
+    {
+      "char": "q",
+      "block": "refueled:side_corner[color=white,facing=east]"
+    },
+    {
+      "char": "r",
+      "block": "refueled:side_corner[color=white,facing=south]"
+    },
+    {
+      "char": "s",
+      "block": "minecraft:polished_deepslate_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "t",
+      "block": "simplylight:illuminant_panel[waterlogged=false,facing=north]"
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "name": "multi_residentiale_0_floor1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "c",
+      "block": "create:cut_calcite"
+    },
+    {
+      "char": "d",
+      "block": "quark:paper_wall[waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "cfm:dark_oak_hedge[waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "plushie_buddies:plushie_camel[facing=south]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:heavy_weighted_pressure_plate[power=0]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:stone_button[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "i",
+      "block": "refurbished_furniture:light_lightswitch[enabled=false,powered=false,facing=east,face=wall]"
+    },
+    {
+      "char": "j",
+      "block": "create:dark_oak_window_pane[waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "cfm:stripped_dark_oak_cabinet[open=false,facing=south]",
+      "loot": "createcities:multi_residentiale_0/floor1/stripped_dark_oak_cabinet"
+    },
+    {
+      "char": "l",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=east,vertical=middle]"
+    },
+    {
+      "char": "m",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=north,vertical=middle]"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:bricks"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:dark_oak_planks"
+    },
+    {
+      "char": "q",
+      "block": "embellishcraft:white_steel_door[half=upper,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "s",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=bottom,facing=east,shape=inner_left]"
+    },
+    {
+      "char": "t",
+      "block": "refurbished_furniture:dark_lightswitch[enabled=true,powered=false,facing=south,face=wall]"
+    },
+    {
+      "char": "u",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=bottom,facing=west,shape=inner_right]"
+    },
+    {
+      "char": "w",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "x",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "y",
+      "block": "minecraft:soul_lantern[waterlogged=false,hanging=false]"
+    },
+    {
+      "char": "A",
+      "block": "minecraft:dark_oak_trapdoor[waterlogged=false,half=top,powered=false,open=false,facing=east]"
+    },
+    {
+      "char": "B",
+      "block": "minecraft:dark_oak_trapdoor[waterlogged=false,half=top,powered=false,open=false,facing=west]"
+    },
+    {
+      "char": "C",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=east,vertical=top]"
+    },
+    {
+      "char": "D",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=north,vertical=top]"
+    },
+    {
+      "char": "E",
+      "block": "refurbished_furniture:dark_ceiling_light[powered=false,facing=north,face=ceiling]"
+    },
+    {
+      "char": "F",
+      "block": "farmersdelight:dark_oak_cabinet[open=false,facing=east]"
+    },
+    {
+      "char": "I",
+      "block": "refurbished_furniture:dark_ceiling_light[powered=false,facing=east,face=ceiling]"
+    },
+    {
+      "char": "J",
+      "block": "create:cuckoo_clock[facing=west]"
+    }
+  ]
+}

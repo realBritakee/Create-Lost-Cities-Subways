@@ -1,0 +1,290 @@
+{
+  "name": "building_office1a_floor3_palette_270",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "c",
+      "block": "immersiveengineering:hempcrete_pillar"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:stone_slab[type=double,waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:black_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:spruce_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:spruce_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:spruce_planks"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:smooth_quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:gray_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "refurbished_furniture:spruce_drawer[left=false,open=false,right=true,facing=north]",
+      "loot": "createcities:building_office1a/floor3/spruce_drawer"
+    },
+    {
+      "char": "l",
+      "block": "interiors:kelp_floor_chair[waterlogged=false,armrests=both,facing=west,cropped_back=false]"
+    },
+    {
+      "char": "m",
+      "block": "refurbished_furniture:spruce_desk[left=true,right=true,facing=north]"
+    },
+    {
+      "char": "n",
+      "block": "refurbished_furniture:spruce_table[west=false,east=true,south=true,north=false]"
+    },
+    {
+      "char": "o",
+      "block": "refurbished_furniture:spruce_table[west=true,east=true,south=true,north=false]"
+    },
+    {
+      "char": "p",
+      "block": "refurbished_furniture:spruce_table[west=true,east=false,south=true,north=false]"
+    },
+    {
+      "char": "q",
+      "block": "interiors:brown_chair[waterlogged=false,armrests=both,facing=west,cropped_back=false]"
+    },
+    {
+      "char": "r",
+      "block": "refurbished_furniture:spruce_table[west=false,east=true,south=false,north=true]"
+    },
+    {
+      "char": "s",
+      "block": "refurbished_furniture:spruce_table[west=true,east=true,south=false,north=true]"
+    },
+    {
+      "char": "t",
+      "block": "refurbished_furniture:spruce_table[west=true,east=false,south=false,north=true]"
+    },
+    {
+      "char": "u",
+      "block": "refurbished_furniture:spruce_drawer[left=true,open=false,right=false,facing=north]",
+      "loot": "createcities:building_office1a/floor3/spruce_drawer"
+    },
+    {
+      "char": "w",
+      "block": "interiors:kelp_floor_chair[waterlogged=false,armrests=both,facing=east,cropped_back=false]"
+    },
+    {
+      "char": "x",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=west]",
+      "loot": "createcities:building_office1a/floor3/spruce_drawer"
+    },
+    {
+      "char": "y",
+      "block": "minecraft:stripped_spruce_log[axis=y]"
+    },
+    {
+      "char": "A",
+      "block": "minecraft:dark_oak_door[half=lower,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "B",
+      "block": "minecraft:dark_oak_door[half=lower,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "C",
+      "block": "cfm:stripped_spruce_table[waterlogged=false]"
+    },
+    {
+      "char": "D",
+      "block": "minecraft:spruce_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "E",
+      "block": "refurbished_furniture:brown_sofa[facing=north,shape=right]"
+    },
+    {
+      "char": "F",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "I",
+      "block": "embellishcraft:steel_door[half=lower,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "J",
+      "block": "refurbished_furniture:brown_sofa[facing=north,shape=left]"
+    },
+    {
+      "char": "K",
+      "block": "embellishcraft:spruce_plain_door[half=lower,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "L",
+      "block": "quark:spruce_bookshelf"
+    },
+    {
+      "char": "M",
+      "block": "refurbished_furniture:spruce_toilet[facing=west]"
+    },
+    {
+      "char": "N",
+      "block": "bakery:wall_cabinet[open=false,facing=east]",
+      "loot": "createcities:building_office1a/floor3/wall_cabinet"
+    },
+    {
+      "char": "O",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=left,facing=south,vertical=bottom]"
+    },
+    {
+      "char": "P",
+      "block": "create:display_board[waterlogged=false,up=true,facing=south,down=false]"
+    },
+    {
+      "char": "Q",
+      "block": "minecraft:heavy_weighted_pressure_plate[power=0]"
+    },
+    {
+      "char": "R",
+      "block": "moa_decor_science:documento[facing=south]"
+    },
+    {
+      "char": "S",
+      "block": "moa_decor_science:documento[facing=west]"
+    },
+    {
+      "char": "T",
+      "block": "moa_decor_science:documentos[facing=west]"
+    },
+    {
+      "char": "U",
+      "block": "moa_decor_science:portapapeles[facing=west]"
+    },
+    {
+      "char": "V",
+      "block": "quark:spruce_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "W",
+      "block": "minecraft:dark_oak_door[half=upper,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "X",
+      "block": "minecraft:dark_oak_door[half=upper,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "Y",
+      "block": "moa_decor_science:librosapilados[facing=west]"
+    },
+    {
+      "char": "Z",
+      "block": "embellishcraft:steel_door[half=upper,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "0",
+      "block": "embellishcraft:spruce_plain_door[half=upper,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "1",
+      "block": "moa_decor_bath:lavabo[facing=east]"
+    },
+    {
+      "char": "2",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=left,facing=south,vertical=middle]"
+    },
+    {
+      "char": "3",
+      "block": "embellishcraft:polished_marble"
+    },
+    {
+      "char": "4",
+      "block": "create:display_board[waterlogged=false,up=false,facing=south,down=true]"
+    },
+    {
+      "char": "5",
+      "block": "quark:spruce_hedge[waterlogged=false,extend=true]"
+    },
+    {
+      "char": "6",
+      "block": "minecraft:stone_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "7",
+      "block": "minecraft:spruce_stairs[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "8",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=right,facing=south,vertical=bottom]"
+    },
+    {
+      "char": "9",
+      "block": "moa_decor_bath:esp_b[facing=east]"
+    },
+    {
+      "char": "#",
+      "block": "minecraft:spruce_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "$",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "%",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=right,facing=south,vertical=top]"
+    },
+    {
+      "char": "^",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=left,facing=south,vertical=top]"
+    },
+    {
+      "char": "&",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=north]",
+      "loot": "createcities:building_office1a/floor3/spruce_drawer"
+    },
+    {
+      "char": "*",
+      "block": "minecraft:polished_andesite_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "(",
+      "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": ")",
+      "block": "simplylight:illuminant_slab[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "+",
+      "block": "minecraft:spruce_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "-",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "char": "[",
+      "block": "minecraft:stripped_spruce_log[axis=z]"
+    },
+    {
+      "char": "]",
+      "block": "create:polished_cut_deepslate_slab[type=top,waterlogged=false]"
+    }
+  ]
+}

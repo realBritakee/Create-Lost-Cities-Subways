@@ -1,0 +1,92 @@
+{
+  "name": "multi_verticalschool_11_floor10_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:smooth_gneiss"
+    },
+    {
+      "char": "c",
+      "block": "createdeco:andesite_catwalk_railing[waterlogged=false,west=false,east=false,south=true,north=false]"
+    },
+    {
+      "char": "d",
+      "block": "quark:polished_tuff"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:smooth_quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "simplylight:illuminant_slab[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "i",
+      "block": "buildersdelight:industrial_8"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:white_concrete"
+    },
+    {
+      "char": "k",
+      "block": "embellishcraft:gneiss_bricks"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:smooth_quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "m",
+      "block": "embellishcraft:gray_couch[waterlogged=false,right_end=false,facing=north,shape=straight,left_end=true]"
+    },
+    {
+      "char": "n",
+      "block": "embellishcraft:gray_couch[waterlogged=false,right_end=true,facing=north,shape=straight,left_end=false]"
+    },
+    {
+      "char": "o",
+      "block": "embellishcraft:orange_couch[waterlogged=false,right_end=false,facing=north,shape=straight,left_end=true]"
+    },
+    {
+      "char": "p",
+      "block": "embellishcraft:orange_couch[waterlogged=false,right_end=false,facing=north,shape=straight,left_end=false]"
+    },
+    {
+      "char": "q",
+      "block": "embellishcraft:orange_couch[waterlogged=false,right_end=true,facing=north,shape=straight,left_end=false]"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:chiseled_quartz_block"
+    },
+    {
+      "char": "s",
+      "block": "minecraft:white_stained_glass"
+    },
+    {
+      "char": "t",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=up]"
+    },
+    {
+      "char": "u",
+      "block": "minecraft:decorated_pot[waterlogged=false,cracked=false,facing=south]",
+      "tag": {
+        "id": "minecraft:decorated_pot"
+      }
+    }
+  ]
+}

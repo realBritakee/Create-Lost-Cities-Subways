@@ -1,0 +1,12 @@
+{
+  "bonustable": "createcities:empty",
+  "description": "item.createcities.miner_badge.description",
+  "effects": [
+    {
+      "hidden": false,
+      "id": "createcities:miner_loot"
+    }
+  ],
+  "item": "createcities:miner_badge",
+  "name": "item.createcities.miner_badge"
+}

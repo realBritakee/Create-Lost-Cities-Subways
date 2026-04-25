@@ -1,0 +1,200 @@
+{
+  "name": "multi_casino_8_base6_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:stone_slab[type=double,waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:quartz_pillar[axis=y]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:polished_diorite"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:blue_wool"
+    },
+    {
+      "char": "h",
+      "block": "immersiveengineering:concrete_pillar"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:dark_oak_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "j",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "k",
+      "block": "refurbished_furniture:dark_oak_chair[facing=north,tucked=false]"
+    },
+    {
+      "char": "l",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=right,facing=west,vertical=bottom]"
+    },
+    {
+      "char": "m",
+      "block": "refurbished_furniture:dark_oak_kitchen_drawer[open=false,facing=south]",
+      "loot": "createcities:multi_casino_8/base6/dark_oak_storage_cabinet"
+    },
+    {
+      "char": "n",
+      "block": "buildersdelight:dark_oak_chair_2"
+    },
+    {
+      "char": "o",
+      "block": "zombie_extreme:vending_machine[facing=south]"
+    },
+    {
+      "char": "p",
+      "block": "embellishcraft:dark_oak_terrace_table[waterlogged=false]"
+    },
+    {
+      "char": "q",
+      "block": "bakery:wall_display[type=right,facing=south]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [],
+        "size": 6
+      }
+    },
+    {
+      "char": "r",
+      "block": "bakery:wall_display[type=middle,facing=south]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [],
+        "size": 6
+      }
+    },
+    {
+      "char": "s",
+      "block": "minecraft:gray_wool"
+    },
+    {
+      "char": "t",
+      "block": "minecraft:black_wool"
+    },
+    {
+      "char": "u",
+      "block": "minecraft:red_wool"
+    },
+    {
+      "char": "w",
+      "block": "create:brass_block"
+    },
+    {
+      "char": "x",
+      "block": "refurbished_furniture:dark_oak_chair[facing=south,tucked=false]"
+    },
+    {
+      "char": "y",
+      "block": "redeco:dark_oak_stool[waterlogged=false,upholstery=white,facing=south]"
+    },
+    {
+      "char": "A",
+      "block": "refurbished_furniture:dark_oak_chair[facing=west,tucked=false]"
+    },
+    {
+      "char": "B",
+      "block": "refurbished_furniture:dark_oak_chair[facing=east,tucked=false]"
+    },
+    {
+      "char": "C",
+      "block": "create:vertical_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "D",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=right,facing=west,vertical=middle]"
+    },
+    {
+      "char": "E",
+      "block": "vinery:cherry_wine[facing=south,fake_model=true]",
+      "tag": {
+        "id": "vinery:storage",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "vinery:cherry_wine",
+            "tag": {},
+            "Count": 1
+          }
+        ],
+        "size": 3
+      }
+    },
+    {
+      "char": "F",
+      "block": "vinery:villagers_fright[facing=south,fake_model=true]"
+    },
+    {
+      "char": "I",
+      "block": "vinery:cherry_wine[facing=north,fake_model=true]",
+      "tag": {
+        "id": "vinery:storage",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "vinery:cherry_wine",
+            "tag": {},
+            "Count": 1
+          },
+          {
+            "Slot": 1,
+            "id": "vinery:cherry_wine",
+            "tag": {},
+            "Count": 1
+          }
+        ],
+        "size": 3
+      }
+    },
+    {
+      "char": "J",
+      "block": "minecraft:green_candle[waterlogged=false,candles=3,lit=false]"
+    },
+    {
+      "char": "K",
+      "block": "create:large_cogwheel[waterlogged=false,axis=y]"
+    },
+    {
+      "char": "L",
+      "block": "minecraft:blue_candle[waterlogged=false,candles=4,lit=false]"
+    },
+    {
+      "char": "M",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=right,facing=west,vertical=top]"
+    },
+    {
+      "char": "N",
+      "block": "refurbished_furniture:dark_oak_storage_cabinet[open=false,hinge=right,facing=south]",
+      "loot": "createcities:multi_casino_8/base6/dark_oak_storage_cabinet"
+    },
+    {
+      "char": "O",
+      "block": "refurbished_furniture:dark_oak_storage_cabinet[open=false,hinge=left,facing=south]",
+      "loot": "createcities:multi_casino_8/base6/dark_oak_storage_cabinet"
+    },
+    {
+      "char": "P",
+      "block": "buildersdelight:chain_1[waterlogged=false,axis=y]"
+    }
+  ]
+}

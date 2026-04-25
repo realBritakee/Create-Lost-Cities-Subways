@@ -1,0 +1,97 @@
+{
+  "name": "multi_filmworkstower_7_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "quark:smooth_stone_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:lime_concrete"
+    },
+    {
+      "char": "c",
+      "block": "immersiveengineering:hempcrete"
+    },
+    {
+      "char": "d",
+      "block": "createdeco:andesite_support[waterlogged=false,facing=up]"
+    },
+    {
+      "char": "e",
+      "block": "createdeco:industrial_iron_support[waterlogged=false,facing=up]"
+    },
+    {
+      "char": "f",
+      "block": "quark:polished_andesite_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "i",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=north,orientation=1]"
+    },
+    {
+      "char": "j",
+      "block": "v_slab_compat:immersiveengineering/hempcrete_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=west,orientation=1]"
+    },
+    {
+      "char": "l",
+      "block": "createdeco:industrial_iron_catwalk[waterlogged=false,bottom=false]"
+    },
+    {
+      "char": "m",
+      "block": "createdeco:andesite_support[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "n",
+      "block": "createdeco:andesite_support[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "o",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=west,orientation=3]"
+    },
+    {
+      "char": "p",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=east,orientation=3]"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "r",
+      "block": "biomesoplenty:stripped_hellbark_log[axis=z]"
+    },
+    {
+      "char": "s",
+      "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "t",
+      "block": "buildersdelight:industrial_flat_5[waterlogged=false,facing=east,face=ceiling]"
+    },
+    {
+      "char": "u",
+      "block": "minecraft:dark_oak_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "w",
+      "block": "immersiveengineering:steel_scaffolding_standard[waterlogged=false]"
+    },
+    {
+      "char": "x",
+      "block": "createdeco:andesite_support[waterlogged=false,facing=down]"
+    }
+  ]
+}

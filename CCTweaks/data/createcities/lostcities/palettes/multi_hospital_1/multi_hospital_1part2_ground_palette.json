@@ -1,0 +1,25 @@
+{
+  "name": "multi_hospital_1part2_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:vertical_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "quark:limestone_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "c",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:steel_wall_ladder[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "e",
+      "block": "quark:black_framed_glass_pane[waterlogged=false]"
+    }
+  ]
+}

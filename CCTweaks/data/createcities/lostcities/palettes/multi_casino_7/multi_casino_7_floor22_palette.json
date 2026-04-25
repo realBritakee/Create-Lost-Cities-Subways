@@ -1,0 +1,231 @@
+{
+  "name": "multi_casino_7_floor22_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "buildersdelight:dark_oak_planks_3"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:brown_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "buildersdelight:dark_oak_glass_pane_8[waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "create:cut_limestone"
+    },
+    {
+      "char": "e",
+      "block": "quark:calcite_bricks"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:quartz_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:quartz_stairs[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "i",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=south,vertical=bottom]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "immersiveengineering:concrete_pillar"
+    },
+    {
+      "char": "l",
+      "block": "bakery:bun_block[stack=1,facing=south]"
+    },
+    {
+      "char": "m",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=west]",
+      "loot": "createcities:multi_casino_7/floor22/dark_oak_drawer"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:brown_stained_glass"
+    },
+    {
+      "char": "o",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=false,facing=north]"
+    },
+    {
+      "char": "p",
+      "block": "bakery:jar[stack=2,facing=west]"
+    },
+    {
+      "char": "q",
+      "block": "refurbished_furniture:recycle_bin[open=false,facing=east]"
+    },
+    {
+      "char": "r",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=south]"
+    },
+    {
+      "char": "s",
+      "block": "createdeco:locked_andesite_door[half=lower,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "t",
+      "block": "quark:polished_calcite_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "u",
+      "block": "immersiveengineering:concrete_chiseled"
+    },
+    {
+      "char": "w",
+      "block": "moa_decor_bath:lrobleoscsc[facing=west]"
+    },
+    {
+      "char": "x",
+      "block": "moa_decor_bath:destapador[facing=north]"
+    },
+    {
+      "char": "y",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=west,vertical=single]"
+    },
+    {
+      "char": "A",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=south,vertical=top]"
+    },
+    {
+      "char": "B",
+      "block": "refurbished_furniture:light_gray_toilet[facing=west]"
+    },
+    {
+      "char": "C",
+      "block": "moa_decor_bath:toallablancacolg[facing=west]"
+    },
+    {
+      "char": "D",
+      "block": "minecraft:quartz_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "E",
+      "block": "minecraft:quartz_stairs[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "F",
+      "block": "moa_decor_bath:portapapelhigienico[facing=east]"
+    },
+    {
+      "char": "I",
+      "block": "another_furniture:dark_oak_drawer[open=false,facing=west]",
+      "loot": "createcities:multi_casino_7/floor22/dark_oak_drawer"
+    },
+    {
+      "char": "J",
+      "block": "createdeco:locked_andesite_door[half=upper,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "K",
+      "block": "quark:dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "L",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=north,vertical=bottom]"
+    },
+    {
+      "char": "M",
+      "block": "minecraft:quartz_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "N",
+      "block": "moa_decor_bath:toallasblancas[facing=west]"
+    },
+    {
+      "char": "O",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=top,powered=false,open=false,facing=north]"
+    },
+    {
+      "char": "P",
+      "block": "quark:polished_calcite_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "Q",
+      "block": "moa_decor_bath:esp_cizq[facing=west]"
+    },
+    {
+      "char": "R",
+      "block": "moa_decor_bath:esp_cder[facing=west]"
+    },
+    {
+      "char": "S",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=north,vertical=top]"
+    },
+    {
+      "char": "T",
+      "block": "minecraft:quartz_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "U",
+      "block": "another_furniture:dark_oak_shelf[waterlogged=false,facing=west,horizontal=single]",
+      "tag": {
+        "id": "another_furniture:shelf",
+        "Items": []
+      }
+    },
+    {
+      "char": "V",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=west,vertical=bottom]"
+    },
+    {
+      "char": "W",
+      "block": "minecraft:quartz_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "X",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "char": "Y",
+      "block": "quark:polished_calcite_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "Z",
+      "block": "quark:polished_calcite"
+    },
+    {
+      "char": "0",
+      "block": "embellishcraft:air_duct"
+    },
+    {
+      "char": "1",
+      "block": "embellishcraft:vent_air_duct[facing=south]"
+    },
+    {
+      "char": "2",
+      "block": "create:polished_cut_deepslate_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "3",
+      "block": "minecraft:polished_andesite_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "4",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "5",
+      "block": "minecraft:quartz_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "6",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=west,vertical=top]"
+    }
+  ]
+}

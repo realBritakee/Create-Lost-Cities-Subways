@@ -1,0 +1,145 @@
+{
+  "name": "multi_courtyardofficetower_2_floor15_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:birch_planks"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:polished_basalt"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:gray_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:gray_stained_glass"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:black_stained_glass"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:stripped_spruce_log[axis=y]"
+    },
+    {
+      "char": "i",
+      "block": "cfm:stripped_spruce_table[waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "buildersdelight:spruce_planks_3"
+    },
+    {
+      "char": "k",
+      "block": "refurbished_furniture:spruce_drawer[left=true,open=false,right=false,facing=north]",
+      "loot": "createcities:multi_courtyardofficetower_2/floor15/spruce_drawer"
+    },
+    {
+      "char": "l",
+      "block": "refurbished_furniture:spruce_drawer[left=true,open=false,right=true,facing=north]",
+      "loot": "createcities:multi_courtyardofficetower_2/floor15/spruce_drawer"
+    },
+    {
+      "char": "m",
+      "block": "refurbished_furniture:spruce_drawer[left=false,open=false,right=true,facing=north]",
+      "loot": "createcities:multi_courtyardofficetower_2/floor15/spruce_drawer"
+    },
+    {
+      "char": "n",
+      "block": "refurbished_furniture:spruce_drawer[left=true,open=false,right=false,facing=east]",
+      "loot": "createcities:multi_courtyardofficetower_2/floor15/spruce_drawer"
+    },
+    {
+      "char": "o",
+      "block": "interiors:kelp_chair[waterlogged=false,armrests=both,facing=east,cropped_back=false]"
+    },
+    {
+      "char": "p",
+      "block": "refurbished_furniture:spruce_desk[left=true,right=true,facing=east]"
+    },
+    {
+      "char": "q",
+      "block": "refurbished_furniture:spruce_chair[facing=east,tucked=false]"
+    },
+    {
+      "char": "r",
+      "block": "refurbished_furniture:spruce_drawer[left=false,open=false,right=true,facing=south]",
+      "loot": "createcities:multi_courtyardofficetower_2/floor15/spruce_drawer"
+    },
+    {
+      "char": "s",
+      "block": "refurbished_furniture:spruce_drawer[left=true,open=false,right=false,facing=south]",
+      "loot": "createcities:multi_courtyardofficetower_2/floor15/spruce_drawer"
+    },
+    {
+      "char": "t",
+      "block": "refurbished_furniture:spruce_desk[left=false,right=true,facing=east]"
+    },
+    {
+      "char": "u",
+      "block": "quark:spruce_bookshelf"
+    },
+    {
+      "char": "w",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=south]",
+      "loot": "createcities:multi_courtyardofficetower_2/floor15/lootr_chest"
+    },
+    {
+      "char": "x",
+      "block": "apocalypsenow:safe[facing=south]",
+      "loot": "createcities:multi_courtyardofficetower_2/floor15/safe"
+    },
+    {
+      "char": "y",
+      "block": "moa_decor_science:librosapilados[facing=south]"
+    },
+    {
+      "char": "A",
+      "block": "moa_decor_science:tintero[facing=east]"
+    },
+    {
+      "char": "B",
+      "block": "moa_decor_science:documento[facing=east]"
+    },
+    {
+      "char": "C",
+      "block": "moa_decor_science:documentos[facing=west]"
+    },
+    {
+      "char": "D",
+      "block": "refinedstorage:portable_grid[direction=north,disk_state=none,active=false]"
+    },
+    {
+      "char": "E",
+      "block": "moa_decor_science:documentos[facing=north]"
+    },
+    {
+      "char": "F",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=0,facing=south,x_offset=0]",
+      "tag": {
+        "id": "fastpaintings:painting",
+        "variant": "minecraft:aztec"
+      }
+    },
+    {
+      "char": "I",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "J",
+      "block": "simplylight:illuminant_slab[waterlogged=false,facing=down]"
+    }
+  ]
+}

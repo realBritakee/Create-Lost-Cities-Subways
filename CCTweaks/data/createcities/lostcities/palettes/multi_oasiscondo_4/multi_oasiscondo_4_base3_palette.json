@@ -1,0 +1,21 @@
+{
+  "name": "multi_oasiscondo_4_base3_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "immersiveengineering:hempcrete_pillar"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:stone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "immersiveengineering:hempcrete"
+    },
+    {
+      "char": "d",
+      "block": "immersiveengineering:hempcrete_chiseled"
+    }
+  ]
+}

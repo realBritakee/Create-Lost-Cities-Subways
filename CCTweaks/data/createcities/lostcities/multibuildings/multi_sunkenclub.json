@@ -1,0 +1,21 @@
+{
+  "dimx": 3,
+  "dimz": 3,
+  "buildings": [
+    [
+      "createcities:multi_sunkenclub/multi_sunkenclub_0",
+      "createcities:multi_sunkenclub/multi_sunkenclub_1",
+      "createcities:multi_sunkenclub/multi_sunkenclub_2"
+    ],
+    [
+      "createcities:multi_sunkenclub/multi_sunkenclub_3",
+      "createcities:multi_sunkenclub/multi_sunkenclub_4",
+      "createcities:multi_sunkenclub/multi_sunkenclub_5"
+    ],
+    [
+      "createcities:multi_sunkenclub/multi_sunkenclub_6",
+      "createcities:multi_sunkenclub/multi_sunkenclub_7",
+      "createcities:multi_sunkenclub/multi_sunkenclub_8"
+    ]
+  ]
+}

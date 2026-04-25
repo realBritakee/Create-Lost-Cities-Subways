@@ -1,0 +1,106 @@
+{
+  "name": "multi_verticalschool_18_floor11_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:white_stained_glass"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:white_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "moa_decor_art:lienzo[facing=east]"
+    },
+    {
+      "char": "d",
+      "block": "moa_decor_art:lienzo[facing=west]"
+    },
+    {
+      "char": "e",
+      "block": "moa_decor_bath:barradebanovertical[facing=west]"
+    },
+    {
+      "char": "f",
+      "block": "moa_decor_bath:barradebanovertical[facing=east]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:smooth_quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "create:andesite_bars[waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:white_concrete"
+    },
+    {
+      "char": "j",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:illuminant_block_on[on=false]"
+        },
+        {
+          "random": 42,
+          "block": "simplylight:illuminant_block_on[on=true]"
+        }
+      ]
+    },
+    {
+      "char": "k",
+      "block": "embellishcraft:polished_basalt"
+    },
+    {
+      "char": "l",
+      "block": "buildersdelight:industrial_8"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:polished_andesite_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:end_rod[facing=down]"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:dirt_path"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "s",
+      "block": "create:cut_granite"
+    },
+    {
+      "char": "t",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "u",
+      "block": "minecraft:smooth_quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "w",
+      "block": "minecraft:polished_andesite_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "x",
+      "block": "minecraft:sand"
+    }
+  ]
+}

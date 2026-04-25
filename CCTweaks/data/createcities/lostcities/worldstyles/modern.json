@@ -1,0 +1,320 @@
+{
+  "outsidestyle": "outside",
+  "settings": {
+    "railwayavoidance": "block_railway",
+    "railpartheight6": 2
+  },
+  "multisettings": {
+    "areasize": 7,
+    "minimum": 0,
+    "maximum": 2,
+    "correctstylefactor": 0.5,
+    "attempts": 10
+  },
+  "scattered": {
+    "areasize": 7,
+    "chance": 0.8,
+    "weightnone": 20,
+    "list": [
+      {
+        "name": "createcities:scattered_cabin_1",
+        "weight": 15,
+        "maxheightdiff": 3,
+        "biomes": {
+          "excluding": [
+            "#minecraft:is_ocean",
+            "#minecraft:is_river",
+            "#minecraft:is_beach",
+            "#minecraft:is_badlands",
+            "#createcities:scattered_blacklist"
+          ]
+        }
+      },
+      {
+        "name": "createcities:scattered_cabin_2",
+        "weight": 15,
+        "maxheightdiff": 3,
+        "biomes": {
+          "excluding": [
+            "#minecraft:is_ocean",
+            "#minecraft:is_river",
+            "#minecraft:is_beach",
+            "#minecraft:is_badlands",
+            "#createcities:scattered_blacklist"
+          ]
+        }
+      },
+      {
+        "name": "createcities:scattered_cabin_3",
+        "weight": 15,
+        "maxheightdiff": 3,
+        "biomes": {
+          "excluding": [
+            "#minecraft:is_ocean",
+            "#minecraft:is_river",
+            "#minecraft:is_beach",
+            "#minecraft:is_badlands",
+            "#createcities:scattered_blacklist"
+          ]
+        }
+      },
+      {
+        "name": "createcities:scattered_foodtruck_1",
+        "weight": 15,
+        "maxheightdiff": 3,
+        "biomes": {
+          "excluding": [
+            "#minecraft:is_ocean",
+            "#minecraft:is_river",
+            "#minecraft:is_beach",
+            "#minecraft:is_badlands",
+            "#createcities:scattered_blacklist"
+          ]
+        }
+      },
+      {
+        "name": "createcities:scattered_treehouse_1",
+        "weight": 15,
+        "maxheightdiff": 3,
+        "biomes": {
+          "excluding": [
+            "#minecraft:is_ocean",
+            "#minecraft:is_river",
+            "#minecraft:is_beach",
+            "#minecraft:is_badlands",
+            "#createcities:scattered_blacklist"
+          ]
+        }
+      },
+      {
+        "name": "createcities:scattered_hideout_1",
+        "weight": 15,
+        "maxheightdiff": 2,
+        "biomes": {
+          "excluding": [
+            "#minecraft:is_ocean",
+            "#minecraft:is_river",
+            "#minecraft:is_beach",
+            "#minecraft:is_badlands",
+            "#createcities:scattered_blacklist"
+          ]
+        }
+      },
+      {
+        "name": "createcities:villager_1",
+        "weight": 5,
+        "maxheightdiff": 2,
+        "biomes": {
+          "excluding": [
+            "#minecraft:is_ocean",
+            "#minecraft:is_river",
+            "#minecraft:is_beach",
+            "#minecraft:is_badlands",
+            "#createcities:scattered_blacklist"
+          ]
+        }
+      },
+      {
+        "name": "createcities:multi_cabin1",
+        "weight": 25,
+        "maxheightdiff": 2,
+        "biomes": {
+          "excluding": [
+            "#minecraft:is_ocean",
+            "#minecraft:is_river",
+            "#minecraft:is_beach",
+            "#minecraft:is_badlands",
+            "#createcities:scattered_blacklist"
+          ]
+        }
+      },
+      {
+        "name": "createcities:multi_cabin2",
+        "weight": 25,
+        "maxheightdiff": 2,
+        "biomes": {
+          "excluding": [
+            "#minecraft:is_ocean",
+            "#minecraft:is_river",
+            "#minecraft:is_beach",
+            "#minecraft:is_badlands",
+            "#createcities:scattered_blacklist"
+          ]
+        }
+      },
+      {
+        "name": "createcities:multi_cabin3",
+        "weight": 25,
+        "maxheightdiff": 2,
+        "biomes": {
+          "excluding": [
+            "#minecraft:is_ocean",
+            "#minecraft:is_river",
+            "#minecraft:is_beach",
+            "#minecraft:is_badlands",
+            "#createcities:scattered_blacklist"
+          ]
+        }
+      },
+      {
+        "name": "createcities:multi_farmhouse1",
+        "weight": 15,
+        "maxheightdiff": 5,
+        "biomes": {
+          "excluding": [
+            "#minecraft:is_ocean",
+            "#minecraft:is_river",
+            "#minecraft:is_beach",
+            "#minecraft:is_badlands",
+            "#createcities:scattered_blacklist"
+          ]
+        }
+      },
+      {
+        "name": "createcities:multi_campsite1",
+        "weight": 15,
+        "maxheightdiff": 5,
+        "biomes": {
+          "excluding": [
+            "#minecraft:is_ocean",
+            "#minecraft:is_river",
+            "#minecraft:is_beach",
+            "#minecraft:is_badlands",
+            "#createcities:scattered_blacklist"
+          ]
+        }
+      },
+      {
+        "name": "createcities:multi_planecrash1",
+        "weight": 10,
+        "maxheightdiff": 2,
+        "biomes": {
+          "if_any": [
+            "#minecraft:is_ocean"
+          ]
+        }
+      }
+    ]
+  },
+  "citybiomemultipliers": [
+    {
+      "multiplier": 0.0,
+      "biomes": {
+        "excluding": [
+          "#createcities:suburb_residential",
+          "#createcities:highrise_office",
+          "#createcities:highrise_hotel",
+          "#createcities:highrise_residential",
+          "#createcities:retail_district",
+          "#createcities:wasteland"
+        ]
+      }
+    },
+    {
+      "multiplier": 10.0,
+      "biomes": {
+        "if_any": [
+          "biomesoplenty:wasteland"
+        ]
+      }
+    }
+  ],
+  "citystyles": [
+    {
+      "factor": 99999.0,
+      "citystyle": "createcities:suburb_residential",
+      "biomes": {
+        "if_any": [
+          "#createcities:suburb_residential"
+        ]
+      }
+    },
+    {
+      "factor": 99999.0,
+      "citystyle": "createcities:highrise_office",
+      "biomes": {
+        "if_any": [
+          "#createcities:highrise_office"
+        ]
+      }
+    },
+    {
+      "factor": 99999.0,
+      "citystyle": "createcities:highrise_hotel",
+      "biomes": {
+        "if_any": [
+          "#createcities:highrise_hotel"
+        ]
+      }
+    },
+    {
+      "factor": 99999.0,
+      "citystyle": "createcities:highrise_residential",
+      "biomes": {
+        "if_any": [
+          "#createcities:highrise_residential"
+        ]
+      }
+    },
+    {
+      "factor": 99999.0,
+      "citystyle": "createcities:retail_district",
+      "biomes": {
+        "if_any": [
+          "#createcities:retail_district"
+        ]
+      }
+    },
+    {
+      "factor": 1.0,
+      "citystyle": "createcities:dummycity",
+      "biomes": {}
+    }
+  ],
+  "parts": {
+    "highways": {
+      "bridge": [
+        "createcities:highway_bridge",
+        "createcities:highway_bridge",
+        "createcities:highway_bridge",
+        "createcities:highway_bridge",
+        "createcities:highway_bridge",
+        "createcities:highway_bridge",
+        "createcities:highway_bridge",
+        "createcities:highway_bridge",
+        "createcities:highway_bridge",
+        "createcities:highway_bridge",
+        "createcities:highway_bridge_adboard",
+        "createcities:highway_bridge_sideblock",
+        "createcities:highway_bridge_crash"
+      ],
+      "bridge_bi": [
+        "createcities:highway_bridge_bi"
+      ],
+      "tunnel": [
+        "createcities:highway_tunnel"
+      ],
+      "tunnel_bi": [
+        "createcities:highway_tunnel_bi"
+      ],
+      "open": [
+        "createcities:highway_open",
+        "createcities:highway_open",
+        "createcities:highway_open",
+        "createcities:highway_open",
+        "createcities:highway_open",
+        "createcities:highway_open",
+        "createcities:highway_open",
+        "createcities:highway_open_middlelight",
+        "createcities:highway_open_middlelight",
+        "createcities:highway_open_middlelight",
+        "createcities:highway_open_crossroad",
+        "createcities:highway_open_crossroad",
+        "createcities:highway_open_car"
+      ],
+      "open_bi": [
+        "createcities:highway_open_bi"
+      ]
+    }
+  }
+}

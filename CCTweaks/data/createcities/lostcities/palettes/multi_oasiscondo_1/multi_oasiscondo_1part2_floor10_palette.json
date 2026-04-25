@@ -1,0 +1,13 @@
+{
+  "name": "multi_oasiscondo_1part2_floor10_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "quark:spruce_leaf_carpet"
+    },
+    {
+      "char": "b",
+      "block": "redeco:gray_fluffy_carpet[waterlogged=false]"
+    }
+  ]
+}

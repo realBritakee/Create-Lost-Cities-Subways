@@ -1,0 +1,73 @@
+{
+  "name": "multi_terraceplaza_26_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "buildersdelight:dark_oak_planks_6"
+    },
+    {
+      "char": "b",
+      "block": "biomesoplenty:smooth_white_sandstone_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "c",
+      "block": "v_slab_compat:biomesoplenty/smooth_white_sandstone_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "biomesoplenty:smooth_white_sandstone_stairs[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "e",
+      "block": "biomesoplenty:smooth_white_sandstone_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "f",
+      "block": "create:limestone_pillar[axis=y]"
+    },
+    {
+      "char": "g",
+      "block": "biomesoplenty:smooth_white_sandstone"
+    },
+    {
+      "char": "h",
+      "block": "biomesoplenty:smooth_white_sandstone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "v_slab_compat:biomesoplenty/smooth_white_sandstone_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "buildersdelight:dark_oak_slab_6[type=top,waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "buildersdelight:dark_oak_planks_3"
+    },
+    {
+      "char": "l",
+      "block": "buildersdelight:glass_1"
+    },
+    {
+      "char": "m",
+      "block": "buildersdelight:oak_slab_6[type=top,waterlogged=false]"
+    },
+    {
+      "char": "n",
+      "block": "buildersdelight:jungle_slab_6[type=top,waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:glowstone"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:oak_planks"
+    },
+    {
+      "char": "q",
+      "block": "create:layered_limestone"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "fountain_highrise_office_roadblock_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "rocks:oak_stick[waterlogged=false,variation=large]"
+    },
+    {
+      "char": "b",
+      "block": "createbigcannons:traffic_cone[waterlogged=false,facing=up]"
+    },
+    {
+      "char": "c",
+      "block": "rocks:rock[waterlogged=false,variation=medium]"
+    },
+    {
+      "char": "d",
+      "block": "rocks:oak_stick[waterlogged=false,variation=small]"
+    },
+    {
+      "char": "e",
+      "block": "apocalypsenow:construction_barricade[facing=north]"
+    },
+    {
+      "char": "f",
+      "block": "rocks:rock[waterlogged=false,variation=tiny]"
+    },
+    {
+      "char": "g",
+      "block": "rocks:rock[waterlogged=false,variation=large]"
+    },
+    {
+      "char": "h",
+      "block": "rocks:rock[waterlogged=false,variation=small]"
+    }
+  ]
+}

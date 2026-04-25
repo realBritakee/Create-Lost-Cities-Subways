@@ -1,0 +1,13 @@
+{
+  "name": "multi_timbertower_4part2_floor11_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:redstone_contact[powered=false,facing=north]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:lantern[waterlogged=false,hanging=true]"
+    }
+  ]
+}

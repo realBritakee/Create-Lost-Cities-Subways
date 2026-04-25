@@ -1,0 +1,117 @@
+{
+  "name": "multi_verticalschool_12_base2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:gravel"
+    },
+    {
+      "char": "b",
+      "block": "quark:polished_tuff"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "d",
+      "block": "immersiveengineering:fluid_placer"
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:dark_concrete_paving"
+    },
+    {
+      "char": "f",
+      "block": "embellishcraft:white_concrete_paving"
+    },
+    {
+      "char": "g",
+      "block": "embellishcraft:damaged_paving"
+    },
+    {
+      "char": "h",
+      "block": "embellishcraft:gneiss_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "i",
+      "block": "embellishcraft:smooth_gneiss"
+    },
+    {
+      "char": "j",
+      "block": "refueled:side_corner[color=white,facing=west]"
+    },
+    {
+      "char": "k",
+      "block": "refueled:side_corner[color=white,facing=north]"
+    },
+    {
+      "char": "l",
+      "block": "embellishcraft:gneiss_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "m",
+      "block": "apocalypsenow:glass_door[half=lower,powered=false,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "n",
+      "block": "refueled:disabled[color=white,facing=east]"
+    },
+    {
+      "char": "o",
+      "block": "refueled:disabled[color=white,facing=west]"
+    },
+    {
+      "char": "p",
+      "block": "refueled:side_corner[color=white,facing=south]"
+    },
+    {
+      "char": "q",
+      "block": "refueled:side_corner[color=white,facing=east]"
+    },
+    {
+      "char": "r",
+      "block": "buildersdelight:industrial_flat_3[waterlogged=false,facing=north,face=floor]"
+    },
+    {
+      "char": "s",
+      "block": "create:framed_glass_door[half=lower,powered=false,visible=true,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "t",
+      "block": "embellishcraft:dark_concrete_paving_pressure_plate[powered=false]"
+    },
+    {
+      "char": "u",
+      "block": "create:framed_glass_door[half=lower,powered=false,visible=true,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "w",
+      "block": "buildersdelight:industrial_flat_3[waterlogged=false,facing=south,face=floor]"
+    },
+    {
+      "char": "x",
+      "block": "apocalypsenow:glass_door[half=lower,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "y",
+      "block": "embellishcraft:gneiss_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "A",
+      "block": "apocalypsenow:glass_door[half=upper,powered=false,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "B",
+      "block": "create:framed_glass_door[half=upper,powered=false,visible=true,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "C",
+      "block": "create:framed_glass_door[half=upper,powered=false,visible=true,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "D",
+      "block": "apocalypsenow:glass_door[half=upper,powered=false,open=false,hinge=right,facing=east]"
+    }
+  ]
+}

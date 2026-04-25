@@ -1,0 +1,69 @@
+{
+  "name": "street_retail_district_straight_display_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:cut_limestone_bricks"
+    },
+    {
+      "char": "b",
+      "block": "create:polished_cut_limestone"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "d",
+      "block": "create:cut_tuff_bricks"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "f",
+      "block": "create:polished_cut_tuff"
+    },
+    {
+      "char": "g",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "h",
+      "block": "biomesoplenty:fir_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "i",
+      "block": "redeco:spruce_bench[waterlogged=false,upholstery=none,facing=north]"
+    },
+    {
+      "char": "j",
+      "block": "embellishcraft:gray_corrugated_metal_plate_fence[waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "create:polished_cut_deepslate_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "l",
+      "block": "refueled:side[color=white,facing=west]"
+    },
+    {
+      "char": "m",
+      "block": "refueled:side[color=white,facing=east]"
+    },
+    {
+      "char": "n",
+      "block": "redeco:spruce_bench[waterlogged=false,upholstery=none,facing=south]"
+    },
+    {
+      "char": "o",
+      "block": "simplylight:illuminant_panel[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "p",
+      "block": "simplylight:illuminant_panel[waterlogged=false,facing=south]"
+    }
+  ]
+}

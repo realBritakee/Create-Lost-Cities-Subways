@@ -1,0 +1,45 @@
+{
+  "name": "multi_filmworkstower_2_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:oak_log[axis=z]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:cobblestone"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:light_blue_concrete"
+    },
+    {
+      "char": "e",
+      "block": "quark:cobblestone_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "immersiveengineering:hempcrete"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:lime_concrete"
+    },
+    {
+      "char": "h",
+      "block": "quark:brick_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "quark:brick_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:smooth_stone"
+    }
+  ]
+}

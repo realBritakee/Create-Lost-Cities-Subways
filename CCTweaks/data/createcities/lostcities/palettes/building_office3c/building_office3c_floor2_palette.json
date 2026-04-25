@@ -1,0 +1,276 @@
+{
+  "name": "building_office3c_floor2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "v_slab_compat:embellishcraft/light_gray_corrugated_metal_plate_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "quark:dark_oak_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "buildersdelight:dark_oak_planks_1"
+    },
+    {
+      "char": "d",
+      "block": "quark:dark_oak_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "another_furniture:dark_oak_shelf[waterlogged=false,facing=west,horizontal=left]",
+      "tag": {
+        "id": "another_furniture:shelf",
+        "Items": []
+      }
+    },
+    {
+      "char": "f",
+      "block": "minecraft:gray_terracotta"
+    },
+    {
+      "char": "g",
+      "block": "another_furniture:dark_oak_shelf[waterlogged=false,facing=east,horizontal=right]",
+      "tag": {
+        "id": "another_furniture:shelf",
+        "Items": []
+      }
+    },
+    {
+      "char": "h",
+      "block": "another_furniture:dark_oak_shelf[waterlogged=false,facing=west,horizontal=middle]",
+      "tag": {
+        "id": "another_furniture:shelf",
+        "Items": []
+      }
+    },
+    {
+      "char": "i",
+      "block": "another_furniture:dark_oak_shelf[waterlogged=false,facing=east,horizontal=middle]",
+      "tag": {
+        "id": "another_furniture:shelf",
+        "Items": []
+      }
+    },
+    {
+      "char": "j",
+      "block": "another_furniture:dark_oak_shelf[waterlogged=false,facing=west,horizontal=right]",
+      "tag": {
+        "id": "another_furniture:shelf",
+        "Items": []
+      }
+    },
+    {
+      "char": "k",
+      "block": "another_furniture:dark_oak_shelf[waterlogged=false,facing=east,horizontal=left]",
+      "tag": {
+        "id": "another_furniture:shelf",
+        "Items": []
+      }
+    },
+    {
+      "char": "l",
+      "block": "buildersdelight:dark_oak_stairs_1[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "m",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=south]"
+    },
+    {
+      "char": "n",
+      "block": "buildersdelight:dark_oak_stairs_1[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "o",
+      "block": "v_slab_compat:embellishcraft/light_gray_corrugated_metal_plate_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "p",
+      "block": "refurbished_furniture:dark_oak_toilet[facing=west]"
+    },
+    {
+      "char": "q",
+      "block": "bakery:wall_cabinet[open=false,facing=west]"
+    },
+    {
+      "char": "r",
+      "block": "quark:polished_calcite"
+    },
+    {
+      "char": "s",
+      "block": "redeco:black_sofa[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "t",
+      "block": "cfm:stripped_dark_oak_coffee_table[waterlogged=false,tall=false]"
+    },
+    {
+      "char": "u",
+      "block": "redeco:black_sofa[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "w",
+      "block": "create:dark_oak_window"
+    },
+    {
+      "char": "x",
+      "block": "quark:polished_calcite_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "y",
+      "block": "embellishcraft:dark_oak_plain_door[half=lower,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "A",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=south,vertical=single]"
+    },
+    {
+      "char": "B",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=right,facing=south,vertical=single]"
+    },
+    {
+      "char": "C",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=north,vertical=single]"
+    },
+    {
+      "char": "D",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=right,facing=north,vertical=single]"
+    },
+    {
+      "char": "E",
+      "block": "refurbished_furniture:dark_oak_drawer[left=true,open=false,right=false,facing=east]",
+      "loot": "createcities:building_office3c/floor2/dark_oak_drawer"
+    },
+    {
+      "char": "F",
+      "block": "refurbished_furniture:dark_oak_drawer[left=false,open=false,right=true,facing=west]",
+      "loot": "createcities:building_office3c/floor2/dark_oak_drawer"
+    },
+    {
+      "char": "I",
+      "block": "interiors:black_floor_chair[waterlogged=false,armrests=both,facing=south,cropped_back=false]"
+    },
+    {
+      "char": "J",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=south]",
+      "loot": "createcities:building_office3c/floor2/dark_oak_drawer"
+    },
+    {
+      "char": "K",
+      "block": "interiors:black_floor_chair[waterlogged=false,armrests=both,facing=east,cropped_back=false]"
+    },
+    {
+      "char": "L",
+      "block": "refurbished_furniture:dark_oak_desk[left=true,right=true,facing=east]"
+    },
+    {
+      "char": "M",
+      "block": "refurbished_furniture:dark_oak_desk[left=true,right=true,facing=west]"
+    },
+    {
+      "char": "N",
+      "block": "moa_decor_science:documento[facing=south]"
+    },
+    {
+      "char": "O",
+      "block": "interiors:black_floor_chair[waterlogged=false,armrests=both,facing=west,cropped_back=false]"
+    },
+    {
+      "char": "P",
+      "block": "refurbished_furniture:dark_oak_drawer[left=false,open=false,right=true,facing=east]",
+      "loot": "createcities:building_office3c/floor2/dark_oak_drawer"
+    },
+    {
+      "char": "Q",
+      "block": "refurbished_furniture:dark_oak_drawer[left=true,open=false,right=false,facing=west]",
+      "loot": "createcities:building_office3c/floor2/dark_oak_drawer"
+    },
+    {
+      "char": "R",
+      "block": "moa_decor_science:documento[facing=east]"
+    },
+    {
+      "char": "S",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=right,facing=west,vertical=bottom]"
+    },
+    {
+      "char": "T",
+      "block": "refurbished_furniture:dark_oak_storage_cabinet[open=false,hinge=right,facing=south]",
+      "loot": "createcities:building_office3c/floor2/dark_oak_drawer"
+    },
+    {
+      "char": "U",
+      "block": "refurbished_furniture:dark_oak_storage_cabinet[open=false,hinge=left,facing=south]",
+      "loot": "createcities:building_office3c/floor2/dark_oak_drawer"
+    },
+    {
+      "char": "V",
+      "block": "minecraft:dark_oak_planks"
+    },
+    {
+      "char": "W",
+      "block": "moa_decor_bath:lavabo[facing=west]"
+    },
+    {
+      "char": "X",
+      "block": "embellishcraft:dark_oak_plain_door[half=upper,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "Y",
+      "block": "moa_decor_science:documentos[facing=west]"
+    },
+    {
+      "char": "Z",
+      "block": "quark:potted_peony"
+    },
+    {
+      "char": "0",
+      "block": "moa_decor_science:documento[facing=west]"
+    },
+    {
+      "char": "1",
+      "block": "moa_decor_science:documentos[facing=east]"
+    },
+    {
+      "char": "2",
+      "block": "zombie_extreme:computer_monitor[facing=west]"
+    },
+    {
+      "char": "3",
+      "block": "minecraft:stone_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "4",
+      "block": "minecraft:stone_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "5",
+      "block": "zombie_extreme:computer_monitor[facing=east]"
+    },
+    {
+      "char": "6",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=right,facing=west,vertical=middle]"
+    },
+    {
+      "char": "7",
+      "block": "quark:dark_oak_bookshelf"
+    },
+    {
+      "char": "8",
+      "block": "moa_decor_bath:esp_c[facing=west]"
+    },
+    {
+      "char": "9",
+      "block": "buildersdelight:industrial_flat_7[waterlogged=false,facing=north,face=ceiling,lit=false]"
+    },
+    {
+      "char": "#",
+      "block": "buildersdelight:industrial_flat_7[waterlogged=false,facing=north,face=ceiling,lit=true]"
+    },
+    {
+      "char": "$",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=right,facing=west,vertical=top]"
+    }
+  ]
+}

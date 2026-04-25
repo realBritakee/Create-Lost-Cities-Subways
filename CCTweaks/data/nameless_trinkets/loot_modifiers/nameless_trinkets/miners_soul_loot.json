@@ -1,0 +1,11 @@
+{
+  "type": "nameless_trinkets:miners_soul_loot",
+  "conditions": [
+    
+    {
+      "condition": "random_chance",
+      "chance": 0.0
+    }
+  ],
+  "item": "nameless_trinkets:miners_soul"
+}

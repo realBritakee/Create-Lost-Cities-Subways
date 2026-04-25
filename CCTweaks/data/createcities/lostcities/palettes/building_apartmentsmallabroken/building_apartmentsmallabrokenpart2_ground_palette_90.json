@@ -1,0 +1,33 @@
+{
+  "name": "building_apartmentsmallabrokenpart2_ground_palette_90",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:vertical_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:smooth_marble_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:smooth_marble_wall[waterlogged=false,up=false]"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:marble_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:marble_wall[waterlogged=false,up=false]"
+    },
+    {
+      "char": "f",
+      "block": "embellishcraft:marble_cobblestone_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "g",
+      "block": "embellishcraft:marble_cobblestone_wall[waterlogged=false,up=false]"
+    }
+  ]
+}

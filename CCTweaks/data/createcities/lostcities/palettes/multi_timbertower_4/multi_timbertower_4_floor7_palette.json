@@ -1,0 +1,224 @@
+{
+  "name": "multi_timbertower_4_floor7_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "quark:calcite_bricks"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:birch_planks"
+    },
+    {
+      "char": "c",
+      "block": "create:display_link[powered=false,facing=west]",
+      "tag": {
+        "id": "create:display_link"
+      }
+    },
+    {
+      "char": "d",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:stripped_oak_log[axis=y]"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:birch_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:birch_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:birch_stairs[waterlogged=false,half=bottom,facing=west,shape=outer_right]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "j",
+      "block": "immersiveengineering:concrete_tile"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:cobblestone"
+    },
+    {
+      "char": "l",
+      "block": "biomesoplenty:dead_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:cobblestone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "n",
+      "block": "biomesoplenty:stripped_dead_log[axis=x]"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "char": "p",
+      "block": "embellishcraft:gray_corrugated_metal_plate_pressure_plate[powered=false]"
+    },
+    {
+      "char": "q",
+      "block": "quark:calcite_bricks_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "r",
+      "block": "quark:iron_button[powered=false,facing=south,face=wall]"
+    },
+    {
+      "char": "s",
+      "block": "create:framed_glass_door[half=lower,powered=false,visible=true,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "t",
+      "block": "create:framed_glass_door[half=lower,powered=false,visible=true,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "u",
+      "block": "quark:polished_calcite_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "w",
+      "block": "cfm:stripped_spruce_blinds[open=true,facing=north,extension=true]"
+    },
+    {
+      "char": "x",
+      "block": "quark:stripped_spruce_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "y",
+      "block": "refurbished_furniture:spruce_crate[open=false]",
+      "loot": "createcities:multi_timbertower_4/floor7/spruce_crate"
+    },
+    {
+      "char": "A",
+      "block": "minecraft:spruce_button[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "B",
+      "block": "minecraft:crying_obsidian"
+    },
+    {
+      "char": "C",
+      "block": "minecraft:lectern[powered=false,has_book=false,facing=east]"
+    },
+    {
+      "char": "D",
+      "block": "minecraft:chiseled_bookshelf[slot_5_occupied=false,slot_4_occupied=false,facing=east,slot_2_occupied=false,slot_1_occupied=false,slot_3_occupied=false,slot_0_occupied=false]"
+    },
+    {
+      "char": "E",
+      "block": "moa_decor_science:libros[facing=north]"
+    },
+    {
+      "char": "F",
+      "block": "minecraft:spruce_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "I",
+      "block": "quark:spruce_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "J",
+      "block": "minecraft:obsidian"
+    },
+    {
+      "char": "K",
+      "block": "minecraft:oak_planks"
+    },
+    {
+      "char": "L",
+      "block": "minecraft:oak_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "M",
+      "block": "moa_decor_science:librosapilados[facing=east]"
+    },
+    {
+      "char": "N",
+      "block": "biomesoplenty:dead_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "O",
+      "block": "biomesoplenty:dead_grass"
+    },
+    {
+      "char": "P",
+      "block": "quark:dirty_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "Q",
+      "block": "create:framed_glass_door[half=upper,powered=false,visible=true,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "R",
+      "block": "create:framed_glass_door[half=upper,powered=false,visible=true,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "S",
+      "block": "moa_decor_science:lupa[facing=east]"
+    },
+    {
+      "char": "T",
+      "block": "minecraft:cave_vines[age=25,berries=false]"
+    },
+    {
+      "char": "U",
+      "block": "quark:spruce_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "V",
+      "block": "minecraft:spruce_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "W",
+      "block": "create:nixie_tube[waterlogged=false,double_face=ceiling,facing=east]",
+      "tag": {
+        "id": "create:nixie_tube"
+      }
+    },
+    {
+      "char": "X",
+      "block": "minecraft:cave_vines_plant[berries=false]"
+    },
+    {
+      "char": "Y",
+      "block": "moa_decor_science:libros[facing=east]"
+    },
+    {
+      "char": "Z",
+      "block": "cfm:stripped_spruce_blinds[open=true,facing=north,extension=false]"
+    },
+    {
+      "char": "0",
+      "block": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "1",
+      "block": "cfm:spruce_hedge[waterlogged=false]"
+    },
+    {
+      "char": "2",
+      "block": "minecraft:stripped_oak_log[axis=z]"
+    },
+    {
+      "char": "3",
+      "block": "minecraft:spruce_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "4",
+      "block": "minecraft:stripped_oak_log[axis=x]"
+    }
+  ]
+}

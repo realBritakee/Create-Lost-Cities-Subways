@@ -1,0 +1,45 @@
+{
+  "name": "multi_filmworkstower_8_floor1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "buildersdelight:glass_pane_1[waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "immersiveengineering:hempcrete"
+    },
+    {
+      "char": "c",
+      "block": "immersiveengineering:stairs_hempcrete[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "d",
+      "block": "immersiveengineering:stairs_hempcrete[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "e",
+      "block": "immersiveengineering:stairs_hempcrete[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:black_stained_glass"
+    },
+    {
+      "char": "g",
+      "block": "quark:gray_framed_glass"
+    },
+    {
+      "char": "h",
+      "block": "immersiveengineering:slab_hempcrete[type=top,waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:polished_deepslate"
+    }
+  ]
+}

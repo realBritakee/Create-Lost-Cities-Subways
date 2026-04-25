@@ -1,0 +1,33 @@
+{
+  "name": "multi_verticalschool_5_floor6_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:smooth_red_sandstone"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:polished_basalt"
+    },
+    {
+      "char": "c",
+      "block": "quark:polished_tuff"
+    },
+    {
+      "char": "d",
+      "block": "quark:jungle_hedge[waterlogged=false,extend=true]"
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:polished_basalt_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:smooth_red_sandstone_slab[type=bottom,waterlogged=false]"
+    }
+  ]
+}

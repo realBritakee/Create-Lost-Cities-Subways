@@ -1,0 +1,115 @@
+{
+  "name": "multi_thering_8_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:calcite_pillar[axis=y]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:gray_stained_glass"
+    },
+    {
+      "char": "c",
+      "block": "quark:polished_tuff"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "e",
+      "block": "quark:polished_tuff_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "buildersdelight:birch_slab_1[type=top,waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "buildersdelight:birch_planks_1"
+    },
+    {
+      "char": "h",
+      "block": "buildersdelight:birch_stairs_1[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "i",
+      "block": "quark:polished_andesite_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "buildersdelight:industrial_flat_7[waterlogged=false,facing=south,face=wall,lit=true]"
+    },
+    {
+      "char": "k",
+      "block": "buildersdelight:industrial_flat_7[waterlogged=false,facing=south,face=wall,lit=false]"
+    },
+    {
+      "char": "l",
+      "block": "apocalypsenow:market_shelves[waterlogged=false,facing=north]",
+      "loot": "createcities:multi_thering_8/base2/market_shelves"
+    },
+    {
+      "char": "m",
+      "block": "apocalypsenow:empty_market_shelves[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "n",
+      "block": "buildersdelight:industrial_flat_8[waterlogged=false,facing=east,face=wall]"
+    },
+    {
+      "char": "o",
+      "block": "create:deepslate_pillar[axis=y]"
+    },
+    {
+      "char": "p",
+      "block": "buildersdelight:birch_stairs_1[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "q",
+      "block": "bakery:apple_jam[stack=1,facing=north]"
+    },
+    {
+      "char": "r",
+      "block": "bakery:chocolate_jam[stack=3,facing=north]"
+    },
+    {
+      "char": "s",
+      "block": "bakery:sweetberry_jam[stack=2,facing=north]"
+    },
+    {
+      "char": "t",
+      "block": "bakery:glowberry_jam[stack=1,facing=north]"
+    },
+    {
+      "char": "u",
+      "block": "buildersdelight:birch_stairs_1[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "w",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:illuminant_block_on[on=false]"
+        },
+        {
+          "random": 42,
+          "block": "simplylight:illuminant_block_on[on=true]"
+        }
+      ]
+    },
+    {
+      "char": "x",
+      "block": "quark:polished_tuff_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "y",
+      "block": "quark:polished_tuff_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "A",
+      "block": "buildersdelight:birch_stairs_1[waterlogged=false,half=top,facing=south,shape=straight]"
+    }
+  ]
+}

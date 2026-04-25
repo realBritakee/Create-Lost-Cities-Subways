@@ -1,0 +1,127 @@
+{
+  "name": "multi_thering_0_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:polished_marble"
+    },
+    {
+      "char": "c",
+      "block": "biomesoplenty:porous_flesh"
+    },
+    {
+      "char": "d",
+      "block": "biomesoplenty:flesh"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:dark_oak_planks"
+    },
+    {
+      "char": "f",
+      "block": "quark:dark_oak_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "quark:dark_oak_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:edge_light_top[waterlogged=false]"
+        },
+        {
+          "random": 42,
+          "block": "minecraft:air"
+        }
+      ]
+    },
+    {
+      "char": "i",
+      "block": "biomesoplenty:flesh_tendons[age=25]"
+    },
+    {
+      "char": "j",
+      "block": "v_slab_compat:embellishcraft/polished_marble_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "quark:dark_oak_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "l",
+      "block": "embellishcraft:polished_marble_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "m",
+      "block": "create:polished_cut_scorchia"
+    },
+    {
+      "char": "n",
+      "block": "quark:dirty_glass"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:packed_ice"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:blue_ice"
+    },
+    {
+      "char": "q",
+      "block": "create:calcite_pillar[axis=y]"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "s",
+      "block": "biomesoplenty:flesh_tendons_strand"
+    },
+    {
+      "char": "t",
+      "block": "apocalypsenow:corpsecloth[facing=north]"
+    },
+    {
+      "char": "u",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=north]",
+      "loot": "createcities:multi_thering_0/base2/dead_body"
+    },
+    {
+      "char": "w",
+      "block": "minecraft:sea_lantern"
+    },
+    {
+      "char": "x",
+      "block": "embellishcraft:air_duct"
+    },
+    {
+      "char": "y",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "char": "A",
+      "block": "securitycraft:security_camera[waterlogged=false,powered=false,facing=down,being_viewed=false]"
+    },
+    {
+      "char": "B",
+      "block": "embellishcraft:polished_marble_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "C",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "D",
+      "block": "minecraft:stone"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "name": "multi_hospital_1_base3_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "b",
+      "block": "create:framed_glass"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:water[level=0]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:warped_wart_block"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:bubble_column[drag=true]"
+    },
+    {
+      "char": "f",
+      "block": "create:framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "i",
+      "block": "create:cut_tuff_bricks"
+    },
+    {
+      "char": "j",
+      "block": "embellishcraft:steel_wall_ladder[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:obsidian"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:flower_pot"
+    },
+    {
+      "char": "m",
+      "block": "quark:potted_twisting_vines"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:potted_cactus"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:potted_warped_fungus"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:potted_wither_rose"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:potted_brown_mushroom"
+    },
+    {
+      "char": "r",
+      "block": "quark:potted_weeping_vines"
+    },
+    {
+      "char": "s",
+      "block": "minecraft:shroomlight"
+    },
+    {
+      "char": "t",
+      "block": "simplylight:illuminant_panel[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "u",
+      "block": "create:polished_cut_deepslate"
+    },
+    {
+      "char": "w",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:illuminant_block_on[on=false]"
+        },
+        {
+          "random": 42,
+          "block": "simplylight:illuminant_block_on[on=false]"
+        }
+      ]
+    },
+    {
+      "char": "x",
+      "block": "simplylight:illuminant_block[on=true]"
+    },
+    {
+      "char": "y",
+      "block": "minecraft:repeater[powered=false,facing=west,locked=false,delay=1]"
+    },
+    {
+      "char": "A",
+      "block": "createdeco:iron_catwalk[waterlogged=false,bottom=false]"
+    },
+    {
+      "char": "B",
+      "block": "minecraft:iron_trapdoor[waterlogged=false,half=bottom,powered=true,open=true,facing=north]"
+    },
+    {
+      "char": "C",
+      "block": "biomesoplenty:cut_white_sandstone"
+    },
+    {
+      "char": "D",
+      "block": "minecraft:repeater[powered=true,facing=south,locked=false,delay=1]"
+    },
+    {
+      "char": "E",
+      "block": "createdeco:iron_catwalk_railing[waterlogged=false,west=false,east=true,south=false,north=false]"
+    },
+    {
+      "char": "F",
+      "block": "minecraft:nether_wart_block"
+    },
+    {
+      "char": "I",
+      "block": "createdeco:iron_catwalk_stairs[waterlogged=false,railing_left=false,railing_right=false,facing=north]"
+    },
+    {
+      "char": "J",
+      "block": "createdeco:iron_catwalk_stairs[waterlogged=false,railing_left=true,railing_right=false,facing=north]"
+    },
+    {
+      "char": "K",
+      "block": "minecraft:potted_dead_bush"
+    },
+    {
+      "char": "L",
+      "block": "minecraft:potted_red_mushroom"
+    },
+    {
+      "char": "M",
+      "block": "minecraft:potted_crimson_fungus"
+    },
+    {
+      "char": "N",
+      "block": "minecraft:repeater[powered=true,facing=north,locked=false,delay=1]"
+    }
+  ]
+}

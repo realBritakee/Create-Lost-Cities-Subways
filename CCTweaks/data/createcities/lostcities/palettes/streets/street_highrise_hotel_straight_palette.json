@@ -1,0 +1,83 @@
+{
+  "name": "street_highrise_hotel_straight_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:polished_gneiss"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:gneiss_ornament"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:quartz_bricks"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "h",
+      "block": "refurbished_furniture:spruce_lattice_fence_gate[in_wall=false,powered=false,open=false,facing=south]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:spruce_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "j",
+      "block": "create:polished_cut_deepslate_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "refueled:side[color=white,facing=west]"
+    },
+    {
+      "char": "l",
+      "block": "refueled:side[color=white,facing=east]"
+    },
+    {
+      "char": "m",
+      "block": "refurbished_furniture:spruce_lattice_fence_gate[in_wall=false,powered=false,open=false,facing=north]"
+    },
+    {
+      "char": "n",
+      "blocks": [
+        {
+          "random": 22,
+          "block": "buildersdelight:lantern_4[waterlogged=false,facing=south,face=floor]"
+        },
+        {
+          "random": 106,
+          "block": "minecraft:air"
+        }
+      ]
+    },
+    {
+      "char": "o",
+      "blocks": [
+        {
+          "random": 22,
+          "block": "buildersdelight:lantern_4[waterlogged=false,facing=north,face=floor]"
+        },
+        {
+          "random": 106,
+          "block": "minecraft:air"
+        }
+      ]
+    }
+  ]
+}

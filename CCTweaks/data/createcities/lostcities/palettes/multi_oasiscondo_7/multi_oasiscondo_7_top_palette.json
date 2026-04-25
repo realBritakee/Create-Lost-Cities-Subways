@@ -1,0 +1,514 @@
+{
+  "name": "multi_oasiscondo_7_top_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:spruce_planks"
+    },
+    {
+      "char": "b",
+      "block": "create:tuff_pillar[axis=y]"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "e",
+      "block": "create:polished_cut_limestone"
+    },
+    {
+      "char": "f",
+      "block": "v_slab_compat:create/polished_cut_limestone_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:polished_deepslate_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "refurbished_furniture:oak_lattice_fence_gate[in_wall=false,powered=false,open=false,facing=north]"
+    },
+    {
+      "char": "i",
+      "block": "cfm:stripped_oak_kitchen_counter[type=default,facing=south]"
+    },
+    {
+      "char": "j",
+      "block": "embellishcraft:steel_door[half=lower,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "l",
+      "block": "refurbished_furniture:light_gray_kitchen_drawer[open=false,facing=west]",
+      "loot": "createcities:multi_oasiscondo_7/top/light_gray_kitchen_drawer"
+    },
+    {
+      "char": "m",
+      "block": "refurbished_furniture:light_stove[powered=false,open=false,facing=east,lit=false]"
+    },
+    {
+      "char": "n",
+      "block": "refurbished_furniture:light_freezer[open=false,facing=north]"
+    },
+    {
+      "char": "o",
+      "block": "refurbished_furniture:light_gray_kitchen_cabinetry[facing=east,shape=default]"
+    },
+    {
+      "char": "p",
+      "block": "refurbished_furniture:light_gray_kitchen_cabinetry[facing=west,shape=default]"
+    },
+    {
+      "char": "q",
+      "block": "refurbished_furniture:light_gray_kitchen_sink[facing=east]"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:command_block[facing=up,conditional=false]",
+      "tag": {
+        "conditionMet": 1,
+        "auto": 1,
+        "Command": "spawnChuckNPC"
+      }
+    },
+    {
+      "char": "s",
+      "block": "embellishcraft:steel_door[half=lower,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "t",
+      "block": "minecraft:gray_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "u",
+      "block": "refurbished_furniture:recycle_bin[open=false,facing=south]"
+    },
+    {
+      "char": "w",
+      "block": "apocalypsenow:ice[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "x",
+      "block": "farmersdelight:cooking_pot[waterlogged=false,support=none,facing=north]"
+    },
+    {
+      "char": "y",
+      "block": "minecraft:smooth_quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "A",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "B",
+      "block": "minecraft:smooth_quartz_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "C",
+      "block": "another_furniture:service_bell[waterlogged=false,powered=false]"
+    },
+    {
+      "char": "D",
+      "block": "displaydelight:pasta_with_mutton_chop[facing=north]"
+    },
+    {
+      "char": "E",
+      "block": "displaydelight:pasta_with_meatballs[facing=north]"
+    },
+    {
+      "char": "F",
+      "block": "displaydelight:roasted_mutton_chops[facing=north]"
+    },
+    {
+      "char": "I",
+      "block": "embellishcraft:steel_door[half=upper,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "J",
+      "block": "refurbished_furniture:plate"
+    },
+    {
+      "char": "K",
+      "block": "farmersdelight:cooking_pot[waterlogged=false,support=none,facing=west]"
+    },
+    {
+      "char": "L",
+      "block": "refurbished_furniture:light_fridge[open=false,facing=north]",
+      "loot": "createcities:multi_oasiscondo_7/top/light_fridge"
+    },
+    {
+      "char": "M",
+      "block": "moa_decor_art:violin[facing=west]"
+    },
+    {
+      "char": "N",
+      "block": "farmersdelight:skillet[waterlogged=false,support=false,facing=west]"
+    },
+    {
+      "char": "O",
+      "block": "refurbished_furniture:oak_storage_jar[facing=west]"
+    },
+    {
+      "char": "P",
+      "block": "displaydelight:bacon_and_eggs[facing=east]"
+    },
+    {
+      "char": "Q",
+      "block": "moa_decor_art:pianodecola[facing=west]"
+    },
+    {
+      "char": "R",
+      "block": "embellishcraft:steel_door[half=upper,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "S",
+      "block": "create:andesite_bars[waterlogged=false]"
+    },
+    {
+      "char": "T",
+      "block": "minecraft:oak_fence[waterlogged=false]"
+    },
+    {
+      "char": "U",
+      "block": "quark:polished_andesite_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "V",
+      "block": "refurbished_furniture:light_gray_kitchen_storage_cabinet[open=false,hinge=right,facing=west]",
+      "loot": "createcities:multi_oasiscondo_7/top/light_gray_kitchen_drawer"
+    },
+    {
+      "char": "W",
+      "block": "refurbished_furniture:light_range_hood[powered=false,facing=east]"
+    },
+    {
+      "char": "X",
+      "block": "farmersdelight:basket[waterlogged=false,enabled=true,facing=up]"
+    },
+    {
+      "char": "Y",
+      "block": "farmersdelight:basket[waterlogged=false,enabled=true,facing=south]"
+    },
+    {
+      "char": "Z",
+      "block": "refurbished_furniture:light_gray_kitchen_storage_cabinet[open=false,hinge=left,facing=west]",
+      "loot": "createcities:multi_oasiscondo_7/top/light_gray_kitchen_drawer"
+    },
+    {
+      "char": "0",
+      "block": "quark:polished_andesite_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "1",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=east]",
+      "loot": "createcities:multi_oasiscondo_7/top/light_gray_kitchen_drawer"
+    },
+    {
+      "char": "2",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "3",
+      "block": "create:polished_cut_limestone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "4",
+      "block": "buildersdelight:spruce_glass_pane_3[waterlogged=false]"
+    },
+    {
+      "char": "5",
+      "block": "create:cogwheel[waterlogged=false,axis=y]",
+      "tag": {
+        "id": "create:simple_kinetic"
+      }
+    },
+    {
+      "char": "6",
+      "block": "redeco:spruce_bench[waterlogged=false,upholstery=none,facing=south]"
+    },
+    {
+      "char": "7",
+      "block": "quark:iron_rod[connected=true,facing=up]"
+    },
+    {
+      "char": "8",
+      "block": "create:schematic_table[facing=south]"
+    },
+    {
+      "char": "9",
+      "block": "create:schematic_table[facing=east]"
+    },
+    {
+      "char": "#",
+      "block": "immersiveengineering:conveyor_basic[waterlogged=false,facing=north]",
+      "tag": {
+        "id": "immersiveengineering:basic",
+        "conveyorBeltSubtypeNBT": {
+          "direction": 0
+        }
+      }
+    },
+    {
+      "char": "$",
+      "block": "moa_decor_bath:toallasblancas[facing=east]"
+    },
+    {
+      "char": "%",
+      "block": "create:schematic_table[facing=north]"
+    },
+    {
+      "char": "^",
+      "block": "moa_decor_bath:toallablancacolg[facing=north]"
+    },
+    {
+      "char": "&",
+      "block": "createdeco:andesite_catwalk_railing[waterlogged=false,west=false,east=true,south=false,north=false]"
+    },
+    {
+      "char": "*",
+      "block": "createdeco:andesite_catwalk_railing[waterlogged=false,west=true,east=true,south=false,north=false]"
+    },
+    {
+      "char": "(",
+      "block": "minecraft:spruce_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=south]"
+    },
+    {
+      "char": ")",
+      "block": "create:contraption_controls[waterlogged=false,open=false,virtual=false,facing=north]",
+      "tag": {
+        "id": "create:contraption_controls"
+      }
+    },
+    {
+      "char": "+",
+      "block": "moa_decor_bath:esp_bder[facing=east]"
+    },
+    {
+      "char": "-",
+      "block": "moa_decor_bath:esp_bcent[facing=east]"
+    },
+    {
+      "char": "[",
+      "block": "create:large_cogwheel[waterlogged=false,axis=x]"
+    },
+    {
+      "char": "]",
+      "block": "create:shaft[waterlogged=false,axis=x]",
+      "tag": {
+        "id": "create:simple_kinetic"
+      }
+    },
+    {
+      "char": "{",
+      "block": "moa_decor_bath:esp_bizq[facing=east]"
+    },
+    {
+      "char": "}",
+      "block": "quark:iron_rod[connected=true,facing=down]"
+    },
+    {
+      "char": "|",
+      "block": "create:layered_tuff"
+    },
+    {
+      "char": ";",
+      "block": "immersiveengineering:steel_scaffolding_standard[waterlogged=false]"
+    },
+    {
+      "char": ":",
+      "block": "createdeco:industrial_iron_support_wedge[waterlogged=false,facing=north,orientation=3]"
+    },
+    {
+      "char": "'",
+      "block": "embellishcraft:air_duct"
+    },
+    {
+      "char": "<",
+      "block": "createdeco:industrial_iron_support_wedge[waterlogged=false,facing=south,orientation=3]"
+    },
+    {
+      "char": ">",
+      "block": "buildersdelight:industrial_flat_3[waterlogged=false,facing=south,face=floor]"
+    },
+    {
+      "char": ",",
+      "block": "createdeco:industrial_iron_mesh_fence[waterlogged=false,up=false]"
+    },
+    {
+      "char": ".",
+      "block": "immersiveengineering:tank[facing=west,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:tank_dummy",
+        "posInMB": {
+          "Y": 0,
+          "Z": 2,
+          "X": 0
+        }
+      }
+    },
+    {
+      "char": "?",
+      "block": "immersiveengineering:tank[facing=west,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:tank_dummy",
+        "posInMB": {
+          "Y": 0,
+          "Z": 0,
+          "X": 0
+        }
+      }
+    },
+    {
+      "char": "/",
+      "block": "immersiveengineering:tank[facing=west,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:tank_dummy",
+        "posInMB": {
+          "Y": 1,
+          "Z": 1,
+          "X": 0
+        }
+      }
+    },
+    {
+      "char": "`",
+      "block": "immersiveengineering:tank[facing=west,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:tank_dummy",
+        "posInMB": {
+          "Y": 1,
+          "Z": 2,
+          "X": 0
+        }
+      }
+    },
+    {
+      "char": "\u0370",
+      "block": "immersiveengineering:tank[facing=west,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:tank_dummy",
+        "posInMB": {
+          "Y": 1,
+          "Z": 0,
+          "X": 0
+        }
+      }
+    },
+    {
+      "char": "\u0371",
+      "block": "immersiveengineering:tank[facing=west,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:tank_dummy",
+        "posInMB": {
+          "Y": 2,
+          "Z": 1,
+          "X": 0
+        }
+      }
+    },
+    {
+      "char": "\u0372",
+      "block": "immersiveengineering:tank[facing=west,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:tank_dummy",
+        "posInMB": {
+          "Y": 2,
+          "Z": 2,
+          "X": 0
+        }
+      }
+    },
+    {
+      "char": "\u0373",
+      "block": "immersiveengineering:tank[facing=west,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:tank_dummy",
+        "posInMB": {
+          "Y": 2,
+          "Z": 0,
+          "X": 0
+        }
+      }
+    },
+    {
+      "char": "\u0374",
+      "block": "immersiveengineering:tank[facing=west,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:tank_dummy",
+        "posInMB": {
+          "Y": 3,
+          "Z": 1,
+          "X": 0
+        }
+      }
+    },
+    {
+      "char": "\u0375",
+      "block": "immersiveengineering:tank[facing=west,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:tank_dummy",
+        "posInMB": {
+          "Y": 3,
+          "Z": 2,
+          "X": 0
+        }
+      }
+    },
+    {
+      "char": "\u0376",
+      "block": "immersiveengineering:tank[facing=west,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:tank_dummy",
+        "posInMB": {
+          "Y": 3,
+          "Z": 0,
+          "X": 0
+        }
+      }
+    },
+    {
+      "char": "\u0377",
+      "block": "immersiveengineering:tank[facing=west,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:tank_dummy",
+        "posInMB": {
+          "Y": 4,
+          "Z": 1,
+          "X": 0
+        }
+      }
+    },
+    {
+      "char": "\u037a",
+      "block": "immersiveengineering:tank[facing=west,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:tank_dummy",
+        "posInMB": {
+          "Y": 4,
+          "Z": 2,
+          "X": 0
+        }
+      }
+    },
+    {
+      "char": "\u037b",
+      "block": "immersiveengineering:tank[facing=west,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:tank_dummy",
+        "posInMB": {
+          "Y": 4,
+          "Z": 0,
+          "X": 0
+        }
+      }
+    }
+  ]
+}

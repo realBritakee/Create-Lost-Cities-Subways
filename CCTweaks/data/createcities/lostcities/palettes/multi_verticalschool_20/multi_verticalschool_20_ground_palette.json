@@ -1,0 +1,81 @@
+{
+  "name": "multi_verticalschool_20_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "d",
+      "block": "quark:polished_tuff"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:dirt"
+    },
+    {
+      "char": "f",
+      "block": "refueled:zebra[color=white,facing=east]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:jungle_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "h",
+      "block": "refurbished_furniture:andesite_stepping_stones[facing=north]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:smooth_red_sandstone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:gray_wool"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:smooth_red_sandstone"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:bookshelf"
+    },
+    {
+      "char": "n",
+      "block": "another_furniture:white_sofa[type=left,waterlogged=false,facing=south]"
+    },
+    {
+      "char": "o",
+      "block": "another_furniture:white_sofa[type=middle,waterlogged=false,facing=south]"
+    },
+    {
+      "char": "p",
+      "block": "another_furniture:white_sofa[type=inner_right,waterlogged=false,facing=south]"
+    },
+    {
+      "char": "q",
+      "block": "another_furniture:white_sofa[type=middle,waterlogged=false,facing=west]"
+    },
+    {
+      "char": "r",
+      "block": "cfm:stripped_oak_coffee_table[waterlogged=false,tall=false]"
+    },
+    {
+      "char": "s",
+      "block": "another_furniture:white_sofa[type=right,waterlogged=false,facing=west]"
+    }
+  ]
+}

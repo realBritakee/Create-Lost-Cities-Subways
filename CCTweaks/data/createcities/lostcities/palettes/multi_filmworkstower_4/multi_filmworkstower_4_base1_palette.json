@@ -1,0 +1,65 @@
+{
+  "name": "multi_filmworkstower_4_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "c",
+      "block": "quark:polished_calcite"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:lime_concrete"
+    },
+    {
+      "char": "e",
+      "block": "immersiveengineering:hempcrete"
+    },
+    {
+      "char": "f",
+      "block": "createdeco:andesite_support[waterlogged=false,facing=up]"
+    },
+    {
+      "char": "g",
+      "block": "v_slab_compat:immersiveengineering/hempcrete_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=west,orientation=1]"
+    },
+    {
+      "char": "i",
+      "block": "createdeco:andesite_support[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "j",
+      "block": "buildersdelight:dark_oak_planks_6"
+    },
+    {
+      "char": "k",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=west,orientation=3]"
+    },
+    {
+      "char": "l",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=east,orientation=3]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "o",
+      "block": "createdeco:andesite_support[waterlogged=false,facing=down]"
+    }
+  ]
+}

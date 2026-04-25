@@ -1,0 +1,129 @@
+{
+  "name": "multi_residentialsurvivor_0_floor1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "e",
+      "block": "create:cut_calcite"
+    },
+    {
+      "char": "f",
+      "block": "create:dark_oak_window_pane[waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "zombie_extreme:wooden_barricades[facing=south]"
+    },
+    {
+      "char": "h",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=west,vertical=middle]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:bricks"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:dark_oak_planks"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=bottom,facing=south,shape=inner_right]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "m",
+      "block": "refurbished_furniture:oak_storage_jar[facing=west]"
+    },
+    {
+      "char": "n",
+      "block": "quark:paper_wall[waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "refurbished_furniture:oak_crate[open=false]"
+    },
+    {
+      "char": "p",
+      "block": "refurbished_furniture:dark_lightswitch[enabled=true,powered=false,facing=east,face=wall]"
+    },
+    {
+      "char": "q",
+      "block": "refurbished_furniture:light_microwave[open=false,facing=south]"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=bottom,facing=north,shape=inner_left]"
+    },
+    {
+      "char": "s",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "t",
+      "block": "farmersdelight:potato_crate"
+    },
+    {
+      "char": "u",
+      "block": "minecraft:daylight_detector[power=11,inverted=false]"
+    },
+    {
+      "char": "w",
+      "block": "zombie_extreme:wooden_barricades[facing=north]"
+    },
+    {
+      "char": "x",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=right,facing=west,vertical=middle]"
+    },
+    {
+      "char": "y",
+      "block": "minecraft:dark_oak_trapdoor[waterlogged=false,half=top,powered=false,open=false,facing=south]"
+    },
+    {
+      "char": "A",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=west,vertical=top]"
+    },
+    {
+      "char": "B",
+      "block": "refurbished_furniture:dark_ceiling_light[powered=false,facing=west,face=ceiling]"
+    },
+    {
+      "char": "C",
+      "block": "minecraft:dark_oak_trapdoor[waterlogged=false,half=top,powered=false,open=false,facing=north]"
+    },
+    {
+      "char": "D",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=right,facing=west,vertical=top]"
+    },
+    {
+      "char": "E",
+      "block": "refurbished_furniture:dark_ceiling_light[powered=false,facing=north,face=ceiling]"
+    },
+    {
+      "char": "F",
+      "block": "minecraft:dark_oak_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "I",
+      "block": "plushie_buddies:plushie_dolphin[facing=north]"
+    }
+  ]
+}

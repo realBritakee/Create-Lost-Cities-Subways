@@ -1,0 +1,21 @@
+{
+  "name": "building_office4part2_floor1_palette_180",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:black_corrugated_metal_plate_wall[waterlogged=false,up=false]"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:black_corrugated_metal_plate_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "c",
+      "block": "quark:green_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "quark:black_framed_glass_pane[waterlogged=false]"
+    }
+  ]
+}

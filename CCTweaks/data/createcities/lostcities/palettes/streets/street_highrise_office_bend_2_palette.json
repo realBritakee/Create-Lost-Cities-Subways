@@ -1,0 +1,102 @@
+{
+  "name": "street_highrise_office_bend_2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:stone_brick_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "buildersdelight:cobblestone_slab_7[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "refueled:side[color=white,facing=south]"
+    },
+    {
+      "char": "g",
+      "block": "refueled:side[color=white,facing=north]"
+    },
+    {
+      "char": "h",
+      "block": "buildersdelight:industrial_flat_3[waterlogged=false,facing=north,face=floor]"
+    },
+    {
+      "char": "i",
+      "block": "refueled:side[color=white,facing=west]"
+    },
+    {
+      "char": "j",
+      "block": "refueled:corner[color=white,facing=east]"
+    },
+    {
+      "char": "k",
+      "block": "refueled:side_start[color=white,facing=south]"
+    },
+    {
+      "char": "l",
+      "block": "refueled:side[color=white,facing=east]"
+    },
+    {
+      "char": "m",
+      "block": "buildersdelight:industrial_flat_3[waterlogged=false,facing=east,face=floor]"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:polished_deepslate_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "o",
+      "block": "refueled:side_end[color=white,facing=west]"
+    },
+    {
+      "char": "p",
+      "block": "apocalypsenow:trashbag"
+    },
+    {
+      "char": "q",
+      "block": "apocalypsenow:trashcan_1[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "r",
+      "block": "buildersdelight:industrial_flat_3[waterlogged=false,facing=south,face=floor]"
+    },
+    {
+      "char": "s",
+      "block": "embellishcraft:gray_corrugated_metal_plate_fence[waterlogged=false]"
+    },
+    {
+      "char": "t",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:edge_light_top[waterlogged=false]"
+        },
+        {
+          "random": 42,
+          "block": "minecraft:air"
+        }
+      ]
+    },
+    {
+      "char": "u",
+      "block": "minecraft:daylight_detector[power=0,inverted=true]"
+    },
+    {
+      "char": "w",
+      "block": "minecraft:polished_deepslate_slab[type=bottom,waterlogged=false]"
+    }
+  ]
+}

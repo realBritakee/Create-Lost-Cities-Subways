@@ -1,0 +1,93 @@
+{
+  "name": "multi_verticalschool_6_base2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:gravel"
+    },
+    {
+      "char": "b",
+      "block": "quark:polished_tuff"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "d",
+      "block": "buildersdelight:industrial_8"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:jungle_planks"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:gray_wool"
+    },
+    {
+      "char": "g",
+      "block": "buildersdelight:jungle_planks_3"
+    },
+    {
+      "char": "h",
+      "block": "embellishcraft:smooth_gneiss"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:polished_andesite_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:jungle_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:jungle_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "m",
+      "block": "buildersdelight:acacia_chair_2"
+    },
+    {
+      "char": "n",
+      "block": "refurbished_furniture:jungle_kitchen_cabinetry[facing=south,shape=default]"
+    },
+    {
+      "char": "o",
+      "block": "another_furniture:jungle_shutter[variant=4,waterlogged=false,powered=false,open=false,hinge=left,facing=east,vertical=single]"
+    },
+    {
+      "char": "p",
+      "block": "interiors:kelp_floor_chair[waterlogged=false,armrests=both,facing=north,cropped_back=false]"
+    },
+    {
+      "char": "q",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=north]"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:polished_andesite_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "s",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=west]"
+    },
+    {
+      "char": "t",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=south]"
+    },
+    {
+      "char": "u",
+      "block": "quark:jungle_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "w",
+      "block": "biomesoplenty:smooth_white_sandstone"
+    }
+  ]
+}

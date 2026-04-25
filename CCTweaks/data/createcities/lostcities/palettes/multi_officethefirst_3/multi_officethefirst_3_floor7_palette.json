@@ -1,0 +1,214 @@
+{
+  "name": "multi_officethefirst_3_floor7_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:smooth_basalt_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "create:polished_cut_scorchia_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:polished_marble"
+    },
+    {
+      "char": "e",
+      "block": "create:polished_cut_scorchia"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:stone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "v_slab_compat:create/polished_cut_scorchia_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:stone_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:stone_slab[type=double,waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "create:polished_cut_scorchia_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "l",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=west,orientation=3]"
+    },
+    {
+      "char": "m",
+      "block": "createdeco:andesite_support[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "n",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=east,orientation=1]"
+    },
+    {
+      "char": "o",
+      "block": "createdeco:andesite_support[waterlogged=false,facing=up]"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:black_stained_glass"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:quartz_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "s",
+      "block": "create:polished_cut_limestone_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "t",
+      "block": "create:framed_glass_door[half=lower,powered=false,visible=true,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "u",
+      "block": "refurbished_furniture:light_gray_sofa[facing=south,shape=default]"
+    },
+    {
+      "char": "w",
+      "block": "embellishcraft:dark_oak_terrace_table[waterlogged=false]"
+    },
+    {
+      "char": "x",
+      "block": "minecraft:heavy_weighted_pressure_plate[power=0]"
+    },
+    {
+      "char": "y",
+      "block": "create:framed_glass"
+    },
+    {
+      "char": "A",
+      "block": "embellishcraft:steel_door[half=lower,powered=false,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "B",
+      "block": "minecraft:stone_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "C",
+      "block": "minecraft:observer[powered=false,facing=north]"
+    },
+    {
+      "char": "D",
+      "block": "minecraft:gray_stained_glass"
+    },
+    {
+      "char": "E",
+      "block": "moa_decor_science:pergaminos[facing=south]"
+    },
+    {
+      "char": "F",
+      "block": "moa_decor_science:globoterraqueo[facing=south]"
+    },
+    {
+      "char": "I",
+      "block": "moa_decor_science:documentos[facing=south]"
+    },
+    {
+      "char": "J",
+      "block": "moa_decor_science:documentos[facing=north]"
+    },
+    {
+      "char": "K",
+      "block": "minecraft:dark_oak_button[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "L",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "M",
+      "block": "moa_decor_science:mapadeltesoro[facing=south]"
+    },
+    {
+      "char": "N",
+      "block": "moa_decor_science:portapapeles[facing=south]"
+    },
+    {
+      "char": "O",
+      "block": "create:framed_glass_door[half=upper,powered=false,visible=true,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "P",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=north]",
+      "loot": "createcities:multi_officethefirst_1/floor7/dark_oak_drawer"
+    },
+    {
+      "char": "Q",
+      "block": "minecraft:stone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "R",
+      "block": "embellishcraft:steel_door[half=upper,powered=false,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "S",
+      "block": "minecraft:dark_oak_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "T",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=north]"
+    },
+    {
+      "char": "U",
+      "block": "moa_decor_art:plajovendelaperla[facing=north]"
+    },
+    {
+      "char": "V",
+      "block": "buildersdelight:industrial_flat_7[waterlogged=false,facing=south,face=wall,lit=false]"
+    },
+    {
+      "char": "W",
+      "block": "minecraft:stone_stairs[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "X",
+      "block": "embellishcraft:smooth_basalt_stairs[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "Y",
+      "block": "minecraft:stone_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "Z",
+      "block": "create:polished_cut_calcite_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "0",
+      "block": "buildersdelight:industrial_flat_7[waterlogged=false,facing=north,face=ceiling,lit=false]"
+    },
+    {
+      "char": "1",
+      "block": "buildersdelight:industrial_flat_7[waterlogged=false,facing=north,face=ceiling,lit=true]"
+    },
+    {
+      "char": "2",
+      "block": "securitycraft:portable_radar[waterlogged=false,powered=false,facing=down]"
+    },
+    {
+      "char": "3",
+      "block": "createdeco:red_zinc_lamp[waterlogged=false,inverted=true,facing=up,lit=true]"
+    }
+  ]
+}

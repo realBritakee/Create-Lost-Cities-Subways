@@ -1,0 +1,151 @@
+{
+  "name": "multi_hospitaldamaged_3_top_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "quark:polished_andesite_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:polished_andesite_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:iron_trapdoor[waterlogged=false,half=top,powered=false,open=false,facing=north]"
+    },
+    {
+      "char": "f",
+      "block": "quark:polished_calcite_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "quark:calcite_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "quark:polished_calcite"
+    },
+    {
+      "char": "i",
+      "block": "buildersdelight:calcite_stairs_8[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:birch_planks"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "m",
+      "block": "cfm:gray_picket_fence[waterlogged=false]"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:polished_andesite_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=false,facing=north]"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:stone_slab[type=double,waterlogged=false]"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "r",
+      "block": "refurbished_furniture:brown_kitchen_cabinetry[facing=north,shape=default]"
+    },
+    {
+      "char": "s",
+      "block": "biomesoplenty:willow_planks"
+    },
+    {
+      "char": "t",
+      "block": "refurbished_furniture:brown_kitchen_drawer[open=false,facing=north]",
+      "loot": "createcities:multi_hospitaldamaged_2/ground/market_shelves"
+    },
+    {
+      "char": "u",
+      "block": "quark:calcite_slab[type=double,waterlogged=false]"
+    },
+    {
+      "char": "w",
+      "block": "minecraft:potted_torchflower"
+    },
+    {
+      "char": "x",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=east]",
+      "loot": "createcities:multi_hospitaldamaged_2/ground/market_shelves"
+    },
+    {
+      "char": "y",
+      "block": "minecraft:potted_dead_bush"
+    },
+    {
+      "char": "A",
+      "block": "plushie_buddies:plushie_breeze[facing=south]"
+    },
+    {
+      "char": "B",
+      "block": "apocalypsenow:brokenoldradio[facing=south]"
+    },
+    {
+      "char": "C",
+      "block": "moa_decor_science:libros[facing=south]"
+    },
+    {
+      "char": "D",
+      "block": "quark:black_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "E",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "F",
+      "block": "moa_decor_science:suerogrisclaro[facing=south]"
+    },
+    {
+      "char": "I",
+      "block": "minecraft:tnt[unstable=false]"
+    },
+    {
+      "char": "J",
+      "block": "horror_element_mod:blood_5[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "K",
+      "block": "zombie_extreme:radio_installation[facing=south]"
+    },
+    {
+      "char": "L",
+      "block": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "M",
+      "block": "embellishcraft:smooth_basalt_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "N",
+      "block": "embellishcraft:basalt_slab[type=bottom,waterlogged=false]"
+    }
+  ]
+}

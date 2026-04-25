@@ -1,0 +1,364 @@
+{
+  "name": "multi_thering_6_floor10_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "b",
+      "block": "create:calcite_pillar[axis=y]"
+    },
+    {
+      "char": "c",
+      "block": "create:polished_cut_limestone"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:gray_stained_glass"
+    },
+    {
+      "char": "e",
+      "block": "buildersdelight:spruce_planks_1"
+    },
+    {
+      "char": "f",
+      "block": "create:andesite_alloy_block"
+    },
+    {
+      "char": "g",
+      "block": "buildersdelight:spruce_stairs_1[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "h",
+      "block": "buildersdelight:spruce_stairs_1[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "i",
+      "block": "create:gearbox[axis=z]",
+      "tag": {
+        "id": "create:gearbox"
+      }
+    },
+    {
+      "char": "j",
+      "block": "apocalypsenow:ice[waterlogged=false,facing=east]",
+      "loot": "createcities:multi_thering_6/floor9/ice"
+    },
+    {
+      "char": "k",
+      "block": "redeco:trash_bin[waterlogged=false,open=false,facing=west]"
+    },
+    {
+      "char": "l",
+      "block": "farmersdelight:cooking_pot[waterlogged=false,support=none,facing=west]"
+    },
+    {
+      "char": "m",
+      "block": "refurbished_furniture:light_stove[powered=false,open=false,facing=east,lit=false]"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:cauldron"
+    },
+    {
+      "char": "o",
+      "block": "refurbished_furniture:light_stove[powered=false,open=false,facing=west,lit=false]"
+    },
+    {
+      "char": "p",
+      "block": "apocalypsenow:marketfridge[waterlogged=false,facing=west]",
+      "loot": "createcities:multi_thering_6/floor9/marketfridge"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:water_cauldron[level=3]"
+    },
+    {
+      "char": "r",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=2,facing=east,x_offset=2]"
+    },
+    {
+      "char": "s",
+      "block": "redeco:red_mushroom_terrarium[waterlogged=false]"
+    },
+    {
+      "char": "t",
+      "block": "immersiveengineering:storage_steel"
+    },
+    {
+      "char": "u",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=2,facing=east,x_offset=1]"
+    },
+    {
+      "char": "w",
+      "block": "refurbished_furniture:light_freezer[open=false,facing=east]"
+    },
+    {
+      "char": "x",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=2,facing=east,x_offset=0]"
+    },
+    {
+      "char": "y",
+      "block": "redeco:brown_mushroom_terrarium[waterlogged=false]"
+    },
+    {
+      "char": "A",
+      "block": "cfm:cyan_kitchen_counter[type=default,facing=north]"
+    },
+    {
+      "char": "B",
+      "block": "cfm:cyan_kitchen_sink[facing=north]"
+    },
+    {
+      "char": "C",
+      "block": "cfm:cyan_kitchen_drawer[open=false,facing=north]",
+      "loot": "createcities:multi_thering_6/floor9/cyan_kitchen_drawer"
+    },
+    {
+      "char": "D",
+      "block": "embellishcraft:sturdy_steel_door[half=lower,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "E",
+      "block": "another_furniture:spruce_shelf[waterlogged=false,facing=north,horizontal=right]"
+    },
+    {
+      "char": "F",
+      "block": "another_furniture:spruce_shelf[waterlogged=false,facing=north,horizontal=left]"
+    },
+    {
+      "char": "I",
+      "block": "create:andesite_casing"
+    },
+    {
+      "char": "J",
+      "block": "another_furniture:spruce_table[leg_2=false,waterlogged=false,leg_4=true,leg_1=false,facing=north,update=true,leg_3=false]"
+    },
+    {
+      "char": "K",
+      "block": "another_furniture:spruce_table[leg_2=false,waterlogged=false,leg_4=false,leg_1=true,facing=north,update=true,leg_3=false]"
+    },
+    {
+      "char": "L",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=west]",
+      "loot": "createcities:multi_thering_6/floor9/lootr_chest"
+    },
+    {
+      "char": "M",
+      "block": "buildersdelight:spruce_stairs_1[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "N",
+      "block": "another_furniture:spruce_table[leg_2=false,waterlogged=false,leg_4=false,leg_1=false,facing=north,update=true,leg_3=true]"
+    },
+    {
+      "char": "O",
+      "block": "another_furniture:spruce_table[leg_2=true,waterlogged=false,leg_4=false,leg_1=false,facing=north,update=true,leg_3=false]"
+    },
+    {
+      "char": "P",
+      "block": "create:hand_crank[waterlogged=false,facing=west]",
+      "tag": {
+        "id": "create:hand_crank"
+      }
+    },
+    {
+      "char": "Q",
+      "block": "another_furniture:spruce_shelf[waterlogged=false,facing=south,horizontal=left]"
+    },
+    {
+      "char": "R",
+      "block": "another_furniture:spruce_shelf[waterlogged=false,facing=south,horizontal=right]"
+    },
+    {
+      "char": "S",
+      "block": "refurbished_furniture:frying_pan[facing=north,lit=false]"
+    },
+    {
+      "char": "T",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=1,facing=east,x_offset=2]"
+    },
+    {
+      "char": "U",
+      "block": "farmersdelight:skillet[waterlogged=false,support=false,facing=east]"
+    },
+    {
+      "char": "V",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=1,facing=east,x_offset=1]"
+    },
+    {
+      "char": "W",
+      "block": "minecraft:piglin_head[rotation=12]",
+      "tag": {
+        "id": "minecraft:skull"
+      }
+    },
+    {
+      "char": "X",
+      "block": "refurbished_furniture:frying_pan[facing=east,lit=false]"
+    },
+    {
+      "char": "Y",
+      "block": "refurbished_furniture:light_fridge[open=false,facing=east]",
+      "loot": "createcities:multi_thering_6/floor9/light_fridge"
+    },
+    {
+      "char": "Z",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=1,facing=east,x_offset=0]"
+    },
+    {
+      "char": "0",
+      "block": "farmersdelight:skillet[waterlogged=false,support=false,facing=north]"
+    },
+    {
+      "char": "1",
+      "block": "refurbished_furniture:plate"
+    },
+    {
+      "char": "2",
+      "block": "displaydelight:mushroom_rice[facing=south]"
+    },
+    {
+      "char": "3",
+      "block": "create:display_board[waterlogged=false,up=true,facing=west,down=false]"
+    },
+    {
+      "char": "4",
+      "block": "embellishcraft:sturdy_steel_door[half=upper,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "5",
+      "block": "farmersdelight:honey_glazed_ham_block[servings=4,facing=south]"
+    },
+    {
+      "char": "6",
+      "block": "create:pulley_magnet[waterlogged=false]"
+    },
+    {
+      "char": "7",
+      "block": "farmersdelight:roast_chicken_block[servings=4,facing=north]"
+    },
+    {
+      "char": "8",
+      "block": "create:gearshift[powered=false,axis=y]"
+    },
+    {
+      "char": "9",
+      "block": "create:analog_lever[facing=west,face=wall]"
+    },
+    {
+      "char": "#",
+      "block": "buildersdelight:spruce_slab_1[type=top,waterlogged=false]"
+    },
+    {
+      "char": "$",
+      "block": "refurbished_furniture:light_range_hood[powered=false,facing=east]"
+    },
+    {
+      "char": "%",
+      "block": "embellishcraft:air_duct"
+    },
+    {
+      "char": "^",
+      "block": "refurbished_furniture:light_range_hood[powered=false,facing=west]"
+    },
+    {
+      "char": "&",
+      "block": "refurbished_furniture:dark_oak_storage_jar[facing=east]"
+    },
+    {
+      "char": "*",
+      "block": "refurbished_furniture:dark_oak_storage_jar[facing=north]"
+    },
+    {
+      "char": "(",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=0,facing=east,x_offset=2]"
+    },
+    {
+      "char": ")",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=0,facing=east,x_offset=1]"
+    },
+    {
+      "char": "+",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=0,facing=east,x_offset=0]",
+      "tag": {
+        "id": "fastpaintings:painting",
+        "variant": "texelspaintings:mushroom_fields"
+      }
+    },
+    {
+      "char": "-",
+      "block": "create:display_board[waterlogged=false,up=false,facing=west,down=true]"
+    },
+    {
+      "char": "[",
+      "block": "quark:polished_andesite_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "]",
+      "block": "createdeco:decal_no_entry[facing=east,face=wall]"
+    },
+    {
+      "char": "{",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=left,facing=west,vertical=bottom]"
+    },
+    {
+      "char": "}",
+      "block": "create:rope[waterlogged=false]"
+    },
+    {
+      "char": "|",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=right,facing=west,vertical=bottom]"
+    },
+    {
+      "char": ";",
+      "block": "create:shaft[waterlogged=false,axis=y]",
+      "tag": {
+        "id": "create:simple_kinetic"
+      }
+    },
+    {
+      "char": ":",
+      "block": "buildersdelight:spruce_stairs_1[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "'",
+      "block": "minecraft:bell[powered=false,facing=east,attachment=single_wall]"
+    },
+    {
+      "char": "<",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=left,facing=west,vertical=top]"
+    },
+    {
+      "char": ">",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=right,facing=west,vertical=top]"
+    },
+    {
+      "char": ",",
+      "block": "create:cogwheel[waterlogged=false,axis=y]",
+      "tag": {
+        "id": "create:simple_kinetic"
+      }
+    },
+    {
+      "char": ".",
+      "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "?",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "/",
+      "block": "create:rope_pulley[axis=z]"
+    },
+    {
+      "char": "`",
+      "block": "create:gearbox[axis=x]",
+      "tag": {
+        "id": "create:gearbox"
+      }
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "name": "multi_casino_10_base7_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "buildersdelight:dark_oak_glass_pane_8[waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "immersiveengineering:concrete_pillar"
+    },
+    {
+      "char": "c",
+      "block": "simplylight:lightbulb[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "d",
+      "block": "securitycraft:security_camera[waterlogged=false,powered=false,facing=north,being_viewed=false]"
+    },
+    {
+      "char": "e",
+      "block": "securitycraft:security_camera[waterlogged=false,powered=false,facing=west,being_viewed=false]"
+    },
+    {
+      "char": "f",
+      "block": "securitycraft:security_camera[waterlogged=false,powered=false,facing=east,being_viewed=false]"
+    },
+    {
+      "char": "g",
+      "block": "securitycraft:security_camera[waterlogged=false,powered=false,facing=south,being_viewed=false]"
+    },
+    {
+      "char": "h",
+      "block": "quark:white_corundum_pane[waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "create:polished_cut_limestone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:edge_light_top[waterlogged=false]"
+        },
+        {
+          "random": 42,
+          "block": "minecraft:air"
+        }
+      ]
+    },
+    {
+      "char": "l",
+      "block": "minecraft:end_rod[facing=down]"
+    },
+    {
+      "char": "m",
+      "block": "quark:white_corundum_cluster[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "n",
+      "block": "quark:white_corundum"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "p",
+      "block": "quark:black_corundum"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:polished_andesite"
+    }
+  ]
+}

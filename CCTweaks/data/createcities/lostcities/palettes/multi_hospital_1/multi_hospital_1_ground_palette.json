@@ -1,0 +1,222 @@
+{
+  "name": "multi_hospital_1_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:polished_paving"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:birch_planks"
+    },
+    {
+      "char": "e",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:illuminant_block_on[on=false]"
+        },
+        {
+          "random": 42,
+          "block": "simplylight:illuminant_block_on[on=true]"
+        }
+      ]
+    },
+    {
+      "char": "f",
+      "block": "minecraft:oak_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "g",
+      "block": "refueled:post[post_type=side,facing=east]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:stone_slab[type=double,waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "quark:polished_calcite_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "embellishcraft:oak_table[waterlogged=false,table_north=true,table_west=false,has_foot=true,table_south=false,table_east=true]"
+    },
+    {
+      "char": "k",
+      "block": "cfm:light_gray_sofa[type=single,facing=south]"
+    },
+    {
+      "char": "l",
+      "block": "quark:polished_calcite"
+    },
+    {
+      "char": "m",
+      "block": "cfm:light_gray_sofa[type=single,facing=west]"
+    },
+    {
+      "char": "n",
+      "block": "cfm:stripped_oak_chair[facing=west]"
+    },
+    {
+      "char": "o",
+      "block": "embellishcraft:oak_table[waterlogged=false,table_north=false,table_west=true,has_foot=true,table_south=true,table_east=false]"
+    },
+    {
+      "char": "p",
+      "block": "refurbished_furniture:white_cooler[open=false,facing=south]",
+      "loot": "createcities:multi_hospital_1/ground/market_shelves"
+    },
+    {
+      "char": "q",
+      "block": "refurbished_furniture:white_kitchen_drawer[open=false,facing=south]",
+      "loot": "createcities:multi_hospital_1/ground/market_shelves"
+    },
+    {
+      "char": "r",
+      "block": "quark:polished_calcite_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "s",
+      "block": "embellishcraft:oak_plain_door[half=lower,powered=false,open=true,hinge=right,facing=south]"
+    },
+    {
+      "char": "t",
+      "block": "apocalypsenow:porpsi_vending_machine[waterlogged=false,facing=east]",
+      "loot": "createcities:multi_hospital_1/ground/porpsi_vending_machine"
+    },
+    {
+      "char": "u",
+      "block": "apocalypsenow:coke_vending_machine[waterlogged=false,facing=east]",
+      "loot": "createcities:multi_hospital_1/ground/coke_vending_machine"
+    },
+    {
+      "char": "w",
+      "block": "another_furniture:oak_bench[waterlogged=false,back=true,horizontal_2=right,facing=north,horizontal_1=right]"
+    },
+    {
+      "char": "x",
+      "block": "another_furniture:oak_bench[waterlogged=false,back=true,horizontal_2=left,facing=north,horizontal_1=left]"
+    },
+    {
+      "char": "y",
+      "block": "quark:polished_limestone"
+    },
+    {
+      "char": "A",
+      "block": "refueled:post[post_type=side,facing=north]"
+    },
+    {
+      "char": "B",
+      "block": "cfm:oak_park_bench[type=right,facing=west]"
+    },
+    {
+      "char": "C",
+      "block": "cfm:oak_park_bench[type=left,facing=west]"
+    },
+    {
+      "char": "D",
+      "block": "justoutdoorstuffs:patio_modern_planter_black[facing=west]"
+    },
+    {
+      "char": "E",
+      "block": "cfm:oak_park_bench[type=right,facing=south]"
+    },
+    {
+      "char": "F",
+      "block": "cfm:oak_park_bench[type=left,facing=south]"
+    },
+    {
+      "char": "I",
+      "block": "refurbished_furniture:oak_hedge[waterlogged=false]"
+    },
+    {
+      "char": "J",
+      "block": "moa_decor_science:frascodepildoras[facing=north]"
+    },
+    {
+      "char": "K",
+      "block": "apocalypsenow:medical_storage[waterlogged=false,facing=north]",
+      "loot": "createcities:multi_hospital_1/ground/market_shelves"
+    },
+    {
+      "char": "L",
+      "block": "apocalypsenow:market_shelves[waterlogged=false,facing=north]",
+      "loot": "createcities:multi_hospital_1/ground/market_shelves"
+    },
+    {
+      "char": "M",
+      "block": "apocalypsenow:empty_market_shelves[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "N",
+      "block": "embellishcraft:oak_plain_door[half=upper,powered=false,open=true,hinge=right,facing=south]"
+    },
+    {
+      "char": "O",
+      "block": "create:display_board[waterlogged=false,up=true,facing=south,down=false]"
+    },
+    {
+      "char": "P",
+      "block": "quark:oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "Q",
+      "block": "create:display_board[waterlogged=false,up=false,facing=east,down=false]"
+    },
+    {
+      "char": "R",
+      "block": "quark:polished_andesite_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "S",
+      "block": "create:display_board[waterlogged=false,up=false,facing=south,down=true]"
+    },
+    {
+      "char": "T",
+      "block": "quark:oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "U",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "char": "V",
+      "block": "apocalypsenow:medicine_boxes[waterlogged=false,facing=west]",
+      "loot": "createcities:multi_hospital_1/ground/market_shelves"
+    },
+    {
+      "char": "W",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=north]",
+      "loot": "createcities:multi_hospital_1/ground/market_shelves"
+    },
+    {
+      "char": "X",
+      "block": "refurbished_furniture:light_ceiling_light[powered=false,facing=north,face=ceiling]"
+    },
+    {
+      "char": "Y",
+      "block": "cfm:oak_hedge[waterlogged=false]"
+    },
+    {
+      "char": "Z",
+      "block": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "0",
+      "block": "minecraft:stone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "1",
+      "block": "minecraft:smooth_stone"
+    }
+  ]
+}

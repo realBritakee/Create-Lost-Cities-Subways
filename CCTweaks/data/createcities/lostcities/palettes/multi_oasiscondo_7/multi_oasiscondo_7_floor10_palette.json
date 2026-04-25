@@ -1,0 +1,131 @@
+{
+  "name": "multi_oasiscondo_7_floor10_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "b",
+      "block": "create:tuff_pillar[axis=y]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "d",
+      "block": "create:polished_cut_limestone"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:dirt_path"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:iron_block"
+    },
+    {
+      "char": "h",
+      "block": "v_slab_compat:create/polished_cut_limestone_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "apocalypsenow:glass_door[half=lower,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "j",
+      "block": "create:framed_glass"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:spruce_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "l",
+      "block": "cfm:spruce_hedge[waterlogged=false]"
+    },
+    {
+      "char": "m",
+      "block": "refurbished_furniture:spruce_hedge[waterlogged=false]"
+    },
+    {
+      "char": "n",
+      "block": "bakery:bun_block[stack=1,facing=east]"
+    },
+    {
+      "char": "o",
+      "block": "apocalypsenow:porpsi_vending_machine[waterlogged=false,facing=west]",
+      "loot": "createcities:multi_oasiscondo_3/floor10/porpsi_vending_machine"
+    },
+    {
+      "char": "p",
+      "block": "quark:spruce_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "q",
+      "block": "quark:stripped_spruce_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "r",
+      "block": "apocalypsenow:coke_vending_machine[waterlogged=false,facing=west]",
+      "loot": "createcities:multi_oasiscondo_3/floor10/coke_vending_machine"
+    },
+    {
+      "char": "s",
+      "block": "quark:spruce_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "t",
+      "block": "embellishcraft:marble_slab[type=double,waterlogged=false]"
+    },
+    {
+      "char": "u",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "w",
+      "block": "minecraft:smooth_quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "x",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "y",
+      "block": "embellishcraft:smooth_marble_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "A",
+      "block": "minecraft:smooth_quartz_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "B",
+      "block": "apocalypsenow:glass_door[half=upper,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "C",
+      "block": "create:andesite_bars[waterlogged=false]"
+    },
+    {
+      "char": "D",
+      "block": "embellishcraft:marble_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "E",
+      "block": "cfm:stripped_oak_blinds[open=true,facing=north,extension=false]"
+    },
+    {
+      "char": "F",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "I",
+      "block": "minecraft:smooth_stone"
+    }
+  ]
+}

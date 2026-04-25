@@ -1,0 +1,112 @@
+{
+  "name": "multi_planecrash1_5_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:structure_void"
+    },
+    {
+      "char": "b",
+      "block": "quark:polished_calcite_slab[type=top,waterlogged=true]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:air"
+    },
+    {
+      "char": "d",
+      "block": "v_slab_compat:create/polished_cut_calcite_vertical_slab[type=west,waterlogged=true]"
+    },
+    {
+      "char": "e",
+      "block": "create:shaft[waterlogged=true,axis=z]",
+      "tag": {
+        "id": "create:simple_kinetic"
+      }
+    },
+    {
+      "char": "f",
+      "block": "minecraft:basalt[axis=z]"
+    },
+    {
+      "char": "g",
+      "block": "create:polished_cut_calcite"
+    },
+    {
+      "char": "h",
+      "block": "immersiveengineering:coke"
+    },
+    {
+      "char": "i",
+      "block": "moa_decor_bath:inodoro[facing=north]"
+    },
+    {
+      "char": "j",
+      "block": "create:polished_cut_calcite_stairs[waterlogged=true,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "k",
+      "block": "quark:polished_calcite"
+    },
+    {
+      "char": "l",
+      "block": "create:polished_cut_calcite_stairs[waterlogged=true,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "m",
+      "block": "create:polished_cut_calcite_slab[type=top,waterlogged=true]"
+    },
+    {
+      "char": "n",
+      "block": "apocalypsenow:medical_storage[waterlogged=true,facing=west]"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:magma_block"
+    },
+    {
+      "char": "p",
+      "block": "lootr:lootr_chest[type=single,waterlogged=true,facing=east]"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:smooth_basalt"
+    },
+    {
+      "char": "r",
+      "block": "v_slab_compat:create/polished_cut_calcite_vertical_slab[type=east,waterlogged=true]"
+    },
+    {
+      "char": "s",
+      "block": "v_slab_compat:create/polished_cut_calcite_vertical_slab[type=south,waterlogged=true]"
+    },
+    {
+      "char": "t",
+      "block": "create:polished_cut_calcite_slab[type=bottom,waterlogged=true]"
+    },
+    {
+      "char": "u",
+      "block": "minecraft:bubble_column[drag=true]"
+    },
+    {
+      "char": "v",
+      "block": "simplylight:illuminant_slab[waterlogged=true,facing=down]"
+    },
+    {
+      "char": "w",
+      "block": "create:polished_cut_calcite_stairs[waterlogged=true,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "x",
+      "block": "create:polished_cut_calcite_stairs[waterlogged=true,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "y",
+      "block": "quark:polished_calcite_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "z",
+      "block": "create:polished_cut_calcite_stairs[waterlogged=true,half=bottom,facing=south,shape=straight]"
+    }
+  ]
+}

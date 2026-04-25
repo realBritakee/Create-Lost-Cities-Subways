@@ -1,0 +1,41 @@
+{
+  "name": "multi_terraceplaza_16_floor4_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "biomesoplenty:fir_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "buildersdelight:glass_1"
+    },
+    {
+      "char": "c",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=top,powered=false,open=false,facing=north]"
+    },
+    {
+      "char": "d",
+      "block": "biomesoplenty:fir_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "e",
+      "block": "create:horizontal_framed_glass"
+    },
+    {
+      "char": "f",
+      "block": "biomesoplenty:fir_planks"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:smooth_quartz_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:smooth_quartz_slab[type=bottom,waterlogged=false]"
+    }
+  ]
+}

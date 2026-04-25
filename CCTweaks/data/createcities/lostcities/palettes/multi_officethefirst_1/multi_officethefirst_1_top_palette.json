@@ -1,0 +1,129 @@
+{
+  "name": "multi_officethefirst_1_top_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:smooth_basalt_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "d",
+      "block": "create:polished_cut_scorchia"
+    },
+    {
+      "char": "e",
+      "block": "create:andesite_bars[waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "v_slab_compat:embellishcraft/gray_corrugated_metal_plate_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "embellishcraft:gray_corrugated_metal_plate"
+    },
+    {
+      "char": "h",
+      "block": "v_slab_compat:embellishcraft/gray_corrugated_metal_plate_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "embellishcraft:air_duct"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "char": "k",
+      "block": "embellishcraft:warning_steel_door[half=lower,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "l",
+      "block": "refurbished_furniture:dark_electricity_generator[powered=false,facing=south]"
+    },
+    {
+      "char": "m",
+      "block": "v_slab_compat:embellishcraft/smooth_basalt_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "n",
+      "block": "embellishcraft:warning_steel_door[half=upper,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "o",
+      "block": "create:large_cogwheel[waterlogged=false,axis=z]"
+    },
+    {
+      "char": "p",
+      "block": "v_slab_compat:create/polished_cut_scorchia_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:gray_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "r",
+      "block": "buildersdelight:industrial_flat_2[state=off,waterlogged=false,facing=south,face=floor]"
+    },
+    {
+      "char": "s",
+      "block": "buildersdelight:industrial_flat_2[state=on,waterlogged=false,facing=south,face=floor]"
+    },
+    {
+      "char": "t",
+      "block": "embellishcraft:smooth_basalt_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "u",
+      "block": "create:cogwheel[waterlogged=false,axis=z]",
+      "tag": {
+        "id": "create:simple_kinetic"
+      }
+    },
+    {
+      "char": "w",
+      "block": "createaddition:electric_motor[powered=false,facing=east]"
+    },
+    {
+      "char": "x",
+      "block": "create:gearbox[axis=y]",
+      "tag": {
+        "id": "create:gearbox"
+      }
+    },
+    {
+      "char": "y",
+      "block": "create:cogwheel[waterlogged=false,axis=x]",
+      "tag": {
+        "id": "create:simple_kinetic"
+      }
+    },
+    {
+      "char": "A",
+      "block": "create:elevator_pulley[facing=north]",
+      "tag": {
+        "id": "create:elevator_pulley"
+      }
+    },
+    {
+      "char": "B",
+      "block": "create:polished_cut_scorchia_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "C",
+      "block": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "D",
+      "block": "embellishcraft:smooth_basalt_stairs[waterlogged=false,half=top,facing=north,shape=straight]"
+    }
+  ]
+}

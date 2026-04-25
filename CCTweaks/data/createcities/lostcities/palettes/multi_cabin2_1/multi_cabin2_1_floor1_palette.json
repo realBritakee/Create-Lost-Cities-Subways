@@ -1,0 +1,155 @@
+{
+  "name": "multi_cabin2_1_floor1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:dirt_path"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:spruce_planks"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:stripped_spruce_log[axis=y]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:air"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:spruce_fence[waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "cfm:oak_hedge[waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "embellishcraft:smooth_marble_wall[waterlogged=false,up=false]"
+    },
+    {
+      "char": "j",
+      "block": "refurbished_furniture:light_freezer[open=false,facing=east]"
+    },
+    {
+      "char": "k",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "l",
+      "block": "create:dark_oak_window_pane[waterlogged=false]"
+    },
+    {
+      "char": "m",
+      "block": "refurbished_furniture:brown_kitchen_cabinetry[facing=east,shape=default]"
+    },
+    {
+      "char": "n",
+      "block": "cfm:oak_park_bench[type=left,facing=east]"
+    },
+    {
+      "char": "o",
+      "block": "refurbished_furniture:brown_kitchen_sink[facing=east]"
+    },
+    {
+      "char": "p",
+      "block": "cfm:oak_park_bench[type=right,facing=east]"
+    },
+    {
+      "char": "q",
+      "block": "refurbished_furniture:brown_kitchen_drawer[open=false,facing=east]",
+      "loot": "createcities:multi_cabin2_1/floor1/brown_kitchen_drawer"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:spruce_sapling[stage=1]"
+    },
+    {
+      "char": "s",
+      "block": "refurbished_furniture:brown_kitchen_cabinetry[facing=south,shape=default]"
+    },
+    {
+      "char": "t",
+      "block": "refurbished_furniture:brown_kitchen_cabinetry[facing=south,shape=inside_corner_left]"
+    },
+    {
+      "char": "u",
+      "block": "embellishcraft:white_couch[waterlogged=false,right_end=true,facing=north,shape=straight,left_end=true]"
+    },
+    {
+      "char": "v",
+      "block": "cfm:stripped_oak_table[waterlogged=false]"
+    },
+    {
+      "char": "w",
+      "block": "embellishcraft:white_couch[waterlogged=false,right_end=false,facing=east,shape=straight,left_end=true]"
+    },
+    {
+      "char": "x",
+      "block": "embellishcraft:white_couch[waterlogged=false,right_end=true,facing=east,shape=straight,left_end=false]"
+    },
+    {
+      "char": "y",
+      "block": "embellishcraft:smooth_marble_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "z",
+      "block": "refurbished_furniture:light_fridge[open=false,facing=east]",
+      "loot": "createcities:multi_cabin2_1/floor1/light_fridge"
+    },
+    {
+      "char": "A",
+      "block": "minecraft:structure_void"
+    },
+    {
+      "char": "B",
+      "block": "minecraft:lantern[waterlogged=false,hanging=false]"
+    },
+    {
+      "char": "C",
+      "block": "minecraft:spruce_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "D",
+      "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "E",
+      "block": "minecraft:spruce_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "F",
+      "block": "minecraft:spruce_stairs[waterlogged=false,half=bottom,facing=east,shape=outer_left]"
+    },
+    {
+      "char": "G",
+      "block": "minecraft:spruce_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "H",
+      "block": "minecraft:spruce_stairs[waterlogged=false,half=bottom,facing=west,shape=outer_right]"
+    },
+    {
+      "char": "I",
+      "block": "minecraft:spruce_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "J",
+      "block": "minecraft:farmland[moisture=7]"
+    },
+    {
+      "char": "K",
+      "block": "minecraft:stone_brick_stairs[waterlogged=true,half=bottom,facing=south,shape=straight]"
+    }
+  ]
+}

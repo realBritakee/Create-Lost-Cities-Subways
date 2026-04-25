@@ -1,0 +1,61 @@
+{
+  "name": "multi_timbertower_8_base2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "c",
+      "block": "refueled:side_corner[color=white,facing=south]"
+    },
+    {
+      "char": "d",
+      "block": "refueled:side_corner[color=white,facing=east]"
+    },
+    {
+      "char": "e",
+      "block": "refueled:side_corner[color=white,facing=west]"
+    },
+    {
+      "char": "f",
+      "block": "refueled:side_corner[color=white,facing=north]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:stone_brick_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "embellishcraft:basalt_button[powered=false,facing=east,face=wall]"
+    },
+    {
+      "char": "i",
+      "block": "embellishcraft:basalt_button[powered=false,facing=west,face=wall]"
+    },
+    {
+      "char": "j",
+      "block": "embellishcraft:basalt_button[powered=false,facing=south,face=wall]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:stone_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "l",
+      "block": "embellishcraft:basalt_button[powered=false,facing=north,face=wall]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:stone_button[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:stone_slab[type=top,waterlogged=false]"
+    }
+  ]
+}

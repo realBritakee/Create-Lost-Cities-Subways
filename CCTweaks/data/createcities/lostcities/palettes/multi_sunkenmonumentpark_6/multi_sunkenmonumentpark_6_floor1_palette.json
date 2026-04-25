@@ -1,0 +1,49 @@
+{
+  "name": "multi_sunkenmonumentpark_6_floor1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "quark:polished_calcite_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "quark:polished_calcite"
+    },
+    {
+      "char": "c",
+      "block": "quark:polished_calcite_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:polished_diorite"
+    },
+    {
+      "char": "e",
+      "block": "quark:polished_calcite_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "f",
+      "block": "create:cut_scorchia_brick_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "g",
+      "block": "quark:iron_rod[connected=true,facing=west]"
+    },
+    {
+      "char": "h",
+      "block": "quark:iron_rod[connected=true,facing=north]"
+    },
+    {
+      "char": "i",
+      "block": "quark:iron_rod[connected=true,facing=east]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:polished_diorite_stairs[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "k",
+      "block": "quark:iron_rod[connected=true,facing=south]"
+    }
+  ]
+}

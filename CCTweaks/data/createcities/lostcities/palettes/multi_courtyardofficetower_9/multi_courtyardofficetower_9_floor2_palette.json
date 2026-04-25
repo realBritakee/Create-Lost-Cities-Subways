@@ -1,0 +1,161 @@
+{
+  "name": "multi_courtyardofficetower_9_floor2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:spruce_planks"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:light_gray_wool"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:gray_wool"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:gray_stained_glass"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:black_stained_glass"
+    },
+    {
+      "char": "g",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:gray_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "quark:gray_stool[waterlogged=false,big=false,sat_in=false]"
+    },
+    {
+      "char": "j",
+      "block": "quark:white_stool[waterlogged=false,big=false,sat_in=false]"
+    },
+    {
+      "char": "k",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=right,facing=north,vertical=single]"
+    },
+    {
+      "char": "l",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=left,facing=north,vertical=single]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:stripped_spruce_log[axis=y]"
+    },
+    {
+      "char": "n",
+      "block": "cfm:cyan_kitchen_counter[type=default,facing=west]"
+    },
+    {
+      "char": "o",
+      "block": "embellishcraft:beige_wallpaper"
+    },
+    {
+      "char": "p",
+      "block": "interiors:light_gray_floor_chair[waterlogged=false,armrests=both,facing=east,cropped_back=false]"
+    },
+    {
+      "char": "q",
+      "block": "refurbished_furniture:spruce_chair[facing=east,tucked=false]"
+    },
+    {
+      "char": "r",
+      "block": "refurbished_furniture:light_gray_sofa[facing=east,shape=left]"
+    },
+    {
+      "char": "s",
+      "block": "refurbished_furniture:light_gray_sofa[facing=east,shape=middle]"
+    },
+    {
+      "char": "t",
+      "block": "refurbished_furniture:light_gray_sofa[facing=east,shape=right]"
+    },
+    {
+      "char": "u",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=left,facing=south,vertical=single]"
+    },
+    {
+      "char": "w",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=right,facing=south,vertical=single]"
+    },
+    {
+      "char": "x",
+      "block": "minecraft:chiseled_quartz_block"
+    },
+    {
+      "char": "y",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=east]"
+    },
+    {
+      "char": "A",
+      "block": "quark:spruce_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "B",
+      "block": "moa_decor_art:lienzo[facing=west]"
+    },
+    {
+      "char": "C",
+      "block": "minecraft:lime_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "D",
+      "block": "minecraft:green_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "E",
+      "block": "buildersdelight:industrial_flat_7[waterlogged=false,facing=west,face=floor,lit=true]"
+    },
+    {
+      "char": "F",
+      "block": "minecraft:spruce_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "I",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=left,facing=east,vertical=single]"
+    },
+    {
+      "char": "J",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=0,facing=west,x_offset=0]",
+      "tag": {
+        "id": "fastpaintings:painting",
+        "variant": "darkpaintings:kerstball"
+      }
+    },
+    {
+      "char": "K",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=left,facing=east,vertical=bottom]"
+    },
+    {
+      "char": "L",
+      "block": "cfm:spruce_hedge[waterlogged=false]"
+    },
+    {
+      "char": "M",
+      "block": "buildersdelight:industrial_flat_7[waterlogged=false,facing=east,face=wall,lit=true]"
+    },
+    {
+      "char": "N",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "O",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=left,facing=east,vertical=middle]"
+    },
+    {
+      "char": "P",
+      "block": "moa_decor_bath:barradebanovertical[facing=east]"
+    }
+  ]
+}

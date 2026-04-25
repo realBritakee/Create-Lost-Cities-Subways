@@ -1,0 +1,80 @@
+{
+  "name": "building_hardwarestorecedamaged_top_palette_90",
+  "palette": [
+    {
+      "char": "a",
+      "block": "quark:vertical_spruce_planks"
+    },
+    {
+      "char": "b",
+      "block": "create:andesite_casing"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:polished_andesite_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "e",
+      "block": "biomesoplenty:smooth_white_sandstone"
+    },
+    {
+      "char": "f",
+      "block": "biomesoplenty:white_sandstone"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:polished_andesite_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "embellishcraft:vent_air_duct[facing=down]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "char": "j",
+      "block": "biomesoplenty:smooth_white_sandstone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "biomesoplenty:white_sandstone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "l",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=west,orientation=2]"
+    },
+    {
+      "char": "m",
+      "block": "create:andesite_scaffolding[waterlogged=false,bottom=false]"
+    },
+    {
+      "char": "n",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=north,orientation=2]"
+    },
+    {
+      "char": "o",
+      "block": "createdeco:andesite_hull[facing=down]"
+    },
+    {
+      "char": "p",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=south,orientation=4]"
+    },
+    {
+      "char": "q",
+      "block": "create:blaze_burner[facing=east,blaze=smouldering]",
+      "tag": {
+        "id": "create:blaze_heater"
+      }
+    },
+    {
+      "char": "r",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=east,orientation=4]"
+    }
+  ]
+}

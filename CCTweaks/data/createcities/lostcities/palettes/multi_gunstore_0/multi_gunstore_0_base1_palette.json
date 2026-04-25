@@ -1,0 +1,202 @@
+{
+  "name": "multi_gunstore_0_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "b",
+      "block": "create:polished_cut_tuff"
+    },
+    {
+      "char": "c",
+      "block": "apocalypsenow:large_gas_canister[facing=south]"
+    },
+    {
+      "char": "d",
+      "block": "moa_decor_science:barrilinflamable[facing=south]"
+    },
+    {
+      "char": "e",
+      "block": "immersiveengineering:slab_sheetmetal_steel[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "zombie_extreme:shelf[facing=south]"
+    },
+    {
+      "char": "g",
+      "block": "immersiveengineering:sheetmetal_steel"
+    },
+    {
+      "char": "h",
+      "block": "moa_decor_science:barrilinflamablederramado[facing=south]"
+    },
+    {
+      "char": "i",
+      "block": "apocalypsenow:large_gas_canister[facing=east]"
+    },
+    {
+      "char": "j",
+      "block": "buildersdelight:dark_oak_chair_1[facing=north]"
+    },
+    {
+      "char": "k",
+      "block": "buildersdelight:dark_oak_slab_6[type=top,waterlogged=false]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:blast_furnace[facing=east,lit=false]"
+    },
+    {
+      "char": "m",
+      "block": "embellishcraft:black_corrugated_metal_plate"
+    },
+    {
+      "char": "n",
+      "block": "embellishcraft:basalt_button[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "o",
+      "block": "buildersdelight:dark_oak_chair_1[facing=south]"
+    },
+    {
+      "char": "p",
+      "block": "embellishcraft:basalt_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:command_block[facing=north,conditional=false]",
+      "tag": {
+        "conditionMet": 1,
+        "auto": 1,
+        "Command": "spawnCharlieNPC"
+      }
+    },
+    {
+      "char": "r",
+      "block": "quark:gunpowder_sack"
+    },
+    {
+      "char": "s",
+      "block": "embellishcraft:basalt_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "t",
+      "block": "minecraft:grindstone[facing=south,face=floor]"
+    },
+    {
+      "char": "u",
+      "block": "minecraft:smithing_table"
+    },
+    {
+      "char": "w",
+      "block": "minecraft:stonecutter[facing=north]"
+    },
+    {
+      "char": "x",
+      "block": "minecraft:water_cauldron[level=3]"
+    },
+    {
+      "char": "y",
+      "block": "refurbished_furniture:recycle_bin[open=false,facing=south]"
+    },
+    {
+      "char": "A",
+      "block": "simplylight:lightbulb[waterlogged=false,facing=up]"
+    },
+    {
+      "char": "B",
+      "block": "apocalypsenow:safe[facing=south]",
+      "loot": "createcities:multi_gunstore_0/base1/safe"
+    },
+    {
+      "char": "C",
+      "block": "minecraft:anvil[facing=east]"
+    },
+    {
+      "char": "D",
+      "block": "minecraft:grindstone[facing=north,face=floor]"
+    },
+    {
+      "char": "E",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=south]",
+      "loot": "createcities:multi_gunstore_0/base1/safe"
+    },
+    {
+      "char": "F",
+      "block": "minecraft:daylight_detector[power=0,inverted=false]"
+    },
+    {
+      "char": "I",
+      "block": "minecraft:damaged_anvil[facing=south]"
+    },
+    {
+      "char": "J",
+      "block": "securitycraft:panic_button[waterlogged=false,powered=false,facing=west,face=wall]"
+    },
+    {
+      "char": "K",
+      "block": "embellishcraft:basalt_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "L",
+      "block": "moa_decor_science:matrazbgris[facing=north]"
+    },
+    {
+      "char": "M",
+      "block": "moa_decor_science:veneno[facing=north]"
+    },
+    {
+      "char": "N",
+      "block": "moa_decor_science:veneno[facing=west]"
+    },
+    {
+      "char": "O",
+      "block": "minecraft:command_block[facing=up,conditional=false]",
+      "tag": {
+        "conditionMet": 1,
+        "auto": 1,
+        "Command": "spawnRandomDecentRifle 1 random"
+      }
+    },
+    {
+      "char": "P",
+      "block": "moa_decor_science:matrazbgris[facing=east]"
+    },
+    {
+      "char": "Q",
+      "block": "minecraft:command_block[facing=up,conditional=false]",
+      "tag": {
+        "conditionMet": 1,
+        "auto": 1,
+        "Command": "spawnRandomDecentRifle 1 random"
+      }
+    },
+    {
+      "char": "R",
+      "block": "moa_decor_science:bascula[facing=south]"
+    },
+    {
+      "char": "S",
+      "block": "moa_decor_science:matrazbgris[facing=south]"
+    },
+    {
+      "char": "T",
+      "block": "plushie_buddies:plushie_spider[facing=north]"
+    },
+    {
+      "char": "U",
+      "block": "minecraft:polished_andesite_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "V",
+      "block": "minecraft:stripped_dark_oak_log[axis=z]"
+    },
+    {
+      "char": "W",
+      "block": "simplylight:illuminant_slab[waterlogged=false,facing=down]"
+    }
+  ]
+}

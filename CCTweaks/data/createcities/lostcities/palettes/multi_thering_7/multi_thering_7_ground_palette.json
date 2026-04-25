@@ -1,0 +1,29 @@
+{
+  "name": "multi_thering_7_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:iron_block"
+    },
+    {
+      "char": "b",
+      "block": "create:vertical_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "buildersdelight:dark_oak_slab_3[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:dark_oak_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "e",
+      "block": "create:framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "create:calcite_pillar[axis=y]"
+    }
+  ]
+}

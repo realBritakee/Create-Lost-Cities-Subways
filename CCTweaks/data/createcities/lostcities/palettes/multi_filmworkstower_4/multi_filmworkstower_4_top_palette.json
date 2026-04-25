@@ -1,0 +1,195 @@
+{
+  "name": "multi_filmworkstower_4_top_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:black_stained_glass"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:oak_planks"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:gray_wool"
+    },
+    {
+      "char": "d",
+      "block": "quark:gray_framed_glass"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "f",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=north,vertical=single]"
+    },
+    {
+      "char": "g",
+      "block": "refurbished_furniture:dark_oak_drawer[left=true,open=false,right=false,facing=east]",
+      "loot": "createcities:multi_filmworkstower_4/top/dark_oak_drawer"
+    },
+    {
+      "char": "h",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=right,facing=east,vertical=single]"
+    },
+    {
+      "char": "i",
+      "block": "refurbished_furniture:dark_oak_desk[left=true,right=true,facing=east]"
+    },
+    {
+      "char": "j",
+      "block": "refurbished_furniture:yellow_sofa[facing=north,shape=left]"
+    },
+    {
+      "char": "k",
+      "block": "refurbished_furniture:yellow_sofa[facing=north,shape=middle]"
+    },
+    {
+      "char": "l",
+      "block": "refurbished_furniture:yellow_sofa[facing=north,shape=right]"
+    },
+    {
+      "char": "m",
+      "block": "interiors:black_chair[waterlogged=false,armrests=both,facing=east,cropped_back=false]"
+    },
+    {
+      "char": "n",
+      "block": "cfm:stripped_dark_oak_coffee_table[waterlogged=false,tall=false]"
+    },
+    {
+      "char": "o",
+      "block": "refurbished_furniture:dark_oak_drawer[left=false,open=false,right=true,facing=south]",
+      "loot": "createcities:multi_filmworkstower_4/top/dark_oak_drawer"
+    },
+    {
+      "char": "p",
+      "block": "refurbished_furniture:dark_oak_drawer[left=true,open=false,right=true,facing=south]",
+      "loot": "createcities:multi_filmworkstower_4/top/dark_oak_drawer"
+    },
+    {
+      "char": "q",
+      "block": "refurbished_furniture:dark_oak_drawer[left=true,open=false,right=false,facing=south]",
+      "loot": "createcities:multi_filmworkstower_4/top/dark_oak_drawer"
+    },
+    {
+      "char": "r",
+      "block": "refurbished_furniture:dark_oak_desk[left=false,right=true,facing=east]"
+    },
+    {
+      "char": "s",
+      "block": "create:scoria_pillar[axis=y]"
+    },
+    {
+      "char": "t",
+      "block": "refurbished_furniture:yellow_sofa[facing=south,shape=right]"
+    },
+    {
+      "char": "u",
+      "block": "refurbished_furniture:yellow_sofa[facing=south,shape=middle]"
+    },
+    {
+      "char": "w",
+      "block": "refurbished_furniture:yellow_sofa[facing=south,shape=left]"
+    },
+    {
+      "char": "x",
+      "block": "minecraft:stripped_dark_oak_log[axis=y]"
+    },
+    {
+      "char": "y",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=west]",
+      "loot": "createcities:multi_filmworkstower_4/top/safe"
+    },
+    {
+      "char": "A",
+      "block": "moa_decor_science:documentos[facing=west]"
+    },
+    {
+      "char": "B",
+      "block": "moa_decor_science:documento[facing=west]"
+    },
+    {
+      "char": "C",
+      "block": "refurbished_furniture:computer[powered=false,facing=east]"
+    },
+    {
+      "char": "D",
+      "block": "quark:iron_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "E",
+      "block": "moa_decor_science:libros[facing=north]"
+    },
+    {
+      "char": "F",
+      "block": "apocalypsenow:safe[facing=north]",
+      "loot": "createcities:multi_filmworkstower_4/top/safe"
+    },
+    {
+      "char": "I",
+      "block": "moa_decor_art:premiooscar[facing=north]"
+    },
+    {
+      "char": "J",
+      "block": "moa_decor_art:tocadiscos[facing=north]"
+    },
+    {
+      "char": "K",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "L",
+      "block": "quark:dark_oak_bookshelf"
+    },
+    {
+      "char": "M",
+      "block": "createdeco:industrial_iron_support_wedge[waterlogged=false,facing=north,orientation=1]"
+    },
+    {
+      "char": "N",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=true]"
+    },
+    {
+      "char": "O",
+      "block": "apocalypsenow:broken_plasma_tv[facing=north]"
+    },
+    {
+      "char": "P",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=none,connect_up=other_post,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "Q",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=none,connect_up=other_post,connect_down=other_post,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "R",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=other_post,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "S",
+      "block": "embellishcraft:polished_basalt_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "T",
+      "block": "minecraft:dark_oak_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "U",
+      "block": "simplylight:illuminant_slab[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "V",
+      "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "W",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "X",
+      "block": "buildersdelight:glass_pane_1[waterlogged=false]"
+    }
+  ]
+}

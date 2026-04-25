@@ -1,0 +1,138 @@
+{
+  "name": "multi_casino_3_base9_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "d",
+      "block": "apocalypsenow:metelshelvesfour[waterlogged=false,facing=east]",
+      "loot": "createcities:multi_casino_2/base9/metalshelvesfive"
+    },
+    {
+      "char": "e",
+      "block": "spore:reinforced_door[half=lower,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "f",
+      "block": "spore:reinforced_door[half=lower,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "g",
+      "block": "cfm:brown_kitchen_drawer[open=false,facing=west]",
+      "loot": "createcities:multi_casino_2/base9/brown_kitchen_drawer"
+    },
+    {
+      "char": "h",
+      "block": "spore:reinforced_door[half=lower,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "i",
+      "block": "cfm:brown_kitchen_counter[type=default,facing=west]"
+    },
+    {
+      "char": "j",
+      "block": "zombie_extreme:wooden_chair[facing=west]"
+    },
+    {
+      "char": "k",
+      "block": "spore:reinforced_door[half=lower,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "l",
+      "block": "apocalypsenow:iron_locker[waterlogged=false,facing=north]",
+      "loot": "createcities:multi_casino_2/base9/iron_locker"
+    },
+    {
+      "char": "m",
+      "block": "immersiveengineering:sheetmetal_steel"
+    },
+    {
+      "char": "n",
+      "block": "immersiveengineering:concrete_pillar"
+    },
+    {
+      "char": "o",
+      "block": "apocalypsenow:metalshelvesfive[waterlogged=false,facing=east]",
+      "loot": "createcities:multi_casino_2/base9/metalshelvesfive"
+    },
+    {
+      "char": "p",
+      "block": "spore:reinforced_door[half=upper,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "q",
+      "block": "spore:reinforced_door[half=upper,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "r",
+      "block": "create:display_board[waterlogged=false,up=false,facing=west,down=false]"
+    },
+    {
+      "char": "s",
+      "block": "spore:reinforced_door[half=upper,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "t",
+      "block": "spore:reinforced_door[half=upper,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "u",
+      "block": "simplylight:illuminant_slab[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "w",
+      "block": "create:display_board[waterlogged=false,up=true,facing=west,down=false]"
+    },
+    {
+      "char": "x",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=north]",
+      "loot": "createcities:multi_casino_2/base9/lootr_chest"
+    },
+    {
+      "char": "y",
+      "block": "createdeco:industrial_iron_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=west]"
+    },
+    {
+      "char": "A",
+      "block": "createdeco:industrial_iron_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=north]"
+    },
+    {
+      "char": "B",
+      "block": "simplylight:illuminant_panel[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "C",
+      "block": "createdeco:industrial_iron_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=east]"
+    },
+    {
+      "char": "D",
+      "block": "createdeco:industrial_iron_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=south]"
+    },
+    {
+      "char": "E",
+      "block": "create:display_board[waterlogged=false,up=false,facing=west,down=true]"
+    },
+    {
+      "char": "F",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "I",
+      "block": "simplylight:illuminant_slab[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "J",
+      "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+    }
+  ]
+}

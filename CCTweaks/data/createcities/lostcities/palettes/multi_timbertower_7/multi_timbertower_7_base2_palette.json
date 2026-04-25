@@ -1,0 +1,57 @@
+{
+  "name": "multi_timbertower_7_base2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "c",
+      "block": "refueled:side_corner[color=white,facing=west]"
+    },
+    {
+      "char": "d",
+      "block": "refueled:side_corner[color=white,facing=north]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:stone_brick_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "refueled:side_corner[color=white,facing=south]"
+    },
+    {
+      "char": "g",
+      "block": "refueled:side_corner[color=white,facing=east]"
+    },
+    {
+      "char": "h",
+      "block": "embellishcraft:basalt_button[powered=false,facing=east,face=wall]"
+    },
+    {
+      "char": "i",
+      "block": "embellishcraft:basalt_button[powered=false,facing=west,face=wall]"
+    },
+    {
+      "char": "j",
+      "block": "biomesoplenty:black_sandstone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "biomesoplenty:black_sandstone_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:stone_slab[type=top,waterlogged=false]"
+    }
+  ]
+}

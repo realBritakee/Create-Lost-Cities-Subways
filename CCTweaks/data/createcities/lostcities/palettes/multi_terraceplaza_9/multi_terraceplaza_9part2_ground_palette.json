@@ -1,0 +1,17 @@
+{
+  "name": "multi_terraceplaza_9part2_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:terracotta_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "b",
+      "block": "create:framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "create:vertical_framed_glass_pane[waterlogged=false]"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "name": "multi_verticalschool_16_floor9_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "d",
+      "block": "buildersdelight:industrial_8"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:jungle_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:dark_oak_planks"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:polished_andesite_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "embellishcraft:polished_basalt_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "buildersdelight:jungle_planks_6"
+    }
+  ]
+}

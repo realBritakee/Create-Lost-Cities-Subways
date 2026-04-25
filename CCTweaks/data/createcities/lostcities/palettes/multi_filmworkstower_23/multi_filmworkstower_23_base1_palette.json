@@ -1,0 +1,85 @@
+{
+  "name": "multi_filmworkstower_23_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:lime_concrete"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "c",
+      "block": "createdeco:andesite_support[waterlogged=false,facing=up]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "e",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=north,orientation=1]"
+    },
+    {
+      "char": "f",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=east,orientation=1]"
+    },
+    {
+      "char": "g",
+      "block": "createdeco:andesite_support[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "h",
+      "block": "createdeco:andesite_support[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "i",
+      "block": "createdeco:industrial_iron_catwalk[waterlogged=false,bottom=false]"
+    },
+    {
+      "char": "j",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=west,orientation=3]"
+    },
+    {
+      "char": "k",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=east,orientation=3]"
+    },
+    {
+      "char": "l",
+      "block": "buildersdelight:industrial_flat_6[waterlogged=false,facing=east,face=ceiling]"
+    },
+    {
+      "char": "m",
+      "block": "create:encased_chain_drive[axis_along_first=false,part=middle,axis=y]"
+    },
+    {
+      "char": "n",
+      "block": "immersiveengineering:steel_scaffolding_standard[waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:dark_oak_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "q",
+      "block": "buildersdelight:industrial_flat_5[waterlogged=false,facing=west,face=ceiling]"
+    },
+    {
+      "char": "r",
+      "block": "create:encased_chain_drive[axis_along_first=false,part=end,axis=y]"
+    },
+    {
+      "char": "s",
+      "block": "createdeco:andesite_support[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "t",
+      "block": "immersiveengineering:hempcrete"
+    }
+  ]
+}

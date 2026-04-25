@@ -1,0 +1,17 @@
+{
+  "name": "multi_filmworkstower_10part2_base3_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "simplylight:illuminant_panel[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "b",
+      "block": "simplylight:illuminant_panel[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:glass_pane[waterlogged=false]"
+    }
+  ]
+}

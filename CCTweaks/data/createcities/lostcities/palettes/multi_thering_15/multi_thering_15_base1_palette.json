@@ -1,0 +1,73 @@
+{
+  "name": "multi_thering_15_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "b",
+      "block": "createdeco:iron_support[waterlogged=false,facing=up]"
+    },
+    {
+      "char": "c",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=true]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:iron_trapdoor[waterlogged=false,half=bottom,powered=false,open=false,facing=south]"
+    },
+    {
+      "char": "e",
+      "block": "create:calcite_pillar[axis=y]"
+    },
+    {
+      "char": "f",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=right,facing=west,vertical=single]"
+    },
+    {
+      "char": "g",
+      "block": "moa_decor_bath:batanegra[facing=west]"
+    },
+    {
+      "char": "h",
+      "block": "moa_decor_bath:batagris[facing=west]"
+    },
+    {
+      "char": "i",
+      "block": "moa_decor_bath:batagrisclara[facing=east]"
+    },
+    {
+      "char": "j",
+      "block": "moa_decor_bath:batablanca[facing=west]"
+    },
+    {
+      "char": "k",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=east,vertical=single]"
+    },
+    {
+      "char": "l",
+      "block": "moa_decor_bath:bataroja[facing=south]"
+    },
+    {
+      "char": "m",
+      "block": "moa_decor_bath:batamagenta[facing=south]"
+    },
+    {
+      "char": "n",
+      "block": "moa_decor_bath:batamorada[facing=south]"
+    },
+    {
+      "char": "o",
+      "block": "vinery:dark_oak_lattice[type=left,bottom=true,support=true,grape=none,facing=west,age=0]"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "q",
+      "block": "quark:polished_tuff_slab[type=top,waterlogged=false]"
+    }
+  ]
+}

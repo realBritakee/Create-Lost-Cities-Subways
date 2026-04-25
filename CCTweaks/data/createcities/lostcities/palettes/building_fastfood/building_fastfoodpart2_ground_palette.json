@@ -1,0 +1,17 @@
+{
+  "name": "building_fastfoodpart2_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "buildersdelight:lantern_2[waterlogged=false,facing=north,face=floor]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:lantern[waterlogged=false,hanging=true]"
+    },
+    {
+      "char": "c",
+      "block": "simplylight:illuminant_panel[waterlogged=false,facing=north]"
+    }
+  ]
+}

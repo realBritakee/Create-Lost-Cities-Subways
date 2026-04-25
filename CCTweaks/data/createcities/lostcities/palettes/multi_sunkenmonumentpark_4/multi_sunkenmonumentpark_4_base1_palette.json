@@ -1,0 +1,57 @@
+{
+  "name": "multi_sunkenmonumentpark_4_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:dirt"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:polished_paving"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:polished_gneiss"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "embellishcraft:polished_paving_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "g",
+      "block": "embellishcraft:polished_paving_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "quark:dark_oak_leaf_carpet"
+    },
+    {
+      "char": "i",
+      "block": "quark:dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "j",
+      "block": "quark:dark_oak_post[waterlogged=false,connect_west=none,connect_up=other_post,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "k",
+      "block": "embellishcraft:polished_gneiss_stairs[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "l",
+      "block": "embellishcraft:polished_gneiss_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "m",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=false]"
+    }
+  ]
+}

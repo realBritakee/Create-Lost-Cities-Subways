@@ -1,0 +1,17 @@
+{
+  "name": "multi_cafe_3part2_floor1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:dark_oak_window_pane[waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:basalt_large_bricks_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:basalt_large_bricks_wall[waterlogged=false,up=false]"
+    }
+  ]
+}

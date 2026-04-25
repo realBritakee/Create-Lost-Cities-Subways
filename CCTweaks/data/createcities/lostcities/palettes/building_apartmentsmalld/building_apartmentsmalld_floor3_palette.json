@@ -1,0 +1,432 @@
+{
+  "name": "building_apartmentsmalld_floor3_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "quark:smooth_stone_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "quark:smooth_stone_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "create:polished_cut_diorite"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:polished_marble"
+    },
+    {
+      "char": "e",
+      "block": "quark:smooth_stone_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "biomesoplenty:maple_planks"
+    },
+    {
+      "char": "g",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "h",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "i",
+      "block": "v_slab_compat:embellishcraft/smooth_marble_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "k",
+      "block": "buildersdelight:jungle_glass_pane_3[waterlogged=false]"
+    },
+    {
+      "char": "l",
+      "block": "quark:smooth_stone_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "n",
+      "block": "refurbished_furniture:jungle_bath[type=head,facing=west]"
+    },
+    {
+      "char": "o",
+      "block": "refurbished_furniture:jungle_bath[type=bottom,facing=west]"
+    },
+    {
+      "char": "p",
+      "block": "refurbished_furniture:jungle_drawer[left=true,open=false,right=false,facing=north]",
+      "loot": "createcities:building_apartmentsmalld/floor1/jungle_drawer"
+    },
+    {
+      "char": "q",
+      "block": "refurbished_furniture:jungle_desk[left=true,right=true,facing=north]"
+    },
+    {
+      "char": "r",
+      "block": "refurbished_furniture:jungle_drawer[left=false,open=false,right=true,facing=north]",
+      "loot": "createcities:building_apartmentsmalld/floor1/jungle_drawer"
+    },
+    {
+      "char": "s",
+      "block": "embellishcraft:jungle_terrace_table[waterlogged=false]"
+    },
+    {
+      "char": "t",
+      "block": "refurbished_furniture:jungle_toilet[facing=west]"
+    },
+    {
+      "char": "u",
+      "block": "moa_decor_bath:destapador[facing=east]"
+    },
+    {
+      "char": "w",
+      "block": "embellishcraft:jungle_plain_door[half=lower,powered=false,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "x",
+      "block": "refurbished_furniture:white_stool"
+    },
+    {
+      "char": "y",
+      "block": "redeco:jungle_shelf[waterlogged=false,rotating=false,facing=east]"
+    },
+    {
+      "char": "A",
+      "block": "embellishcraft:brown_couch[waterlogged=false,right_end=false,facing=east,shape=straight,left_end=true]"
+    },
+    {
+      "char": "B",
+      "block": "moa_decor_bath:portapapelhigienico[facing=east]"
+    },
+    {
+      "char": "C",
+      "block": "another_furniture:jungle_drawer[open=false,facing=east]",
+      "loot": "createcities:building_apartmentsmalld/floor1/jungle_drawer"
+    },
+    {
+      "char": "D",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "char": "E",
+      "block": "embellishcraft:brown_couch[waterlogged=false,right_end=false,facing=east,shape=straight,left_end=false]"
+    },
+    {
+      "char": "F",
+      "block": "moa_decor_bath:ljunglasc[facing=east]"
+    },
+    {
+      "char": "I",
+      "block": "minecraft:brown_bed[occupied=false,part=head,facing=west]",
+      "tag": {
+        "id": "minecraft:bed"
+      }
+    },
+    {
+      "char": "J",
+      "block": "minecraft:brown_bed[occupied=false,part=foot,facing=west]",
+      "tag": {
+        "id": "minecraft:bed"
+      }
+    },
+    {
+      "char": "K",
+      "block": "embellishcraft:brown_couch[waterlogged=false,right_end=true,facing=east,shape=straight,left_end=false]"
+    },
+    {
+      "char": "L",
+      "block": "embellishcraft:jungle_plain_door[half=lower,powered=false,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "M",
+      "block": "embellishcraft:jungle_fancy_door[half=lower,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "N",
+      "block": "embellishcraft:jungle_fancy_door[half=lower,powered=false,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "O",
+      "block": "buildersdelight:jungle_chair_2"
+    },
+    {
+      "char": "P",
+      "block": "buildersdelight:jungle_planks_1"
+    },
+    {
+      "char": "Q",
+      "block": "biomesoplenty:maple_door[half=lower,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "R",
+      "block": "redeco:jungle_pedestal[waterlogged=false,upholstery=none,rotating=1,facing=north]"
+    },
+    {
+      "char": "S",
+      "block": "redeco:jungle_table[waterlogged=false]"
+    },
+    {
+      "char": "T",
+      "block": "another_furniture:jungle_drawer[open=false,facing=west]",
+      "loot": "createcities:building_apartmentsmalld/floor1/jungle_drawer"
+    },
+    {
+      "char": "U",
+      "block": "refurbished_furniture:jungle_kitchen_drawer[open=false,facing=east]",
+      "loot": "createcities:building_apartmentsmalld/floor1/jungle_kitchen_drawer"
+    },
+    {
+      "char": "V",
+      "block": "minecraft:brown_bed[occupied=false,part=foot,facing=east]",
+      "tag": {
+        "id": "minecraft:bed"
+      }
+    },
+    {
+      "char": "W",
+      "block": "minecraft:brown_bed[occupied=false,part=head,facing=east]",
+      "tag": {
+        "id": "minecraft:bed"
+      }
+    },
+    {
+      "char": "X",
+      "block": "refurbished_furniture:jungle_lattice_fence_gate[in_wall=false,powered=false,open=false,facing=south]"
+    },
+    {
+      "char": "Y",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "Z",
+      "block": "refurbished_furniture:jungle_kitchen_sink[facing=east]"
+    },
+    {
+      "char": "0",
+      "block": "refurbished_furniture:light_freezer[open=false,facing=south]"
+    },
+    {
+      "char": "1",
+      "block": "refurbished_furniture:light_stove[powered=false,open=false,facing=south,lit=false]"
+    },
+    {
+      "char": "2",
+      "block": "refurbished_furniture:jungle_kitchen_cabinetry[facing=east,shape=default]"
+    },
+    {
+      "char": "3",
+      "block": "embellishcraft:smooth_marble_wall[waterlogged=false,up=false]"
+    },
+    {
+      "char": "4",
+      "block": "embellishcraft:smooth_marble_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "5",
+      "block": "create:vertical_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "6",
+      "block": "moa_decor_bath:llavesderegadera[facing=east]"
+    },
+    {
+      "char": "7",
+      "block": "moa_decor_bath:toallasblancas[facing=west]"
+    },
+    {
+      "char": "8",
+      "block": "plushie_buddies:plushie_creeper[facing=south]"
+    },
+    {
+      "char": "9",
+      "block": "zombie_extreme:computer_monitor[facing=south]"
+    },
+    {
+      "char": "#",
+      "block": "minecraft:stone_button[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "$",
+      "block": "minecraft:potted_dead_bush"
+    },
+    {
+      "char": "%",
+      "block": "embellishcraft:jungle_plain_door[half=upper,powered=false,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "^",
+      "block": "moa_decor_bath:batagrisclara[facing=west]"
+    },
+    {
+      "char": "&",
+      "block": "another_furniture:brown_lamp[waterlogged=false,powered=false,facing=up,base=true,lit=false,level=3]"
+    },
+    {
+      "char": "*",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=0,facing=west,x_offset=0]",
+      "tag": {
+        "id": "fastpaintings:painting",
+        "variant": "texelspaintings:taiga_view"
+      }
+    },
+    {
+      "char": "(",
+      "block": "refurbished_furniture:light_lightswitch[enabled=true,powered=false,facing=north,face=wall]"
+    },
+    {
+      "char": ")",
+      "block": "embellishcraft:jungle_plain_door[half=upper,powered=false,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "+",
+      "block": "embellishcraft:jungle_fancy_door[half=upper,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "-",
+      "block": "refurbished_furniture:light_lightswitch[enabled=false,powered=false,facing=east,face=wall]"
+    },
+    {
+      "char": "[",
+      "block": "refurbished_furniture:light_lightswitch[enabled=false,powered=false,facing=south,face=wall]"
+    },
+    {
+      "char": "]",
+      "block": "embellishcraft:jungle_fancy_door[half=upper,powered=false,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "{",
+      "block": "moa_decor_bath:esp_b[facing=west]"
+    },
+    {
+      "char": "}",
+      "block": "redeco:jungle_cabinet[open=false,facing=north]",
+      "loot": "createcities:building_apartmentsmalld/floor1/jungle_cabinet"
+    },
+    {
+      "char": "|",
+      "block": "biomesoplenty:maple_door[half=upper,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": ";",
+      "block": "quark:jungle_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": ":",
+      "block": "bakery:bun_block[stack=3,facing=north]"
+    },
+    {
+      "char": "'",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=west]",
+      "loot": "createcities:building_apartmentsmalld/floor2/lootr_chest"
+    },
+    {
+      "char": "<",
+      "block": "refurbished_furniture:doorbell[enabled=false,facing=north]"
+    },
+    {
+      "char": ">",
+      "block": "refurbished_furniture:light_lightswitch[enabled=true,powered=false,facing=east,face=wall]"
+    },
+    {
+      "char": ",",
+      "block": "bakery:bread_crate[cuts=2,facing=west]"
+    },
+    {
+      "char": ".",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "?",
+      "block": "displaydelight:fruit_salad[facing=west]"
+    },
+    {
+      "char": "/",
+      "block": "another_furniture:brown_lamp[waterlogged=false,powered=false,facing=up,base=true,lit=true,level=3]"
+    },
+    {
+      "char": "`",
+      "block": "biomesoplenty:maple_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "\u0370",
+      "block": "biomesoplenty:maple_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "\u0371",
+      "block": "refurbished_furniture:light_fridge[open=false,facing=south]",
+      "loot": "createcities:building_apartmentsmalld/floor1/light_fridge"
+    },
+    {
+      "char": "\u0372",
+      "block": "buildersdelight:lantern_5[waterlogged=false,facing=south,face=floor]"
+    },
+    {
+      "char": "\u0373",
+      "block": "moa_decor_bath:regadera[facing=east]"
+    },
+    {
+      "char": "\u0374",
+      "block": "minecraft:smooth_quartz_stairs[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "\u0375",
+      "block": "minecraft:smooth_quartz_stairs[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "\u0376",
+      "block": "quark:jungle_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "\u0377",
+      "block": "quark:jungle_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "\u037a",
+      "block": "minecraft:potted_bamboo"
+    },
+    {
+      "char": "\u037b",
+      "block": "apocalypsenow:brokenoldradio[facing=north]"
+    },
+    {
+      "char": "\u037c",
+      "block": "quark:jungle_hedge[waterlogged=false,extend=true]"
+    },
+    {
+      "char": "\u037d",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "\u037e",
+      "block": "refurbished_furniture:jungle_light_ceiling_fan[powered=false,facing=up,lit=false]",
+      "tag": {
+        "id": "refurbished_furniture:ceiling_fan"
+      }
+    },
+    {
+      "char": "\u037f",
+      "block": "refurbished_furniture:light_ceiling_light[powered=false,facing=east,face=ceiling]"
+    },
+    {
+      "char": "\u0384",
+      "block": "biomesoplenty:maple_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "\u0385",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "\u0386",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    }
+  ]
+}

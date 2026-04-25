@@ -1,0 +1,97 @@
+{
+  "name": "multi_verticalschool_13_floor9_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "simplylight:illuminant_panel[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "b",
+      "block": "buildersdelight:dark_oak_planks_3"
+    },
+    {
+      "char": "c",
+      "block": "quark:polished_tuff"
+    },
+    {
+      "char": "d",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=west,orientation=1]"
+    },
+    {
+      "char": "e",
+      "block": "createdeco:andesite_support[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "f",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=north,vertical=middle]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:note_block[powered=false,instrument=bass,note=0]"
+    },
+    {
+      "char": "h",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=right,facing=south,vertical=middle]"
+    },
+    {
+      "char": "i",
+      "block": "quark:dark_oak_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:black_stained_glass"
+    },
+    {
+      "char": "k",
+      "block": "immersiveengineering:steel_scaffolding_standard[waterlogged=false]"
+    },
+    {
+      "char": "l",
+      "block": "embellishcraft:smooth_gneiss"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "n",
+      "block": "createdeco:andesite_support[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "o",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=east,orientation=3]"
+    },
+    {
+      "char": "p",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=north,vertical=top]"
+    },
+    {
+      "char": "q",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=right,facing=south,vertical=top]"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:dark_oak_trapdoor[waterlogged=false,half=bottom,powered=false,open=false,facing=west]"
+    },
+    {
+      "char": "s",
+      "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "t",
+      "block": "minecraft:dark_oak_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "u",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "w",
+      "block": "minecraft:dark_oak_planks"
+    },
+    {
+      "char": "x",
+      "block": "buildersdelight:jungle_planks_6"
+    }
+  ]
+}

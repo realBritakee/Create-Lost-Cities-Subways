@@ -1,0 +1,394 @@
+{
+  "name": "multi_convenientstore_3_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "c",
+      "block": "create:polished_cut_limestone"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:smooth_basalt_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "biomesoplenty:black_sandstone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:smooth_stone_slab[type=double,waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "biomesoplenty:fir_planks"
+    },
+    {
+      "char": "h",
+      "block": "another_furniture:spruce_shelf[waterlogged=false,facing=west,horizontal=left]"
+    },
+    {
+      "char": "i",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "j",
+      "block": "embellishcraft:marble_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "k",
+      "block": "embellishcraft:slate_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:oak_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "m",
+      "block": "interiors:kelp_floor_chair[waterlogged=false,armrests=both,facing=east,cropped_back=false]"
+    },
+    {
+      "char": "n",
+      "block": "another_furniture:spruce_shelf[waterlogged=false,facing=west,horizontal=middle]"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "p",
+      "block": "zombie_extreme:trader_table[facing=north]"
+    },
+    {
+      "char": "q",
+      "block": "another_furniture:spruce_shelf[waterlogged=false,facing=west,horizontal=right]"
+    },
+    {
+      "char": "r",
+      "block": "bakery:tray[facing=west]"
+    },
+    {
+      "char": "s",
+      "block": "horror_element_mod:blood_4[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "t",
+      "block": "horror_element_mod:rotten_body[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "u",
+      "block": "securitycraft:panic_button[waterlogged=false,powered=false,facing=west,face=wall]"
+    },
+    {
+      "char": "w",
+      "block": "zombie_extreme:shelf[facing=west]"
+    },
+    {
+      "char": "x",
+      "block": "v_slab_compat:biomesoplenty/fir_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "y",
+      "block": "refurbished_furniture:dark_oak_drawer[left=false,open=false,right=true,facing=south]",
+      "loot": "createcities:multi_convenientstore_3/ground/dark_oak_drawer"
+    },
+    {
+      "char": "A",
+      "block": "refurbished_furniture:dark_oak_drawer[left=true,open=false,right=true,facing=south]",
+      "loot": "createcities:multi_convenientstore_3/ground/dark_oak_drawer"
+    },
+    {
+      "char": "B",
+      "block": "refurbished_furniture:dark_oak_drawer[left=true,open=false,right=false,facing=south]",
+      "loot": "createcities:multi_convenientstore_3/ground/dark_oak_drawer"
+    },
+    {
+      "char": "C",
+      "block": "horror_element_mod:blood_7[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "D",
+      "block": "embellishcraft:sturdy_steel_door[half=lower,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "E",
+      "block": "rocks:oak_stick[waterlogged=false,variation=large]"
+    },
+    {
+      "char": "F",
+      "block": "minecraft:oak_planks"
+    },
+    {
+      "char": "I",
+      "block": "minecraft:iron_block"
+    },
+    {
+      "char": "J",
+      "block": "minecraft:spruce_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "K",
+      "block": "v_slab_compat:createdeco/corner_pearl_brick_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "L",
+      "block": "embellishcraft:oak_large_suspended_stairs[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "M",
+      "block": "moa_decor_bath:lroblesc[facing=south]"
+    },
+    {
+      "char": "N",
+      "block": "apocalypsenow:pack_of_canned_beetroot[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "O",
+      "block": "minecraft:oak_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "P",
+      "block": "embellishcraft:oak_plain_door[half=lower,powered=false,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "Q",
+      "block": "horror_element_mod:acid_blood_1[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "R",
+      "block": "quark:oak_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "S",
+      "block": "apocalypsenow:pack_of_canned_rabbit_soup"
+    },
+    {
+      "char": "T",
+      "block": "refurbished_furniture:oak_crate[open=false]",
+      "loot": "createcities:multi_convenientstore_3/ground/oak_crate"
+    },
+    {
+      "char": "U",
+      "block": "horror_element_mod:blood_2[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "V",
+      "block": "vinery:stackable_log[type=bottom,waterlogged=false,facing=west,fired=false]"
+    },
+    {
+      "char": "W",
+      "block": "vinery:stackable_log[type=bottom,waterlogged=false,facing=north,fired=false]"
+    },
+    {
+      "char": "X",
+      "block": "vinery:stackable_log[type=double,waterlogged=false,facing=north,fired=false]"
+    },
+    {
+      "char": "Y",
+      "block": "quark:oak_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "Z",
+      "block": "horror_element_mod:self_terminated_body[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "0",
+      "block": "apocalypsenow:pack_of_canned_carrots"
+    },
+    {
+      "char": "1",
+      "block": "apocalypsenow:pack_of_milk_boxes"
+    },
+    {
+      "char": "2",
+      "block": "apocalypsenow:pack_of_canned_pork"
+    },
+    {
+      "char": "3",
+      "block": "refurbished_furniture:oak_toilet[facing=south]"
+    },
+    {
+      "char": "4",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "char": "5",
+      "block": "another_furniture:white_curtain[waterlogged=false,open=false,facing=west,horizontal=left,vertical=down]"
+    },
+    {
+      "char": "6",
+      "block": "create:vertical_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "7",
+      "block": "another_furniture:white_curtain[waterlogged=false,open=false,facing=west,horizontal=middle,vertical=down]"
+    },
+    {
+      "char": "8",
+      "block": "horror_element_mod:blood_1[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "9",
+      "block": "zombie_extreme:cash_register[facing=south]"
+    },
+    {
+      "char": "#",
+      "block": "undead_revamp2:coffinbroad[facing=south]"
+    },
+    {
+      "char": "$",
+      "block": "another_furniture:white_curtain[waterlogged=false,open=false,facing=west,horizontal=right,vertical=down]"
+    },
+    {
+      "char": "%",
+      "block": "createdeco:decal_no_entry[facing=west,face=wall]"
+    },
+    {
+      "char": "^",
+      "block": "moa_decor_bath:rollospapelhigienico[facing=west]"
+    },
+    {
+      "char": "&",
+      "block": "minecraft:dark_oak_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=north]"
+    },
+    {
+      "char": "*",
+      "block": "bakery:wall_display[type=none,facing=north]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [],
+        "size": 6
+      }
+    },
+    {
+      "char": "(",
+      "block": "embellishcraft:sturdy_steel_door[half=upper,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": ")",
+      "block": "refurbished_furniture:light_microwave[open=false,facing=south]"
+    },
+    {
+      "char": "+",
+      "block": "moa_decor_science:libro[facing=east]"
+    },
+    {
+      "char": "-",
+      "block": "embellishcraft:oak_plain_door[half=upper,powered=false,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "[",
+      "block": "farmersdelight:basket[waterlogged=false,enabled=true,facing=east]"
+    },
+    {
+      "char": "]",
+      "block": "farmersdelight:basket[waterlogged=false,enabled=true,facing=up]"
+    },
+    {
+      "char": "{",
+      "block": "horror_element_mod:human_remains[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "}",
+      "block": "vinery:stackable_log[type=double,waterlogged=false,facing=west,fired=false]"
+    },
+    {
+      "char": "|",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=north]",
+      "loot": "createcities:multi_convenientstore_3/ground/oak_crate"
+    },
+    {
+      "char": ";",
+      "block": "another_furniture:white_curtain[waterlogged=false,open=false,facing=west,horizontal=left,vertical=up]"
+    },
+    {
+      "char": ":",
+      "block": "another_furniture:white_curtain[waterlogged=false,open=false,facing=west,horizontal=middle,vertical=up]"
+    },
+    {
+      "char": "'",
+      "block": "another_furniture:white_curtain[waterlogged=false,open=false,facing=west,horizontal=right,vertical=up]"
+    },
+    {
+      "char": "<",
+      "block": "bakery:wall_display[type=left,facing=north]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [],
+        "size": 6
+      }
+    },
+    {
+      "char": ">",
+      "block": "bakery:wall_display[type=right,facing=north]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [],
+        "size": 6
+      }
+    },
+    {
+      "char": ",",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=down]"
+    },
+    {
+      "char": ".",
+      "block": "minecraft:oak_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "?",
+      "block": "moa_decor_bath:esp_b[facing=south]"
+    },
+    {
+      "char": "/",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:edge_light_top[waterlogged=false]"
+        },
+        {
+          "random": 42,
+          "block": "minecraft:air"
+        }
+      ]
+    },
+    {
+      "char": "`",
+      "block": "biomesoplenty:fir_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "\u0370",
+      "block": "create:display_board[waterlogged=false,up=false,facing=north,down=false]"
+    },
+    {
+      "char": "\u0371",
+      "block": "biomesoplenty:stripped_fir_log[axis=z]"
+    },
+    {
+      "char": "\u0372",
+      "block": "embellishcraft:vent_air_duct[facing=down]"
+    },
+    {
+      "char": "\u0373",
+      "block": "embellishcraft:air_duct"
+    },
+    {
+      "char": "\u0374",
+      "block": "embellishcraft:vent_air_duct[facing=south]"
+    },
+    {
+      "char": "\u0375",
+      "block": "buildersdelight:industrial_flat_2[state=on,waterlogged=false,facing=south,face=wall]"
+    },
+    {
+      "char": "\u0376",
+      "block": "buildersdelight:industrial_flat_2[state=off,waterlogged=false,facing=south,face=wall]"
+    }
+  ]
+}

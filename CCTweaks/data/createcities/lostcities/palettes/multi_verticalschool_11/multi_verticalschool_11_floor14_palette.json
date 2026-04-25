@@ -1,0 +1,75 @@
+{
+  "name": "multi_verticalschool_11_floor14_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "quark:polished_tuff"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:smooth_gneiss"
+    },
+    {
+      "char": "c",
+      "block": "refurbished_furniture:white_kitchen_storage_cabinet[open=false,hinge=right,facing=north]",
+      "loot": "createcities:multi_verticalschool_11/floor13/market_shelves"
+    },
+    {
+      "char": "d",
+      "block": "refurbished_furniture:white_kitchen_storage_cabinet[open=false,hinge=left,facing=south]",
+      "loot": "createcities:multi_verticalschool_11/floor13/market_shelves"
+    },
+    {
+      "char": "e",
+      "block": "moa_decor_science:tubosensayo[facing=south]"
+    },
+    {
+      "char": "f",
+      "block": "moa_decor_science:tubosensayoblanco[facing=south]"
+    },
+    {
+      "char": "g",
+      "block": "moa_decor_science:tubosensayoblanco[facing=north]"
+    },
+    {
+      "char": "h",
+      "block": "moa_decor_science:tubosensayo[facing=north]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:stripped_dark_oak_log[axis=x]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:jungle_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "quark:polished_tuff_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:stripped_dark_oak_log[axis=z]"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "char": "p",
+      "block": "createdeco:andesite_support[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "q",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=east,orientation=3]"
+    }
+  ]
+}

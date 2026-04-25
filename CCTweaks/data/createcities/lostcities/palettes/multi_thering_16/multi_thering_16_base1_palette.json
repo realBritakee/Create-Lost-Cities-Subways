@@ -1,0 +1,166 @@
+{
+  "name": "multi_thering_16_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:calcite_pillar[axis=y]"
+    },
+    {
+      "char": "b",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=west,vertical=single]"
+    },
+    {
+      "char": "c",
+      "block": "moa_decor_bath:batanegra[facing=west]"
+    },
+    {
+      "char": "d",
+      "block": "moa_decor_bath:batagris[facing=west]"
+    },
+    {
+      "char": "e",
+      "block": "moa_decor_bath:batagris[facing=east]"
+    },
+    {
+      "char": "f",
+      "block": "moa_decor_bath:batagrisclara[facing=east]"
+    },
+    {
+      "char": "g",
+      "block": "moa_decor_bath:batagrisclara[facing=west]"
+    },
+    {
+      "char": "h",
+      "block": "moa_decor_bath:batablanca[facing=west]"
+    },
+    {
+      "char": "i",
+      "block": "moa_decor_bath:batablanca[facing=east]"
+    },
+    {
+      "char": "j",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=right,facing=east,vertical=single]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:gray_stained_glass"
+    },
+    {
+      "char": "m",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=true]"
+    },
+    {
+      "char": "n",
+      "block": "quark:polished_tuff"
+    },
+    {
+      "char": "o",
+      "block": "quark:dark_oak_bookshelf"
+    },
+    {
+      "char": "p",
+      "block": "moa_decor_bath:batacafe[facing=west]"
+    },
+    {
+      "char": "q",
+      "block": "moa_decor_art:esculturavenusdemilo[facing=west]"
+    },
+    {
+      "char": "r",
+      "block": "buildersdelight:industrial_flat_7[waterlogged=false,facing=north,face=wall,lit=true]"
+    },
+    {
+      "char": "s",
+      "block": "quark:polished_andesite_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "t",
+      "block": "quark:polished_tuff_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "u",
+      "block": "v_slab_compat:redeco/polished_oak_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "w",
+      "block": "buildersdelight:industrial_flat_8[waterlogged=false,facing=east,face=wall]"
+    },
+    {
+      "char": "x",
+      "block": "buildersdelight:oak_stairs_1[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "y",
+      "block": "quark:stripped_oak_post[waterlogged=false,connect_west=none,connect_up=other_post,connect_down=other_post,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "A",
+      "block": "buildersdelight:oak_planks_1"
+    },
+    {
+      "char": "B",
+      "block": "buildersdelight:oak_slab_1[type=top,waterlogged=false]"
+    },
+    {
+      "char": "C",
+      "block": "create:deepslate_pillar[axis=y]"
+    },
+    {
+      "char": "D",
+      "block": "vinery:dark_oak_lattice[type=right,bottom=true,support=true,grape=none,facing=west,age=0]"
+    },
+    {
+      "char": "E",
+      "block": "minecraft:dark_oak_trapdoor[waterlogged=false,half=bottom,powered=false,open=false,facing=west]"
+    },
+    {
+      "char": "F",
+      "block": "buildersdelight:oak_stairs_1[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "I",
+      "block": "quark:stripped_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=other_post,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "J",
+      "block": "redeco:polished_oak_planks"
+    },
+    {
+      "char": "K",
+      "block": "simplylight:illuminant_gray_block_on[on=true]"
+    },
+    {
+      "char": "L",
+      "block": "buildersdelight:oak_stairs_1[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "M",
+      "block": "quark:polished_tuff_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "N",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:illuminant_block_on[on=false]"
+        },
+        {
+          "random": 42,
+          "block": "simplylight:illuminant_block_on[on=true]"
+        }
+      ]
+    },
+    {
+      "char": "O",
+      "block": "buildersdelight:oak_stairs_1[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "P",
+      "block": "quark:polished_tuff_stairs[waterlogged=false,half=top,facing=north,shape=straight]"
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "name": "multi_planecrash1_4_floor1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:structure_void"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:iron_trapdoor[waterlogged=true,half=top,powered=false,open=false,facing=west]"
+    },
+    {
+      "char": "c",
+      "block": "quark:polished_calcite_slab[type=top,waterlogged=true]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:iron_trapdoor[waterlogged=true,half=top,powered=false,open=false,facing=east]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:air"
+    },
+    {
+      "char": "f",
+      "block": "quark:charcoal_block"
+    },
+    {
+      "char": "g",
+      "block": "immersiveengineering:coke"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:smooth_basalt"
+    },
+    {
+      "char": "i",
+      "block": "create:polished_cut_calcite_slab[type=top,waterlogged=true]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:basalt[axis=z]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:bubble_column[drag=true]"
+    },
+    {
+      "char": "l",
+      "block": "v_slab_compat:create/polished_cut_calcite_vertical_slab[type=north,waterlogged=true]"
+    },
+    {
+      "char": "m",
+      "block": "v_slab_compat:create/polished_cut_calcite_vertical_slab[type=west,waterlogged=true]"
+    },
+    {
+      "char": "n",
+      "block": "v_slab_compat:create/polished_cut_calcite_vertical_slab[type=east,waterlogged=true]"
+    },
+    {
+      "char": "o",
+      "block": "v_slab_compat:create/polished_cut_calcite_vertical_slab[type=south,waterlogged=true]"
+    },
+    {
+      "char": "p",
+      "block": "v_slab_compat:create/polished_cut_calcite_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "q",
+      "block": "create:polished_cut_calcite"
+    },
+    {
+      "char": "r",
+      "block": "interiors:gray_chair[waterlogged=false,armrests=both,facing=north,cropped_back=false]"
+    },
+    {
+      "char": "s",
+      "block": "apocalypsenow:concrete_barrier[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "t",
+      "block": "zombie_extreme:dead_body[facing=south]",
+      "loot": "createcities:multi_planecrash1_4/floor1/dead_body"
+    },
+    {
+      "char": "u",
+      "block": "quark:iron_rod[connected=true,facing=east]"
+    },
+    {
+      "char": "v",
+      "block": "interiors:gray_chair[waterlogged=false,armrests=both,facing=south,cropped_back=false]"
+    },
+    {
+      "char": "w",
+      "block": "embellishcraft:diorite_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "x",
+      "block": "buildersdelight:industrial_flat_6[waterlogged=false,facing=west,face=floor]"
+    },
+    {
+      "char": "y",
+      "block": "interiors:wall_mounted_table[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "z",
+      "block": "embellishcraft:diorite_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "A",
+      "block": "create:polished_cut_calcite_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "B",
+      "block": "minecraft:magma_block"
+    },
+    {
+      "char": "C",
+      "block": "create:polished_cut_calcite_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "D",
+      "block": "quark:polished_calcite_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "E",
+      "block": "create:schematic_table[facing=north]"
+    },
+    {
+      "char": "F",
+      "block": "minecraft:water[level=0]"
+    },
+    {
+      "char": "G",
+      "block": "minecraft:jukebox[has_record=false]"
+    },
+    {
+      "char": "H",
+      "block": "create:polished_cut_calcite_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "I",
+      "block": "another_furniture:dark_oak_drawer[open=false,facing=east]",
+      "loot": "createcities:multi_planecrash1_4/floor1/dark_oak_drawer"
+    },
+    {
+      "char": "J",
+      "block": "cfm:brown_kitchen_counter[type=default,facing=east]"
+    },
+    {
+      "char": "K",
+      "block": "create:polished_cut_calcite_stairs[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "L",
+      "block": "v_slab_compat:create/polished_cut_calcite_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "M",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=west]",
+      "loot": "createcities:multi_planecrash1_4/floor1/dark_oak_drawer"
+    },
+    {
+      "char": "N",
+      "block": "v_slab_compat:create/polished_cut_calcite_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "O",
+      "block": "embellishcraft:white_steel_door[half=lower,powered=false,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "P",
+      "block": "quark:iron_rod[connected=true,facing=south]"
+    },
+    {
+      "char": "Q",
+      "block": "buildersdelight:industrial_flat_6[waterlogged=false,facing=east,face=wall]"
+    },
+    {
+      "char": "R",
+      "block": "minecraft:tinted_glass"
+    },
+    {
+      "char": "S",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=right,facing=north,vertical=single]"
+    },
+    {
+      "char": "T",
+      "block": "refurbished_furniture:dark_microwave[open=false,facing=south]"
+    },
+    {
+      "char": "U",
+      "block": "create:polished_cut_calcite_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "V",
+      "block": "embellishcraft:white_steel_door[half=upper,powered=false,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "W",
+      "block": "buildersdelight:industrial_flat_6[waterlogged=false,facing=south,face=wall]"
+    },
+    {
+      "char": "X",
+      "block": "create:polished_cut_calcite_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "Y",
+      "block": "create:polished_cut_calcite_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "Z",
+      "block": "simplylight:illuminant_slab[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "0",
+      "block": "embellishcraft:polished_basalt_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "1",
+      "block": "buildersdelight:industrial_flat_6[waterlogged=false,facing=south,face=ceiling]"
+    },
+    {
+      "char": "2",
+      "block": "vinery:dark_oak_wine_rack_small[facing=east]",
+      "tag": {
+        "id": "vinery:storage",
+        "Items": [],
+        "size": 4
+      }
+    },
+    {
+      "char": "3",
+      "block": "quark:polished_calcite_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "4",
+      "block": "vinery:dark_oak_wine_rack_big[facing=west]",
+      "tag": {
+        "id": "vinery:storage",
+        "Items": [],
+        "size": 9
+      }
+    },
+    {
+      "char": "5",
+      "block": "createdeco:decal_fluid[facing=north,face=wall]"
+    },
+    {
+      "char": "6",
+      "block": "create:shaft[waterlogged=false,axis=z]",
+      "tag": {
+        "id": "create:simple_kinetic"
+      }
+    },
+    {
+      "char": "7",
+      "block": "buildersdelight:industrial_flat_6[waterlogged=false,facing=west,face=wall]"
+    },
+    {
+      "char": "8",
+      "block": "create:polished_cut_calcite_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "9",
+      "block": "create:cogwheel[waterlogged=false,axis=z]",
+      "tag": {
+        "id": "create:simple_kinetic"
+      }
+    },
+    {
+      "char": "!",
+      "block": "quark:polished_calcite_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "@",
+      "block": "create:blaze_burner[facing=east,blaze=smouldering]",
+      "tag": {
+        "id": "create:blaze_heater"
+      }
+    },
+    {
+      "char": "#",
+      "block": "buildersdelight:industrial_flat_6[waterlogged=false,facing=north,face=floor]"
+    }
+  ]
+}

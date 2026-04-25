@@ -1,0 +1,85 @@
+{
+  "name": "multi_casino_6_floor10_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "b",
+      "block": "buildersdelight:dark_oak_planks_3"
+    },
+    {
+      "char": "c",
+      "block": "immersiveengineering:concrete_pillar"
+    },
+    {
+      "char": "d",
+      "block": "create:vertical_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "refurbished_furniture:red_sofa[facing=north,shape=default]"
+    },
+    {
+      "char": "f",
+      "block": "embellishcraft:dark_oak_terrace_table[waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "refurbished_furniture:red_sofa[facing=east,shape=default]"
+    },
+    {
+      "char": "h",
+      "block": "interiors:brown_floor_chair[waterlogged=false,armrests=both,facing=south,cropped_back=false]"
+    },
+    {
+      "char": "i",
+      "block": "createdeco:brass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=north]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:black_wool"
+    },
+    {
+      "char": "k",
+      "block": "create:brass_block"
+    },
+    {
+      "char": "l",
+      "block": "interiors:brown_floor_chair[waterlogged=false,armrests=both,facing=east,cropped_back=false]"
+    },
+    {
+      "char": "m",
+      "block": "another_furniture:brown_tall_stool[waterlogged=false]"
+    },
+    {
+      "char": "n",
+      "block": "interiors:brown_floor_chair[waterlogged=false,armrests=both,facing=north,cropped_back=false]"
+    },
+    {
+      "char": "o",
+      "block": "createdeco:brass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=south]"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:black_candle[waterlogged=false,candles=4,lit=false]"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:yellow_candle[waterlogged=false,candles=2,lit=false]"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:blue_candle[waterlogged=false,candles=4,lit=false]"
+    },
+    {
+      "char": "s",
+      "block": "immersiveengineering:sheetmetal_constantan"
+    },
+    {
+      "char": "t",
+      "block": "buildersdelight:dark_oak_glass_8"
+    }
+  ]
+}

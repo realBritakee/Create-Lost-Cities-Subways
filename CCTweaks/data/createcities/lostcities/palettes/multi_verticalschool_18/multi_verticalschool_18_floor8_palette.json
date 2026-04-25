@@ -1,0 +1,107 @@
+{
+  "name": "multi_verticalschool_18_floor8_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:daylight_detector[power=4,inverted=false]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:smooth_quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "quark:polished_tuff"
+    },
+    {
+      "char": "e",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=south,vertical=single]"
+    },
+    {
+      "char": "f",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=right,facing=south,vertical=single]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:polished_deepslate_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "embellishcraft:polished_basalt_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "l",
+      "block": "quark:jungle_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "m",
+      "blocks": [
+        {
+          "random": 74,
+          "block": "createdeco:yellow_andesite_lamp[waterlogged=false,inverted=true,facing=up,lit=false]"
+        },
+        {
+          "random": 12,
+          "block": "createdeco:yellow_andesite_lamp[waterlogged=false,inverted=true,facing=up,lit=true]"
+        },
+        {
+          "random": 42,
+          "block": "minecraft:air"
+        }
+      ]
+    },
+    {
+      "char": "n",
+      "block": "quark:jungle_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "o",
+      "blocks": [
+        {
+          "random": 74,
+          "block": "createdeco:yellow_andesite_lamp[waterlogged=false,inverted=false,facing=up,lit=false]"
+        },
+        {
+          "random": 12,
+          "block": "createdeco:yellow_andesite_lamp[waterlogged=false,inverted=false,facing=up,lit=true]"
+        },
+        {
+          "random": 42,
+          "block": "minecraft:air"
+        }
+      ]
+    },
+    {
+      "char": "p",
+      "block": "simplylight:illuminant_slab[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "q",
+      "block": "quark:polished_tuff_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:smooth_quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "s",
+      "block": "minecraft:jungle_leaves[waterlogged=false,persistent=true]"
+    }
+  ]
+}

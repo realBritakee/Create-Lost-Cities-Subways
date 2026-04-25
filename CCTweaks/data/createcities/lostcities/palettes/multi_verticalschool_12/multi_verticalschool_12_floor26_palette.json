@@ -1,0 +1,356 @@
+{
+  "name": "multi_verticalschool_12_floor26_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "buildersdelight:industrial_8"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:smooth_gneiss"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "e",
+      "block": "refurbished_furniture:andesite_stepping_stones[facing=south]"
+    },
+    {
+      "char": "f",
+      "block": "zombie_extreme:tool_box[facing=south]",
+      "loot": "createcities:multi_verticalschool_12/floor25/large_shelves_fill"
+    },
+    {
+      "char": "g",
+      "block": "apocalypsenow:large_shelves_fill[waterlogged=false,facing=north]",
+      "loot": "createcities:multi_verticalschool_12/floor25/large_shelves_fill"
+    },
+    {
+      "char": "h",
+      "block": "apocalypsenow:large_shelves_fill[waterlogged=false,facing=south]",
+      "loot": "createcities:multi_verticalschool_12/floor25/large_shelves_fill"
+    },
+    {
+      "char": "i",
+      "block": "apocalypsenow:large_shelves[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "j",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=south]"
+    },
+    {
+      "char": "k",
+      "block": "createdeco:zinc_door[half=lower,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "l",
+      "block": "createdeco:zinc_door[half=lower,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "m",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=left,facing=north,vertical=single]"
+    },
+    {
+      "char": "n",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=right,facing=north,vertical=single]"
+    },
+    {
+      "char": "o",
+      "block": "refurbished_furniture:recycle_bin[open=false,facing=west]"
+    },
+    {
+      "char": "p",
+      "block": "refurbished_furniture:spruce_drawer[left=true,open=false,right=false,facing=east]",
+      "loot": "createcities:multi_verticalschool_12/floor25/large_shelves_fill"
+    },
+    {
+      "char": "q",
+      "block": "refurbished_furniture:spruce_drawer[left=false,open=false,right=true,facing=west]",
+      "loot": "createcities:multi_verticalschool_12/floor25/large_shelves_fill"
+    },
+    {
+      "char": "r",
+      "block": "cfm:stripped_jungle_chair[facing=west]"
+    },
+    {
+      "char": "s",
+      "block": "moa_decor_art:martilloycincel[facing=south]"
+    },
+    {
+      "char": "t",
+      "block": "refurbished_furniture:recycle_bin[open=false,facing=east]"
+    },
+    {
+      "char": "u",
+      "block": "apocalypsenow:metal_shelves[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "w",
+      "block": "refurbished_furniture:spruce_desk[left=true,right=true,facing=east]"
+    },
+    {
+      "char": "x",
+      "block": "refurbished_furniture:spruce_desk[left=true,right=true,facing=west]"
+    },
+    {
+      "char": "y",
+      "block": "cfm:stripped_jungle_chair[facing=east]"
+    },
+    {
+      "char": "A",
+      "block": "minecraft:oak_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "B",
+      "block": "apocalypsenow:metal_shelves[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "C",
+      "block": "apocalypsenow:metal_shelves_three[waterlogged=false,facing=east]",
+      "loot": "createcities:multi_verticalschool_12/floor25/large_shelves_fill"
+    },
+    {
+      "char": "D",
+      "block": "cfm:stripped_jungle_chair[facing=north]"
+    },
+    {
+      "char": "E",
+      "block": "minecraft:spruce_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "F",
+      "block": "apocalypsenow:metal_shelves_three[waterlogged=false,facing=west]",
+      "loot": "createcities:multi_verticalschool_12/floor25/large_shelves_fill"
+    },
+    {
+      "char": "I",
+      "block": "apocalypsenow:metal_shelvels_two[waterlogged=false,facing=west]",
+      "loot": "createcities:multi_verticalschool_12/floor25/large_shelves_fill"
+    },
+    {
+      "char": "J",
+      "block": "apocalypsenow:metal_shelvels_two[waterlogged=false,facing=east]",
+      "loot": "createcities:multi_verticalschool_12/floor25/large_shelves_fill"
+    },
+    {
+      "char": "K",
+      "block": "apocalypsenow:metalshelvesone[waterlogged=false,facing=west]",
+      "loot": "createcities:multi_verticalschool_12/floor25/large_shelves_fill"
+    },
+    {
+      "char": "L",
+      "block": "zombie_extreme:tool_box[facing=east]",
+      "loot": "createcities:multi_verticalschool_12/floor25/large_shelves_fill"
+    },
+    {
+      "char": "M",
+      "block": "refurbished_furniture:spruce_drawer[left=false,open=false,right=true,facing=east]",
+      "loot": "createcities:multi_verticalschool_12/floor25/large_shelves_fill"
+    },
+    {
+      "char": "N",
+      "block": "refurbished_furniture:spruce_drawer[left=true,open=false,right=false,facing=west]",
+      "loot": "createcities:multi_verticalschool_12/floor25/large_shelves_fill"
+    },
+    {
+      "char": "O",
+      "block": "zombie_extreme:tool_box[facing=west]",
+      "loot": "createcities:multi_verticalschool_12/floor25/large_shelves_fill"
+    },
+    {
+      "char": "P",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=right,facing=south,vertical=single]"
+    },
+    {
+      "char": "Q",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=left,facing=south,vertical=single]"
+    },
+    {
+      "char": "R",
+      "block": "createdeco:zinc_door[half=lower,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "S",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=left,facing=west,vertical=single]"
+    },
+    {
+      "char": "T",
+      "block": "refurbished_furniture:spruce_drawer[left=true,open=false,right=false,facing=north]",
+      "loot": "createcities:multi_verticalschool_12/floor25/large_shelves_fill"
+    },
+    {
+      "char": "U",
+      "block": "refurbished_furniture:spruce_desk[left=true,right=true,facing=north]"
+    },
+    {
+      "char": "V",
+      "block": "refurbished_furniture:spruce_drawer[left=false,open=false,right=true,facing=north]",
+      "loot": "createcities:multi_verticalschool_12/floor25/large_shelves_fill"
+    },
+    {
+      "char": "W",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=right,facing=east,vertical=single]"
+    },
+    {
+      "char": "X",
+      "block": "minecraft:spruce_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "Y",
+      "block": "minecraft:stone_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "Z",
+      "block": "refurbished_furniture:spruce_drawer[left=false,open=false,right=true,facing=south]",
+      "loot": "createcities:multi_verticalschool_12/floor25/large_shelves_fill"
+    },
+    {
+      "char": "0",
+      "block": "refurbished_furniture:spruce_drawer[left=true,open=false,right=false,facing=south]",
+      "loot": "createcities:multi_verticalschool_12/floor25/large_shelves_fill"
+    },
+    {
+      "char": "1",
+      "block": "cfm:stripped_jungle_chair[facing=south]"
+    },
+    {
+      "char": "2",
+      "block": "minecraft:stonecutter[facing=north]"
+    },
+    {
+      "char": "3",
+      "block": "biomesoplenty:smooth_white_sandstone"
+    },
+    {
+      "char": "4",
+      "block": "apocalypsenow:large_shelves[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "5",
+      "block": "createdeco:zinc_door[half=upper,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "6",
+      "block": "createdeco:zinc_door[half=upper,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "7",
+      "block": "createdeco:zinc_window_pane[waterlogged=false]"
+    },
+    {
+      "char": "8",
+      "block": "minecraft:oak_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "9",
+      "block": "create:hand_crank[waterlogged=false,facing=north]",
+      "tag": {
+        "id": "create:hand_crank"
+      }
+    },
+    {
+      "char": "#",
+      "block": "create:cuckoo_clock[facing=west]"
+    },
+    {
+      "char": "$",
+      "block": "create:encased_fan[facing=south]"
+    },
+    {
+      "char": "%",
+      "block": "minecraft:spruce_button[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "^",
+      "block": "create:mechanical_arm[ceiling=false]",
+      "tag": {
+        "id": "create:mechanical_arm"
+      }
+    },
+    {
+      "char": "&",
+      "block": "moa_decor_science:calculadora[facing=east]"
+    },
+    {
+      "char": "*",
+      "block": "moa_decor_art:martilloycincel[facing=north]"
+    },
+    {
+      "char": "(",
+      "block": "create:nixie_tube[waterlogged=false,double_face=floor,facing=north]",
+      "tag": {
+        "id": "create:nixie_tube"
+      }
+    },
+    {
+      "char": ")",
+      "block": "moa_decor_science:documento[facing=east]"
+    },
+    {
+      "char": "+",
+      "block": "quark:gold_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "-",
+      "block": "createdeco:zinc_door[half=upper,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "[",
+      "block": "create:brown_toolbox[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "]",
+      "block": "create:cogwheel[waterlogged=false,axis=y]",
+      "tag": {
+        "id": "create:simple_kinetic"
+      }
+    },
+    {
+      "char": "{",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=north]"
+    },
+    {
+      "char": "}",
+      "block": "moa_decor_science:pizarra[facing=north]"
+    },
+    {
+      "char": "|",
+      "block": "createdeco:zinc_support_wedge[waterlogged=false,facing=north,orientation=1]"
+    },
+    {
+      "char": ";",
+      "block": "minecraft:note_block[powered=false,instrument=harp,note=0]"
+    },
+    {
+      "char": ":",
+      "block": "quark:polished_tuff_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "'",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "<",
+      "block": "simplylight:illuminant_block[on=false]"
+    },
+    {
+      "char": ">",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:illuminant_block_on[on=false]"
+        },
+        {
+          "random": 42,
+          "block": "simplylight:illuminant_block_on[on=true]"
+        }
+      ]
+    }
+  ]
+}

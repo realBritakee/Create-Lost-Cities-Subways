@@ -1,0 +1,188 @@
+{
+  "name": "multi_casino_6_floor6_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "immersiveengineering:sheetmetal_constantan"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:quartz_pillar[axis=y]"
+    },
+    {
+      "char": "c",
+      "block": "simplylight:illuminant_brown_block_on[on=true]"
+    },
+    {
+      "char": "d",
+      "block": "buildersdelight:dark_oak_glass_8"
+    },
+    {
+      "char": "e",
+      "block": "buildersdelight:dark_oak_planks_3"
+    },
+    {
+      "char": "f",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "g",
+      "block": "immersiveengineering:concrete_pillar"
+    },
+    {
+      "char": "h",
+      "block": "immersiveengineering:sheetmetal_copper"
+    },
+    {
+      "char": "i",
+      "block": "moa_decor_bath:lavadoraabierta[facing=south]"
+    },
+    {
+      "char": "j",
+      "block": "create:vertical_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "refurbished_furniture:black_sofa[facing=east,shape=default]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:dark_oak_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "m",
+      "block": "refurbished_furniture:light_gray_stool"
+    },
+    {
+      "char": "n",
+      "block": "another_furniture:brown_tall_stool[waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "refurbished_furniture:dark_oak_kitchen_cabinetry[facing=east,shape=default]"
+    },
+    {
+      "char": "p",
+      "block": "refurbished_furniture:dark_oak_storage_cabinet[open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "q",
+      "block": "vinery:dark_oak_wine_rack_big[facing=east]",
+      "tag": {
+        "id": "vinery:storage",
+        "Items": [],
+        "size": 9
+      }
+    },
+    {
+      "char": "r",
+      "block": "vinery:dark_oak_wine_rack_big[facing=north]",
+      "tag": {
+        "id": "vinery:storage",
+        "Items": [],
+        "size": 9
+      }
+    },
+    {
+      "char": "s",
+      "block": "refurbished_furniture:dark_oak_storage_cabinet[open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "t",
+      "block": "vinery:dark_oak_wine_rack_big[facing=south]",
+      "tag": {
+        "id": "vinery:storage",
+        "Items": [],
+        "size": 9
+      }
+    },
+    {
+      "char": "u",
+      "block": "refurbished_furniture:dark_oak_kitchen_cabinetry[facing=north,shape=default]"
+    },
+    {
+      "char": "w",
+      "block": "refurbished_furniture:dark_oak_storage_cabinet[open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "x",
+      "block": "refurbished_furniture:dark_oak_storage_cabinet[open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "y",
+      "block": "minecraft:dark_oak_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "A",
+      "block": "createdeco:brass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=north]"
+    },
+    {
+      "char": "B",
+      "block": "minecraft:dark_oak_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "C",
+      "block": "simplylight:lightbulb[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "D",
+      "block": "createdeco:brass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=west]"
+    },
+    {
+      "char": "E",
+      "block": "minecraft:black_wool"
+    },
+    {
+      "char": "F",
+      "block": "createdeco:brass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=east]"
+    },
+    {
+      "char": "I",
+      "block": "create:brass_block"
+    },
+    {
+      "char": "J",
+      "block": "moa_decor_bath:toallasnaranjas[facing=west]"
+    },
+    {
+      "char": "K",
+      "block": "createdeco:industrial_iron_support_wedge[waterlogged=false,facing=west,orientation=1]"
+    },
+    {
+      "char": "L",
+      "block": "moa_decor_bath:tendederoconsabanas[facing=south]"
+    },
+    {
+      "char": "M",
+      "block": "createdeco:industrial_iron_support_wedge[waterlogged=false,facing=east,orientation=1]"
+    },
+    {
+      "char": "N",
+      "block": "naturalist:teddy_bear[facing=south]"
+    },
+    {
+      "char": "O",
+      "block": "refurbished_furniture:frying_pan[facing=south,lit=false]"
+    },
+    {
+      "char": "P",
+      "block": "naturalist:teddy_bear[facing=north]"
+    },
+    {
+      "char": "Q",
+      "block": "farmersdelight:rope[waterlogged=false,tied_to_bell=false]"
+    },
+    {
+      "char": "R",
+      "block": "moa_decor_bath:tendederoconropamasculina[facing=north]"
+    },
+    {
+      "char": "S",
+      "block": "createdeco:industrial_iron_support_wedge[waterlogged=false,facing=east,orientation=3]"
+    },
+    {
+      "char": "T",
+      "block": "createdeco:industrial_iron_support_wedge[waterlogged=false,facing=west,orientation=3]"
+    }
+  ]
+}

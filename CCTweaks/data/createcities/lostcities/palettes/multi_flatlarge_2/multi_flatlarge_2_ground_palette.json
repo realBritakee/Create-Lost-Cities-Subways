@@ -1,0 +1,121 @@
+{
+  "name": "multi_flatlarge_2_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "e",
+      "block": "quark:spruce_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "f",
+      "block": "refueled:zebra[color=white,facing=east]"
+    },
+    {
+      "char": "g",
+      "block": "refueled:corner_side_separated[color=white,facing=north]"
+    },
+    {
+      "char": "h",
+      "block": "refueled:corner_side_separated[color=white,facing=west]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:quartz_pillar[axis=y]"
+    },
+    {
+      "char": "j",
+      "block": "refueled:zebra[color=white,facing=west]"
+    },
+    {
+      "char": "k",
+      "block": "refueled:corner_side_separated[color=white,facing=east]"
+    },
+    {
+      "char": "l",
+      "block": "refueled:corner_side_separated[color=white,facing=south]"
+    },
+    {
+      "char": "m",
+      "block": "refueled:corner_stripes_left[color=white,facing=north]"
+    },
+    {
+      "char": "n",
+      "block": "refueled:corner_stripes_right[color=white,facing=north]"
+    },
+    {
+      "char": "o",
+      "block": "refueled:disabled[color=white,facing=south]"
+    },
+    {
+      "char": "p",
+      "block": "refueled:edge_stripes_left[color=white,facing=north]"
+    },
+    {
+      "char": "q",
+      "block": "refueled:edge_stripes_left[color=white,facing=south]"
+    },
+    {
+      "char": "r",
+      "block": "refueled:corner_stripes_right[color=white,facing=south]"
+    },
+    {
+      "char": "s",
+      "block": "refueled:corner_stripes_left[color=white,facing=south]"
+    },
+    {
+      "char": "t",
+      "block": "refueled:zebra_cut[color=white,facing=west]"
+    },
+    {
+      "char": "u",
+      "block": "refueled:zebra[color=white,facing=north]"
+    },
+    {
+      "char": "w",
+      "block": "refueled:zebra[color=white,facing=south]"
+    },
+    {
+      "char": "x",
+      "block": "refueled:zebra_cut[color=white,facing=south]"
+    },
+    {
+      "char": "y",
+      "block": "refueled:zebra_cut[color=white,facing=north]"
+    },
+    {
+      "char": "A",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "B",
+      "block": "minecraft:smooth_quartz_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "C",
+      "block": "minecraft:smooth_quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "D",
+      "block": "minecraft:smooth_stone_slab[type=double,waterlogged=false]"
+    },
+    {
+      "char": "E",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    }
+  ]
+}

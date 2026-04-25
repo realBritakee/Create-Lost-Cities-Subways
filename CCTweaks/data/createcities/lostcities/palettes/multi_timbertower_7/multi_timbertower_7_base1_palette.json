@@ -1,0 +1,69 @@
+{
+  "name": "multi_timbertower_7_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:stone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "simplylight:illuminant_red_block_on[on=true]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:stone_slab[type=double,waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "simplylight:illuminant_lime_block_on[on=true]"
+    },
+    {
+      "char": "g",
+      "block": "refueled:side_corner[color=white,facing=west]"
+    },
+    {
+      "char": "h",
+      "block": "refueled:side_corner[color=white,facing=north]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:stone_brick_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "refueled:side_corner[color=white,facing=south]"
+    },
+    {
+      "char": "k",
+      "block": "refueled:side_corner[color=white,facing=east]"
+    },
+    {
+      "char": "l",
+      "block": "embellishcraft:basalt_button[powered=false,facing=east,face=wall]"
+    },
+    {
+      "char": "m",
+      "block": "embellishcraft:basalt_button[powered=false,facing=west,face=wall]"
+    },
+    {
+      "char": "n",
+      "block": "biomesoplenty:black_sandstone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "biomesoplenty:black_sandstone_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:stone_brick_wall[waterlogged=false,up=false]"
+    }
+  ]
+}

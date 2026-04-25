@@ -1,0 +1,93 @@
+{
+  "name": "multi_terraceplaza_13_base2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:polished_gneiss"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "d",
+      "block": "buildersdelight:industrial_flat_5[waterlogged=false,facing=south,face=wall]"
+    },
+    {
+      "char": "e",
+      "block": "buildersdelight:dark_oak_planks_6"
+    },
+    {
+      "char": "f",
+      "block": "another_furniture:dark_oak_chair[variant=6,waterlogged=false,facing=south,tucked=false]"
+    },
+    {
+      "char": "g",
+      "block": "another_furniture:dark_oak_chair[variant=6,waterlogged=false,facing=east,tucked=false]"
+    },
+    {
+      "char": "h",
+      "block": "refurbished_furniture:dark_oak_table[]"
+    },
+    {
+      "char": "i",
+      "block": "another_furniture:dark_oak_chair[variant=6,waterlogged=false,facing=west,tucked=false]"
+    },
+    {
+      "char": "j",
+      "block": "createdeco:iron_catwalk_railing[waterlogged=false,west=false,east=true,south=false,north=false]"
+    },
+    {
+      "char": "k",
+      "block": "another_furniture:dark_oak_chair[variant=6,waterlogged=false,facing=north,tucked=false]"
+    },
+    {
+      "char": "l",
+      "block": "buildersdelight:industrial_flat_5[waterlogged=false,facing=north,face=wall]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "n",
+      "block": "buildersdelight:oak_planks_6"
+    },
+    {
+      "char": "o",
+      "block": "refurbished_furniture:plate"
+    },
+    {
+      "char": "p",
+      "block": "displaydelight:shepherds_pie[facing=west]"
+    },
+    {
+      "char": "q",
+      "block": "displaydelight:bacon_and_eggs[facing=north]"
+    },
+    {
+      "char": "r",
+      "block": "biomesoplenty:bramble_leaves[facing=up]"
+    },
+    {
+      "char": "s",
+      "block": "minecraft:dark_oak_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "t",
+      "block": "minecraft:end_rod[facing=east]"
+    },
+    {
+      "char": "u",
+      "block": "minecraft:end_rod[facing=west]"
+    },
+    {
+      "char": "w",
+      "block": "simplylight:rodlamp[waterlogged=false,axis=x]"
+    }
+  ]
+}

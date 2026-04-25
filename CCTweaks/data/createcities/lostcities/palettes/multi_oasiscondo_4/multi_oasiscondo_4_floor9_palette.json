@@ -1,0 +1,201 @@
+{
+  "name": "multi_oasiscondo_4_floor9_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:polished_cut_limestone"
+    },
+    {
+      "char": "b",
+      "block": "v_slab_compat:create/polished_cut_limestone_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "d",
+      "block": "create:tuff_pillar[axis=y]"
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:glowstone"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:smooth_quartz_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:smooth_quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:gray_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "m",
+      "block": "quark:spruce_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "n",
+      "block": "refurbished_furniture:oak_drawer[left=true,open=false,right=false,facing=east]",
+      "loot": "createcities:multi_oasiscondo_13/floor9/oak_drawer"
+    },
+    {
+      "char": "o",
+      "block": "refurbished_furniture:oak_desk[left=false,right=true,facing=west]"
+    },
+    {
+      "char": "p",
+      "block": "another_furniture:oak_chair[variant=1,waterlogged=false,facing=south,tucked=false]"
+    },
+    {
+      "char": "q",
+      "block": "refurbished_furniture:oak_desk[left=true,right=false,facing=east]"
+    },
+    {
+      "char": "r",
+      "block": "another_furniture:oak_chair[variant=1,waterlogged=false,facing=east,tucked=false]"
+    },
+    {
+      "char": "s",
+      "block": "refurbished_furniture:oak_desk[left=false,right=true,facing=east]"
+    },
+    {
+      "char": "t",
+      "block": "refurbished_furniture:oak_drawer[left=true,open=false,right=false,facing=west]",
+      "loot": "createcities:multi_oasiscondo_13/floor9/oak_drawer"
+    },
+    {
+      "char": "u",
+      "block": "refurbished_furniture:oak_drawer[left=false,open=false,right=true,facing=east]",
+      "loot": "createcities:multi_oasiscondo_13/floor9/oak_drawer"
+    },
+    {
+      "char": "w",
+      "block": "moa_decor_science:libroabierto[facing=west]"
+    },
+    {
+      "char": "x",
+      "block": "createdeco:brass_window_pane[waterlogged=false]"
+    },
+    {
+      "char": "y",
+      "block": "create:train_door[half=lower,powered=false,visible=true,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "A",
+      "block": "create:train_door[half=lower,powered=false,visible=true,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "B",
+      "block": "create:train_door[half=lower,powered=false,visible=false,open=true,hinge=right,facing=south]"
+    },
+    {
+      "char": "C",
+      "block": "create:framed_glass_door[half=lower,powered=false,visible=true,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "D",
+      "block": "create:framed_glass_door[half=lower,powered=false,visible=true,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "E",
+      "block": "create:framed_glass"
+    },
+    {
+      "char": "F",
+      "block": "embellishcraft:smooth_andesite_pressure_plate[powered=false]"
+    },
+    {
+      "char": "I",
+      "block": "create:andesite_bars[waterlogged=false]"
+    },
+    {
+      "char": "J",
+      "block": "minecraft:spruce_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "K",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=west]",
+      "loot": "createcities:multi_oasiscondo_13/floor9/oak_drawer"
+    },
+    {
+      "char": "L",
+      "block": "moa_decor_science:documento[facing=east]"
+    },
+    {
+      "char": "M",
+      "block": "moa_decor_science:libroabierto[facing=east]"
+    },
+    {
+      "char": "N",
+      "block": "zombie_extreme:computer_monitor[facing=west]"
+    },
+    {
+      "char": "O",
+      "block": "moa_decor_science:documentos[facing=east]"
+    },
+    {
+      "char": "P",
+      "block": "moa_decor_science:pergaminos[facing=west]"
+    },
+    {
+      "char": "Q",
+      "block": "create:train_door[half=upper,powered=false,visible=true,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "R",
+      "block": "create:train_door[half=upper,powered=false,visible=true,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "S",
+      "block": "create:train_door[half=upper,powered=false,visible=false,open=true,hinge=right,facing=south]"
+    },
+    {
+      "char": "T",
+      "block": "create:framed_glass_door[half=upper,powered=false,visible=true,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "U",
+      "block": "create:framed_glass_door[half=upper,powered=false,visible=true,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "V",
+      "block": "another_furniture:white_lamp[waterlogged=false,powered=false,facing=west,base=true,lit=true,level=3]"
+    },
+    {
+      "char": "W",
+      "block": "another_furniture:white_lamp[waterlogged=false,powered=false,facing=east,base=true,lit=false,level=3]"
+    },
+    {
+      "char": "X",
+      "block": "another_furniture:white_lamp[waterlogged=false,powered=false,facing=west,base=true,lit=false,level=3]"
+    },
+    {
+      "char": "Y",
+      "block": "create:display_board[waterlogged=false,up=false,facing=south,down=false]"
+    },
+    {
+      "char": "Z",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    }
+  ]
+}

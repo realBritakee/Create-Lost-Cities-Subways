@@ -1,0 +1,137 @@
+{
+  "name": "multi_casino_2_floor12_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "immersiveengineering:slab_sheetmetal_constantan[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "immersiveengineering:sheetmetal_constantan"
+    },
+    {
+      "char": "c",
+      "block": "buildersdelight:dark_oak_glass_8"
+    },
+    {
+      "char": "d",
+      "block": "simplylight:illuminant_brown_block_on[on=true]"
+    },
+    {
+      "char": "e",
+      "block": "create:cut_limestone"
+    },
+    {
+      "char": "f",
+      "block": "buildersdelight:dark_oak_planks_3"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:brown_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "buildersdelight:dark_oak_glass_pane_8[waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "immersiveengineering:concrete_pillar"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:quartz_pillar[axis=z]"
+    },
+    {
+      "char": "k",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=west,vertical=single]"
+    },
+    {
+      "char": "l",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=south,vertical=single]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:quartz_pillar[axis=y]"
+    },
+    {
+      "char": "n",
+      "block": "refurbished_furniture:red_sofa[facing=north,shape=left]"
+    },
+    {
+      "char": "o",
+      "block": "refurbished_furniture:red_sofa[facing=north,shape=middle]"
+    },
+    {
+      "char": "p",
+      "block": "refurbished_furniture:red_sofa[facing=north,shape=right]"
+    },
+    {
+      "char": "q",
+      "block": "embellishcraft:dark_oak_terrace_table[waterlogged=false]"
+    },
+    {
+      "char": "r",
+      "block": "refurbished_furniture:red_sofa[facing=east,shape=default]"
+    },
+    {
+      "char": "s",
+      "block": "minecraft:brown_stained_glass"
+    },
+    {
+      "char": "t",
+      "block": "immersiveengineering:concrete_chiseled"
+    },
+    {
+      "char": "u",
+      "block": "minecraft:dark_oak_button[powered=false,facing=east,face=wall]"
+    },
+    {
+      "char": "w",
+      "block": "minecraft:heavy_weighted_pressure_plate[power=0]"
+    },
+    {
+      "char": "x",
+      "block": "create:brass_door[half=lower,powered=false,visible=true,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "y",
+      "block": "create:brass_door[half=lower,powered=false,visible=true,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "A",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=north]"
+    },
+    {
+      "char": "B",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=west]"
+    },
+    {
+      "char": "C",
+      "block": "vinery:eiswein[facing=south,fake_model=true]"
+    },
+    {
+      "char": "D",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "E",
+      "block": "create:brass_door[half=upper,powered=false,visible=true,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "F",
+      "block": "create:brass_door[half=upper,powered=false,visible=true,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "I",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=true]"
+    },
+    {
+      "char": "J",
+      "block": "simplylight:illuminant_slab[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "K",
+      "block": "quark:dark_oak_vertical_slab[type=east,waterlogged=false]"
+    }
+  ]
+}

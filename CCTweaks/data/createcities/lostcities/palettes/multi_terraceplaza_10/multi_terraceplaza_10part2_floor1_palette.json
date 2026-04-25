@@ -1,0 +1,17 @@
+{
+  "name": "multi_terraceplaza_10part2_floor1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "buildersdelight:glass_pane_1[waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "create:framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "simplylight:illuminant_panel[waterlogged=false,facing=down]"
+    }
+  ]
+}

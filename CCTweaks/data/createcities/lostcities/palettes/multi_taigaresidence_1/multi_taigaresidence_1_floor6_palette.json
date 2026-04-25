@@ -1,0 +1,157 @@
+{
+  "name": "multi_taigaresidence_1_floor6_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:polished_andesite_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "c",
+      "block": "create:polished_cut_diorite"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:spruce_stairs[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:spruce_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=bottom,facing=south,shape=outer_left]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "k",
+      "block": "embellishcraft:spruce_large_suspended_stairs[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=bottom,facing=north,shape=outer_right]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "n",
+      "block": "refurbished_furniture:white_toilet[facing=south]"
+    },
+    {
+      "char": "o",
+      "block": "refurbished_furniture:white_basin[facing=south]"
+    },
+    {
+      "char": "p",
+      "block": "create:andesite_bars[waterlogged=false]"
+    },
+    {
+      "char": "q",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=left,facing=west,vertical=single]"
+    },
+    {
+      "char": "r",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=left,facing=north,vertical=single]"
+    },
+    {
+      "char": "s",
+      "block": "refurbished_furniture:light_gray_sofa[facing=north,shape=left]"
+    },
+    {
+      "char": "t",
+      "block": "refurbished_furniture:light_gray_sofa[facing=north,shape=right]"
+    },
+    {
+      "char": "u",
+      "block": "refurbished_furniture:light_gray_sofa[facing=east,shape=left]"
+    },
+    {
+      "char": "w",
+      "block": "cfm:stripped_spruce_coffee_table[waterlogged=false,tall=false]"
+    },
+    {
+      "char": "x",
+      "block": "refurbished_furniture:light_gray_sofa[facing=east,shape=middle]"
+    },
+    {
+      "char": "y",
+      "block": "refurbished_furniture:light_gray_sofa[facing=east,shape=right]"
+    },
+    {
+      "char": "A",
+      "block": "refurbished_furniture:light_gray_sofa[facing=south,shape=right]"
+    },
+    {
+      "char": "B",
+      "block": "refurbished_furniture:light_gray_sofa[facing=south,shape=left]"
+    },
+    {
+      "char": "C",
+      "block": "quark:spruce_bookshelf"
+    },
+    {
+      "char": "D",
+      "block": "moa_decor_bath:portapapelhigienico[facing=south]"
+    },
+    {
+      "char": "E",
+      "block": "refurbished_furniture:white_toilet[facing=north]"
+    },
+    {
+      "char": "F",
+      "block": "refurbished_furniture:white_basin[facing=north]"
+    },
+    {
+      "char": "I",
+      "block": "moa_decor_bath:llavesderegadera[facing=north]"
+    },
+    {
+      "char": "J",
+      "block": "minecraft:cave_vines[age=25,berries=false]"
+    },
+    {
+      "char": "K",
+      "block": "quark:spruce_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "L",
+      "block": "moa_decor_bath:regadera[facing=north]"
+    },
+    {
+      "char": "M",
+      "block": "moa_decor_bath:esp_b[facing=north]"
+    },
+    {
+      "char": "N",
+      "block": "minecraft:cave_vines_plant[berries=false]"
+    },
+    {
+      "char": "O",
+      "block": "moa_decor_bath:esp_n[facing=south]"
+    },
+    {
+      "char": "P",
+      "block": "minecraft:smooth_stone"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "name": "multi_terraceplaza_33_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "v_slab_compat:biomesoplenty/smooth_white_sandstone_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "buildersdelight:dark_oak_planks_6"
+    },
+    {
+      "char": "c",
+      "block": "immersiveengineering:steel_scaffolding_standard[waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "f",
+      "block": "biomesoplenty:smooth_white_sandstone_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "g",
+      "block": "v_slab_compat:biomesoplenty/smooth_white_sandstone_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "biomesoplenty:smooth_white_sandstone_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "i",
+      "block": "biomesoplenty:smooth_white_sandstone_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "j",
+      "block": "biomesoplenty:smooth_white_sandstone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "biomesoplenty:smooth_white_sandstone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "char": "m",
+      "block": "biomesoplenty:smooth_white_sandstone"
+    },
+    {
+      "char": "n",
+      "block": "biomesoplenty:smooth_white_sandstone_stairs[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "o",
+      "block": "buildersdelight:dark_oak_slab_6[type=top,waterlogged=false]"
+    },
+    {
+      "char": "p",
+      "block": "buildersdelight:dark_oak_planks_3"
+    },
+    {
+      "char": "q",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=x,connect_south=none,connect_north=none,connect_east=other_post]"
+    },
+    {
+      "char": "r",
+      "block": "embellishcraft:vent_air_duct[facing=down]"
+    },
+    {
+      "char": "s",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=other_post,connect_up=none,connect_down=none,axis=x,connect_south=none,connect_north=none,connect_east=other_post]"
+    },
+    {
+      "char": "t",
+      "block": "buildersdelight:industrial_2[state=on]"
+    },
+    {
+      "char": "u",
+      "block": "buildersdelight:oak_slab_6[type=top,waterlogged=false]"
+    },
+    {
+      "char": "w",
+      "block": "buildersdelight:glass_1"
+    },
+    {
+      "char": "x",
+      "block": "buildersdelight:jungle_slab_6[type=top,waterlogged=false]"
+    },
+    {
+      "char": "y",
+      "block": "embellishcraft:air_duct"
+    },
+    {
+      "char": "A",
+      "block": "simplylight:illuminant_slab[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "B",
+      "block": "embellishcraft:grid_air_duct[facing=west]"
+    },
+    {
+      "char": "C",
+      "block": "minecraft:oak_planks"
+    },
+    {
+      "char": "D",
+      "block": "minecraft:glowstone"
+    },
+    {
+      "char": "E",
+      "block": "create:layered_limestone"
+    },
+    {
+      "char": "F",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "I",
+      "block": "create:limestone_pillar[axis=y]"
+    },
+    {
+      "char": "J",
+      "block": "simplylight:illuminant_orange_block_on[on=true]"
+    }
+  ]
+}

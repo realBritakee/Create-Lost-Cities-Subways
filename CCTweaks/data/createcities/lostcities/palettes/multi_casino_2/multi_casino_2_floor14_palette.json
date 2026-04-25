@@ -1,0 +1,114 @@
+{
+  "name": "multi_casino_2_floor14_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "immersiveengineering:slab_sheetmetal_constantan[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "buildersdelight:dark_oak_glass_pane_8[waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:brown_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "immersiveengineering:concrete_pillar"
+    },
+    {
+      "char": "e",
+      "block": "create:cut_limestone"
+    },
+    {
+      "char": "f",
+      "block": "buildersdelight:dark_oak_planks_3"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:quartz_pillar[axis=z]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:brown_stained_glass"
+    },
+    {
+      "char": "i",
+      "block": "immersiveengineering:concrete_chiseled"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:dark_oak_button[powered=false,facing=east,face=wall]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:heavy_weighted_pressure_plate[power=0]"
+    },
+    {
+      "char": "l",
+      "block": "create:brass_door[half=lower,powered=false,visible=true,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "m",
+      "block": "create:brass_door[half=lower,powered=false,visible=true,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "n",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=east]",
+      "loot": "createcities:multi_casino_3/floor10/lootr_chest"
+    },
+    {
+      "char": "o",
+      "block": "cfm:stripped_dark_oak_kitchen_counter[type=default,facing=west]"
+    },
+    {
+      "char": "p",
+      "block": "interiors:kelp_floor_chair[waterlogged=false,armrests=both,facing=east,cropped_back=false]"
+    },
+    {
+      "char": "q",
+      "block": "refurbished_furniture:light_gray_stool"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "s",
+      "block": "minecraft:quartz_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "t",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "u",
+      "block": "create:brass_door[half=upper,powered=false,visible=true,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "w",
+      "block": "create:brass_door[half=upper,powered=false,visible=true,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "x",
+      "block": "moa_decor_science:tintero[facing=east]"
+    },
+    {
+      "char": "y",
+      "block": "moa_decor_science:documento[facing=east]"
+    },
+    {
+      "char": "A",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=true]"
+    },
+    {
+      "char": "B",
+      "block": "simplylight:illuminant_slab[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "C",
+      "block": "quark:dark_oak_vertical_slab[type=east,waterlogged=false]"
+    }
+  ]
+}

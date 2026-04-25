@@ -1,0 +1,161 @@
+{
+  "name": "multi_terraceplaza_9_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "buildersdelight:dark_oak_planks_6"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:marble_ornament"
+    },
+    {
+      "char": "c",
+      "block": "biomesoplenty:fir_planks"
+    },
+    {
+      "char": "d",
+      "block": "create:polished_cut_diorite"
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "g",
+      "block": "biomesoplenty:fir_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "h",
+      "block": "immersiveengineering:storage_steel"
+    },
+    {
+      "char": "i",
+      "block": "create:limestone_pillar[axis=y]"
+    },
+    {
+      "char": "j",
+      "block": "quark:dark_oak_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "v_slab_compat:embellishcraft/smooth_marble_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "l",
+      "block": "embellishcraft:terracotta_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "m",
+      "block": "v_slab_compat:embellishcraft/smooth_marble_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "n",
+      "block": "embellishcraft:dark_oak_plain_door[half=lower,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "o",
+      "block": "v_slab_compat:embellishcraft/smooth_marble_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:dark_oak_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "q",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "r",
+      "block": "another_furniture:dark_oak_bench[waterlogged=false,back=true,horizontal_2=right,facing=north,horizontal_1=right]"
+    },
+    {
+      "char": "s",
+      "block": "another_furniture:dark_oak_bench[waterlogged=false,back=true,horizontal_2=left,facing=north,horizontal_1=left]"
+    },
+    {
+      "char": "t",
+      "block": "refurbished_furniture:white_toilet[facing=south]"
+    },
+    {
+      "char": "u",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "w",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "x",
+      "block": "create:vertical_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "y",
+      "block": "minecraft:potted_dead_bush"
+    },
+    {
+      "char": "A",
+      "block": "quark:potted_tall_grass"
+    },
+    {
+      "char": "B",
+      "block": "embellishcraft:dark_oak_plain_door[half=upper,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "C",
+      "block": "minecraft:dark_oak_trapdoor[waterlogged=false,half=bottom,powered=false,open=false,facing=east]"
+    },
+    {
+      "char": "D",
+      "block": "minecraft:dark_oak_trapdoor[waterlogged=false,half=bottom,powered=false,open=false,facing=west]"
+    },
+    {
+      "char": "E",
+      "block": "quark:dark_oak_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "F",
+      "block": "buildersdelight:dark_oak_planks_3"
+    },
+    {
+      "char": "I",
+      "block": "buildersdelight:dark_oak_slab_6[type=top,waterlogged=false]"
+    },
+    {
+      "char": "J",
+      "block": "embellishcraft:smooth_marble_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "K",
+      "block": "buildersdelight:glass_1"
+    },
+    {
+      "char": "L",
+      "block": "buildersdelight:oak_slab_6[type=top,waterlogged=false]"
+    },
+    {
+      "char": "M",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "N",
+      "block": "create:layered_limestone"
+    },
+    {
+      "char": "O",
+      "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "P",
+      "block": "minecraft:glowstone"
+    },
+    {
+      "char": "Q",
+      "block": "minecraft:oak_planks"
+    }
+  ]
+}

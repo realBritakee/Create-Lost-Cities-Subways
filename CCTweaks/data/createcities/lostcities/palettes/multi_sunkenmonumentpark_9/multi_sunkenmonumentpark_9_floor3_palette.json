@@ -1,0 +1,53 @@
+{
+  "name": "multi_sunkenmonumentpark_9_floor3_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:display_board[waterlogged=false,up=true,facing=north,down=false]"
+    },
+    {
+      "char": "b",
+      "block": "immersiveengineering:concrete_brick"
+    },
+    {
+      "char": "c",
+      "block": "immersiveengineering:concrete_pillar"
+    },
+    {
+      "char": "d",
+      "block": "quark:polished_calcite"
+    },
+    {
+      "char": "e",
+      "block": "quark:polished_calcite_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "f",
+      "block": "create:display_board[waterlogged=false,up=true,facing=north,down=true]"
+    },
+    {
+      "char": "g",
+      "block": "quark:polished_calcite_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "immersiveengineering:concrete_brick_cracked"
+    },
+    {
+      "char": "i",
+      "block": "quark:polished_calcite_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "create:display_board[waterlogged=false,up=false,facing=north,down=true]"
+    },
+    {
+      "char": "k",
+      "block": "quark:polished_calcite_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "l",
+      "block": "immersiveengineering:slab_concrete_brick[type=bottom,waterlogged=false]"
+    }
+  ]
+}

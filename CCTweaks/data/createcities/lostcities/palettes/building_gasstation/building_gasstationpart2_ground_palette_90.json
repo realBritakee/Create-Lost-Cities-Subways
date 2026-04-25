@@ -1,0 +1,21 @@
+{
+  "name": "building_gasstationpart2_ground_palette_90",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:smooth_marble_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "b",
+      "block": "quark:framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "create:vertical_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "simplylight:illuminant_panel[waterlogged=false,facing=down]"
+    }
+  ]
+}

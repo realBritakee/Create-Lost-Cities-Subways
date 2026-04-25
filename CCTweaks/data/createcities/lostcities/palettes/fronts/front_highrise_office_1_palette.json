@@ -1,0 +1,21 @@
+{
+  "name": "front_highrise_office_1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:andesite_pillar[axis=y]"
+    },
+    {
+      "char": "b",
+      "block": "quark:oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:oak_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "d",
+      "block": "cfm:oak_hedge[waterlogged=false]"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "createcities:advancement_highrise_residential"
+    },
+    "title": {
+      "translate": "createcities.advancement.title.multi_flatmedium"
+    },
+    "description": {
+      "translate": "createcities.advancement.description.multi_flatmedium"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "multi_flatmedium": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "createcities:large_building/highrise_residential"
+}

@@ -1,0 +1,163 @@
+{
+  "name": "multi_terraceplaza_26_base2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:polished_gneiss"
+    },
+    {
+      "char": "b",
+      "block": "create:limestone_pillar[axis=y]"
+    },
+    {
+      "char": "c",
+      "block": "another_furniture:oak_shutter[variant=1,waterlogged=false,powered=false,open=false,hinge=right,facing=south,vertical=single]"
+    },
+    {
+      "char": "d",
+      "block": "apocalypsenow:empty_market_shelves[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "e",
+      "block": "apocalypsenow:pack_of_canned_carrots"
+    },
+    {
+      "char": "f",
+      "block": "buildersdelight:industrial_flat_6[waterlogged=false,facing=south,face=floor]"
+    },
+    {
+      "char": "g",
+      "block": "apocalypsenow:market_shelves[waterlogged=false,facing=east]",
+      "loot": "createcities:multi_terraceplaza_26/base2/market_shelves_waterlogged_false_facing_east"
+    },
+    {
+      "char": "h",
+      "block": "buildersdelight:dark_oak_planks_6"
+    },
+    {
+      "char": "i",
+      "block": "apocalypsenow:market_shelves[waterlogged=false,facing=west]",
+      "loot": "createcities:multi_terraceplaza_26/base2/market_shelves_waterlogged_false_facing_west"
+    },
+    {
+      "char": "j",
+      "block": "immersiveengineering:steel_scaffolding_standard[waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "vinery:dark_oak_lattice[type=right,bottom=false,support=true,grape=none,facing=east,age=0]"
+    },
+    {
+      "char": "l",
+      "block": "immersiveengineering:sheetmetal_iron"
+    },
+    {
+      "char": "m",
+      "block": "vinery:dark_oak_lattice[type=middle,bottom=false,support=true,grape=none,facing=east,age=0]"
+    },
+    {
+      "char": "n",
+      "block": "another_furniture:oak_shutter[variant=1,waterlogged=false,powered=false,open=false,hinge=left,facing=north,vertical=single]"
+    },
+    {
+      "char": "o",
+      "block": "another_furniture:oak_shutter[variant=1,waterlogged=false,powered=false,open=false,hinge=left,facing=west,vertical=single]"
+    },
+    {
+      "char": "p",
+      "block": "quark:stick_block[axis=z]"
+    },
+    {
+      "char": "q",
+      "block": "quark:stick_block[axis=y]"
+    },
+    {
+      "char": "r",
+      "block": "quark:stick_block[axis=x]"
+    },
+    {
+      "char": "s",
+      "block": "minecraft:hay_block[axis=y]"
+    },
+    {
+      "char": "t",
+      "block": "another_furniture:oak_shutter[variant=1,waterlogged=false,powered=false,open=false,hinge=right,facing=east,vertical=single]"
+    },
+    {
+      "char": "u",
+      "block": "another_furniture:oak_shutter[variant=1,waterlogged=false,powered=false,open=false,hinge=right,facing=west,vertical=single]"
+    },
+    {
+      "char": "w",
+      "block": "minecraft:hay_block[axis=x]"
+    },
+    {
+      "char": "x",
+      "block": "another_furniture:oak_shutter[variant=1,waterlogged=false,powered=false,open=false,hinge=left,facing=east,vertical=single]"
+    },
+    {
+      "char": "y",
+      "block": "vinery:dark_oak_lattice[type=left,bottom=false,support=true,grape=none,facing=east,age=0]"
+    },
+    {
+      "char": "A",
+      "block": "apocalypsenow:empty_market_shelves[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "B",
+      "block": "apocalypsenow:pack_of_canned_beetroot[type=double,waterlogged=false]"
+    },
+    {
+      "char": "C",
+      "block": "apocalypsenow:pack_of_canned_beetroot[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "D",
+      "block": "apocalypsenow:market_shelves[waterlogged=false,facing=south]",
+      "loot": "createcities:multi_terraceplaza_26/base2/market_shelves_waterlogged_false_facing_south"
+    },
+    {
+      "char": "E",
+      "block": "apocalypsenow:empty_market_shelves[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "F",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=south]",
+      "loot": "createcities:multi_terraceplaza_26/base2/lootr_chest_type_single_waterlogged_false_facing_south"
+    },
+    {
+      "char": "I",
+      "block": "apocalypsenow:market_shelves[waterlogged=false,facing=north]",
+      "loot": "createcities:multi_terraceplaza_26/base2/market_shelves_waterlogged_false_facing_north"
+    },
+    {
+      "char": "J",
+      "block": "apocalypsenow:empty_market_shelves[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "K",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=north]",
+      "loot": "createcities:multi_terraceplaza_26/base2/lootr_chest_type_single_waterlogged_false_facing_north"
+    },
+    {
+      "char": "L",
+      "block": "apocalypsenow:pack_of_canned_soup"
+    },
+    {
+      "char": "M",
+      "block": "immersiveengineering:slab_steel_scaffolding_standard[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "N",
+      "block": "mapperbase:steel_pressure_plate[powered=false]"
+    },
+    {
+      "char": "O",
+      "block": "securitycraft:security_camera[waterlogged=false,powered=false,facing=north,being_viewed=false]"
+    },
+    {
+      "char": "P",
+      "block": "securitycraft:security_camera[waterlogged=false,powered=false,facing=south,being_viewed=false]"
+    }
+  ]
+}

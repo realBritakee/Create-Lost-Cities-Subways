@@ -1,0 +1,25 @@
+{
+  "name": "multi_terraceplaza_34part2_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "buildersdelight:glass_pane_1[waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "create:polished_cut_deepslate_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "c",
+      "block": "create:vertical_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "create:polished_cut_deepslate_wall[waterlogged=false,up=false]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:white_stained_glass_pane[waterlogged=false]"
+    }
+  ]
+}

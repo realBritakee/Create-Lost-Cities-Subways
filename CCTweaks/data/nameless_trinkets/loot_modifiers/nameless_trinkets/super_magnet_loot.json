@@ -1,0 +1,11 @@
+{
+  "type": "nameless_trinkets:super_magnet_loot",
+  "conditions": [
+    
+    {
+      "condition": "random_chance",
+      "chance": 0.0
+    }
+  ],
+  "item": "nameless_trinkets:super_magnet"
+}

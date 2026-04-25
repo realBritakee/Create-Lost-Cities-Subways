@@ -1,0 +1,34 @@
+{
+  "name": "multi_courtyardofficetower_5part2_floor13_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "buildersdelight:lantern_2[waterlogged=false,facing=south,face=floor]"
+    },
+    {
+      "char": "b",
+      "block": "buildersdelight:lantern_2[waterlogged=false,facing=west,face=floor]"
+    },
+    {
+      "char": "c",
+      "block": "buildersdelight:lantern_2[waterlogged=false,facing=north,face=floor]"
+    },
+    {
+      "char": "d",
+      "block": "buildersdelight:lantern_2[waterlogged=false,facing=east,face=floor]"
+    },
+    {
+      "char": "e",
+      "blocks": [
+        {
+          "random": 22,
+          "block": "buildersdelight:lantern_4[waterlogged=false,facing=east,face=wall]"
+        },
+        {
+          "random": 106,
+          "block": "minecraft:air"
+        }
+      ]
+    }
+  ]
+}

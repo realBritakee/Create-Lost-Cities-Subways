@@ -1,0 +1,33 @@
+{
+  "name": "multi_thering_17_base2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "b",
+      "block": "create:deepslate_pillar[axis=y]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:gneiss_paving"
+    },
+    {
+      "char": "f",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "g",
+      "block": "embellishcraft:gneiss_paving_slab[type=bottom,waterlogged=false]"
+    }
+  ]
+}

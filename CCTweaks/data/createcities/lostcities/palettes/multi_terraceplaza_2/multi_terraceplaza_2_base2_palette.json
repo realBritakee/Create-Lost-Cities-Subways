@@ -1,0 +1,305 @@
+{
+  "name": "multi_terraceplaza_2_base2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "c",
+      "block": "create:limestone_pillar[axis=y]"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:polished_gneiss"
+    },
+    {
+      "char": "e",
+      "block": "createdeco:industrial_iron_catwalk[waterlogged=false,bottom=false]"
+    },
+    {
+      "char": "f",
+      "block": "create:copper_casing"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:bamboo_button[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:sponge"
+    },
+    {
+      "char": "i",
+      "block": "securitycraft:motion_activated_light[waterlogged=false,facing=west,lit=false]",
+      "tag": {
+        "id": "securitycraft:motion_light"
+      }
+    },
+    {
+      "char": "j",
+      "block": "minecraft:bamboo_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "k",
+      "block": "createdeco:industrial_iron_support[waterlogged=false,facing=up]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:wet_sponge"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:iron_door[half=lower,powered=false,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:iron_door[half=lower,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "o",
+      "block": "createdieselgenerators:chip_wood_block[axis=x]"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:oak_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "q",
+      "block": "apocalypsenow:large_gas_canister[facing=south]"
+    },
+    {
+      "char": "r",
+      "block": "apocalypsenow:large_gas_canister[facing=west]"
+    },
+    {
+      "char": "s",
+      "block": "bakery:wall_display[type=right,facing=south]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [],
+        "size": 6
+      }
+    },
+    {
+      "char": "t",
+      "block": "bakery:wall_display[type=middle,facing=south]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [],
+        "size": 6
+      }
+    },
+    {
+      "char": "u",
+      "block": "bakery:wall_display[type=left,facing=south]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [],
+        "size": 6
+      }
+    },
+    {
+      "char": "w",
+      "block": "createdieselgenerators:chip_wood_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "x",
+      "block": "embellishcraft:dark_oak_fancy_door[half=lower,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "y",
+      "block": "refurbished_furniture:dark_oak_desk[left=true,right=false,facing=east]"
+    },
+    {
+      "char": "A",
+      "block": "createdieselgenerators:chip_wood_block[axis=y]"
+    },
+    {
+      "char": "B",
+      "block": "createdieselgenerators:chip_wood_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "C",
+      "block": "minecraft:oak_button[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "D",
+      "block": "embellishcraft:dark_oak_fancy_door[half=lower,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "E",
+      "block": "refurbished_furniture:dark_oak_desk[left=true,right=true,facing=east]"
+    },
+    {
+      "char": "F",
+      "block": "zombie_extreme:tool_box[facing=west]"
+    },
+    {
+      "char": "I",
+      "block": "minecraft:smithing_table"
+    },
+    {
+      "char": "J",
+      "block": "create:andesite_casing"
+    },
+    {
+      "char": "K",
+      "block": "refurbished_furniture:dark_oak_drawer[left=true,open=false,right=true,facing=east]",
+      "loot": "createcities:multi_terraceplaza_2/base2/dark_oak_drawer"
+    },
+    {
+      "char": "L",
+      "block": "apocalypsenow:mechanics_tool_chest[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "M",
+      "block": "cfm:oak_crate[open=false,facing=east]",
+      "loot": "createcities:multi_terraceplaza_1/base2/oak_crate"
+    },
+    {
+      "char": "N",
+      "block": "cfm:oak_crate[open=false,facing=west]",
+      "loot": "createcities:multi_terraceplaza_1/base2/oak_crate"
+    },
+    {
+      "char": "O",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=west]",
+      "loot": "createcities:multi_terraceplaza_1/base2/oak_crate"
+    },
+    {
+      "char": "P",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=east]",
+      "loot": "createcities:multi_terraceplaza_1/base2/oak_crate"
+    },
+    {
+      "char": "Q",
+      "block": "cfm:stripped_oak_crate[open=false,facing=east]",
+      "loot": "createcities:multi_terraceplaza_1/base2/oak_crate"
+    },
+    {
+      "char": "R",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=west]",
+      "loot": "createcities:multi_terraceplaza_1/base2/oak_crate"
+    },
+    {
+      "char": "S",
+      "block": "minecraft:iron_door[half=upper,powered=false,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "T",
+      "block": "minecraft:iron_door[half=upper,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "U",
+      "block": "createdieselgenerators:chip_wood_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "V",
+      "block": "minecraft:daylight_detector[power=15,inverted=true]"
+    },
+    {
+      "char": "W",
+      "block": "embellishcraft:dark_oak_fancy_door[half=upper,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "X",
+      "block": "minecraft:comparator[powered=true,facing=north,mode=compare]"
+    },
+    {
+      "char": "Y",
+      "block": "embellishcraft:dark_oak_fancy_door[half=upper,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "Z",
+      "block": "minecraft:stonecutter[facing=east]"
+    },
+    {
+      "char": "0",
+      "block": "securitycraft:panic_button[waterlogged=false,powered=false,facing=east,face=wall]"
+    },
+    {
+      "char": "1",
+      "block": "zombie_extreme:cash_register[facing=west]"
+    },
+    {
+      "char": "2",
+      "block": "minecraft:anvil[facing=south]"
+    },
+    {
+      "char": "3",
+      "block": "bakery:wall_cabinet[open=false,facing=east]",
+      "loot": "createcities:multi_terraceplaza_2/base2/wall_cabinet"
+    },
+    {
+      "char": "4",
+      "block": "create:hand_crank[waterlogged=false,facing=up]",
+      "tag": {
+        "id": "create:hand_crank"
+      }
+    },
+    {
+      "char": "5",
+      "block": "minecraft:bell[powered=false,facing=east,attachment=floor]"
+    },
+    {
+      "char": "6",
+      "block": "immersiveengineering:sheetmetal_iron"
+    },
+    {
+      "char": "7",
+      "block": "buildersdelight:dark_oak_planks_3"
+    },
+    {
+      "char": "8",
+      "block": "cfm:stripped_oak_crate[open=false,facing=west]",
+      "loot": "createcities:multi_terraceplaza_1/base2/oak_crate"
+    },
+    {
+      "char": "9",
+      "block": "refurbished_furniture:oak_crate[open=false]",
+      "loot": "createcities:multi_terraceplaza_1/base2/oak_crate"
+    },
+    {
+      "char": "#",
+      "block": "create:fluid_pipe[waterlogged=false,up=false,down=false]",
+      "tag": {
+        "id": "create:fluid_pipe"
+      }
+    },
+    {
+      "char": "$",
+      "block": "minecraft:oak_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "%",
+      "block": "minecraft:oak_planks"
+    },
+    {
+      "char": "^",
+      "block": "create:fluid_pipe[waterlogged=false,up=true,down=false]",
+      "tag": {
+        "id": "create:fluid_pipe"
+      }
+    },
+    {
+      "char": "&",
+      "block": "create:layered_limestone"
+    },
+    {
+      "char": "*",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "(",
+      "block": "create:fluid_pipe[waterlogged=false,up=true,down=true]",
+      "tag": {
+        "id": "create:fluid_pipe"
+      }
+    }
+  ]
+}

@@ -1,0 +1,320 @@
+{
+  "name": "multi_policeapartment_3_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "f",
+      "block": "embellishcraft:polished_marble"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:repeater[powered=false,facing=east,locked=false,delay=1]"
+    },
+    {
+      "char": "h",
+      "block": "embellishcraft:steel_rungs[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:polished_blackstone_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "j",
+      "block": "quark:iron_button[powered=false,facing=north,face=wall]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:polished_blackstone_button[powered=false,facing=north,face=wall]"
+    },
+    {
+      "char": "l",
+      "block": "embellishcraft:steel_rungs[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:polished_blackstone_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:coal_block"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:polished_blackstone"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:polished_diorite"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:polished_blackstone_stairs[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "r",
+      "block": "embellishcraft:rusty_wall_ladder[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "s",
+      "block": "embellishcraft:grid_air_duct[facing=west]"
+    },
+    {
+      "char": "t",
+      "block": "minecraft:damaged_anvil[facing=north]"
+    },
+    {
+      "char": "u",
+      "block": "minecraft:magma_block"
+    },
+    {
+      "char": "w",
+      "block": "interiors:black_floor_chair[waterlogged=false,armrests=both,facing=west,cropped_back=false]"
+    },
+    {
+      "char": "x",
+      "block": "minecraft:hay_block[axis=y]"
+    },
+    {
+      "char": "y",
+      "block": "createbigcannons:nethersteel_cannon_barrel[facing=west]",
+      "tag": {
+        "id": "createbigcannons:cannon",
+        "Facing": "west"
+      }
+    },
+    {
+      "char": "A",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "B",
+      "block": "v_slab_compat:embellishcraft/smooth_slate_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "C",
+      "block": "quark:iron_button[powered=false,facing=south,face=wall]"
+    },
+    {
+      "char": "D",
+      "block": "minecraft:polished_blackstone_button[powered=false,facing=south,face=wall]"
+    },
+    {
+      "char": "E",
+      "block": "quark:iron_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "F",
+      "block": "embellishcraft:sturdy_white_steel_door[half=lower,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "I",
+      "block": "embellishcraft:sturdy_white_steel_door[half=lower,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "J",
+      "block": "embellishcraft:smooth_slate"
+    },
+    {
+      "char": "K",
+      "block": "embellishcraft:smooth_marble_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "L",
+      "block": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "M",
+      "block": "minecraft:iron_bars[waterlogged=false]"
+    },
+    {
+      "char": "N",
+      "block": "buildersdelight:industrial_flat_8[waterlogged=false,facing=south,face=wall]"
+    },
+    {
+      "char": "O",
+      "block": "quark:oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "P",
+      "block": "refueled:corner_side_separated[color=white,facing=west]"
+    },
+    {
+      "char": "Q",
+      "block": "refueled:corner_side_separated[color=white,facing=north]"
+    },
+    {
+      "char": "R",
+      "block": "createdeco:locked_andesite_door[half=lower,powered=false,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "S",
+      "block": "quark:oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "T",
+      "block": "buildersdelight:industrial_flat_8[waterlogged=false,facing=north,face=wall]"
+    },
+    {
+      "char": "U",
+      "block": "createdeco:andesite_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=west]"
+    },
+    {
+      "char": "V",
+      "block": "embellishcraft:polished_marble_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "W",
+      "block": "buildersdelight:industrial_flat_8[waterlogged=false,facing=west,face=wall]"
+    },
+    {
+      "char": "X",
+      "block": "buildersdelight:industrial_8"
+    },
+    {
+      "char": "Y",
+      "block": "refueled:corner_side_separated[color=white,facing=south]"
+    },
+    {
+      "char": "Z",
+      "block": "refueled:corner_side_separated[color=white,facing=east]"
+    },
+    {
+      "char": "0",
+      "block": "minecraft:redstone_torch[lit=true]"
+    },
+    {
+      "char": "1",
+      "block": "embellishcraft:polished_marble_pressure_plate[powered=false]"
+    },
+    {
+      "char": "2",
+      "block": "another_furniture:oak_drawer[open=false,facing=north]",
+      "loot": "createcities:multi_policeapartment_1/ground/oak_drawer"
+    },
+    {
+      "char": "3",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=north]",
+      "loot": "createcities:multi_policeapartment_1/ground/oak_drawer"
+    },
+    {
+      "char": "4",
+      "block": "buildersdelight:oak_planks_1"
+    },
+    {
+      "char": "5",
+      "block": "minecraft:sticky_piston[extended=true,facing=east]"
+    },
+    {
+      "char": "6",
+      "block": "minecraft:piston_head[type=sticky,facing=east,short=false]"
+    },
+    {
+      "char": "7",
+      "block": "minecraft:polished_blackstone_pressure_plate[powered=false]"
+    },
+    {
+      "char": "8",
+      "block": "minecraft:polished_blackstone_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "9",
+      "block": "minecraft:polished_blackstone_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "#",
+      "block": "biomesoplenty:magic_button[powered=false,facing=east,face=wall]"
+    },
+    {
+      "char": "$",
+      "block": "minecraft:polished_blackstone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "%",
+      "block": "minecraft:campfire[waterlogged=false,signal_fire=true,facing=east,lit=true]"
+    },
+    {
+      "char": "^",
+      "block": "embellishcraft:steel_rungs[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "&",
+      "block": "embellishcraft:sturdy_white_steel_door[half=upper,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "*",
+      "block": "embellishcraft:sturdy_white_steel_door[half=upper,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "(",
+      "block": "createdeco:locked_andesite_door[half=upper,powered=false,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": ")",
+      "block": "createdeco:industrial_iron_catwalk_railing[waterlogged=false,west=true,east=false,south=false,north=false]"
+    },
+    {
+      "char": "+",
+      "block": "securitycraft:security_camera[waterlogged=false,powered=false,facing=down,being_viewed=false]"
+    },
+    {
+      "char": "-",
+      "block": "embellishcraft:blue_pillow[waterlogged=false,occupied=false,part=head,facing=east]"
+    },
+    {
+      "char": "[",
+      "block": "embellishcraft:red_pillow[waterlogged=false,occupied=false,part=head,facing=east]"
+    },
+    {
+      "char": "]",
+      "block": "embellishcraft:smooth_slate_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "{",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=north]",
+      "loot": "createcities:multi_policeapartment_1/ground/oak_drawer"
+    },
+    {
+      "char": "}",
+      "block": "embellishcraft:smooth_slate_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "|",
+      "block": "embellishcraft:smooth_slate_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": ";",
+      "block": "embellishcraft:polished_marble_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": ":",
+      "block": "createdeco:andesite_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=east]"
+    },
+    {
+      "char": "'",
+      "block": "createdeco:industrial_iron_catwalk_railing[waterlogged=false,west=false,east=false,south=false,north=true]"
+    },
+    {
+      "char": "<",
+      "block": "createdeco:industrial_iron_catwalk_railing[waterlogged=false,west=false,east=true,south=false,north=false]"
+    }
+  ]
+}

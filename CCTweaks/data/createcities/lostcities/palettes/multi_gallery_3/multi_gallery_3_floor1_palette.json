@@ -1,0 +1,37 @@
+{
+  "name": "multi_gallery_3_floor1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "biomesoplenty:fir_log[axis=y]"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:smooth_marble_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:smooth_stone_slab[type=double,waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "embellishcraft:smooth_marble_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "biomesoplenty:fir_leaves[waterlogged=false,persistent=true]"
+    }
+  ]
+}

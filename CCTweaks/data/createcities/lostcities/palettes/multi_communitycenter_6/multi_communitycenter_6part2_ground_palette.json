@@ -1,0 +1,13 @@
+{
+  "name": "multi_communitycenter_6part2_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:dark_oak_window_pane[waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "simplylight:illuminant_panel[waterlogged=false,facing=down]"
+    }
+  ]
+}

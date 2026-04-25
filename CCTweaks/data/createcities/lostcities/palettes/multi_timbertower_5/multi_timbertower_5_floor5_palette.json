@@ -1,0 +1,168 @@
+{
+  "name": "multi_timbertower_5_floor5_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:birch_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:birch_planks"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:birch_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:stripped_oak_log[axis=y]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:birch_stairs[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "f",
+      "block": "quark:spruce_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "quark:spruce_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:spruce_planks"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:spruce_fence[waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "create:vertical_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "interiors:kelp_floor_chair[waterlogged=false,armrests=both,facing=south,cropped_back=false]"
+    },
+    {
+      "char": "l",
+      "block": "quark:polished_calcite_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "m",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=north]",
+      "loot": "createcities:multi_timbertower_5/floor3/light_fridge"
+    },
+    {
+      "char": "n",
+      "block": "refurbished_furniture:oak_desk[left=false,right=true,facing=south]"
+    },
+    {
+      "char": "o",
+      "block": "refurbished_furniture:oak_desk[left=true,right=true,facing=south]"
+    },
+    {
+      "char": "p",
+      "block": "refurbished_furniture:oak_drawer[left=true,open=false,right=false,facing=south]",
+      "loot": "createcities:multi_timbertower_1/floor3/oak_drawer"
+    },
+    {
+      "char": "q",
+      "block": "refurbished_furniture:light_freezer[open=false,facing=south]"
+    },
+    {
+      "char": "r",
+      "block": "cfm:cyan_kitchen_counter[type=default,facing=south]"
+    },
+    {
+      "char": "s",
+      "block": "cfm:cyan_kitchen_sink[facing=south]"
+    },
+    {
+      "char": "t",
+      "block": "quark:polished_calcite_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "u",
+      "block": "minecraft:stone_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "w",
+      "block": "zombie_extreme:computer_monitor[facing=north]"
+    },
+    {
+      "char": "x",
+      "block": "moa_decor_science:documentos[facing=north]"
+    },
+    {
+      "char": "y",
+      "block": "refurbished_furniture:light_fridge[open=false,facing=south]",
+      "loot": "createcities:multi_timbertower_5/floor3/light_fridge"
+    },
+    {
+      "char": "A",
+      "block": "refurbished_furniture:light_microwave[open=false,facing=south]"
+    },
+    {
+      "char": "B",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=south]"
+    },
+    {
+      "char": "C",
+      "block": "bakery:bread_crate[cuts=0,facing=north]"
+    },
+    {
+      "char": "D",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=south]"
+    },
+    {
+      "char": "E",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "F",
+      "block": "create:polished_cut_deepslate_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "I",
+      "block": "quark:polished_calcite_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "J",
+      "block": "simplylight:illuminant_slab[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "K",
+      "block": "create:framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "L",
+      "block": "create:horizontal_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "M",
+      "block": "minecraft:stripped_oak_log[axis=z]"
+    },
+    {
+      "char": "N",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "char": "O",
+      "block": "minecraft:chain[waterlogged=false,axis=y]"
+    },
+    {
+      "char": "P",
+      "block": "embellishcraft:air_duct"
+    },
+    {
+      "char": "Q",
+      "block": "minecraft:stripped_oak_log[axis=x]"
+    },
+    {
+      "char": "R",
+      "block": "immersiveengineering:slab_steel_scaffolding_standard[type=top,waterlogged=false]"
+    }
+  ]
+}

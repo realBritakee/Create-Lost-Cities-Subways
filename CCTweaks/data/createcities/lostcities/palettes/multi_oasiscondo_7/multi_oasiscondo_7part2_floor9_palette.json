@@ -1,0 +1,21 @@
+{
+  "name": "multi_oasiscondo_7part2_floor9_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "buildersdelight:lantern_2[waterlogged=false,facing=south,face=floor]"
+    },
+    {
+      "char": "b",
+      "block": "quark:spruce_leaf_carpet"
+    },
+    {
+      "char": "c",
+      "block": "redeco:gray_fluffy_carpet[waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:lantern[waterlogged=false,hanging=false]"
+    }
+  ]
+}

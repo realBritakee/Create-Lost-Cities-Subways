@@ -1,0 +1,126 @@
+{
+  "name": "multi_hospital_1_top_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "quark:polished_calcite_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "quark:polished_calcite"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:birch_planks"
+    },
+    {
+      "char": "e",
+      "block": "cfm:oak_hedge[waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:oak_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "g",
+      "block": "cfm:gray_picket_fence[waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "moa_decor_science:camahgris[facing=north]"
+    },
+    {
+      "char": "i",
+      "block": "moa_decor_science:sueroblanco[facing=west]"
+    },
+    {
+      "char": "j",
+      "block": "moa_decor_science:biombomblanco[facing=east]"
+    },
+    {
+      "char": "k",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=north]",
+      "loot": "createcities:multi_hospital_1/ground/market_shelves"
+    },
+    {
+      "char": "l",
+      "block": "moa_decor_science:sueroblanco[facing=north]"
+    },
+    {
+      "char": "m",
+      "block": "quark:black_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "n",
+      "block": "quark:limestone_wall[waterlogged=false,up=false]"
+    },
+    {
+      "char": "o",
+      "block": "create:horizontal_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "p",
+      "block": "embellishcraft:air_duct"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "s",
+      "block": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "t",
+      "block": "createdeco:industrial_iron_support[waterlogged=false,facing=up]"
+    },
+    {
+      "char": "u",
+      "block": "simplylight:illuminant_red_block_on[on=true]"
+    },
+    {
+      "char": "w",
+      "block": "createdeco:iron_catwalk_stairs[waterlogged=false,railing_left=false,railing_right=false,facing=east]"
+    },
+    {
+      "char": "x",
+      "block": "createdeco:iron_catwalk[waterlogged=false,bottom=false]"
+    },
+    {
+      "char": "y",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "A",
+      "block": "minecraft:red_terracotta"
+    },
+    {
+      "char": "B",
+      "block": "createdeco:iron_support_wedge[waterlogged=false,facing=west,orientation=1]"
+    },
+    {
+      "char": "C",
+      "block": "createdeco:iron_support_wedge[waterlogged=false,facing=east,orientation=1]"
+    },
+    {
+      "char": "D",
+      "block": "createdeco:iron_support_wedge[waterlogged=false,facing=south,orientation=1]"
+    },
+    {
+      "char": "E",
+      "block": "createdeco:red_iron_lamp[waterlogged=false,inverted=true,facing=up,lit=true]"
+    },
+    {
+      "char": "F",
+      "block": "createdeco:red_iron_lamp[waterlogged=false,inverted=false,facing=up,lit=false]"
+    }
+  ]
+}

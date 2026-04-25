@@ -1,0 +1,97 @@
+{
+  "name": "multi_filmworkstower_8_floor4_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:black_stained_glass"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:oak_planks"
+    },
+    {
+      "char": "c",
+      "block": "buildersdelight:glass_pane_1[waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "immersiveengineering:hempcrete"
+    },
+    {
+      "char": "e",
+      "block": "v_slab_compat:immersiveengineering/hempcrete_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "embellishcraft:gray_couch[waterlogged=false,right_end=false,facing=north,shape=straight,left_end=true]"
+    },
+    {
+      "char": "g",
+      "block": "embellishcraft:gray_couch[waterlogged=false,right_end=false,facing=north,shape=straight,left_end=false]"
+    },
+    {
+      "char": "h",
+      "block": "embellishcraft:gray_couch[waterlogged=false,right_end=true,facing=north,shape=straight,left_end=false]"
+    },
+    {
+      "char": "i",
+      "block": "refurbished_furniture:dark_oak_table[]"
+    },
+    {
+      "char": "j",
+      "block": "embellishcraft:gray_couch[waterlogged=false,right_end=true,facing=south,shape=straight,left_end=false]"
+    },
+    {
+      "char": "k",
+      "block": "embellishcraft:gray_couch[waterlogged=false,right_end=false,facing=south,shape=straight,left_end=false]"
+    },
+    {
+      "char": "l",
+      "block": "embellishcraft:gray_couch[waterlogged=false,right_end=false,facing=south,shape=straight,left_end=true]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:stripped_dark_oak_log[axis=y]"
+    },
+    {
+      "char": "n",
+      "block": "quark:gray_framed_glass"
+    },
+    {
+      "char": "o",
+      "block": "displaydelight:melon_juice[facing=north]"
+    },
+    {
+      "char": "p",
+      "block": "refurbished_furniture:plate"
+    },
+    {
+      "char": "q",
+      "block": "displaydelight:roasted_mutton_chops[facing=north]"
+    },
+    {
+      "char": "r",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "s",
+      "block": "displaydelight:steak_and_potatoes[facing=north]"
+    },
+    {
+      "char": "t",
+      "block": "displaydelight:ratatouille[facing=south]"
+    },
+    {
+      "char": "u",
+      "block": "embellishcraft:polished_basalt_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "w",
+      "block": "simplylight:illuminant_slab[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "x",
+      "block": "minecraft:polished_deepslate"
+    }
+  ]
+}

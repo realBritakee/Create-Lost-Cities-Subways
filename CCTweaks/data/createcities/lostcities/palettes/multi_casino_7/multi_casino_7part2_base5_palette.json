@@ -1,0 +1,13 @@
+{
+  "name": "multi_casino_7part2_base5_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "buildersdelight:dark_oak_glass_pane_8[waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "create:vertical_framed_glass_pane[waterlogged=false]"
+    }
+  ]
+}

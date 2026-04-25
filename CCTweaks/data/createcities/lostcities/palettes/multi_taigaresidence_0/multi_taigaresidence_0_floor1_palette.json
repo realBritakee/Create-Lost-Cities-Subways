@@ -1,0 +1,129 @@
+{
+  "name": "multi_taigaresidence_0_floor1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:spruce_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:spruce_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "e",
+      "block": "create:cut_limestone"
+    },
+    {
+      "char": "f",
+      "block": "embellishcraft:spruce_large_suspended_stairs[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:polished_andesite_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "i",
+      "block": "embellishcraft:andesite_paving_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:smooth_quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "refurbished_furniture:light_gray_sofa[facing=north,shape=left]"
+    },
+    {
+      "char": "l",
+      "block": "refurbished_furniture:light_gray_sofa[facing=north,shape=middle]"
+    },
+    {
+      "char": "m",
+      "block": "refurbished_furniture:light_gray_sofa[facing=north,shape=corner_right]"
+    },
+    {
+      "char": "n",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=left,facing=west,vertical=single]"
+    },
+    {
+      "char": "o",
+      "block": "refurbished_furniture:light_gray_sofa[facing=east,shape=middle]"
+    },
+    {
+      "char": "p",
+      "block": "buildersdelight:spruce_table_1[variant=variant_1]"
+    },
+    {
+      "char": "q",
+      "block": "cfm:stripped_spruce_coffee_table[waterlogged=false,tall=false]"
+    },
+    {
+      "char": "r",
+      "block": "refurbished_furniture:light_gray_sofa[facing=east,shape=right]"
+    },
+    {
+      "char": "s",
+      "block": "refurbished_furniture:light_gray_sofa[facing=west,shape=right]"
+    },
+    {
+      "char": "t",
+      "block": "refurbished_furniture:light_gray_sofa[facing=west,shape=middle]"
+    },
+    {
+      "char": "u",
+      "block": "refurbished_furniture:light_gray_sofa[facing=west,shape=corner_left]"
+    },
+    {
+      "char": "w",
+      "block": "refurbished_furniture:light_gray_sofa[facing=south,shape=middle]"
+    },
+    {
+      "char": "x",
+      "block": "refurbished_furniture:light_gray_sofa[facing=south,shape=left]"
+    },
+    {
+      "char": "y",
+      "block": "minecraft:stripped_spruce_log[axis=y]"
+    },
+    {
+      "char": "A",
+      "block": "quark:spruce_bookshelf"
+    },
+    {
+      "char": "B",
+      "block": "create:andesite_bars[waterlogged=false]"
+    },
+    {
+      "char": "C",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "D",
+      "block": "quark:spruce_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "E",
+      "block": "embellishcraft:vent_air_duct[facing=south]"
+    },
+    {
+      "char": "F",
+      "block": "embellishcraft:air_duct"
+    },
+    {
+      "char": "I",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "name": "multi_thering_3_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "b",
+      "block": "create:calcite_pillar[axis=y]"
+    },
+    {
+      "char": "c",
+      "block": "create:framed_glass"
+    },
+    {
+      "char": "d",
+      "block": "create:horizontal_framed_glass"
+    },
+    {
+      "char": "e",
+      "block": "another_furniture:dark_oak_shelf[waterlogged=false,facing=west,horizontal=single]",
+      "tag": {
+        "id": "another_furniture:shelf",
+        "Items": []
+      }
+    },
+    {
+      "char": "f",
+      "block": "buildersdelight:industrial_flat_8[waterlogged=false,facing=west,face=wall]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:dark_oak_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=north,vertical=bottom]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:note_block[powered=false,instrument=bass,note=0]"
+    },
+    {
+      "char": "k",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=right,facing=south,vertical=bottom]"
+    },
+    {
+      "char": "l",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:illuminant_block_on[on=false]"
+        },
+        {
+          "random": 42,
+          "block": "simplylight:illuminant_block_on[on=true]"
+        }
+      ]
+    },
+    {
+      "char": "m",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "n",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=north,vertical=top]"
+    },
+    {
+      "char": "o",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=right,facing=south,vertical=top]"
+    },
+    {
+      "char": "p",
+      "block": "embellishcraft:air_duct"
+    },
+    {
+      "char": "q",
+      "block": "securitycraft:projector[waterlogged=false,hanging=true,facing=west]"
+    },
+    {
+      "char": "r",
+      "block": "quark:polished_tuff"
+    },
+    {
+      "char": "s",
+      "block": "simplylight:illuminant_slab[waterlogged=false,facing=down]"
+    }
+  ]
+}

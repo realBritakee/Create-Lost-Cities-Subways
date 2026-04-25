@@ -1,0 +1,13 @@
+{
+  "name": "multi_verticalschool_8part2_floor16_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:steel_wall_ladder[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "b",
+      "block": "createdeco:zinc_window_pane[waterlogged=false]"
+    }
+  ]
+}

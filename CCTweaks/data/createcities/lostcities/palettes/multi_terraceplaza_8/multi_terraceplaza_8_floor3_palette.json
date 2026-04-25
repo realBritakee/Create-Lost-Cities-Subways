@@ -1,0 +1,212 @@
+{
+  "name": "multi_terraceplaza_8_floor3_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:beige_wallpaper"
+    },
+    {
+      "char": "b",
+      "block": "createdeco:industrial_iron_support[waterlogged=false,facing=up]"
+    },
+    {
+      "char": "c",
+      "block": "create:limestone_pillar[axis=y]"
+    },
+    {
+      "char": "d",
+      "block": "securitycraft:panic_button[waterlogged=false,powered=false,facing=east,face=wall]"
+    },
+    {
+      "char": "e",
+      "block": "createdeco:industrial_iron_catwalk[waterlogged=false,bottom=false]"
+    },
+    {
+      "char": "f",
+      "block": "refurbished_furniture:dark_oak_hedge[waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:stone_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "h",
+      "block": "quark:stripped_spruce_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:stone_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "j",
+      "block": "simplylight:lightbulb[waterlogged=false,facing=up]"
+    },
+    {
+      "char": "k",
+      "block": "quark:iron_button[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "l",
+      "block": "zombie_extreme:cash_register[facing=west]"
+    },
+    {
+      "char": "m",
+      "block": "zombie_extreme:cash_register[facing=east]"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:lever[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:lever[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "p",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "q",
+      "block": "create:framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "r",
+      "block": "buildersdelight:glass_pane_1[waterlogged=false]"
+    },
+    {
+      "char": "s",
+      "block": "v_slab_compat:embellishcraft/smooth_marble_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "t",
+      "block": "v_slab_compat:embellishcraft/smooth_marble_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "u",
+      "block": "embellishcraft:dark_oak_plain_door[half=upper,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "w",
+      "block": "apocalypsenow:cardboard_box",
+      "loot": "createcities:multi_terraceplaza_22/floor2/cardboard_box"
+    },
+    {
+      "char": "x",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=east]",
+      "loot": "createcities:multi_terraceplaza_22/floor2/cardboard_box"
+    },
+    {
+      "char": "y",
+      "block": "another_furniture:white_lamp[waterlogged=false,powered=true,facing=up,base=true,lit=true,level=3]"
+    },
+    {
+      "char": "A",
+      "block": "plushie_buddies:plushie_warden[facing=east]"
+    },
+    {
+      "char": "B",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=east]",
+      "loot": "createcities:multi_terraceplaza_22/floor2/cardboard_box"
+    },
+    {
+      "char": "C",
+      "block": "quark:dark_oak_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "D",
+      "block": "immersiveengineering:concrete_quarter"
+    },
+    {
+      "char": "E",
+      "block": "minecraft:daylight_detector[power=10,inverted=true]"
+    },
+    {
+      "char": "F",
+      "block": "immersiveengineering:concrete_sheet"
+    },
+    {
+      "char": "I",
+      "block": "minecraft:daylight_detector[power=9,inverted=true]"
+    },
+    {
+      "char": "J",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=east]",
+      "loot": "createcities:multi_terraceplaza_22/floor2/cardboard_box"
+    },
+    {
+      "char": "K",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=east]",
+      "loot": "createcities:multi_terraceplaza_22/floor2/cardboard_box"
+    },
+    {
+      "char": "L",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=east]",
+      "loot": "createcities:multi_terraceplaza_22/floor2/cardboard_box"
+    },
+    {
+      "char": "M",
+      "block": "securitycraft:security_camera[waterlogged=false,powered=false,facing=north,being_viewed=false]"
+    },
+    {
+      "char": "N",
+      "block": "minecraft:stripped_dark_oak_log[axis=x]"
+    },
+    {
+      "char": "O",
+      "block": "buildersdelight:dark_oak_planks_3"
+    },
+    {
+      "char": "P",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "Q",
+      "block": "create:fluid_pipe[waterlogged=false,up=false,down=false]",
+      "tag": {
+        "id": "create:fluid_pipe"
+      }
+    },
+    {
+      "char": "R",
+      "block": "apocalypsenow:sandbags"
+    },
+    {
+      "char": "S",
+      "block": "plushie_buddies:plushie_elder_guardian[facing=east]"
+    },
+    {
+      "char": "T",
+      "block": "minecraft:water[level=0]"
+    },
+    {
+      "char": "U",
+      "block": "apocalypsenow:sandbagsslab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "V",
+      "block": "minecraft:water_cauldron[level=3]"
+    },
+    {
+      "char": "W",
+      "block": "minecraft:cauldron"
+    },
+    {
+      "char": "X",
+      "block": "buildersdelight:dark_oak_slab_3[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "Y",
+      "block": "create:fluid_pipe[waterlogged=false,up=true,down=false]",
+      "tag": {
+        "id": "create:fluid_pipe"
+      }
+    },
+    {
+      "char": "Z",
+      "block": "create:fluid_pipe[waterlogged=false,up=true,down=true]",
+      "tag": {
+        "id": "create:fluid_pipe"
+      }
+    }
+  ]
+}

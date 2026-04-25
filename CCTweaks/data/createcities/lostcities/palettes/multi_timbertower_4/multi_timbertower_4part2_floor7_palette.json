@@ -1,0 +1,21 @@
+{
+  "name": "multi_timbertower_4part2_floor7_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:redstone_contact[powered=false,facing=north]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:moss_carpet"
+    },
+    {
+      "char": "c",
+      "block": "quark:spruce_leaf_carpet"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:soul_lantern[waterlogged=false,hanging=true]"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "name": "multi_hospitaldamaged_3_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "quark:polished_calcite"
+    },
+    {
+      "char": "b",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:illuminant_block_on[on=false]"
+        },
+        {
+          "random": 42,
+          "block": "simplylight:illuminant_block_on[on=true]"
+        }
+      ]
+    },
+    {
+      "char": "c",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:red_terracotta"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "f",
+      "block": "v_slab_compat:createdeco/corner_pearl_brick_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "simplylight:illuminant_panel[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "i",
+      "block": "quark:smooth_stone_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "k",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=north]"
+    },
+    {
+      "char": "l",
+      "block": "cfm:cyan_kitchen_drawer[open=false,facing=west]",
+      "loot": "createcities:multi_hospitaldamaged_0/base1/cyan_kitchen_drawer"
+    },
+    {
+      "char": "m",
+      "block": "cfm:cyan_kitchen_sink[facing=north]"
+    },
+    {
+      "char": "n",
+      "block": "simplylight:illuminant_block[on=false]"
+    },
+    {
+      "char": "o",
+      "block": "moa_decor_science:tintero[facing=east]"
+    },
+    {
+      "char": "p",
+      "block": "biomesoplenty:stripped_dead_log[axis=z]"
+    },
+    {
+      "char": "q",
+      "block": "moa_decor_bath:esp_b[facing=south]"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "s",
+      "block": "minecraft:smooth_stone"
+    }
+  ]
+}

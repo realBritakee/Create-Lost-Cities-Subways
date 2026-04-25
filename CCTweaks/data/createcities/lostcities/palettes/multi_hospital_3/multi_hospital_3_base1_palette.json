@@ -1,0 +1,243 @@
+{
+  "name": "multi_hospital_3_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "c",
+      "block": "immersiveengineering:alu_slope[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "d",
+      "block": "createdeco:andesite_catwalk_railing[waterlogged=false,west=false,east=false,south=false,north=true]"
+    },
+    {
+      "char": "e",
+      "block": "createdeco:andesite_catwalk_stairs[waterlogged=false,railing_left=true,railing_right=false,facing=west]"
+    },
+    {
+      "char": "f",
+      "block": "createdeco:andesite_catwalk_stairs[waterlogged=false,railing_left=false,railing_right=false,facing=west]"
+    },
+    {
+      "char": "g",
+      "block": "quark:polished_calcite_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:obsidian"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "l",
+      "block": "embellishcraft:steel_rungs[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:observer[powered=false,facing=west]"
+    },
+    {
+      "char": "o",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:illuminant_block_on[on=false]"
+        },
+        {
+          "random": 42,
+          "block": "simplylight:illuminant_block_on[on=true]"
+        }
+      ]
+    },
+    {
+      "char": "p",
+      "block": "quark:polished_calcite"
+    },
+    {
+      "char": "q",
+      "block": "cfm:cyan_kitchen_counter[type=default,facing=north]"
+    },
+    {
+      "char": "r",
+      "block": "interiors:light_gray_floor_chair[waterlogged=false,armrests=both,facing=north,cropped_back=false]"
+    },
+    {
+      "char": "s",
+      "block": "embellishcraft:white_steel_door[half=lower,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "t",
+      "block": "minecraft:iron_door[half=lower,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "u",
+      "block": "minecraft:iron_door[half=lower,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "w",
+      "block": "buildersdelight:industrial_2[state=on]"
+    },
+    {
+      "char": "x",
+      "block": "minecraft:sticky_piston[extended=true,facing=east]"
+    },
+    {
+      "char": "y",
+      "block": "minecraft:piston_head[type=sticky,facing=east,short=false]"
+    },
+    {
+      "char": "A",
+      "block": "embellishcraft:smooth_andesite_pressure_plate[powered=false]"
+    },
+    {
+      "char": "B",
+      "block": "cfm:gray_picket_fence[waterlogged=false]"
+    },
+    {
+      "char": "C",
+      "block": "embellishcraft:sturdy_steel_door[half=lower,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "D",
+      "block": "another_furniture:oak_bench[waterlogged=false,back=true,horizontal_2=right,facing=east,horizontal_1=right]"
+    },
+    {
+      "char": "E",
+      "block": "quark:iron_button[powered=false,facing=west,face=wall]"
+    },
+    {
+      "char": "F",
+      "block": "another_furniture:oak_bench[waterlogged=false,back=true,horizontal_2=left,facing=east,horizontal_1=left]"
+    },
+    {
+      "char": "I",
+      "block": "quark:smooth_stone_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "J",
+      "block": "embellishcraft:white_steel_door[half=lower,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "K",
+      "block": "minecraft:black_stained_glass"
+    },
+    {
+      "char": "L",
+      "block": "minecraft:quartz_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "M",
+      "block": "minecraft:quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "N",
+      "block": "embellishcraft:white_steel_door[half=lower,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "O",
+      "block": "moa_decor_science:librosapilados[facing=south]"
+    },
+    {
+      "char": "P",
+      "block": "moa_decor_science:documentos[facing=south]"
+    },
+    {
+      "char": "Q",
+      "block": "apocalypsenow:medical_storage[waterlogged=false,facing=east]",
+      "loot": "createcities:multi_hospital_1/ground/market_shelves"
+    },
+    {
+      "char": "R",
+      "block": "embellishcraft:white_steel_door[half=upper,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "S",
+      "block": "minecraft:iron_door[half=upper,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "T",
+      "block": "minecraft:iron_door[half=upper,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "U",
+      "block": "createdeco:decal_no_entry[facing=south,face=wall]"
+    },
+    {
+      "char": "V",
+      "block": "embellishcraft:sturdy_steel_door[half=upper,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "W",
+      "block": "minecraft:quartz_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "X",
+      "block": "embellishcraft:white_steel_door[half=upper,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "Y",
+      "block": "embellishcraft:white_steel_door[half=upper,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "Z",
+      "block": "createdeco:red_andesite_lamp[waterlogged=false,inverted=true,facing=west,lit=true]"
+    },
+    {
+      "char": "0",
+      "block": "quark:polished_andesite_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "1",
+      "block": "quark:polished_andesite_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "2",
+      "block": "createdeco:decal_radioactive[facing=west,face=wall]"
+    },
+    {
+      "char": "3",
+      "block": "quark:smooth_stone_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "4",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "5",
+      "block": "quark:polished_calcite_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "6",
+      "block": "minecraft:verdant_froglight[axis=x]"
+    },
+    {
+      "char": "7",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "8",
+      "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+    }
+  ]
+}

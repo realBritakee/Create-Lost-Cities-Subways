@@ -1,0 +1,13 @@
+{
+  "name": "multi_thering_8part2_floor7_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "create:vertical_framed_glass_pane[waterlogged=false]"
+    }
+  ]
+}

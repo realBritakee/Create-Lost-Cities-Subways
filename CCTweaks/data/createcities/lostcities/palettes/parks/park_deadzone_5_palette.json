@@ -1,0 +1,37 @@
+{
+  "name": "park_deadzone_5_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:cobblestone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:cobblestone"
+    },
+    {
+      "char": "c",
+      "block": "biomesoplenty:dead_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "d",
+      "block": "biomesoplenty:dead_grass"
+    },
+    {
+      "char": "e",
+      "block": "biomesoplenty:dead_log[axis=y]"
+    },
+    {
+      "char": "f",
+      "block": "biomesoplenty:dead_fence[waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "pfm:dead_biomesoplenty_log_stool[facing=west,tucked=false]"
+    },
+    {
+      "char": "h",
+      "block": "biomesoplenty:dead_log[axis=z]"
+    }
+  ]
+}

@@ -1,0 +1,347 @@
+{
+  "name": "multi_courtyardofficetower_9_floor5_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:birch_planks"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "c",
+      "block": "create:polished_cut_diorite"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:gray_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "moa_decor_science:documento[facing=south]"
+    },
+    {
+      "char": "g",
+      "block": "buildersdelight:spruce_planks_3"
+    },
+    {
+      "char": "h",
+      "block": "refurbished_furniture:gray_basin[facing=south]"
+    },
+    {
+      "char": "i",
+      "block": "moa_decor_bath:rollospapelhigienico[facing=north]"
+    },
+    {
+      "char": "j",
+      "block": "refurbished_furniture:gray_toilet[facing=north]"
+    },
+    {
+      "char": "k",
+      "block": "quark:birch_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:gray_stained_glass"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:stripped_spruce_log[axis=y]"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:stripped_birch_log[axis=y]"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:cauldron"
+    },
+    {
+      "char": "p",
+      "block": "another_furniture:spruce_bench[waterlogged=false,back=true,horizontal_2=left,facing=west,horizontal_1=left]"
+    },
+    {
+      "char": "q",
+      "block": "refurbished_furniture:gray_basin[facing=west]"
+    },
+    {
+      "char": "r",
+      "block": "embellishcraft:birch_plain_door[half=lower,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "s",
+      "block": "minecraft:black_stained_glass"
+    },
+    {
+      "char": "t",
+      "block": "another_furniture:spruce_bench[waterlogged=false,back=true,horizontal_2=middle,facing=west,horizontal_1=middle]"
+    },
+    {
+      "char": "u",
+      "block": "embellishcraft:spruce_plain_door[half=lower,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "w",
+      "block": "embellishcraft:spruce_plain_door[half=lower,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "x",
+      "block": "another_furniture:spruce_bench[waterlogged=false,back=true,horizontal_2=right,facing=west,horizontal_1=right]"
+    },
+    {
+      "char": "y",
+      "block": "refurbished_furniture:birch_desk[left=true,right=false,facing=north]"
+    },
+    {
+      "char": "A",
+      "block": "refurbished_furniture:birch_desk[left=true,right=true,facing=north]"
+    },
+    {
+      "char": "B",
+      "block": "refurbished_furniture:birch_desk[left=false,right=true,facing=north]"
+    },
+    {
+      "char": "C",
+      "block": "zombie_extreme:computer_monitor[facing=east]"
+    },
+    {
+      "char": "D",
+      "block": "refurbished_furniture:spruce_kitchen_cabinetry[facing=east,shape=default]"
+    },
+    {
+      "char": "E",
+      "block": "refurbished_furniture:birch_drawer[left=false,open=false,right=false,facing=west]",
+      "loot": "createcities:multi_courtyardofficetower_6/floor4/birch_drawer"
+    },
+    {
+      "char": "F",
+      "block": "minecraft:spruce_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "I",
+      "block": "minecraft:birch_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "J",
+      "block": "moa_decor_science:documento[facing=west]"
+    },
+    {
+      "char": "K",
+      "block": "refurbished_furniture:plate"
+    },
+    {
+      "char": "L",
+      "block": "refurbished_furniture:spruce_kitchen_sink[facing=east]"
+    },
+    {
+      "char": "M",
+      "block": "cfm:stripped_spruce_chair[facing=west]"
+    },
+    {
+      "char": "N",
+      "block": "minecraft:spruce_button[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "O",
+      "block": "moa_decor_science:documento[facing=east]"
+    },
+    {
+      "char": "P",
+      "block": "refurbished_furniture:spruce_kitchen_drawer[open=false,facing=east]",
+      "loot": "createcities:multi_courtyardofficetower_9/floor4/spruce_kitchen_drawer"
+    },
+    {
+      "char": "Q",
+      "block": "moa_decor_science:libro[facing=north]"
+    },
+    {
+      "char": "R",
+      "block": "minecraft:birch_button[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "S",
+      "block": "moa_decor_science:documento[facing=north]"
+    },
+    {
+      "char": "T",
+      "block": "cfm:stripped_spruce_chair[facing=south]"
+    },
+    {
+      "char": "U",
+      "block": "minecraft:spruce_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "V",
+      "block": "moa_decor_science:libro[facing=east]"
+    },
+    {
+      "char": "W",
+      "block": "refurbished_furniture:birch_desk[left=false,right=true,facing=south]"
+    },
+    {
+      "char": "X",
+      "block": "refurbished_furniture:birch_desk[left=true,right=true,facing=south]"
+    },
+    {
+      "char": "Y",
+      "block": "refurbished_furniture:birch_desk[left=true,right=false,facing=south]"
+    },
+    {
+      "char": "Z",
+      "block": "minecraft:birch_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "0",
+      "block": "refurbished_furniture:light_freezer[open=false,facing=east]"
+    },
+    {
+      "char": "1",
+      "block": "refurbished_furniture:spruce_chair[facing=east,tucked=false]"
+    },
+    {
+      "char": "2",
+      "block": "refurbished_furniture:spruce_chair[facing=south,tucked=false]"
+    },
+    {
+      "char": "3",
+      "block": "refurbished_furniture:spruce_table[west=false,east=false,south=false,north=false]"
+    },
+    {
+      "char": "4",
+      "block": "refurbished_furniture:spruce_chair[facing=north,tucked=false]"
+    },
+    {
+      "char": "5",
+      "block": "moa_decor_bath:jaboneradepared[facing=north]"
+    },
+    {
+      "char": "6",
+      "block": "quark:spruce_bookshelf"
+    },
+    {
+      "char": "7",
+      "block": "moa_decor_bath:papelhigienico[facing=north]"
+    },
+    {
+      "char": "8",
+      "block": "apocalypsenow:medical_storage[waterlogged=false,facing=east]",
+      "loot": "createcities:multi_courtyardofficetower_9/floor5/medical_storage"
+    },
+    {
+      "char": "9",
+      "block": "embellishcraft:birch_plain_door[half=upper,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "#",
+      "block": "embellishcraft:spruce_plain_door[half=upper,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "$",
+      "block": "embellishcraft:spruce_plain_door[half=upper,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "%",
+      "block": "quark:iron_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "^",
+      "block": "refurbished_furniture:spruce_storage_jar[facing=east]"
+    },
+    {
+      "char": "&",
+      "block": "moa_decor_science:libros[facing=east]"
+    },
+    {
+      "char": "*",
+      "block": "refurbished_furniture:computer[powered=false,facing=west]"
+    },
+    {
+      "char": "(",
+      "block": "refurbished_furniture:light_microwave[open=false,facing=east]"
+    },
+    {
+      "char": ")",
+      "block": "minecraft:flower_pot"
+    },
+    {
+      "char": "+",
+      "block": "quark:iron_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "-",
+      "block": "refurbished_furniture:light_fridge[open=false,facing=east]",
+      "loot": "createcities:multi_courtyardofficetower_9/floor4/light_fridge"
+    },
+    {
+      "char": "[",
+      "block": "quark:birch_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "]",
+      "block": "moa_decor_science:libroytintero[facing=south]"
+    },
+    {
+      "char": "{",
+      "block": "zombie_extreme:computer_monitor[facing=south]"
+    },
+    {
+      "char": "}",
+      "block": "quark:iron_button[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "|",
+      "block": "moa_decor_bath:esp_b[facing=north]"
+    },
+    {
+      "char": ";",
+      "block": "moa_decor_bath:esp_b[facing=east]"
+    },
+    {
+      "char": ":",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=right,facing=north,vertical=single]"
+    },
+    {
+      "char": "'",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=left,facing=north,vertical=single]"
+    },
+    {
+      "char": "<",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=west]",
+      "loot": "createcities:multi_courtyardofficetower_9/floor5/lootr_chest"
+    },
+    {
+      "char": ">",
+      "block": "minecraft:birch_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": ",",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:edge_light_top[waterlogged=false]"
+        },
+        {
+          "random": 42,
+          "block": "minecraft:air"
+        }
+      ]
+    },
+    {
+      "char": ".",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "?",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "/",
+      "block": "simplylight:illuminant_slab[waterlogged=false,facing=down]"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "name": "bridge_deadzone_1_palette",
+  "palette": [
+    {
+      "char": "!",
+      "block": "minecraft:diamond_block",
+      "mob": "easymobs"
+    },
+    {
+      "char": "~",
+      "block": "minecraft:structure_void"
+    },
+    {
+      "char": "G",
+      "block": "minecraft:grass_block"
+    },
+    {
+      "char": "H",
+      "block": "biomesoplenty:black_sandstone"
+    },
+    {
+      "char": "@",
+      "block": "minecraft:tinted_glass"
+    },
+    {
+      "char": "=",
+      "block": "immersiveengineering:concrete"
+    },
+    {
+      "char": "_",
+      "block": "embellishcraft:gneiss_large_bricks_wall"
+    },
+    {
+      "char": "v",
+      "block": "minecraft:stone_bricks"
+    },
+    {
+      "char": "z",
+      "block": "biomesoplenty:dried_salt"
+    },
+    {
+      "char": " ",
+      "block": "minecraft:air"
+    },
+    {
+      "char": "a",
+      "block": "minecraft:mossy_stone_bricks"
+    },
+    {
+      "char": "b",
+      "block": "quark:mossy_cobblestone_bricks"
+    },
+    {
+      "char": "c",
+      "block": "quark:mossy_cobblestone_bricks_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "quark:cobblestone_bricks_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:mossy_cobblestone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:cracked_stone_bricks"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:iron_bars[waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "biomesoplenty:dead_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "i",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "j",
+      "block": "simplylight:illuminant_block[on=false]"
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "name": "multi_oasiscondo_5_base2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "b",
+      "block": "immersiveengineering:hempcrete_pillar"
+    },
+    {
+      "char": "c",
+      "block": "immersiveengineering:stairs_hempcrete[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:stripped_spruce_log[axis=y]"
+    },
+    {
+      "char": "e",
+      "block": "immersiveengineering:stairs_hempcrete[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=top,facing=west,shape=inner_right]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "j",
+      "block": "createdeco:andesite_catwalk_railing[waterlogged=false,west=false,east=false,south=false,north=true]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:polished_andesite_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "n",
+      "block": "immersiveengineering:hempcrete"
+    },
+    {
+      "char": "o",
+      "block": "embellishcraft:smooth_basalt_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "p",
+      "block": "embellishcraft:smooth_basalt_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "q",
+      "block": "refueled:corner_side_separated[color=white,facing=south]"
+    },
+    {
+      "char": "r",
+      "block": "refueled:corner_side_separated[color=white,facing=east]"
+    },
+    {
+      "char": "s",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "t",
+      "block": "quark:spruce_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "u",
+      "block": "v_slab_compat:embellishcraft/smooth_marble_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "w",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=west]"
+    },
+    {
+      "char": "x",
+      "block": "createdeco:andesite_catwalk_railing[waterlogged=false,west=false,east=true,south=false,north=false]"
+    },
+    {
+      "char": "y",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "A",
+      "block": "redeco:spruce_bench[waterlogged=false,upholstery=none,facing=east]"
+    },
+    {
+      "char": "B",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "C",
+      "block": "embellishcraft:andesite_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "D",
+      "block": "refueled:corner_stripes_right[color=white,facing=west]"
+    },
+    {
+      "char": "E",
+      "block": "refueled:edge_stripes_left[color=white,facing=east]"
+    },
+    {
+      "char": "F",
+      "block": "refueled:corner_stripes_left[color=white,facing=east]"
+    },
+    {
+      "char": "I",
+      "block": "refueled:corner_stripes_left[color=white,facing=west]"
+    },
+    {
+      "char": "J",
+      "block": "refueled:edge_stripes_left[color=white,facing=west]"
+    },
+    {
+      "char": "K",
+      "block": "refueled:corner_stripes_right[color=white,facing=east]"
+    },
+    {
+      "char": "L",
+      "block": "refueled:disabled[color=white,facing=west]"
+    },
+    {
+      "char": "M",
+      "block": "apocalypsenow:glass_door[half=lower,powered=false,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "N",
+      "block": "minecraft:spruce_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "O",
+      "block": "quark:spruce_hedge[waterlogged=false,extend=true]"
+    },
+    {
+      "char": "P",
+      "block": "apocalypsenow:glass_door[half=upper,powered=false,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "Q",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:edge_light_top[waterlogged=false]"
+        },
+        {
+          "random": 42,
+          "block": "minecraft:air"
+        }
+      ]
+    },
+    {
+      "char": "R",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "S",
+      "block": "immersiveengineering:hempcrete_chiseled"
+    },
+    {
+      "char": "T",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "U",
+      "block": "quark:polished_andesite_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "V",
+      "block": "minecraft:stone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "W",
+      "block": "immersiveengineering:fluid_placer"
+    },
+    {
+      "char": "X",
+      "block": "minecraft:mud"
+    },
+    {
+      "char": "Y",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "Z",
+      "block": "minecraft:glowstone"
+    },
+    {
+      "char": "0",
+      "block": "minecraft:stone_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "1",
+      "block": "minecraft:stone_slab[type=double,waterlogged=false]"
+    }
+  ]
+}

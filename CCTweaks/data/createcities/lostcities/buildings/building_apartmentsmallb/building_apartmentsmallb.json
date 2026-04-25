@@ -1,0 +1,65 @@
+{
+  "filler": "G",
+  "rubber": " ",
+  "allowDoors": false,
+  "allowFillers": false,
+  "overrideFloors": true,
+  "minfloors": 4,
+  "maxfloors": 5,
+  "mincellars": 0,
+  "maxcellars": 0,
+  "parts": [
+    {
+      "top": false,
+      "cellar": false,
+      "ground": true,
+      "part": "createcities:building_apartmentsmallb/building_apartmentsmallb_ground"
+    },
+    {
+      "top": false,
+      "cellar": false,
+      "ground": false,
+      "part": "createcities:building_apartmentsmallb/building_apartmentsmallb_floor1"
+    },
+    {
+      "top": false,
+      "cellar": false,
+      "ground": false,
+      "part": "createcities:building_apartmentsmallb/building_apartmentsmallb_floor2"
+    },
+    {
+      "top": false,
+      "cellar": false,
+      "ground": false,
+      "part": "createcities:building_apartmentsmallb/building_apartmentsmallb_floor3"
+    },
+    {
+      "top": true,
+      "cellar": false,
+      "ground": false,
+      "part": "createcities:building_apartmentsmallb/building_apartmentsmallb_top"
+    }
+  ],
+  "parts2": [
+    {
+      "inpart": "createcities:building_apartmentsmallb/building_apartmentsmallb_ground",
+      "part": "createcities:building_apartmentsmallb/building_apartmentsmallbpart2_ground"
+    },
+    {
+      "inpart": "createcities:building_apartmentsmallb/building_apartmentsmallb_floor1",
+      "part": "createcities:building_apartmentsmallb/building_apartmentsmallbpart2_floor1"
+    },
+    {
+      "inpart": "createcities:building_apartmentsmallb/building_apartmentsmallb_floor2",
+      "part": "createcities:building_apartmentsmallb/building_apartmentsmallbpart2_floor2"
+    },
+    {
+      "inpart": "createcities:building_apartmentsmallb/building_apartmentsmallb_floor3",
+      "part": "createcities:building_apartmentsmallb/building_apartmentsmallbpart2_floor3"
+    },
+    {
+      "inpart": "createcities:building_apartmentsmallb/building_apartmentsmallb_top",
+      "part": "createcities:building_apartmentsmallb/building_apartmentsmallbpart2_top"
+    }
+  ]
+}

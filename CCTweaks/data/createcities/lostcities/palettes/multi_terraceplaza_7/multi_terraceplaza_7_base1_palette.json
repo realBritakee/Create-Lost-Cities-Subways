@@ -1,0 +1,100 @@
+{
+  "name": "multi_terraceplaza_7_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:gneiss_paving"
+    },
+    {
+      "char": "c",
+      "block": "create:limestone_pillar[axis=y]"
+    },
+    {
+      "char": "d",
+      "block": "refueled:side_corner[color=white,facing=west]"
+    },
+    {
+      "char": "e",
+      "block": "refueled:side_corner[color=white,facing=north]"
+    },
+    {
+      "char": "f",
+      "block": "embellishcraft:gneiss_button[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "g",
+      "block": "refueled:zebra[color=white,facing=west]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:command_block[facing=up,conditional=false]",
+      "tag": {
+        "conditionMet": 1,
+        "auto": 1,
+        "Command": "spawnCarBikeOrClassic"
+      }
+    },
+    {
+      "char": "i",
+      "block": "refueled:side_corner[color=white,facing=south]"
+    },
+    {
+      "char": "j",
+      "block": "refueled:side_corner[color=white,facing=east]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:command_block[facing=up,conditional=false]",
+      "tag": {
+        "conditionMet": 1,
+        "auto": 1,
+        "Command": "spawnCarBikeOrClassic"
+      }
+    },
+    {
+      "char": "l",
+      "block": "embellishcraft:air_duct"
+    },
+    {
+      "char": "m",
+      "block": "embellishcraft:grid_air_duct[facing=south]"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:edge_light_top[waterlogged=false]"
+        },
+        {
+          "random": 42,
+          "block": "minecraft:air"
+        }
+      ]
+    },
+    {
+      "char": "p",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "q",
+      "block": "create:layered_limestone"
+    },
+    {
+      "char": "r",
+      "block": "create:polished_cut_limestone"
+    },
+    {
+      "char": "s",
+      "block": "create:polished_cut_deepslate"
+    }
+  ]
+}

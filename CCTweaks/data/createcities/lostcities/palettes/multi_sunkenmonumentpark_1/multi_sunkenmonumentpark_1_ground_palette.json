@@ -1,0 +1,89 @@
+{
+  "name": "multi_sunkenmonumentpark_1_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:polished_gneiss"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:dark_oak_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "f",
+      "block": "quark:dark_oak_leaf_carpet"
+    },
+    {
+      "char": "g",
+      "block": "quark:dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "h",
+      "block": "quark:dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=other_post,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "i",
+      "block": "embellishcraft:polished_gneiss_stairs[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "j",
+      "block": "embellishcraft:polished_gneiss_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "embellishcraft:gneiss_paving"
+    },
+    {
+      "char": "l",
+      "block": "embellishcraft:polished_paving"
+    },
+    {
+      "char": "m",
+      "block": "embellishcraft:polished_paving_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "n",
+      "block": "embellishcraft:polished_paving_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "quark:dark_oak_post[waterlogged=false,connect_west=none,connect_up=other_post,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "p",
+      "block": "cfm:dark_oak_hedge[waterlogged=false]"
+    },
+    {
+      "char": "q",
+      "block": "createdeco:brass_catwalk_railing[waterlogged=false,west=false,east=false,south=false,north=true]"
+    },
+    {
+      "char": "r",
+      "block": "embellishcraft:gneiss_paving_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "s",
+      "block": "createdeco:brass_catwalk_railing[waterlogged=false,west=true,east=false,south=false,north=true]"
+    },
+    {
+      "char": "t",
+      "block": "createdeco:brass_catwalk_railing[waterlogged=false,west=false,east=true,south=false,north=false]"
+    },
+    {
+      "char": "u",
+      "block": "another_furniture:dark_oak_bench[waterlogged=false,back=true,horizontal_2=right,facing=east,horizontal_1=right]"
+    }
+  ]
+}

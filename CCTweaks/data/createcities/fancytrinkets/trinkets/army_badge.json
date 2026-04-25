@@ -1,0 +1,12 @@
+{
+  "bonustable": "createcities:empty",
+  "description": "item.createcities.army_badge.description",
+  "effects": [
+    {
+      "hidden": false,
+      "id": "createcities:rifle_ammo_loot"
+    }
+  ],
+  "item": "createcities:army_badge",
+  "name": "item.createcities.army_badge"
+}

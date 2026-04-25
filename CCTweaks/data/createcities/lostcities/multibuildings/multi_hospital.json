@@ -1,0 +1,18 @@
+{
+  "dimx": 3,
+  "dimz": 2,
+  "buildings": [
+    [
+      "createcities:multi_hospital/multi_hospital_0",
+      "createcities:multi_hospital/multi_hospital_1"
+    ],
+    [
+      "createcities:multi_hospital/multi_hospital_2",
+      "createcities:multi_hospital/multi_hospital_3"
+    ],
+    [
+      "createcities:multi_hospital/multi_hospital_4",
+      "createcities:multi_hospital/multi_hospital_5"
+    ]
+  ]
+}

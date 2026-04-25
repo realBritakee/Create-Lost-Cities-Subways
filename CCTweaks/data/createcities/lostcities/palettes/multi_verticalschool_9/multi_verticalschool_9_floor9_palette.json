@@ -1,0 +1,33 @@
+{
+  "name": "multi_verticalschool_9_floor9_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "c",
+      "block": "createdeco:decal_no_entry[facing=south,face=wall]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:polished_basalt_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "buildersdelight:jungle_planks_6"
+    },
+    {
+      "char": "g",
+      "block": "buildersdelight:industrial_8"
+    }
+  ]
+}

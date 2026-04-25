@@ -1,0 +1,132 @@
+{
+  "name": "multi_terraceplaza_19_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "immersiveengineering:steel_scaffolding_standard[waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "v_slab_compat:biomesoplenty/fir_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "v_slab_compat:biomesoplenty/fir_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "biomesoplenty:fir_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "e",
+      "block": "biomesoplenty:fir_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "f",
+      "block": "biomesoplenty:fir_planks"
+    },
+    {
+      "char": "g",
+      "block": "biomesoplenty:fir_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "h",
+      "block": "biomesoplenty:fir_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "buildersdelight:oak_planks_6"
+    },
+    {
+      "char": "j",
+      "block": "create:limestone_pillar[axis=y]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "l",
+      "block": "buildersdelight:dark_oak_planks_6"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "o",
+      "block": "create:polished_cut_calcite"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "char": "r",
+      "block": "createdeco:industrial_iron_support_wedge[waterlogged=false,facing=north,orientation=1]"
+    },
+    {
+      "char": "s",
+      "block": "embellishcraft:air_duct"
+    },
+    {
+      "char": "t",
+      "block": "create:polished_cut_deepslate_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "u",
+      "block": "buildersdelight:industrial_2[state=on]"
+    },
+    {
+      "char": "w",
+      "block": "quark:dark_oak_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "x",
+      "block": "minecraft:dark_oak_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "y",
+      "block": "refurbished_furniture:dark_electricity_generator[powered=false,facing=south]"
+    },
+    {
+      "char": "A",
+      "block": "create:polished_cut_deepslate_wall[waterlogged=false,up=false]"
+    },
+    {
+      "char": "B",
+      "block": "minecraft:quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "C",
+      "block": "create:blaze_burner[facing=north,blaze=smouldering]",
+      "tag": {
+        "id": "create:blaze_heater"
+      }
+    },
+    {
+      "char": "D",
+      "block": "buildersdelight:dark_oak_planks_3"
+    },
+    {
+      "char": "E",
+      "block": "biomesoplenty:fir_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "F",
+      "block": "refurbished_furniture:dark_oak_hedge[waterlogged=false]"
+    },
+    {
+      "char": "I",
+      "block": "create:layered_limestone"
+    }
+  ]
+}

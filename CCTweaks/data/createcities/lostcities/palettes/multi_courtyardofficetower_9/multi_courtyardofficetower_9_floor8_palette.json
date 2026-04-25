@@ -1,0 +1,222 @@
+{
+  "name": "multi_courtyardofficetower_9_floor8_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:birch_planks"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:light_gray_wool"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:gray_wool"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:gray_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:gray_stained_glass"
+    },
+    {
+      "char": "h",
+      "block": "quark:white_stool[waterlogged=false,big=false,sat_in=false]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:black_stained_glass"
+    },
+    {
+      "char": "j",
+      "block": "refurbished_furniture:spruce_drawer[left=false,open=false,right=false,facing=east]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:spruce_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=north]"
+    },
+    {
+      "char": "l",
+      "block": "quark:stripped_spruce_post[waterlogged=false,connect_west=none,connect_up=other_post,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:spruce_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=west]"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:green_wool"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:spruce_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=east]"
+    },
+    {
+      "char": "p",
+      "block": "quark:stripped_spruce_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "q",
+      "block": "another_furniture:gray_tall_stool[waterlogged=false]"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:spruce_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=south]"
+    },
+    {
+      "char": "s",
+      "block": "embellishcraft:spruce_terrace_table[waterlogged=false]"
+    },
+    {
+      "char": "t",
+      "block": "minecraft:stripped_spruce_log[axis=y]"
+    },
+    {
+      "char": "u",
+      "block": "refurbished_furniture:spruce_chair[facing=north,tucked=false]"
+    },
+    {
+      "char": "w",
+      "block": "another_furniture:white_tall_stool[waterlogged=false]"
+    },
+    {
+      "char": "x",
+      "block": "another_furniture:spruce_shelf[waterlogged=false,facing=west,horizontal=left]"
+    },
+    {
+      "char": "y",
+      "block": "refurbished_furniture:spruce_kitchen_cabinetry[facing=west,shape=default]"
+    },
+    {
+      "char": "A",
+      "block": "refurbished_furniture:spruce_chair[facing=west,tucked=false]"
+    },
+    {
+      "char": "B",
+      "block": "refurbished_furniture:spruce_table[west=false,east=false,south=false,north=false]"
+    },
+    {
+      "char": "C",
+      "block": "refurbished_furniture:spruce_chair[facing=east,tucked=false]"
+    },
+    {
+      "char": "D",
+      "block": "another_furniture:spruce_shelf[waterlogged=false,facing=west,horizontal=middle]"
+    },
+    {
+      "char": "E",
+      "block": "refurbished_furniture:spruce_kitchen_sink[facing=west]"
+    },
+    {
+      "char": "F",
+      "block": "refurbished_furniture:spruce_chair[facing=south,tucked=false]"
+    },
+    {
+      "char": "I",
+      "block": "refurbished_furniture:spruce_kitchen_drawer[open=false,facing=west]"
+    },
+    {
+      "char": "J",
+      "block": "quark:stripped_spruce_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=other_post,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "K",
+      "block": "quark:iron_rod[connected=true,facing=up]"
+    },
+    {
+      "char": "L",
+      "block": "quark:spruce_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "M",
+      "block": "refurbished_furniture:spruce_storage_jar[facing=west]"
+    },
+    {
+      "char": "N",
+      "block": "displaydelight:melon_juice[facing=west]"
+    },
+    {
+      "char": "O",
+      "block": "quark:iron_rod[connected=true,facing=down]"
+    },
+    {
+      "char": "P",
+      "block": "minecraft:spruce_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "Q",
+      "block": "refurbished_furniture:spruce_kitchen_storage_cabinet[open=false,hinge=right,facing=west]",
+      "loot": "createcities:multi_courtyardofficetower_9/floor8/spruce_kitchen_storage_cabinet"
+    },
+    {
+      "char": "R",
+      "block": "refurbished_furniture:spruce_kitchen_storage_cabinet[open=false,hinge=left,facing=west]",
+      "loot": "createcities:multi_courtyardofficetower_9/floor8/spruce_kitchen_storage_cabinet"
+    },
+    {
+      "char": "S",
+      "block": "vinery:bottle_mojang_noir[facing=west,fake_model=true]",
+      "tag": {
+        "id": "vinery:storage",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "vinery:bottle_mojang_noir",
+            "tag": {},
+            "Count": 1
+          }
+        ],
+        "size": 3
+      }
+    },
+    {
+      "char": "T",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=east]",
+      "loot": "createcities:multi_courtyardofficetower_9/floor8/spruce_kitchen_storage_cabinet"
+    },
+    {
+      "char": "U",
+      "block": "vinery:bottle_mojang_noir[facing=west,fake_model=true]",
+      "tag": {
+        "id": "vinery:storage",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "vinery:bottle_mojang_noir",
+            "tag": {},
+            "Count": 1
+          },
+          {
+            "Slot": 1,
+            "id": "vinery:bottle_mojang_noir",
+            "tag": {},
+            "Count": 1
+          }
+        ],
+        "size": 3
+      }
+    },
+    {
+      "char": "V",
+      "block": "quark:stripped_spruce_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=z,connect_south=other_post,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "W",
+      "block": "quark:stripped_spruce_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=z,connect_south=other_post,connect_north=other_post,connect_east=none]"
+    },
+    {
+      "char": "X",
+      "block": "quark:stripped_spruce_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=other_post,axis=z,connect_south=other_post,connect_north=other_post,connect_east=none]"
+    }
+  ]
+}

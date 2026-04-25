@@ -1,0 +1,121 @@
+{
+  "name": "multi_sunkenmonumentpark_6_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:polished_cut_scorchia_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "b",
+      "block": "immersiveengineering:concrete_brick_cracked"
+    },
+    {
+      "char": "c",
+      "block": "quark:polished_calcite"
+    },
+    {
+      "char": "d",
+      "block": "quark:polished_calcite_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:dark_oak_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "f",
+      "block": "embellishcraft:polished_gneiss_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "immersiveengineering:slab_concrete_brick[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "immersiveengineering:concrete_pillar"
+    },
+    {
+      "char": "i",
+      "block": "create:cut_scorchia_brick_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "j",
+      "block": "immersiveengineering:concrete_brick"
+    },
+    {
+      "char": "k",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "l",
+      "block": "cfm:dark_oak_hedge[waterlogged=false]"
+    },
+    {
+      "char": "m",
+      "block": "embellishcraft:gneiss_paving"
+    },
+    {
+      "char": "n",
+      "block": "embellishcraft:polished_gneiss"
+    },
+    {
+      "char": "o",
+      "block": "quark:polished_calcite_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "p",
+      "block": "immersiveengineering:stairs_concrete_brick[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "q",
+      "block": "createdeco:brass_catwalk_railing[waterlogged=false,west=false,east=true,south=false,north=false]"
+    },
+    {
+      "char": "r",
+      "block": "immersiveengineering:slab_concrete_brick[type=top,waterlogged=false]"
+    },
+    {
+      "char": "s",
+      "block": "quark:polished_calcite_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "t",
+      "block": "quark:polished_calcite_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "u",
+      "block": "immersiveengineering:stairs_concrete_brick[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "w",
+      "block": "createdeco:brass_catwalk_railing[waterlogged=false,west=false,east=true,south=false,north=true]"
+    },
+    {
+      "char": "x",
+      "block": "createdeco:brass_catwalk_railing[waterlogged=false,west=true,east=false,south=true,north=false]"
+    },
+    {
+      "char": "y",
+      "block": "createdeco:brass_catwalk_railing[waterlogged=false,west=false,east=false,south=true,north=false]"
+    },
+    {
+      "char": "A",
+      "block": "createdeco:brass_catwalk_railing[waterlogged=false,west=false,east=false,south=false,north=true]"
+    },
+    {
+      "char": "B",
+      "block": "createdeco:brass_catwalk_railing[waterlogged=false,west=true,east=false,south=false,north=false]"
+    },
+    {
+      "char": "C",
+      "block": "quark:polished_calcite_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "D",
+      "block": "quark:polished_calcite_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "E",
+      "block": "quark:polished_calcite_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "name": "multi_oasiscondo_3_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:small_limestone_bricks"
+    },
+    {
+      "char": "b",
+      "block": "create:polished_cut_limestone"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:light_gray_wool"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "e",
+      "block": "create:tuff_pillar[axis=y]"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:gray_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "redeco:gray_cushion[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "h",
+      "block": "moa_decor_science:libroabierto[facing=south]"
+    },
+    {
+      "char": "i",
+      "block": "redeco:white_cushion[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "j",
+      "block": "redeco:gray_cushion[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "k",
+      "block": "redeco:white_cushion[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "l",
+      "block": "biomesoplenty:bramble_leaves[facing=up]"
+    },
+    {
+      "char": "m",
+      "block": "redeco:white_cushion[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:oak_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "o",
+      "block": "vinery:grass_slab[type=bottom,waterlogged=false,snowy=false]"
+    },
+    {
+      "char": "p",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=up]"
+    }
+  ]
+}

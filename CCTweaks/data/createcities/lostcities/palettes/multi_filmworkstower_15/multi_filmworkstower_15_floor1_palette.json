@@ -1,0 +1,29 @@
+{
+  "name": "multi_filmworkstower_15_floor1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "immersiveengineering:slab_hempcrete[type=top,waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "simplylight:lightbulb[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "c",
+      "block": "immersiveengineering:hempcrete"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:polished_deepslate_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "f",
+      "block": "buildersdelight:glass_pane_1[waterlogged=false]"
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "name": "multi_verticalschool_8_floor29_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "b",
+      "block": "buildersdelight:industrial_8"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "d",
+      "block": "buildersdelight:jungle_planks_6"
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:smooth_gneiss"
+    },
+    {
+      "char": "f",
+      "block": "refurbished_furniture:andesite_stepping_stones[facing=south]"
+    },
+    {
+      "char": "g",
+      "block": "refurbished_furniture:oak_drawer[left=true,open=false,right=false,facing=north]",
+      "loot": "createcities:multi_verticalschool_8/floor25/oak_drawer"
+    },
+    {
+      "char": "h",
+      "block": "refurbished_furniture:oak_drawer[left=true,open=false,right=true,facing=north]",
+      "loot": "createcities:multi_verticalschool_8/floor25/oak_drawer"
+    },
+    {
+      "char": "i",
+      "block": "refurbished_furniture:oak_drawer[left=false,open=false,right=true,facing=north]",
+      "loot": "createcities:multi_verticalschool_8/floor25/oak_drawer"
+    },
+    {
+      "char": "j",
+      "block": "createdeco:zinc_door[half=lower,powered=false,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "k",
+      "block": "another_furniture:oak_shutter[variant=1,waterlogged=false,powered=false,open=false,hinge=right,facing=north,vertical=single]"
+    },
+    {
+      "char": "l",
+      "block": "another_furniture:oak_shutter[variant=1,waterlogged=false,powered=false,open=false,hinge=left,facing=north,vertical=single]"
+    },
+    {
+      "char": "m",
+      "block": "createdeco:zinc_door[half=lower,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "n",
+      "block": "refurbished_furniture:oak_desk[left=false,right=true,facing=west]"
+    },
+    {
+      "char": "o",
+      "block": "refurbished_furniture:oak_drawer[left=false,open=false,right=false,facing=north]",
+      "loot": "createcities:multi_verticalschool_8/floor25/oak_drawer"
+    },
+    {
+      "char": "p",
+      "block": "refurbished_furniture:oak_desk[left=true,right=false,facing=east]"
+    },
+    {
+      "char": "q",
+      "block": "refurbished_furniture:oak_desk[left=true,right=true,facing=west]"
+    },
+    {
+      "char": "r",
+      "block": "interiors:kelp_floor_chair[waterlogged=false,armrests=both,facing=west,cropped_back=false]"
+    },
+    {
+      "char": "s",
+      "block": "interiors:kelp_floor_chair[waterlogged=false,armrests=both,facing=east,cropped_back=false]"
+    },
+    {
+      "char": "t",
+      "block": "refurbished_furniture:oak_desk[left=true,right=true,facing=east]"
+    },
+    {
+      "char": "u",
+      "block": "refurbished_furniture:oak_desk[left=true,right=false,facing=west]"
+    },
+    {
+      "char": "w",
+      "block": "refurbished_furniture:oak_desk[left=false,right=true,facing=east]"
+    },
+    {
+      "char": "x",
+      "block": "refurbished_furniture:oak_drawer[left=false,open=false,right=false,facing=south]",
+      "loot": "createcities:multi_verticalschool_8/floor25/oak_drawer"
+    },
+    {
+      "char": "y",
+      "block": "another_furniture:oak_shutter[variant=1,waterlogged=false,powered=false,open=false,hinge=left,facing=south,vertical=single]"
+    },
+    {
+      "char": "A",
+      "block": "another_furniture:oak_shutter[variant=1,waterlogged=false,powered=false,open=false,hinge=right,facing=south,vertical=single]"
+    },
+    {
+      "char": "B",
+      "block": "apocalypsenow:iron_locker[waterlogged=false,facing=north]",
+      "loot": "createcities:multi_verticalschool_8/floor25/oak_drawer"
+    },
+    {
+      "char": "C",
+      "block": "immersiveengineering:sheetmetal_steel"
+    },
+    {
+      "char": "D",
+      "block": "refurbished_furniture:oak_storage_cabinet[open=false,hinge=right,facing=south]",
+      "loot": "createcities:multi_verticalschool_8/floor25/oak_drawer"
+    },
+    {
+      "char": "E",
+      "block": "refurbished_furniture:oak_storage_cabinet[open=false,hinge=left,facing=south]",
+      "loot": "createcities:multi_verticalschool_8/floor25/oak_drawer"
+    },
+    {
+      "char": "F",
+      "block": "refurbished_furniture:jungle_lattice_fence_gate[in_wall=false,powered=false,open=false,facing=south]"
+    },
+    {
+      "char": "I",
+      "block": "refurbished_furniture:andesite_stepping_stones[facing=east]"
+    },
+    {
+      "char": "J",
+      "block": "biomesoplenty:smooth_white_sandstone"
+    },
+    {
+      "char": "K",
+      "block": "minecraft:bookshelf"
+    },
+    {
+      "char": "L",
+      "block": "createdeco:zinc_window_pane[waterlogged=false]"
+    },
+    {
+      "char": "M",
+      "block": "createdeco:zinc_door[half=upper,powered=false,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "N",
+      "block": "createdeco:zinc_door[half=upper,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "O",
+      "block": "moa_decor_science:documentos[facing=south]"
+    },
+    {
+      "char": "P",
+      "block": "moa_decor_science:documento[facing=west]"
+    },
+    {
+      "char": "Q",
+      "block": "moa_decor_science:libroytintero[facing=east]"
+    },
+    {
+      "char": "R",
+      "block": "moa_decor_science:libro[facing=east]"
+    },
+    {
+      "char": "S",
+      "block": "moa_decor_science:tintero[facing=east]"
+    },
+    {
+      "char": "T",
+      "block": "moa_decor_science:libroabierto[facing=west]"
+    },
+    {
+      "char": "U",
+      "block": "moa_decor_science:pergamino[facing=east]"
+    },
+    {
+      "char": "V",
+      "block": "moa_decor_science:libro[facing=north]"
+    },
+    {
+      "char": "W",
+      "block": "moa_decor_science:pergaminos[facing=east]"
+    },
+    {
+      "char": "X",
+      "block": "moa_decor_science:pergaminoenrollado[facing=north]"
+    },
+    {
+      "char": "Y",
+      "block": "moa_decor_science:libros[facing=west]"
+    },
+    {
+      "char": "Z",
+      "block": "moa_decor_science:libros[facing=north]"
+    },
+    {
+      "char": "0",
+      "block": "immersiveengineering:slab_sheetmetal_steel[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "1",
+      "block": "moa_decor_science:documentos[facing=north]"
+    },
+    {
+      "char": "2",
+      "block": "moa_decor_science:portapapeles[facing=north]"
+    },
+    {
+      "char": "3",
+      "block": "moa_decor_bath:esp_c[facing=north]"
+    },
+    {
+      "char": "4",
+      "block": "apocalypsenow:brokenpremiunradio[facing=south]"
+    },
+    {
+      "char": "5",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=north]",
+      "loot": "createcities:multi_verticalschool_8/floor25/oak_drawer"
+    },
+    {
+      "char": "6",
+      "block": "createdeco:zinc_support_wedge[waterlogged=false,facing=north,orientation=1]"
+    },
+    {
+      "char": "7",
+      "block": "minecraft:note_block[powered=false,instrument=harp,note=0]"
+    },
+    {
+      "char": "8",
+      "block": "quark:polished_tuff_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "9",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "#",
+      "block": "minecraft:spruce_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "$",
+      "block": "simplylight:illuminant_block[on=false]"
+    },
+    {
+      "char": "%",
+      "block": "create:polished_cut_deepslate_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "^",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:illuminant_block_on[on=false]"
+        },
+        {
+          "random": 42,
+          "block": "simplylight:illuminant_block_on[on=true]"
+        }
+      ]
+    },
+    {
+      "char": "&",
+      "block": "buildersdelight:industrial_flat_8[waterlogged=false,facing=south,face=ceiling]"
+    }
+  ]
+}

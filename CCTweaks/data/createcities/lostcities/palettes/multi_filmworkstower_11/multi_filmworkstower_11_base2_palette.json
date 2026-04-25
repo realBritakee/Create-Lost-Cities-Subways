@@ -1,0 +1,216 @@
+{
+  "name": "multi_filmworkstower_11_base2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "biomesoplenty:fir_planks"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:cobbled_deepslate_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:polished_basalt[axis=y]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:oak_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:oak_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "f",
+      "block": "biomesoplenty:fir_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "g",
+      "block": "v_slab_compat:immersiveengineering/sheetmetal_iron_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "v_slab_compat:immersiveengineering/sheetmetal_iron_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "embellishcraft:smooth_slate_stairs[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:lime_concrete"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:white_concrete"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "n",
+      "block": "biomesoplenty:fir_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "v_slab_compat:immersiveengineering/concrete_tile_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "p",
+      "block": "immersiveengineering:slab_concrete[type=top,waterlogged=false]"
+    },
+    {
+      "char": "q",
+      "block": "immersiveengineering:stairs_concrete_tile[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "r",
+      "block": "immersiveengineering:slab_concrete_tile[type=top,waterlogged=false]"
+    },
+    {
+      "char": "s",
+      "block": "embellishcraft:smooth_slate"
+    },
+    {
+      "char": "t",
+      "block": "v_slab_compat:immersiveengineering/concrete_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "u",
+      "block": "v_slab_compat:immersiveengineering/concrete_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "w",
+      "block": "v_slab_compat:immersiveengineering/concrete_tile_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "x",
+      "block": "biomesoplenty:blood[level=0]"
+    },
+    {
+      "char": "y",
+      "block": "immersiveengineering:concrete_tile"
+    },
+    {
+      "char": "A",
+      "block": "v_slab_compat:embellishcraft/smooth_slate_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "B",
+      "block": "v_slab_compat:embellishcraft/smooth_slate_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "C",
+      "block": "immersiveengineering:concrete_quarter"
+    },
+    {
+      "char": "D",
+      "block": "create:gearshift[powered=false,axis=y]"
+    },
+    {
+      "char": "E",
+      "block": "create:contraption_controls[waterlogged=false,open=false,virtual=false,facing=south]",
+      "tag": {
+        "id": "create:contraption_controls"
+      }
+    },
+    {
+      "char": "F",
+      "block": "immersiveengineering:storage_steel"
+    },
+    {
+      "char": "I",
+      "block": "moa_decor_art:silladedirector[facing=north]"
+    },
+    {
+      "char": "J",
+      "block": "v_slab_compat:immersiveengineering/concrete_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "K",
+      "block": "v_slab_compat:embellishcraft/smooth_slate_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "L",
+      "block": "immersiveengineering:concrete_sprayed"
+    },
+    {
+      "char": "M",
+      "block": "v_slab_compat:embellishcraft/smooth_slate_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "N",
+      "block": "embellishcraft:smooth_slate_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "O",
+      "block": "create:display_board[waterlogged=false,up=false,facing=south,down=false]"
+    },
+    {
+      "char": "P",
+      "block": "create:shaft[waterlogged=false,axis=y]",
+      "tag": {
+        "id": "create:simple_kinetic"
+      }
+    },
+    {
+      "char": "Q",
+      "block": "create:hand_crank[waterlogged=false,facing=west]",
+      "tag": {
+        "id": "create:hand_crank"
+      }
+    },
+    {
+      "char": "R",
+      "block": "create:large_cogwheel[waterlogged=false,axis=x]"
+    },
+    {
+      "char": "S",
+      "block": "zombie_extreme:radio_installation[facing=east]"
+    },
+    {
+      "char": "T",
+      "block": "embellishcraft:smooth_slate_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "U",
+      "block": "embellishcraft:smooth_slate_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "V",
+      "block": "create:speedometer[axis_along_first=true,facing=south]"
+    },
+    {
+      "char": "W",
+      "block": "create:gearbox[axis=z]",
+      "tag": {
+        "id": "create:gearbox"
+      }
+    },
+    {
+      "char": "X",
+      "block": "create:cogwheel[waterlogged=false,axis=x]",
+      "tag": {
+        "id": "create:simple_kinetic"
+      }
+    },
+    {
+      "char": "Y",
+      "block": "embellishcraft:smooth_slate_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "Z",
+      "block": "buildersdelight:industrial_flat_2[state=on,waterlogged=false,facing=north,face=ceiling]"
+    },
+    {
+      "char": "0",
+      "block": "embellishcraft:smooth_slate_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    }
+  ]
+}

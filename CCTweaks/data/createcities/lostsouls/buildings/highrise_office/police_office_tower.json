@@ -1,0 +1,35 @@
+{
+  "buildings": ["createcities:building_policeoffice1/building_policeoffice1", "createcities:building_policeoffice1/building_policeoffice1_90", "createcities:building_policeoffice1/building_policeoffice1_180", "createcities:building_policeoffice1/building_policeoffice1_270"],
+  "multibuildings": [],
+  "mobs": [
+    {
+      "name": "minecraft:zombie",
+      "weight": 10
+    },
+    {
+      "name": "zombie_extreme:infected_police",
+      "weight": 4
+    },
+    {
+      "name": "undead_revamp2:bomber",
+      "weight": 2
+    },
+    {
+      "name": "undead_revamp2:therod",
+      "weight": 1
+    }
+  ],
+  "helmets": [],
+  "chestplates": [],
+  "leggings": [],
+  "boots": [],
+  "mobamounts": {
+    "min": 10,
+    "max": 15
+  },
+  "healthbonus": {
+    "min": 1.0,
+    "max": 1.0
+  },
+  "hauntedchance": 1.0
+}

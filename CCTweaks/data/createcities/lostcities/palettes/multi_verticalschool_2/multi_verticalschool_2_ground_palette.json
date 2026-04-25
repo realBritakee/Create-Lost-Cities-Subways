@@ -1,0 +1,41 @@
+{
+  "name": "multi_verticalschool_2_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "b",
+      "block": "quark:polished_tuff"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:damaged_paving"
+    },
+    {
+      "char": "f",
+      "block": "embellishcraft:white_concrete_paving"
+    },
+    {
+      "char": "g",
+      "block": "embellishcraft:dark_concrete_paving"
+    },
+    {
+      "char": "h",
+      "block": "buildersdelight:jungle_planks_6"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:jungle_leaves[waterlogged=false,persistent=true]"
+    }
+  ]
+}

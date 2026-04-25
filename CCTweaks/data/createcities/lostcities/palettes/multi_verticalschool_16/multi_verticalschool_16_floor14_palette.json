@@ -1,0 +1,80 @@
+{
+  "name": "multi_verticalschool_16_floor14_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:smooth_quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "quark:polished_tuff"
+    },
+    {
+      "char": "d",
+      "block": "refurbished_furniture:white_kitchen_storage_cabinet[open=false,hinge=right,facing=north]",
+      "loot": "createcities:multi_verticalschool_11/floor13/market_shelves"
+    },
+    {
+      "char": "e",
+      "block": "createdeco:zinc_window_pane[waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "refurbished_furniture:white_kitchen_storage_cabinet[open=false,hinge=left,facing=south]",
+      "loot": "createcities:multi_verticalschool_11/floor13/market_shelves"
+    },
+    {
+      "char": "g",
+      "block": "moa_decor_science:tubosensayo[facing=south]"
+    },
+    {
+      "char": "h",
+      "block": "moa_decor_science:tubosensayo[facing=north]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:jungle_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "embellishcraft:polished_basalt"
+    },
+    {
+      "char": "l",
+      "block": "create:polished_cut_deepslate_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "m",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:illuminant_block_on[on=false]"
+        },
+        {
+          "random": 42,
+          "block": "simplylight:illuminant_block_on[on=true]"
+        }
+      ]
+    },
+    {
+      "char": "n",
+      "block": "simplylight:illuminant_slab[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:moss_block"
+    }
+  ]
+}

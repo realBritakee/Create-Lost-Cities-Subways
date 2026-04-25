@@ -1,0 +1,81 @@
+{
+  "name": "multi_oasiscondo_15_floor9_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:light_gray_wool"
+    },
+    {
+      "char": "c",
+      "block": "create:polished_cut_limestone"
+    },
+    {
+      "char": "d",
+      "block": "v_slab_compat:create/polished_cut_limestone_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "create:tuff_pillar[axis=y]"
+    },
+    {
+      "char": "f",
+      "block": "v_slab_compat:create/polished_cut_limestone_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "redeco:gray_cushion[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:smooth_quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:smooth_quartz_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "j",
+      "block": "redeco:white_cushion[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "k",
+      "block": "redeco:spruce_coffee_table[waterlogged=false]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:smooth_quartz_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "n",
+      "block": "create:andesite_bars[waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "cfm:stripped_oak_blinds[open=true,facing=west,extension=false]"
+    },
+    {
+      "char": "p",
+      "block": "cfm:stripped_oak_blinds[open=true,facing=south,extension=false]"
+    },
+    {
+      "char": "q",
+      "block": "cfm:stripped_oak_blinds[open=true,facing=east,extension=false]"
+    },
+    {
+      "char": "r",
+      "block": "cfm:stripped_oak_blinds[open=true,facing=north,extension=false]"
+    },
+    {
+      "char": "s",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    }
+  ]
+}

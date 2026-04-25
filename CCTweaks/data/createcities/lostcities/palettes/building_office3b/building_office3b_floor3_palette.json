@@ -1,0 +1,203 @@
+{
+  "name": "building_office3b_floor3_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:quartz_pillar[axis=y]"
+    },
+    {
+      "char": "b",
+      "block": "v_slab_compat:embellishcraft/gneiss_paving_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "buildersdelight:birch_planks_1"
+    },
+    {
+      "char": "d",
+      "block": "v_slab_compat:embellishcraft/gneiss_paving_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:light_gray_stained_glass"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:stripped_birch_log[axis=z]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:stripped_birch_log[axis=x]"
+    },
+    {
+      "char": "h",
+      "block": "v_slab_compat:immersiveengineering/hempcrete_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:birch_planks"
+    },
+    {
+      "char": "j",
+      "block": "v_slab_compat:immersiveengineering/hempcrete_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "buildersdelight:birch_stairs_1[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "l",
+      "block": "buildersdelight:birch_stairs_1[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "m",
+      "block": "redeco:oak_pedestal[waterlogged=false,upholstery=none,rotating=1,facing=south]"
+    },
+    {
+      "char": "n",
+      "block": "refurbished_furniture:white_sofa[facing=north,shape=left]"
+    },
+    {
+      "char": "o",
+      "block": "refurbished_furniture:white_sofa[facing=north,shape=middle]"
+    },
+    {
+      "char": "p",
+      "block": "refurbished_furniture:white_sofa[facing=north,shape=right]"
+    },
+    {
+      "char": "q",
+      "block": "quark:smooth_quartz_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "r",
+      "block": "refurbished_furniture:white_basin[facing=north]"
+    },
+    {
+      "char": "s",
+      "block": "moa_decor_bath:portapapelhigienico[facing=south]"
+    },
+    {
+      "char": "t",
+      "block": "refurbished_furniture:white_toilet[facing=north]"
+    },
+    {
+      "char": "u",
+      "block": "embellishcraft:oak_plain_door[half=lower,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "w",
+      "block": "cfm:stripped_oak_coffee_table[waterlogged=false,tall=false]"
+    },
+    {
+      "char": "x",
+      "block": "quark:smooth_quartz_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "y",
+      "block": "interiors:white_floor_chair[waterlogged=false,armrests=both,facing=south,cropped_back=false]"
+    },
+    {
+      "char": "A",
+      "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "B",
+      "block": "refurbished_furniture:oak_crate[open=false]",
+      "loot": "createcities:building_office3b/floor3/oak_crate"
+    },
+    {
+      "char": "C",
+      "block": "interiors:brown_floor_chair[waterlogged=false,armrests=both,facing=west,cropped_back=false]"
+    },
+    {
+      "char": "D",
+      "block": "interiors:white_floor_chair[waterlogged=false,armrests=both,facing=north,cropped_back=false]"
+    },
+    {
+      "char": "E",
+      "block": "quark:stripped_oak_post[waterlogged=false,connect_west=none,connect_up=other_post,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "F",
+      "block": "quark:oak_post[waterlogged=false,connect_west=none,connect_up=other_post,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "I",
+      "block": "quark:birch_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "J",
+      "block": "embellishcraft:oak_plain_door[half=upper,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "K",
+      "block": "moa_decor_science:tintero[facing=north]"
+    },
+    {
+      "char": "L",
+      "block": "moa_decor_science:documento[facing=north]"
+    },
+    {
+      "char": "M",
+      "block": "moa_decor_science:pergaminos[facing=east]"
+    },
+    {
+      "char": "N",
+      "block": "moa_decor_science:pergamino[facing=east]"
+    },
+    {
+      "char": "O",
+      "block": "moa_decor_science:documento[facing=south]"
+    },
+    {
+      "char": "P",
+      "block": "moa_decor_science:portapapeles[facing=south]"
+    },
+    {
+      "char": "Q",
+      "block": "quark:oak_post[waterlogged=false,connect_west=none,connect_up=other_post,connect_down=other_post,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "R",
+      "block": "quark:stripped_oak_post[waterlogged=false,connect_west=none,connect_up=other_post,connect_down=other_post,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "S",
+      "block": "quark:birch_hedge[waterlogged=false,extend=true]"
+    },
+    {
+      "char": "T",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=0,facing=south,x_offset=0]",
+      "tag": {
+        "id": "fastpaintings:painting",
+        "variant": "darkpaintings:oceanic_view"
+      }
+    },
+    {
+      "char": "U",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=0,facing=south,x_offset=1]"
+    },
+    {
+      "char": "V",
+      "block": "moa_decor_bath:esp_b[facing=south]"
+    },
+    {
+      "char": "W",
+      "block": "another_furniture:oak_shelf[waterlogged=false,facing=south,horizontal=left]"
+    },
+    {
+      "char": "X",
+      "block": "another_furniture:oak_shelf[waterlogged=false,facing=south,horizontal=right]"
+    },
+    {
+      "char": "Y",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=south]",
+      "loot": "createcities:building_office3b/floor3/lootr_chest"
+    },
+    {
+      "char": "Z",
+      "block": "quark:oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=other_post,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    }
+  ]
+}

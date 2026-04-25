@@ -1,0 +1,225 @@
+{
+  "name": "multi_taigaresidence_4_floor4_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:spruce_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:spruce_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:polished_gneiss"
+    },
+    {
+      "char": "e",
+      "block": "create:polished_cut_diorite"
+    },
+    {
+      "char": "f",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:polished_andesite_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=bottom,facing=south,shape=outer_right]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "m",
+      "block": "create:display_link[powered=false,facing=south]",
+      "tag": {
+        "id": "create:display_link"
+      }
+    },
+    {
+      "char": "n",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=bottom,facing=north,shape=outer_left]"
+    },
+    {
+      "char": "q",
+      "block": "another_furniture:dark_oak_drawer[open=false,facing=north]",
+      "loot": "createcities:multi_taigaresidence_0/floor3/stripped_oak_bedside_cabinet"
+    },
+    {
+      "char": "r",
+      "block": "biomesoplenty:smooth_white_sandstone"
+    },
+    {
+      "char": "s",
+      "block": "refurbished_furniture:white_basin[facing=south]"
+    },
+    {
+      "char": "t",
+      "block": "refurbished_furniture:white_toilet[facing=south]"
+    },
+    {
+      "char": "u",
+      "block": "create:andesite_bars[waterlogged=false]"
+    },
+    {
+      "char": "w",
+      "block": "embellishcraft:sturdy_steel_door[half=lower,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "x",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "y",
+      "block": "embellishcraft:warning_steel_door[half=lower,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "A",
+      "block": "embellishcraft:warning_steel_door[half=lower,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "B",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "char": "C",
+      "block": "buildersdelight:industrial_flat_2[state=off,waterlogged=false,facing=west,face=wall]"
+    },
+    {
+      "char": "D",
+      "block": "immersiveengineering:metal_barrel"
+    },
+    {
+      "char": "E",
+      "block": "minecraft:black_stained_glass"
+    },
+    {
+      "char": "F",
+      "block": "create:train_door[half=lower,powered=false,visible=true,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "I",
+      "block": "create:train_door[half=lower,powered=false,visible=true,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "J",
+      "block": "quark:iron_button[powered=false,facing=west,face=wall]"
+    },
+    {
+      "char": "K",
+      "block": "embellishcraft:sturdy_steel_door[half=lower,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "L",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "M",
+      "block": "another_furniture:dark_oak_drawer[open=false,facing=south]",
+      "loot": "createcities:multi_taigaresidence_0/floor3/stripped_oak_bedside_cabinet"
+    },
+    {
+      "char": "N",
+      "block": "refurbished_furniture:white_basin[facing=north]"
+    },
+    {
+      "char": "O",
+      "block": "refurbished_furniture:white_toilet[facing=north]"
+    },
+    {
+      "char": "P",
+      "block": "another_furniture:dark_oak_shelf[waterlogged=false,facing=north,horizontal=single]",
+      "tag": {
+        "id": "another_furniture:shelf",
+        "Items": []
+      }
+    },
+    {
+      "char": "Q",
+      "block": "embellishcraft:sturdy_steel_door[half=upper,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "R",
+      "block": "embellishcraft:warning_steel_door[half=upper,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "S",
+      "block": "embellishcraft:warning_steel_door[half=upper,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "T",
+      "block": "embellishcraft:air_duct"
+    },
+    {
+      "char": "U",
+      "block": "create:train_door[half=upper,powered=false,visible=true,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "V",
+      "block": "create:train_door[half=upper,powered=false,visible=true,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "W",
+      "block": "embellishcraft:sturdy_steel_door[half=upper,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "X",
+      "block": "another_furniture:dark_oak_shelf[waterlogged=false,facing=south,horizontal=single]",
+      "tag": {
+        "id": "another_furniture:shelf",
+        "Items": []
+      }
+    },
+    {
+      "char": "Y",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "Z",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "0",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "1",
+      "block": "create:nixie_tube[waterlogged=false,double_face=ceiling,facing=south]",
+      "tag": {
+        "id": "create:nixie_tube"
+      }
+    },
+    {
+      "char": "2",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=south]"
+    }
+  ]
+}

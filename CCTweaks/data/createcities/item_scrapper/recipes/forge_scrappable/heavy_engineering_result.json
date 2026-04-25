@@ -1,0 +1,17 @@
+{
+  "immersiveengineering:heavy_engineering": [
+    {
+      "roundingType": "STANDARD",
+      "requiredHits": 1.0,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "autoGenerateFromRecipe": true,
+        "recipeId": "immersiveengineering:crafting/heavy_engineering",
+        "returnAmount": {
+          "min": 0.0,
+          "max": 25.0
+        }
+      }
+    }
+  ]
+}

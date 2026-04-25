@@ -1,0 +1,73 @@
+{
+  "name": "multi_terraceplaza_25_floor2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "create:vertical_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "d",
+      "block": "create:polished_cut_limestone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "create:limestone_pillar[axis=y]"
+    },
+    {
+      "char": "f",
+      "block": "biomesoplenty:fir_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "g",
+      "block": "biomesoplenty:fir_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "biomesoplenty:fir_planks"
+    },
+    {
+      "char": "i",
+      "block": "biomesoplenty:fir_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "j",
+      "block": "biomesoplenty:fir_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "buildersdelight:dark_oak_planks_3"
+    },
+    {
+      "char": "l",
+      "block": "refueled:post[post_type=middle,facing=south]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "n",
+      "block": "buildersdelight:dark_oak_glass_6[facing=north]"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:smooth_quartz_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:smooth_quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "q",
+      "block": "create:layered_limestone"
+    }
+  ]
+}

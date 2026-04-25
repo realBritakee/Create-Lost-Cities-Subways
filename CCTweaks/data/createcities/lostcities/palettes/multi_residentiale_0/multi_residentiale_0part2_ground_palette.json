@@ -1,0 +1,33 @@
+{
+  "name": "multi_residentiale_0part2_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:dark_oak_window_pane[waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:red_carpet"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:lantern[waterlogged=false,hanging=false]"
+    },
+    {
+      "char": "d",
+      "block": "quark:paper_wall_big[waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "create:framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "quark:paper_wall[waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:white_carpet"
+    }
+  ]
+}

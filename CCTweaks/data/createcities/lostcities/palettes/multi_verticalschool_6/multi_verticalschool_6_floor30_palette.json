@@ -1,0 +1,119 @@
+{
+  "name": "multi_verticalschool_6_floor30_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:smooth_gneiss"
+    },
+    {
+      "char": "c",
+      "block": "biomesoplenty:smooth_white_sandstone"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:oak_planks"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:magma_block"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:basalt[axis=x]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:ancient_debris"
+    },
+    {
+      "char": "i",
+      "block": "quark:charcoal_block"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:sculk"
+    },
+    {
+      "char": "k",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=north]",
+      "loot": "createcities:multi_verticalschool_6/floor30/medical_storage"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:warped_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "m",
+      "block": "embellishcraft:basalt_button[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:warped_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "o",
+      "block": "embellishcraft:basalt_pressure_plate[powered=false]"
+    },
+    {
+      "char": "p",
+      "block": "embellishcraft:basalt_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:sculk_catalyst[bloom=false]"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:warped_button[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "s",
+      "block": "minecraft:warped_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "t",
+      "block": "embellishcraft:basalt_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "u",
+      "block": "moa_decor_art:camaradecine[facing=east]"
+    },
+    {
+      "char": "w",
+      "block": "apocalypsenow:medical_storage[waterlogged=false,facing=north]",
+      "loot": "createcities:multi_verticalschool_6/floor30/medical_storage"
+    },
+    {
+      "char": "x",
+      "block": "minecraft:calibrated_sculk_sensor[waterlogged=false,power=0,facing=north,sculk_sensor_phase=inactive]"
+    },
+    {
+      "char": "y",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=west,orientation=1]"
+    },
+    {
+      "char": "A",
+      "block": "minecraft:hopper[enabled=true,facing=west]"
+    },
+    {
+      "char": "B",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=east]"
+    },
+    {
+      "char": "C",
+      "block": "createdeco:andesite_mesh_fence[waterlogged=false,up=false]"
+    },
+    {
+      "char": "D",
+      "block": "buildersdelight:industrial_flat_6[waterlogged=false,facing=east,face=wall]"
+    }
+  ]
+}

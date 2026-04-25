@@ -1,0 +1,206 @@
+{
+  "name": "multi_hospital_4_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "c",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:illuminant_block_on[on=false]"
+        },
+        {
+          "random": 42,
+          "block": "simplylight:illuminant_block_on[on=true]"
+        }
+      ]
+    },
+    {
+      "char": "d",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:polished_andesite_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "v_slab_compat:create/polished_cut_tuff_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "k",
+      "block": "create:polished_cut_limestone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "l",
+      "block": "embellishcraft:gneiss_button[powered=false,facing=west,face=wall]"
+    },
+    {
+      "char": "m",
+      "block": "quark:charcoal_block"
+    },
+    {
+      "char": "n",
+      "block": "embellishcraft:gneiss_button[powered=false,facing=east,face=wall]"
+    },
+    {
+      "char": "o",
+      "block": "refueled:corner_side_separated[color=white,facing=north]"
+    },
+    {
+      "char": "p",
+      "block": "justoutdoorstuffs:patio_modern_planter_black[facing=west]"
+    },
+    {
+      "char": "q",
+      "block": "refueled:corner_side_separated[color=white,facing=east]"
+    },
+    {
+      "char": "r",
+      "block": "refueled:corner_waffle[color=white,facing=north]"
+    },
+    {
+      "char": "s",
+      "block": "refueled:edge_waffle[color=white,facing=east]"
+    },
+    {
+      "char": "t",
+      "block": "refueled:corner_waffle[color=white,facing=east]"
+    },
+    {
+      "char": "u",
+      "block": "refueled:edge_waffle[color=white,facing=north]"
+    },
+    {
+      "char": "w",
+      "block": "refueled:center_waffle[color=white,facing=south]"
+    },
+    {
+      "char": "x",
+      "block": "refueled:edge_waffle[color=white,facing=south]"
+    },
+    {
+      "char": "y",
+      "block": "refueled:corner_waffle[color=white,facing=west]"
+    },
+    {
+      "char": "A",
+      "block": "refueled:edge_waffle[color=white,facing=west]"
+    },
+    {
+      "char": "B",
+      "block": "refueled:corner_waffle[color=white,facing=south]"
+    },
+    {
+      "char": "C",
+      "block": "refurbished_furniture:oak_hedge[waterlogged=false]"
+    },
+    {
+      "char": "D",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "E",
+      "block": "minecraft:oak_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "F",
+      "block": "v_slab_compat:createdeco/corner_pearl_brick_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "I",
+      "block": "createdeco:industrial_iron_catwalk_railing[waterlogged=false,west=false,east=false,south=true,north=false]"
+    },
+    {
+      "char": "J",
+      "block": "quark:polished_andesite_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "K",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "L",
+      "block": "minecraft:smooth_quartz_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "M",
+      "block": "quark:black_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "N",
+      "block": "minecraft:smooth_quartz_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "O",
+      "block": "buildersdelight:mangrove_chair_1[facing=south]"
+    },
+    {
+      "char": "P",
+      "block": "minecraft:smooth_quartz_stairs[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "Q",
+      "block": "quark:oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "R",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=north]"
+    },
+    {
+      "char": "S",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=west]"
+    },
+    {
+      "char": "T",
+      "block": "buildersdelight:industrial_flat_8[waterlogged=false,facing=south,face=ceiling]"
+    },
+    {
+      "char": "U",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=east]"
+    },
+    {
+      "char": "V",
+      "block": "quark:oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "W",
+      "block": "buildersdelight:industrial_flat_7[waterlogged=false,facing=north,face=wall,lit=false]"
+    },
+    {
+      "char": "X",
+      "block": "buildersdelight:industrial_flat_3[waterlogged=false,facing=north,face=wall]"
+    },
+    {
+      "char": "Y",
+      "block": "cfm:oak_hedge[waterlogged=false]"
+    },
+    {
+      "char": "Z",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    }
+  ]
+}

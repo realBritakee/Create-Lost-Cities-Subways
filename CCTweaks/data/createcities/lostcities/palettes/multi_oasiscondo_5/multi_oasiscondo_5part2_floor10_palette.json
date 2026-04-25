@@ -1,0 +1,9 @@
+{
+  "name": "multi_oasiscondo_5part2_floor10_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:smooth_marble_wall[waterlogged=false,up=true]"
+    }
+  ]
+}

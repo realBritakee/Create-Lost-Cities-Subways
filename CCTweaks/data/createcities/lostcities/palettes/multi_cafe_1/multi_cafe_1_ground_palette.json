@@ -1,0 +1,129 @@
+{
+  "name": "multi_cafe_1_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:stripped_dark_oak_log[axis=y]"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:polished_paving"
+    },
+    {
+      "char": "e",
+      "block": "create:small_limestone_brick_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "create:small_limestone_bricks"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:fern"
+    },
+    {
+      "char": "h",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "i",
+      "block": "quark:polished_limestone"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:allium"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:azure_bluet"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:stripped_dark_oak_log[axis=z]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:lilac[half=lower]"
+    },
+    {
+      "char": "n",
+      "block": "refurbished_furniture:black_sofa[facing=west,shape=default]"
+    },
+    {
+      "char": "o",
+      "block": "embellishcraft:dark_oak_terrace_table[waterlogged=false]"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:peony[half=lower]"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:oxeye_daisy"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:cornflower"
+    },
+    {
+      "char": "s",
+      "block": "minecraft:lily_of_the_valley"
+    },
+    {
+      "char": "t",
+      "block": "minecraft:stripped_dark_oak_log[axis=x]"
+    },
+    {
+      "char": "u",
+      "block": "minecraft:dark_oak_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "w",
+      "block": "quark:paper_lantern"
+    },
+    {
+      "char": "x",
+      "block": "another_furniture:spruce_bench[waterlogged=false,back=true,horizontal_2=single,facing=south,horizontal_1=single]"
+    },
+    {
+      "char": "y",
+      "block": "minecraft:lilac[half=upper]"
+    },
+    {
+      "char": "A",
+      "block": "embellishcraft:spruce_table[waterlogged=false,table_north=true,table_west=true,has_foot=true,table_south=false,table_east=false]"
+    },
+    {
+      "char": "B",
+      "block": "embellishcraft:spruce_table[waterlogged=false,table_north=false,table_west=false,has_foot=false,table_south=false,table_east=false]"
+    },
+    {
+      "char": "C",
+      "block": "embellishcraft:spruce_table[waterlogged=false,table_north=false,table_west=false,has_foot=true,table_south=true,table_east=true]"
+    },
+    {
+      "char": "D",
+      "block": "minecraft:peony[half=upper]"
+    },
+    {
+      "char": "E",
+      "block": "another_furniture:spruce_bench[waterlogged=false,back=true,horizontal_2=single,facing=north,horizontal_1=single]"
+    },
+    {
+      "char": "F",
+      "block": "displaydelight:hot_cocoa[facing=east]"
+    },
+    {
+      "char": "I",
+      "block": "refurbished_furniture:plate"
+    }
+  ]
+}

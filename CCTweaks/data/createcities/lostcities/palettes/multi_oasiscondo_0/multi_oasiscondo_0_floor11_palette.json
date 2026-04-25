@@ -1,0 +1,85 @@
+{
+  "name": "multi_oasiscondo_0_floor11_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "v_slab_compat:create/polished_cut_limestone_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "create:polished_cut_limestone"
+    },
+    {
+      "char": "c",
+      "block": "create:tuff_pillar[axis=y]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:black_wool"
+    },
+    {
+      "char": "e",
+      "block": "v_slab_compat:create/polished_cut_limestone_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:smooth_quartz_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:smooth_quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "redeco:white_cushion[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:smooth_quartz_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "l",
+      "block": "redeco:spruce_coffee_table[waterlogged=false]"
+    },
+    {
+      "char": "m",
+      "block": "redeco:white_cushion[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "n",
+      "block": "redeco:gray_cushion[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "o",
+      "block": "create:andesite_bars[waterlogged=false]"
+    },
+    {
+      "char": "p",
+      "block": "cfm:stripped_oak_blinds[open=true,facing=south,extension=false]"
+    },
+    {
+      "char": "q",
+      "block": "cfm:stripped_oak_blinds[open=true,facing=west,extension=false]"
+    },
+    {
+      "char": "r",
+      "block": "cfm:stripped_oak_blinds[open=true,facing=east,extension=false]"
+    },
+    {
+      "char": "s",
+      "block": "cfm:stripped_oak_blinds[open=true,facing=north,extension=false]"
+    },
+    {
+      "char": "t",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    }
+  ]
+}

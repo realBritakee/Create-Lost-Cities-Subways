@@ -1,0 +1,89 @@
+{
+  "name": "multi_thering_1_base2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "b",
+      "block": "create:deepslate_pillar[axis=y]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:gray_wool"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:dark_oak_planks"
+    },
+    {
+      "char": "g",
+      "block": "buildersdelight:dark_oak_planks_1"
+    },
+    {
+      "char": "h",
+      "block": "create:polished_cut_calcite"
+    },
+    {
+      "char": "i",
+      "block": "redeco:polished_dark_oak_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "j",
+      "block": "redeco:polished_dark_oak_planks"
+    },
+    {
+      "char": "k",
+      "block": "v_slab_compat:redeco/polished_dark_oak_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "l",
+      "block": "refurbished_furniture:dark_oak_chair[facing=west,tucked=false]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:dark_oak_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=west]"
+    },
+    {
+      "char": "n",
+      "block": "interiors:brown_floor_chair[waterlogged=false,armrests=both,facing=east,cropped_back=false]"
+    },
+    {
+      "char": "o",
+      "block": "create:framed_glass"
+    },
+    {
+      "char": "p",
+      "block": "apocalypsenow:glass_door[half=lower,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "q",
+      "block": "apocalypsenow:glass_door[half=lower,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "r",
+      "block": "create:calcite_pillar[axis=y]"
+    },
+    {
+      "char": "s",
+      "block": "moa_decor_art:microfono[facing=south]"
+    },
+    {
+      "char": "t",
+      "block": "apocalypsenow:glass_door[half=upper,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "u",
+      "block": "apocalypsenow:glass_door[half=upper,powered=false,open=false,hinge=right,facing=north]"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "name": "multi_verticalschool_10_floor23_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:smooth_red_sandstone"
+    },
+    {
+      "char": "b",
+      "block": "quark:spruce_bookshelf"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:spruce_planks"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:spruce_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "f",
+      "block": "embellishcraft:polished_gneiss"
+    },
+    {
+      "char": "g",
+      "block": "vinery:dirt_path_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:flowering_azalea_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:smooth_red_sandstone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "quark:jungle_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "k",
+      "block": "refurbished_furniture:jungle_lattice_fence_gate[in_wall=false,powered=false,open=false,facing=north]"
+    },
+    {
+      "char": "l",
+      "block": "refurbished_furniture:jungle_lattice_fence[waterlogged=false]"
+    },
+    {
+      "char": "m",
+      "block": "refurbished_furniture:jungle_lattice_fence_gate[in_wall=false,powered=false,open=false,facing=east]"
+    },
+    {
+      "char": "n",
+      "block": "quark:jungle_hedge[waterlogged=false,extend=true]"
+    }
+  ]
+}

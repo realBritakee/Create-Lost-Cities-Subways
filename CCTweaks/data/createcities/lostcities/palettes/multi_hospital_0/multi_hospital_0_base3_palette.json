@@ -1,0 +1,81 @@
+{
+  "name": "multi_hospital_0_base3_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:quartz_pillar[axis=y]"
+    },
+    {
+      "char": "d",
+      "block": "createdeco:iron_catwalk_stairs[waterlogged=false,railing_left=false,railing_right=false,facing=north]"
+    },
+    {
+      "char": "e",
+      "block": "createdeco:iron_catwalk_stairs[waterlogged=false,railing_left=true,railing_right=false,facing=north]"
+    },
+    {
+      "char": "f",
+      "block": "create:framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "create:framed_glass"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:bubble_column[drag=true]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:water[level=0]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:warped_wart_block"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:nether_wart_block"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:bubble_column[drag=false]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:chiseled_quartz_block"
+    },
+    {
+      "char": "n",
+      "block": "securitycraft:alarm[waterlogged=false,facing=south,lit=false]"
+    },
+    {
+      "char": "o",
+      "block": "createdeco:iron_catwalk[waterlogged=false,bottom=false]"
+    },
+    {
+      "char": "p",
+      "block": "createdeco:iron_catwalk_railing[waterlogged=false,west=false,east=true,south=false,north=false]"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:shroomlight"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:magma_block"
+    },
+    {
+      "char": "s",
+      "block": "securitycraft:alarm[waterlogged=false,facing=east,lit=false]"
+    }
+  ]
+}

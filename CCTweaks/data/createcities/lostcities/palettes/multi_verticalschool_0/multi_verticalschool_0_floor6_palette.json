@@ -1,0 +1,45 @@
+{
+  "name": "multi_verticalschool_0_floor6_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:smooth_red_sandstone"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:polished_basalt"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:quartz_pillar[axis=y]"
+    },
+    {
+      "char": "d",
+      "block": "quark:jungle_hedge[waterlogged=false,extend=true]"
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:polished_basalt_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:iron_trapdoor[waterlogged=false,half=top,powered=false,open=false,facing=east]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:iron_trapdoor[waterlogged=false,half=top,powered=false,open=false,facing=west]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:white_stained_glass"
+    },
+    {
+      "char": "i",
+      "block": "createdeco:iron_window"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:smooth_red_sandstone_slab[type=bottom,waterlogged=false]"
+    }
+  ]
+}

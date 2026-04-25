@@ -1,0 +1,69 @@
+{
+  "name": "multi_policeapartment_1_floor1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "buildersdelight:industrial_flat_8[waterlogged=false,facing=north,face=wall]"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:smooth_marble_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "d",
+      "block": "buildersdelight:industrial_8"
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:polished_slate"
+    },
+    {
+      "char": "f",
+      "block": "embellishcraft:smooth_slate"
+    },
+    {
+      "char": "g",
+      "block": "embellishcraft:polished_marble_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "h",
+      "block": "buildersdelight:industrial_flat_8[waterlogged=false,facing=east,face=wall]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "char": "j",
+      "block": "buildersdelight:industrial_flat_8[waterlogged=false,facing=south,face=wall]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:iron_trapdoor[waterlogged=false,half=bottom,powered=false,open=false,facing=east]"
+    },
+    {
+      "char": "m",
+      "block": "quark:black_framed_glass"
+    },
+    {
+      "char": "n",
+      "block": "embellishcraft:smooth_marble_wall[waterlogged=false,up=false]"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "p",
+      "block": "embellishcraft:air_duct"
+    }
+  ]
+}

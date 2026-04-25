@@ -1,0 +1,11 @@
+{
+  "type": "nameless_trinkets:puffer_fish_liver_loot",
+  "conditions": [
+    
+    {
+      "condition": "random_chance",
+      "chance": 0.00
+    }
+  ],
+  "item": "nameless_trinkets:puffer_fish_liver"
+}

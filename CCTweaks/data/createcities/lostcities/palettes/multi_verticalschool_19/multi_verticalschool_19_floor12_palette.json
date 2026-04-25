@@ -1,0 +1,17 @@
+{
+  "name": "multi_verticalschool_19_floor12_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "quark:jungle_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:white_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "quark:jungle_hedge[waterlogged=false,extend=true]"
+    }
+  ]
+}

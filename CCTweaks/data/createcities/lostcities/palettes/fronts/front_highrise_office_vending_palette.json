@@ -1,0 +1,23 @@
+{
+  "name": "front_highrise_office_vending_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "b",
+      "block": "apocalypsenow:trash_bin"
+    },
+    {
+      "char": "c",
+      "block": "apocalypsenow:porpsi_vending_machine[waterlogged=false,facing=east]",
+      "loot": "createcities:front_highrise_office/vending/porpsi_vending_machine"
+    },
+    {
+      "char": "d",
+      "block": "apocalypsenow:coke_vending_machine[waterlogged=false,facing=east]",
+      "loot": "createcities:front_highrise_office/vending/coke_vending_machine"
+    }
+  ]
+}

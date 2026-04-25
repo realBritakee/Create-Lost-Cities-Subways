@@ -1,0 +1,17 @@
+{
+  "name": "multi_courtyardofficetower_1_floor22_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "b",
+      "block": "quark:black_framed_glass"
+    },
+    {
+      "char": "c",
+      "block": "quark:gray_framed_glass"
+    }
+  ]
+}

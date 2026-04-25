@@ -1,0 +1,9 @@
+{
+  "name": "multi_verticalschool_8part2_floor15_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:steel_wall_ladder[waterlogged=false,facing=north]"
+    }
+  ]
+}

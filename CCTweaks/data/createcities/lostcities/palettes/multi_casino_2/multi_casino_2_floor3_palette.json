@@ -1,0 +1,511 @@
+{
+  "name": "multi_casino_2_floor3_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "immersiveengineering:sheetmetal_constantan"
+    },
+    {
+      "char": "b",
+      "block": "immersiveengineering:sheetmetal_copper"
+    },
+    {
+      "char": "c",
+      "block": "immersiveengineering:concrete_pillar"
+    },
+    {
+      "char": "d",
+      "block": "create:cut_limestone"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "f",
+      "block": "buildersdelight:industrial_2[state=off]"
+    },
+    {
+      "char": "g",
+      "block": "immersiveengineering:diesel_generator[facing=west,mirrored=false,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:diesel_generator_dummy",
+        "posInMB": {
+          "Y": 0,
+          "Z": 0,
+          "X": 2
+        }
+      }
+    },
+    {
+      "char": "h",
+      "block": "immersiveengineering:diesel_generator[facing=west,mirrored=false,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:diesel_generator_dummy",
+        "posInMB": {
+          "Y": 0,
+          "Z": 1,
+          "X": 2
+        }
+      }
+    },
+    {
+      "char": "i",
+      "block": "immersiveengineering:diesel_generator[facing=west,mirrored=false,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:diesel_generator_dummy",
+        "posInMB": {
+          "Y": 0,
+          "Z": 2,
+          "X": 2
+        }
+      }
+    },
+    {
+      "char": "j",
+      "block": "immersiveengineering:diesel_generator[facing=west,mirrored=false,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:diesel_generator_dummy",
+        "posInMB": {
+          "Y": 0,
+          "Z": 3,
+          "X": 2
+        }
+      }
+    },
+    {
+      "char": "k",
+      "block": "immersiveengineering:diesel_generator[facing=west,mirrored=false,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:diesel_generator_dummy",
+        "posInMB": {
+          "Y": 0,
+          "Z": 4,
+          "X": 2
+        }
+      }
+    },
+    {
+      "char": "l",
+      "block": "immersiveengineering:diesel_generator[facing=west,mirrored=false,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:diesel_generator_dummy",
+        "posInMB": {
+          "Y": 0,
+          "Z": 0,
+          "X": 1
+        }
+      }
+    },
+    {
+      "char": "m",
+      "block": "immersiveengineering:diesel_generator[facing=west,mirrored=false,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:diesel_generator_dummy",
+        "posInMB": {
+          "Y": 0,
+          "Z": 1,
+          "X": 1
+        }
+      }
+    },
+    {
+      "char": "n",
+      "block": "immersiveengineering:diesel_generator[facing=west,mirrored=false,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:diesel_generator_dummy",
+        "posInMB": {
+          "Y": 0,
+          "Z": 2,
+          "X": 1
+        }
+      }
+    },
+    {
+      "char": "o",
+      "block": "immersiveengineering:diesel_generator[facing=west,mirrored=false,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:diesel_generator_dummy",
+        "posInMB": {
+          "Y": 0,
+          "Z": 3,
+          "X": 1
+        }
+      }
+    },
+    {
+      "char": "p",
+      "block": "immersiveengineering:diesel_generator[facing=west,mirrored=false,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:diesel_generator_dummy",
+        "posInMB": {
+          "Y": 0,
+          "Z": 4,
+          "X": 1
+        }
+      }
+    },
+    {
+      "char": "q",
+      "block": "immersiveengineering:diesel_generator[facing=west,mirrored=false,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:diesel_generator_dummy",
+        "posInMB": {
+          "Y": 0,
+          "Z": 0,
+          "X": 0
+        }
+      }
+    },
+    {
+      "char": "r",
+      "block": "immersiveengineering:diesel_generator[facing=west,mirrored=false,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:diesel_generator_dummy",
+        "posInMB": {
+          "Y": 0,
+          "Z": 1,
+          "X": 0
+        }
+      }
+    },
+    {
+      "char": "s",
+      "block": "immersiveengineering:diesel_generator[facing=west,mirrored=false,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:diesel_generator_dummy",
+        "posInMB": {
+          "Y": 0,
+          "Z": 2,
+          "X": 0
+        }
+      }
+    },
+    {
+      "char": "t",
+      "block": "immersiveengineering:diesel_generator[facing=west,mirrored=false,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:diesel_generator_dummy",
+        "posInMB": {
+          "Y": 0,
+          "Z": 3,
+          "X": 0
+        }
+      }
+    },
+    {
+      "char": "u",
+      "block": "immersiveengineering:diesel_generator[facing=west,mirrored=false,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:diesel_generator_dummy",
+        "posInMB": {
+          "Y": 0,
+          "Z": 4,
+          "X": 0
+        }
+      }
+    },
+    {
+      "char": "w",
+      "block": "minecraft:stone_button[powered=false,facing=north,face=wall]"
+    },
+    {
+      "char": "x",
+      "block": "immersiveengineering:thermoelectric_generator"
+    },
+    {
+      "char": "y",
+      "block": "immersiveengineering:diesel_generator[facing=west,mirrored=false,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:diesel_generator_dummy",
+        "posInMB": {
+          "Y": 1,
+          "Z": 0,
+          "X": 2
+        }
+      }
+    },
+    {
+      "char": "A",
+      "block": "immersiveengineering:diesel_generator[facing=west,mirrored=false,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:diesel_generator_dummy",
+        "posInMB": {
+          "Y": 1,
+          "Z": 1,
+          "X": 2
+        }
+      }
+    },
+    {
+      "char": "B",
+      "block": "immersiveengineering:diesel_generator[facing=west,mirrored=false,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:diesel_generator_dummy",
+        "posInMB": {
+          "Y": 1,
+          "Z": 2,
+          "X": 2
+        }
+      }
+    },
+    {
+      "char": "C",
+      "block": "immersiveengineering:diesel_generator[facing=west,mirrored=false,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:diesel_generator_dummy",
+        "posInMB": {
+          "Y": 1,
+          "Z": 3,
+          "X": 2
+        }
+      }
+    },
+    {
+      "char": "D",
+      "block": "immersiveengineering:diesel_generator[facing=west,mirrored=false,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:diesel_generator_dummy",
+        "posInMB": {
+          "Y": 1,
+          "Z": 4,
+          "X": 2
+        }
+      }
+    },
+    {
+      "char": "E",
+      "block": "immersiveengineering:diesel_generator[facing=west,mirrored=false,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:diesel_generator_dummy",
+        "posInMB": {
+          "Y": 1,
+          "Z": 0,
+          "X": 1
+        }
+      }
+    },
+    {
+      "char": "F",
+      "block": "immersiveengineering:diesel_generator[facing=west,mirrored=false,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:diesel_generator_dummy",
+        "posInMB": {
+          "Y": 1,
+          "Z": 1,
+          "X": 1
+        }
+      }
+    },
+    {
+      "char": "I",
+      "block": "immersiveengineering:diesel_generator[facing=west,mirrored=false,multiblockslave=false]",
+      "tag": {
+        "id": "immersiveengineering:diesel_generator_master"
+      }
+    },
+    {
+      "char": "J",
+      "block": "immersiveengineering:diesel_generator[facing=west,mirrored=false,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:diesel_generator_dummy",
+        "posInMB": {
+          "Y": 1,
+          "Z": 3,
+          "X": 1
+        }
+      }
+    },
+    {
+      "char": "K",
+      "block": "immersiveengineering:diesel_generator[facing=west,mirrored=false,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:diesel_generator_dummy",
+        "posInMB": {
+          "Y": 1,
+          "Z": 4,
+          "X": 1
+        }
+      }
+    },
+    {
+      "char": "L",
+      "block": "immersiveengineering:diesel_generator[facing=west,mirrored=false,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:diesel_generator_dummy",
+        "posInMB": {
+          "Y": 1,
+          "Z": 0,
+          "X": 0
+        }
+      }
+    },
+    {
+      "char": "M",
+      "block": "immersiveengineering:diesel_generator[facing=west,mirrored=false,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:diesel_generator_dummy",
+        "posInMB": {
+          "Y": 1,
+          "Z": 1,
+          "X": 0
+        }
+      }
+    },
+    {
+      "char": "N",
+      "block": "immersiveengineering:diesel_generator[facing=west,mirrored=false,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:diesel_generator_dummy",
+        "posInMB": {
+          "Y": 1,
+          "Z": 2,
+          "X": 0
+        }
+      }
+    },
+    {
+      "char": "O",
+      "block": "immersiveengineering:diesel_generator[facing=west,mirrored=false,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:diesel_generator_dummy",
+        "posInMB": {
+          "Y": 1,
+          "Z": 3,
+          "X": 0
+        }
+      }
+    },
+    {
+      "char": "P",
+      "block": "immersiveengineering:diesel_generator[facing=west,mirrored=false,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:diesel_generator_dummy",
+        "posInMB": {
+          "Y": 1,
+          "Z": 4,
+          "X": 0
+        }
+      }
+    },
+    {
+      "char": "Q",
+      "block": "immersiveengineering:diesel_generator[facing=west,mirrored=false,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:diesel_generator_dummy",
+        "posInMB": {
+          "Y": 2,
+          "Z": 0,
+          "X": 2
+        }
+      }
+    },
+    {
+      "char": "R",
+      "block": "immersiveengineering:diesel_generator[facing=west,mirrored=false,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:diesel_generator_dummy",
+        "posInMB": {
+          "Y": 2,
+          "Z": 2,
+          "X": 2
+        }
+      }
+    },
+    {
+      "char": "S",
+      "block": "immersiveengineering:diesel_generator[facing=west,mirrored=false,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:diesel_generator_dummy",
+        "posInMB": {
+          "Y": 2,
+          "Z": 0,
+          "X": 1
+        }
+      }
+    },
+    {
+      "char": "T",
+      "block": "immersiveengineering:diesel_generator[facing=west,mirrored=false,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:diesel_generator_dummy",
+        "posInMB": {
+          "Y": 2,
+          "Z": 1,
+          "X": 1
+        }
+      }
+    },
+    {
+      "char": "U",
+      "block": "immersiveengineering:diesel_generator[facing=west,mirrored=false,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:diesel_generator_dummy",
+        "posInMB": {
+          "Y": 2,
+          "Z": 2,
+          "X": 1
+        }
+      }
+    },
+    {
+      "char": "V",
+      "block": "immersiveengineering:diesel_generator[facing=west,mirrored=false,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:diesel_generator_dummy",
+        "posInMB": {
+          "Y": 2,
+          "Z": 3,
+          "X": 1
+        }
+      }
+    },
+    {
+      "char": "W",
+      "block": "immersiveengineering:diesel_generator[facing=west,mirrored=false,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:diesel_generator_dummy",
+        "posInMB": {
+          "Y": 2,
+          "Z": 0,
+          "X": 0
+        }
+      }
+    },
+    {
+      "char": "X",
+      "block": "immersiveengineering:diesel_generator[facing=west,mirrored=false,multiblockslave=true]",
+      "tag": {
+        "id": "immersiveengineering:diesel_generator_dummy",
+        "posInMB": {
+          "Y": 2,
+          "Z": 2,
+          "X": 0
+        }
+      }
+    },
+    {
+      "char": "Y",
+      "block": "buildersdelight:industrial_flat_3[waterlogged=false,facing=north,face=wall]"
+    },
+    {
+      "char": "Z",
+      "block": "create:display_link[powered=false,facing=down]",
+      "tag": {
+        "id": "create:display_link"
+      }
+    },
+    {
+      "char": "0",
+      "block": "create:andesite_bars[waterlogged=false]"
+    },
+    {
+      "char": "1",
+      "block": "embellishcraft:air_duct"
+    },
+    {
+      "char": "2",
+      "block": "embellishcraft:grid_air_duct[facing=down]"
+    }
+  ]
+}

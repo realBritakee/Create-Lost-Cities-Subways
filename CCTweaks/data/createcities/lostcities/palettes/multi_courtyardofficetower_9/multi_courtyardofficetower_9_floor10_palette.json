@@ -1,0 +1,89 @@
+{
+  "name": "multi_courtyardofficetower_9_floor10_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "buildersdelight:spruce_planks_6"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:dirt_path"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:gray_stained_glass"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:black_stained_glass"
+    },
+    {
+      "char": "g",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:mud"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:gray_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "quark:spruce_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:spruce_fence[waterlogged=false]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:black_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "m",
+      "block": "cfm:spruce_park_bench[type=left,facing=east]"
+    },
+    {
+      "char": "n",
+      "block": "refurbished_furniture:spruce_lattice_fence_gate[in_wall=false,powered=false,open=false,facing=east]"
+    },
+    {
+      "char": "o",
+      "block": "cfm:spruce_park_bench[type=middle,facing=east]"
+    },
+    {
+      "char": "p",
+      "block": "cfm:spruce_park_bench[type=right,facing=east]"
+    },
+    {
+      "char": "q",
+      "block": "quark:hollow_spruce_log[waterlogged=false,axis=y]"
+    },
+    {
+      "char": "r",
+      "block": "cfm:spruce_park_bench[type=right,facing=west]"
+    },
+    {
+      "char": "s",
+      "block": "cfm:spruce_park_bench[type=middle,facing=west]"
+    },
+    {
+      "char": "t",
+      "block": "quark:spruce_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "u",
+      "block": "minecraft:spruce_leaves[waterlogged=false,persistent=true]"
+    }
+  ]
+}

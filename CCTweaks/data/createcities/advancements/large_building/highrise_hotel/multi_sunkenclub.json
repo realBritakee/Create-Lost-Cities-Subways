@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "createcities:advancement_highrise_hotel"
+    },
+    "title": {
+      "translate": "createcities.advancement.title.multi_sunkenclub"
+    },
+    "description": {
+      "translate": "createcities.advancement.description.multi_sunkenclub"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "multi_sunkenclub": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "createcities:large_building/highrise_hotel"
+}

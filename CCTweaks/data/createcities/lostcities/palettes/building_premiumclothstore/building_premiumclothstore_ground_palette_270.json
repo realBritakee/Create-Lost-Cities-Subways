@@ -1,0 +1,291 @@
+{
+  "name": "building_premiumclothstore_ground_palette_270",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "b",
+      "block": "create:limestone_pillar[axis=y]"
+    },
+    {
+      "char": "c",
+      "block": "v_slab_compat:create/cut_calcite_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "v_slab_compat:create/cut_calcite_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "redeco:polished_dark_oak_planks"
+    },
+    {
+      "char": "f",
+      "block": "moa_decor_bath:batablanca[facing=north]"
+    },
+    {
+      "char": "g",
+      "block": "moa_decor_bath:batagrisclara[facing=north]"
+    },
+    {
+      "char": "h",
+      "block": "moa_decor_bath:esp_c[facing=south]"
+    },
+    {
+      "char": "i",
+      "block": "embellishcraft:dark_oak_plain_door[half=upper,powered=false,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "j",
+      "block": "moa_decor_bath:toallasnegras[facing=east]"
+    },
+    {
+      "char": "k",
+      "block": "moa_decor_bath:toallasazules[facing=west]"
+    },
+    {
+      "char": "l",
+      "block": "moa_decor_bath:batagris[facing=north]"
+    },
+    {
+      "char": "m",
+      "block": "moa_decor_bath:batacafe[facing=north]"
+    },
+    {
+      "char": "n",
+      "block": "moa_decor_bath:toallasmoradas[facing=south]"
+    },
+    {
+      "char": "o",
+      "block": "moa_decor_bath:toallasblancas[facing=south]"
+    },
+    {
+      "char": "p",
+      "block": "moa_decor_bath:toallasmoradas[facing=west]"
+    },
+    {
+      "char": "q",
+      "block": "create:cut_calcite"
+    },
+    {
+      "char": "r",
+      "block": "moa_decor_bath:toallasblancas[facing=east]"
+    },
+    {
+      "char": "s",
+      "block": "v_slab_compat:create/cut_calcite_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "t",
+      "block": "moa_decor_bath:esp_cizq[facing=west]"
+    },
+    {
+      "char": "u",
+      "block": "moa_decor_bath:esp_cder[facing=west]"
+    },
+    {
+      "char": "w",
+      "block": "moa_decor_art:esculturaeldavid[facing=south]"
+    },
+    {
+      "char": "x",
+      "block": "create:brass_door[half=upper,powered=false,visible=true,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "y",
+      "block": "create:brass_door[half=upper,powered=false,visible=true,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "A",
+      "block": "zombie_extreme:cash_register[facing=south]"
+    },
+    {
+      "char": "B",
+      "block": "createdeco:iron_window_pane[waterlogged=false]"
+    },
+    {
+      "char": "C",
+      "block": "createdeco:brass_window"
+    },
+    {
+      "char": "D",
+      "block": "embellishcraft:polished_gneiss"
+    },
+    {
+      "char": "E",
+      "block": "embellishcraft:gneiss_paving_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "F",
+      "block": "embellishcraft:gneiss_paving"
+    },
+    {
+      "char": "I",
+      "block": "moa_decor_bath:barradebanohorizontal[facing=north]"
+    },
+    {
+      "char": "J",
+      "block": "immersiveengineering:concrete_quarter"
+    },
+    {
+      "char": "K",
+      "block": "quark:dark_oak_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "L",
+      "block": "moa_decor_bath:batablanca[facing=west]"
+    },
+    {
+      "char": "M",
+      "block": "moa_decor_bath:batamorada[facing=east]"
+    },
+    {
+      "char": "N",
+      "block": "moa_decor_bath:batanegra[facing=west]"
+    },
+    {
+      "char": "O",
+      "block": "moa_decor_bath:bataazul[facing=west]"
+    },
+    {
+      "char": "P",
+      "block": "moa_decor_bath:batanegra[facing=east]"
+    },
+    {
+      "char": "Q",
+      "block": "moa_decor_bath:batablanca[facing=east]"
+    },
+    {
+      "char": "R",
+      "block": "moa_decor_bath:batamorada[facing=west]"
+    },
+    {
+      "char": "S",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=west,vertical=single]"
+    },
+    {
+      "char": "T",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=right,facing=west,vertical=single]"
+    },
+    {
+      "char": "U",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=0,facing=north,x_offset=0]",
+      "tag": {
+        "id": "fastpaintings:painting",
+        "variant": "darkpaintings:sir_ramfrez_yarn_paradise"
+      }
+    },
+    {
+      "char": "V",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "W",
+      "block": "vinery:dark_oak_lattice[type=left,bottom=true,support=true,grape=none,facing=west,age=0]"
+    },
+    {
+      "char": "X",
+      "block": "vinery:dark_oak_lattice[type=right,bottom=true,support=true,grape=none,facing=west,age=0]"
+    },
+    {
+      "char": "Y",
+      "block": "moa_decor_bath:barradebanohorizontal[facing=south]"
+    },
+    {
+      "char": "Z",
+      "block": "minecraft:end_rod[facing=south]"
+    },
+    {
+      "char": "0",
+      "block": "minecraft:end_rod[facing=north]"
+    },
+    {
+      "char": "1",
+      "block": "bakery:wall_display[type=left,facing=south]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [],
+        "size": 6
+      }
+    },
+    {
+      "char": "2",
+      "block": "bakery:wall_display[type=right,facing=north]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [],
+        "size": 6
+      }
+    },
+    {
+      "char": "3",
+      "block": "bakery:wall_display[type=middle,facing=south]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [],
+        "size": 6
+      }
+    },
+    {
+      "char": "4",
+      "block": "bakery:wall_display[type=middle,facing=north]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [],
+        "size": 6
+      }
+    },
+    {
+      "char": "5",
+      "block": "bakery:wall_display[type=right,facing=south]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [],
+        "size": 6
+      }
+    },
+    {
+      "char": "6",
+      "block": "bakery:wall_display[type=left,facing=north]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [],
+        "size": 6
+      }
+    },
+    {
+      "char": "7",
+      "block": "create:polished_cut_scoria_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "8",
+      "block": "create:polished_cut_scoria_wall[waterlogged=false,up=false]"
+    },
+    {
+      "char": "9",
+      "block": "plushie_buddies:plushie_squid[facing=west]"
+    },
+    {
+      "char": "#",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "$",
+      "block": "create:cut_calcite_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "%",
+      "block": "create:brass_casing"
+    },
+    {
+      "char": "^",
+      "block": "createdeco:iron_window"
+    },
+    {
+      "char": "&",
+      "block": "minecraft:dark_oak_trapdoor[waterlogged=false,half=bottom,powered=false,open=false,facing=west]"
+    }
+  ]
+}

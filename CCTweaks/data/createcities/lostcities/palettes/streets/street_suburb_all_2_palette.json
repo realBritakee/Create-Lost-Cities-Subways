@@ -1,0 +1,49 @@
+{
+  "name": "street_suburb_all_2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:polished_paving"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "e",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "f",
+      "block": "buildersdelight:industrial_flat_8[waterlogged=false,facing=south,face=floor]"
+    },
+    {
+      "char": "g",
+      "block": "buildersdelight:industrial_flat_8[waterlogged=false,facing=east,face=floor]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:azalea"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:flowering_azalea"
+    },
+    {
+      "char": "j",
+      "block": "buildersdelight:industrial_flat_8[waterlogged=false,facing=west,face=floor]"
+    },
+    {
+      "char": "k",
+      "block": "buildersdelight:industrial_flat_8[waterlogged=false,facing=north,face=floor]"
+    }
+  ]
+}

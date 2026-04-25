@@ -1,0 +1,21 @@
+{
+  "name": "multi_thering_7_floor7_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:calcite_pillar[axis=y]"
+    },
+    {
+      "char": "b",
+      "block": "quark:polished_tuff"
+    },
+    {
+      "char": "c",
+      "block": "create:framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "create:vertical_framed_glass_pane[waterlogged=false]"
+    }
+  ]
+}

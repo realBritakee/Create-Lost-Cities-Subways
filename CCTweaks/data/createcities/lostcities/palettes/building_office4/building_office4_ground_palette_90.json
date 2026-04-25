@@ -1,0 +1,233 @@
+{
+  "name": "building_office4_ground_palette_90",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "c",
+      "block": "immersiveengineering:hempcrete"
+    },
+    {
+      "char": "d",
+      "block": "immersiveengineering:hempcrete_pillar"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:gray_wool"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:light_gray_wool"
+    },
+    {
+      "char": "g",
+      "block": "quark:spruce_ladder[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "h",
+      "block": "embellishcraft:gray_corrugated_metal_plate"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:green_terracotta"
+    },
+    {
+      "char": "j",
+      "block": "embellishcraft:brown_couch[waterlogged=false,right_end=false,facing=west,shape=straight,left_end=true]"
+    },
+    {
+      "char": "k",
+      "block": "embellishcraft:brown_couch[waterlogged=false,right_end=true,facing=west,shape=straight,left_end=false]"
+    },
+    {
+      "char": "l",
+      "block": "embellishcraft:brown_couch[waterlogged=false,right_end=true,facing=south,shape=straight,left_end=false]"
+    },
+    {
+      "char": "m",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=east]"
+    },
+    {
+      "char": "n",
+      "block": "embellishcraft:brown_couch[waterlogged=false,right_end=false,facing=north,shape=straight,left_end=true]"
+    },
+    {
+      "char": "o",
+      "block": "embellishcraft:brown_couch[waterlogged=false,right_end=false,facing=south,shape=straight,left_end=true]"
+    },
+    {
+      "char": "p",
+      "block": "embellishcraft:brown_couch[waterlogged=false,right_end=true,facing=north,shape=straight,left_end=false]"
+    },
+    {
+      "char": "q",
+      "block": "embellishcraft:black_corrugated_metal_plate_wall[waterlogged=false,up=false]"
+    },
+    {
+      "char": "r",
+      "block": "embellishcraft:black_corrugated_metal_plate_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "s",
+      "block": "cfm:green_kitchen_counter[type=default,facing=south]"
+    },
+    {
+      "char": "t",
+      "block": "minecraft:spruce_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "u",
+      "block": "quark:black_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "w",
+      "block": "buildersdelight:spruce_chair_1[facing=south]"
+    },
+    {
+      "char": "x",
+      "block": "buildersdelight:spruce_chair_2"
+    },
+    {
+      "char": "y",
+      "block": "create:framed_glass"
+    },
+    {
+      "char": "A",
+      "block": "v_slab_compat:embellishcraft/gray_corrugated_metal_plate_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "B",
+      "block": "embellishcraft:spruce_plain_door[half=lower,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "C",
+      "block": "minecraft:spruce_planks"
+    },
+    {
+      "char": "D",
+      "block": "create:framed_glass_door[half=lower,powered=false,visible=true,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "E",
+      "block": "embellishcraft:gray_corrugated_metal_plate_pressure_plate[powered=false]"
+    },
+    {
+      "char": "F",
+      "block": "create:framed_glass_door[half=lower,powered=false,visible=true,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "I",
+      "block": "minecraft:spruce_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "J",
+      "block": "create:framed_glass_door[half=lower,powered=false,visible=true,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "K",
+      "block": "create:framed_glass_door[half=lower,powered=false,visible=true,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "L",
+      "block": "v_slab_compat:embellishcraft/gray_corrugated_metal_plate_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "M",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=west]"
+    },
+    {
+      "char": "N",
+      "block": "embellishcraft:brown_couch[waterlogged=false,right_end=true,facing=east,shape=straight,left_end=false]"
+    },
+    {
+      "char": "O",
+      "block": "embellishcraft:brown_couch[waterlogged=false,right_end=false,facing=east,shape=straight,left_end=true]"
+    },
+    {
+      "char": "P",
+      "block": "cfm:oak_hedge[waterlogged=false]"
+    },
+    {
+      "char": "Q",
+      "block": "another_furniture:service_bell[waterlogged=false,powered=false]"
+    },
+    {
+      "char": "R",
+      "block": "minecraft:spruce_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "S",
+      "block": "minecraft:spruce_stairs[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "T",
+      "block": "quark:green_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "U",
+      "block": "embellishcraft:spruce_plain_door[half=upper,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "V",
+      "block": "zombie_extreme:computer_monitor[facing=south]"
+    },
+    {
+      "char": "W",
+      "block": "create:framed_glass_door[half=upper,powered=false,visible=true,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "X",
+      "block": "create:framed_glass_door[half=upper,powered=false,visible=true,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "Y",
+      "block": "create:framed_glass_door[half=upper,powered=false,visible=true,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "Z",
+      "block": "create:framed_glass_door[half=upper,powered=false,visible=true,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "0",
+      "block": "minecraft:spruce_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "1",
+      "block": "embellishcraft:gray_corrugated_metal_plate_stairs[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "2",
+      "block": "minecraft:spruce_stairs[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "3",
+      "block": "embellishcraft:gray_corrugated_metal_plate_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "4",
+      "block": "embellishcraft:gray_corrugated_metal_plate_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "5",
+      "block": "minecraft:end_rod[facing=east]"
+    },
+    {
+      "char": "6",
+      "block": "minecraft:spruce_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "7",
+      "block": "minecraft:end_rod[facing=west]"
+    },
+    {
+      "char": "8",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=down]"
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "name": "multi_verticalschool_12_floor28_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "buildersdelight:industrial_8"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:smooth_gneiss"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "e",
+      "block": "refurbished_furniture:andesite_stepping_stones[facing=south]"
+    },
+    {
+      "char": "f",
+      "block": "refurbished_furniture:oak_drawer[left=true,open=false,right=false,facing=north]",
+      "loot": "createcities:multi_verticalschool_12/floor28/oak_drawer"
+    },
+    {
+      "char": "g",
+      "block": "refurbished_furniture:oak_drawer[left=false,open=false,right=true,facing=north]",
+      "loot": "createcities:multi_verticalschool_12/floor28/oak_drawer"
+    },
+    {
+      "char": "h",
+      "block": "refurbished_furniture:oak_desk[left=true,right=true,facing=north]"
+    },
+    {
+      "char": "i",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=south]",
+      "loot": "createcities:multi_verticalschool_12/floor28/oak_drawer"
+    },
+    {
+      "char": "j",
+      "block": "createdeco:zinc_door[half=lower,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "k",
+      "block": "createdeco:zinc_door[half=lower,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "l",
+      "block": "cfm:stripped_dark_oak_chair[facing=north]"
+    },
+    {
+      "char": "m",
+      "block": "quark:iron_rod[connected=true,facing=down]"
+    },
+    {
+      "char": "n",
+      "block": "moa_decor_art:bateriacafe[facing=south]"
+    },
+    {
+      "char": "o",
+      "block": "moa_decor_art:violin[facing=west]"
+    },
+    {
+      "char": "p",
+      "block": "moa_decor_art:guitarra[facing=east]"
+    },
+    {
+      "char": "q",
+      "block": "moa_decor_art:banyo[facing=west]"
+    },
+    {
+      "char": "r",
+      "block": "moa_decor_art:violin[facing=east]"
+    },
+    {
+      "char": "s",
+      "block": "moa_decor_art:pianodecola[facing=south]"
+    },
+    {
+      "char": "t",
+      "block": "moa_decor_art:microfonoenpedestal[facing=north]"
+    },
+    {
+      "char": "u",
+      "block": "another_furniture:dark_oak_chair[variant=6,waterlogged=false,facing=north,tucked=false]"
+    },
+    {
+      "char": "w",
+      "block": "refurbished_furniture:oak_drawer[left=false,open=false,right=true,facing=south]",
+      "loot": "createcities:multi_verticalschool_12/floor28/oak_drawer"
+    },
+    {
+      "char": "x",
+      "block": "refurbished_furniture:oak_drawer[left=true,open=false,right=false,facing=south]",
+      "loot": "createcities:multi_verticalschool_12/floor28/oak_drawer"
+    },
+    {
+      "char": "y",
+      "block": "minecraft:jukebox[has_record=false]"
+    },
+    {
+      "char": "A",
+      "block": "moa_decor_art:guitarraelectricanaranja[facing=north]"
+    },
+    {
+      "char": "B",
+      "block": "biomesoplenty:smooth_white_sandstone"
+    },
+    {
+      "char": "C",
+      "block": "minecraft:bell[powered=false,facing=north,attachment=floor]"
+    },
+    {
+      "char": "D",
+      "block": "create:turntable"
+    },
+    {
+      "char": "E",
+      "block": "moa_decor_art:tocadiscos[facing=south]"
+    },
+    {
+      "char": "F",
+      "block": "moa_decor_science:documentos[facing=south]"
+    },
+    {
+      "char": "I",
+      "block": "moa_decor_science:documento[facing=south]"
+    },
+    {
+      "char": "J",
+      "block": "moa_decor_science:tintero[facing=south]"
+    },
+    {
+      "char": "K",
+      "block": "moa_decor_art:fonografo[facing=south]"
+    },
+    {
+      "char": "L",
+      "block": "createdeco:zinc_door[half=upper,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "M",
+      "block": "createdeco:zinc_door[half=upper,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "N",
+      "block": "createdeco:zinc_window_pane[waterlogged=false]"
+    },
+    {
+      "char": "O",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=north]",
+      "loot": "createcities:multi_verticalschool_12/floor28/oak_drawer"
+    },
+    {
+      "char": "P",
+      "block": "moa_decor_art:microfono[facing=north]"
+    },
+    {
+      "char": "Q",
+      "block": "another_furniture:spruce_shelf[waterlogged=false,facing=north,horizontal=single]"
+    },
+    {
+      "char": "R",
+      "block": "moa_decor_science:pizarra[facing=north]"
+    },
+    {
+      "char": "S",
+      "block": "createdeco:zinc_support_wedge[waterlogged=false,facing=north,orientation=1]"
+    },
+    {
+      "char": "T",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=right,facing=west,vertical=bottom]"
+    },
+    {
+      "char": "U",
+      "block": "minecraft:note_block[powered=false,instrument=bass,note=0]"
+    },
+    {
+      "char": "V",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=left,facing=east,vertical=bottom]"
+    },
+    {
+      "char": "W",
+      "block": "minecraft:note_block[powered=false,instrument=harp,note=0]"
+    },
+    {
+      "char": "X",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=right,facing=west,vertical=top]"
+    },
+    {
+      "char": "Y",
+      "block": "another_furniture:spruce_shutter[variant=2,waterlogged=false,powered=false,open=false,hinge=left,facing=east,vertical=top]"
+    },
+    {
+      "char": "Z",
+      "block": "quark:polished_tuff_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "0",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "1",
+      "block": "simplylight:illuminant_block[on=false]"
+    },
+    {
+      "char": "2",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:illuminant_block_on[on=false]"
+        },
+        {
+          "random": 42,
+          "block": "simplylight:illuminant_block_on[on=true]"
+        }
+      ]
+    }
+  ]
+}

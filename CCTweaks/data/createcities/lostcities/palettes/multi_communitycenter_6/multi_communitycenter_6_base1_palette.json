@@ -1,0 +1,49 @@
+{
+  "name": "multi_communitycenter_6_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "b",
+      "block": "refueled:side_corner[color=white,facing=north]"
+    },
+    {
+      "char": "c",
+      "block": "refueled:side_corner[color=white,facing=west]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "f",
+      "block": "refueled:side_corner[color=white,facing=east]"
+    },
+    {
+      "char": "g",
+      "block": "refueled:side_corner[color=white,facing=south]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:iron_bars[waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "biomesoplenty:black_sandstone_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "k",
+      "block": "biomesoplenty:black_sandstone_slab[type=bottom,waterlogged=false]"
+    }
+  ]
+}

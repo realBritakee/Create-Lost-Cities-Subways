@@ -1,0 +1,145 @@
+{
+  "name": "multi_officethefirst_1_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "quark:polished_calcite"
+    },
+    {
+      "char": "b",
+      "block": "createdeco:industrial_iron_catwalk[waterlogged=false,bottom=false]"
+    },
+    {
+      "char": "c",
+      "block": "buildersdelight:industrial_flat_2[state=off,waterlogged=false,facing=north,face=wall]"
+    },
+    {
+      "char": "d",
+      "block": "refinedstorage:cable[waterlogged=false,up=false,down=true]",
+      "tag": {
+        "id": "refinedstorage:cable"
+      }
+    },
+    {
+      "char": "e",
+      "block": "immersiveengineering:sheetmetal_colored_gray"
+    },
+    {
+      "char": "f",
+      "block": "refinedstorage:crafter[direction=up,connected=false]"
+    },
+    {
+      "char": "g",
+      "block": "createdeco:andesite_catwalk[waterlogged=false,bottom=false]"
+    },
+    {
+      "char": "h",
+      "block": "create:framed_glass"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:snow_block"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:powder_snow"
+    },
+    {
+      "char": "l",
+      "block": "immersiveengineering:metal_ladder_steel[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "m",
+      "block": "createdeco:andesite_support[waterlogged=false,facing=up]"
+    },
+    {
+      "char": "n",
+      "block": "createdeco:industrial_iron_catwalk_railing[waterlogged=false,west=true,east=false,south=false,north=false]"
+    },
+    {
+      "char": "o",
+      "block": "refinedstorage:wireless_transmitter[direction=down,connected=false]"
+    },
+    {
+      "char": "p",
+      "block": "embellishcraft:warning_steel_door[half=lower,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "q",
+      "block": "createdeco:andesite_catwalk_railing[waterlogged=false,west=false,east=false,south=true,north=true]"
+    },
+    {
+      "char": "r",
+      "block": "createdeco:andesite_catwalk_railing[waterlogged=false,west=false,east=false,south=false,north=true]"
+    },
+    {
+      "char": "s",
+      "block": "create:framed_glass_door[half=lower,powered=false,visible=true,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "t",
+      "block": "embellishcraft:warning_steel_door[half=upper,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "u",
+      "block": "create:framed_glass_door[half=upper,powered=false,visible=true,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "w",
+      "block": "createdeco:decal_fluid[facing=west,face=wall]"
+    },
+    {
+      "char": "x",
+      "block": "immersiveengineering:steel_slope[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "y",
+      "block": "buildersdelight:industrial_1[facing=north]"
+    },
+    {
+      "char": "A",
+      "block": "immersiveengineering:steel_slope[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "B",
+      "block": "immersiveengineering:steel_slope[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "C",
+      "block": "create:polished_cut_calcite"
+    },
+    {
+      "char": "D",
+      "block": "simplylight:illuminant_block[on=false]"
+    },
+    {
+      "char": "E",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:illuminant_block_on[on=false]"
+        },
+        {
+          "random": 42,
+          "block": "simplylight:illuminant_block_on[on=true]"
+        }
+      ]
+    },
+    {
+      "char": "F",
+      "block": "createdeco:andesite_sheet_metal[axis=y]"
+    },
+    {
+      "char": "I",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "J",
+      "block": "minecraft:smooth_stone"
+    }
+  ]
+}

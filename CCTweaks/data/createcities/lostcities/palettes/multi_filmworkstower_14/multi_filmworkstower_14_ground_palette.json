@@ -1,0 +1,61 @@
+{
+  "name": "multi_filmworkstower_14_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "d",
+      "block": "immersiveengineering:hempcrete"
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:moist_paving"
+    },
+    {
+      "char": "f",
+      "block": "embellishcraft:polished_paving"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "refueled:middle_end[color=white,facing=north]"
+    },
+    {
+      "char": "j",
+      "block": "refueled:middle_end[color=white,facing=south]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:oak_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "l",
+      "block": "immersiveengineering:stairs_hempcrete[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "m",
+      "block": "immersiveengineering:stairs_hempcrete[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "n",
+      "block": "refueled:zebra[color=white,facing=north]"
+    }
+  ]
+}

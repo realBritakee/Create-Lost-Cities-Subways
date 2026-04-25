@@ -1,0 +1,479 @@
+{
+  "name": "building_office3c_floor1_palette_90",
+  "palette": [
+    {
+      "char": "a",
+      "block": "v_slab_compat:embellishcraft/light_gray_corrugated_metal_plate_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "quark:dark_oak_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:bricks"
+    },
+    {
+      "char": "d",
+      "block": "buildersdelight:dark_oak_planks_1"
+    },
+    {
+      "char": "e",
+      "block": "quark:dark_oak_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "another_furniture:dark_oak_shelf[waterlogged=false,facing=south,horizontal=left]",
+      "tag": {
+        "id": "another_furniture:shelf",
+        "Items": []
+      }
+    },
+    {
+      "char": "g",
+      "block": "minecraft:gray_terracotta"
+    },
+    {
+      "char": "h",
+      "block": "another_furniture:dark_oak_shelf[waterlogged=false,facing=north,horizontal=right]",
+      "tag": {
+        "id": "another_furniture:shelf",
+        "Items": []
+      }
+    },
+    {
+      "char": "i",
+      "block": "another_furniture:dark_oak_shelf[waterlogged=false,facing=south,horizontal=middle]",
+      "tag": {
+        "id": "another_furniture:shelf",
+        "Items": []
+      }
+    },
+    {
+      "char": "j",
+      "block": "another_furniture:dark_oak_shelf[waterlogged=false,facing=north,horizontal=middle]",
+      "tag": {
+        "id": "another_furniture:shelf",
+        "Items": []
+      }
+    },
+    {
+      "char": "k",
+      "block": "another_furniture:dark_oak_shelf[waterlogged=false,facing=south,horizontal=right]",
+      "tag": {
+        "id": "another_furniture:shelf",
+        "Items": []
+      }
+    },
+    {
+      "char": "l",
+      "block": "another_furniture:dark_oak_shelf[waterlogged=false,facing=north,horizontal=left]",
+      "tag": {
+        "id": "another_furniture:shelf",
+        "Items": []
+      }
+    },
+    {
+      "char": "m",
+      "block": "buildersdelight:dark_oak_stairs_1[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "n",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=east]"
+    },
+    {
+      "char": "o",
+      "block": "buildersdelight:dark_oak_stairs_1[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "p",
+      "block": "v_slab_compat:embellishcraft/light_gray_corrugated_metal_plate_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "q",
+      "block": "refurbished_furniture:dark_oak_storage_cabinet[open=false,hinge=left,facing=west]",
+      "loot": "createcities:building_office3c/floor1/dark_oak_storage_cabinet"
+    },
+    {
+      "char": "r",
+      "block": "refurbished_furniture:dark_oak_storage_cabinet[open=false,hinge=right,facing=west]",
+      "loot": "createcities:building_office3c/floor1/dark_oak_storage_cabinet"
+    },
+    {
+      "char": "s",
+      "block": "quark:polished_calcite_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "t",
+      "block": "refurbished_furniture:dark_oak_toilet[facing=south]"
+    },
+    {
+      "char": "u",
+      "block": "quark:polished_calcite_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "w",
+      "block": "bakery:oat_crate"
+    },
+    {
+      "char": "x",
+      "block": "refurbished_furniture:dark_oak_crate[open=false]"
+    },
+    {
+      "char": "y",
+      "block": "vinery:flower_box[facing=south]",
+      "tag": {
+        "id": "vinery:storage",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "minecraft:white_tulip",
+            "Count": 1
+          },
+          {
+            "Slot": 1,
+            "id": "minecraft:pink_tulip",
+            "Count": 1
+          }
+        ],
+        "size": 2
+      }
+    },
+    {
+      "char": "A",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=none,connect_up=other_post,connect_down=other_post,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "B",
+      "block": "quark:polished_calcite_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "C",
+      "block": "embellishcraft:dark_oak_plain_door[half=lower,powered=false,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "D",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=east,vertical=bottom]"
+    },
+    {
+      "char": "E",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=right,facing=east,vertical=bottom]"
+    },
+    {
+      "char": "F",
+      "block": "vinery:flower_box[facing=north]",
+      "tag": {
+        "id": "vinery:storage",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "minecraft:pink_tulip",
+            "Count": 1
+          },
+          {
+            "Slot": 1,
+            "id": "minecraft:pink_tulip",
+            "Count": 1
+          }
+        ],
+        "size": 2
+      }
+    },
+    {
+      "char": "I",
+      "block": "vinery:flower_box[facing=south]",
+      "tag": {
+        "id": "vinery:storage",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "minecraft:pink_tulip",
+            "Count": 1
+          },
+          {
+            "Slot": 1,
+            "id": "minecraft:pink_tulip",
+            "Count": 1
+          }
+        ],
+        "size": 2
+      }
+    },
+    {
+      "char": "J",
+      "block": "vinery:flower_box[facing=north]",
+      "tag": {
+        "id": "vinery:storage",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "minecraft:white_tulip",
+            "Count": 1
+          },
+          {
+            "Slot": 1,
+            "id": "minecraft:pink_tulip",
+            "Count": 1
+          }
+        ],
+        "size": 2
+      }
+    },
+    {
+      "char": "K",
+      "block": "vinery:flower_box[facing=south]",
+      "tag": {
+        "id": "vinery:storage",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "minecraft:white_tulip",
+            "Count": 1
+          },
+          {
+            "Slot": 1,
+            "id": "minecraft:white_tulip",
+            "Count": 1
+          }
+        ],
+        "size": 2
+      }
+    },
+    {
+      "char": "L",
+      "block": "another_furniture:dark_oak_bench[waterlogged=false,back=true,horizontal_2=single,facing=north,horizontal_1=single]"
+    },
+    {
+      "char": "M",
+      "block": "cfm:stripped_dark_oak_table[waterlogged=false]"
+    },
+    {
+      "char": "N",
+      "block": "another_furniture:dark_oak_bench[waterlogged=false,back=true,horizontal_2=single,facing=south,horizontal_1=single]"
+    },
+    {
+      "char": "O",
+      "block": "vinery:flower_box[facing=north]",
+      "tag": {
+        "id": "vinery:storage",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "minecraft:pink_tulip",
+            "Count": 1
+          },
+          {
+            "Slot": 1,
+            "id": "minecraft:white_tulip",
+            "Count": 1
+          }
+        ],
+        "size": 2
+      }
+    },
+    {
+      "char": "P",
+      "block": "vinery:flower_box[facing=south]",
+      "tag": {
+        "id": "vinery:storage",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "minecraft:pink_tulip",
+            "Count": 1
+          },
+          {
+            "Slot": 1,
+            "id": "minecraft:white_tulip",
+            "Count": 1
+          }
+        ],
+        "size": 2
+      }
+    },
+    {
+      "char": "Q",
+      "block": "vinery:flower_box[facing=north]",
+      "tag": {
+        "id": "vinery:storage",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "minecraft:white_tulip",
+            "Count": 1
+          },
+          {
+            "Slot": 1,
+            "id": "minecraft:white_tulip",
+            "Count": 1
+          }
+        ],
+        "size": 2
+      }
+    },
+    {
+      "char": "R",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=other_post,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "S",
+      "block": "buildersdelight:dark_oak_chair_2"
+    },
+    {
+      "char": "T",
+      "block": "minecraft:stripped_dark_oak_wood[axis=x]"
+    },
+    {
+      "char": "U",
+      "block": "cfm:stripped_dark_oak_desk[type=right,facing=east]"
+    },
+    {
+      "char": "V",
+      "block": "cfm:stripped_dark_oak_desk[type=middle,facing=east]"
+    },
+    {
+      "char": "W",
+      "block": "cfm:stripped_dark_oak_desk[type=left,facing=east]"
+    },
+    {
+      "char": "X",
+      "block": "quark:dark_oak_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "Y",
+      "block": "embellishcraft:dark_oak_plain_door[half=lower,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "Z",
+      "block": "moa_decor_bath:lavabo[facing=east]"
+    },
+    {
+      "char": "0",
+      "block": "minecraft:birch_button[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "1",
+      "block": "embellishcraft:dark_oak_plain_door[half=upper,powered=false,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "2",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=east,vertical=middle]"
+    },
+    {
+      "char": "3",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=right,facing=east,vertical=middle]"
+    },
+    {
+      "char": "4",
+      "block": "displaydelight:hot_cocoa[facing=north]"
+    },
+    {
+      "char": "5",
+      "block": "bakery:baguette_block[stack=1,facing=north]"
+    },
+    {
+      "char": "6",
+      "block": "bakery:chocolate_box[cuts=0,facing=west]"
+    },
+    {
+      "char": "7",
+      "block": "displaydelight:apple_cider[facing=north]"
+    },
+    {
+      "char": "8",
+      "block": "bakery:chocolate_jam[stack=1,facing=east]"
+    },
+    {
+      "char": "9",
+      "block": "displaydelight:hot_cocoa[facing=south]"
+    },
+    {
+      "char": "#",
+      "block": "bakery:crusty_bread_block[stack=1,facing=north]"
+    },
+    {
+      "char": "$",
+      "block": "bakery:bun_block[stack=3,facing=south]"
+    },
+    {
+      "char": "%",
+      "block": "displaydelight:hot_cocoa[facing=west]"
+    },
+    {
+      "char": "^",
+      "block": "embellishcraft:dark_oak_plain_door[half=upper,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "&",
+      "block": "moa_decor_bath:esp_cizq[facing=east]"
+    },
+    {
+      "char": "*",
+      "block": "moa_decor_bath:esp_cder[facing=east]"
+    },
+    {
+      "char": "(",
+      "block": "another_furniture:dark_oak_shelf[waterlogged=false,facing=east,horizontal=left]",
+      "tag": {
+        "id": "another_furniture:shelf",
+        "Items": []
+      }
+    },
+    {
+      "char": ")",
+      "block": "another_furniture:dark_oak_shelf[waterlogged=false,facing=east,horizontal=right]",
+      "tag": {
+        "id": "another_furniture:shelf",
+        "Items": []
+      }
+    },
+    {
+      "char": "+",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=right,facing=east,vertical=single]"
+    },
+    {
+      "char": "-",
+      "block": "bakery:cake_stand[facing=east]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [],
+        "size": 3
+      }
+    },
+    {
+      "char": "[",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=east]"
+    },
+    {
+      "char": "]",
+      "block": "refurbished_furniture:dark_oak_dark_ceiling_fan[powered=false,facing=up,lit=false]",
+      "tag": {
+        "id": "refurbished_furniture:ceiling_fan"
+      }
+    },
+    {
+      "char": "{",
+      "block": "buildersdelight:industrial_flat_7[waterlogged=false,facing=west,face=ceiling,lit=true]"
+    },
+    {
+      "char": "}",
+      "block": "buildersdelight:industrial_flat_7[waterlogged=false,facing=west,face=ceiling,lit=false]"
+    },
+    {
+      "char": "|",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=east,vertical=single]"
+    },
+    {
+      "char": ";",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=east,vertical=top]"
+    },
+    {
+      "char": ":",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=right,facing=east,vertical=top]"
+    },
+    {
+      "char": "'",
+      "block": "cfm:gray_picket_fence[waterlogged=false]"
+    }
+  ]
+}

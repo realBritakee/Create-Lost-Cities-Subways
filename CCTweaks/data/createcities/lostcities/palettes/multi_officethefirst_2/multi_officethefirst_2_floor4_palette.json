@@ -1,0 +1,82 @@
+{
+  "name": "multi_officethefirst_2_floor4_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:smooth_basalt_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:polished_marble"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:black_stained_glass"
+    },
+    {
+      "char": "e",
+      "block": "refurbished_furniture:dark_oak_desk[left=true,right=false,facing=east]"
+    },
+    {
+      "char": "f",
+      "block": "refurbished_furniture:dark_oak_drawer[left=false,open=false,right=true,facing=west]",
+      "loot": "createcities:multi_officethefirst_0/floor3/dark_oak_drawer"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:dark_oak_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=north]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:stone_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:dark_oak_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=west]"
+    },
+    {
+      "char": "j",
+      "block": "interiors:white_floor_chair[waterlogged=false,armrests=both,facing=east,cropped_back=false]"
+    },
+    {
+      "char": "k",
+      "block": "refurbished_furniture:dark_oak_desk[left=true,right=true,facing=east]"
+    },
+    {
+      "char": "l",
+      "block": "refurbished_furniture:dark_oak_desk[left=true,right=true,facing=west]"
+    },
+    {
+      "char": "m",
+      "block": "interiors:white_floor_chair[waterlogged=false,armrests=both,facing=south,cropped_back=false]"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:gray_stained_glass"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:dark_oak_pressure_plate[powered=false]"
+    },
+    {
+      "char": "p",
+      "block": "zombie_extreme:computer_monitor[facing=west]"
+    },
+    {
+      "char": "q",
+      "block": "zombie_extreme:computer_monitor[facing=east]"
+    },
+    {
+      "char": "r",
+      "block": "zombie_extreme:computer_monitor[facing=south]"
+    },
+    {
+      "char": "s",
+      "block": "create:polished_cut_calcite_slab[type=top,waterlogged=false]"
+    }
+  ]
+}

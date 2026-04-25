@@ -1,0 +1,49 @@
+{
+  "name": "multi_courtyardofficetower_1_floor8_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:birch_planks"
+    },
+    {
+      "char": "c",
+      "block": "buildersdelight:birch_planks_6"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:gray_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:gray_stained_glass"
+    },
+    {
+      "char": "g",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=west]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:black_stained_glass"
+    },
+    {
+      "char": "i",
+      "block": "refurbished_furniture:white_sofa[facing=west,shape=right]"
+    },
+    {
+      "char": "j",
+      "block": "refurbished_furniture:white_sofa[facing=west,shape=middle]"
+    },
+    {
+      "char": "k",
+      "block": "refurbished_furniture:white_sofa[facing=west,shape=left]"
+    }
+  ]
+}

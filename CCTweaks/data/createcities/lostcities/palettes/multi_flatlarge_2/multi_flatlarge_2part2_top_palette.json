@@ -1,0 +1,9 @@
+{
+  "name": "multi_flatlarge_2part2_top_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:polished_marble_wall[waterlogged=false,up=true]"
+    }
+  ]
+}

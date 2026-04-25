@@ -1,0 +1,350 @@
+{
+  "name": "building_hardwarestorecedamaged_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "d",
+      "block": "create:polished_cut_deepslate"
+    },
+    {
+      "char": "e",
+      "block": "create:andesite_casing"
+    },
+    {
+      "char": "f",
+      "block": "quark:vertical_spruce_planks"
+    },
+    {
+      "char": "g",
+      "block": "buildersdelight:spruce_planks_5"
+    },
+    {
+      "char": "h",
+      "block": "embellishcraft:smooth_andesite_pressure_plate[powered=false]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:stonecutter[facing=east]"
+    },
+    {
+      "char": "j",
+      "block": "embellishcraft:slate_button[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "k",
+      "block": "create:cogwheel[waterlogged=false,axis=y]",
+      "tag": {
+        "id": "create:simple_kinetic"
+      }
+    },
+    {
+      "char": "l",
+      "block": "biomesoplenty:smooth_white_sandstone"
+    },
+    {
+      "char": "m",
+      "block": "biomesoplenty:white_sandstone"
+    },
+    {
+      "char": "n",
+      "block": "apocalypsenow:glass_door[half=lower,powered=false,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "o",
+      "block": "apocalypsenow:glass_door[half=lower,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:smithing_table"
+    },
+    {
+      "char": "q",
+      "block": "horror_element_mod:blood_7[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "r",
+      "block": "zombie_extreme:shelf[facing=east]"
+    },
+    {
+      "char": "s",
+      "block": "create:railway_casing"
+    },
+    {
+      "char": "t",
+      "block": "create:mechanical_saw[axis_along_first=true,facing=up,flipped=false]"
+    },
+    {
+      "char": "u",
+      "block": "horror_element_mod:blood_6[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "w",
+      "block": "embellishcraft:slate_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "x",
+      "block": "horror_element_mod:rotten_body[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "y",
+      "block": "horror_element_mod:blood_1[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "A",
+      "block": "horror_element_mod:sliced_body[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "B",
+      "block": "create:mechanical_drill[waterlogged=false,facing=up]",
+      "tag": {
+        "id": "create:drill"
+      }
+    },
+    {
+      "char": "C",
+      "block": "create:train_trapdoor[waterlogged=false,half=bottom,powered=false,open=false,facing=west]"
+    },
+    {
+      "char": "D",
+      "block": "create:schematic_table[facing=east]"
+    },
+    {
+      "char": "E",
+      "block": "embellishcraft:slate_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "F",
+      "block": "horror_element_mod:blood_5[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "I",
+      "block": "apocalypsenow:cardboard_box",
+      "loot": "createcities:building_hardwarestorecedamaged/ground/cardboard_box"
+    },
+    {
+      "char": "J",
+      "block": "apocalypsenow:pallet[waterlogged=false]"
+    },
+    {
+      "char": "K",
+      "block": "horror_element_mod:blood_2[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "L",
+      "block": "create:train_door[half=lower,powered=false,visible=true,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "M",
+      "block": "zombie_extreme:cash_register[facing=north]"
+    },
+    {
+      "char": "N",
+      "block": "minecraft:light_weighted_pressure_plate[power=0]"
+    },
+    {
+      "char": "O",
+      "block": "horror_element_mod:rotten_body[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "P",
+      "block": "horror_element_mod:blood_7[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "Q",
+      "block": "horror_element_mod:sliced_body[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "R",
+      "block": "horror_element_mod:colonial_marine_body[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "S",
+      "block": "horror_element_mod:blood_6[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "T",
+      "block": "horror_element_mod:blood_5[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "U",
+      "block": "apocalypsenow:large_shelves[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "V",
+      "block": "apocalypsenow:large_shelves_fill[waterlogged=false,facing=south]",
+      "loot": "createcities:building_hardwarestorecedamaged/ground/large_shelves_fill"
+    },
+    {
+      "char": "W",
+      "block": "apocalypsenow:magazine_boxes[facing=north]",
+      "loot": "createcities:building_hardwarestorecedamaged/ground/magazine_boxes"
+    },
+    {
+      "char": "X",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=north]",
+      "loot": "createcities:building_hardwarestorecedamaged/ground/lootr_chest"
+    },
+    {
+      "char": "Y",
+      "block": "create:shaft[waterlogged=false,axis=y]",
+      "tag": {
+        "id": "create:simple_kinetic"
+      }
+    },
+    {
+      "char": "Z",
+      "block": "quark:stripped_spruce_post[waterlogged=false,connect_west=none,connect_up=other_post,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "0",
+      "block": "quark:stripped_spruce_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "1",
+      "block": "refueled:post[post_type=middle,facing=south]"
+    },
+    {
+      "char": "2",
+      "block": "createdeco:andesite_catwalk[waterlogged=false,bottom=false]"
+    },
+    {
+      "char": "3",
+      "block": "apocalypsenow:glass_door[half=upper,powered=false,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "4",
+      "block": "apocalypsenow:glass_door[half=upper,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "5",
+      "block": "create:desk_bell[waterlogged=false,powered=false,facing=up]"
+    },
+    {
+      "char": "6",
+      "block": "create:redstone_link[powered=false,receiver=false,facing=north]"
+    },
+    {
+      "char": "7",
+      "block": "create:train_door[half=upper,powered=false,visible=true,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "8",
+      "block": "create:stressometer[axis_along_first=false,facing=up]"
+    },
+    {
+      "char": "9",
+      "block": "refueled:post[post_type=middle,facing=north]"
+    },
+    {
+      "char": "#",
+      "block": "quark:smooth_stone_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "$",
+      "block": "quark:stripped_spruce_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=other_post,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "%",
+      "block": "quark:stripped_spruce_post[waterlogged=false,connect_west=none,connect_up=other_post,connect_down=other_post,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "^",
+      "block": "create:schematic_table[facing=south]"
+    },
+    {
+      "char": "&",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=south]"
+    },
+    {
+      "char": "*",
+      "block": "minecraft:bell[powered=false,facing=west,attachment=floor]"
+    },
+    {
+      "char": "(",
+      "block": "quark:black_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": ")",
+      "block": "create:basin[facing=down]"
+    },
+    {
+      "char": "+",
+      "block": "create:andesite_alloy_block"
+    },
+    {
+      "char": "-",
+      "block": "minecraft:anvil[facing=north]"
+    },
+    {
+      "char": "[",
+      "blocks": [
+        {
+          "random": 74,
+          "block": "createdeco:yellow_andesite_lamp[waterlogged=false,inverted=true,facing=north,lit=false]"
+        },
+        {
+          "random": 12,
+          "block": "createdeco:yellow_andesite_lamp[waterlogged=false,inverted=true,facing=north,lit=true]"
+        },
+        {
+          "random": 42,
+          "block": "minecraft:air"
+        }
+      ]
+    },
+    {
+      "char": "]",
+      "block": "create:train_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=south]"
+    },
+    {
+      "char": "{",
+      "block": "biomesoplenty:chiseled_white_sandstone"
+    },
+    {
+      "char": "}",
+      "block": "create:display_board[waterlogged=false,up=false,facing=north,down=false]"
+    },
+    {
+      "char": "|",
+      "block": "biomesoplenty:stripped_dead_log[axis=x]"
+    },
+    {
+      "char": ";",
+      "block": "refueled:post[post_type=middle,facing=east]"
+    },
+    {
+      "char": ":",
+      "block": "createdeco:andesite_window_pane[waterlogged=false]"
+    },
+    {
+      "char": "'",
+      "block": "create:flywheel[axis=x]",
+      "tag": {
+        "id": "create:flywheel"
+      }
+    },
+    {
+      "char": "<",
+      "block": "create:display_board[waterlogged=false,up=true,facing=north,down=false]"
+    },
+    {
+      "char": ">",
+      "block": "refueled:post[post_type=middle,facing=west]"
+    },
+    {
+      "char": ",",
+      "block": "create:display_board[waterlogged=false,up=false,facing=north,down=true]"
+    }
+  ]
+}

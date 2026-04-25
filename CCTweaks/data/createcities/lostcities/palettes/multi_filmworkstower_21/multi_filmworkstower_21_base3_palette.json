@@ -1,0 +1,124 @@
+{
+  "name": "multi_filmworkstower_21_base3_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "immersiveengineering:hempcrete"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:sandstone"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:lime_concrete"
+    },
+    {
+      "char": "e",
+      "block": "immersiveengineering:coke"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:sandstone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:sandstone_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:sandstone_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "i",
+      "block": "embellishcraft:basalt_button[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "j",
+      "block": "moa_decor_art:camaradecine[facing=west]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:sandstone_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "l",
+      "block": "zombie_extreme:dead_body[facing=north]",
+      "loot": "createcities:multi_filmworkstower_17/base3/dead_body"
+    },
+    {
+      "char": "m",
+      "block": "embellishcraft:sandstone_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "n",
+      "block": "apocalypsenow:sandbags"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:magma_block"
+    },
+    {
+      "char": "p",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=east]",
+      "loot": "createcities:multi_filmworkstower_17/base3/dead_body"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:campfire[waterlogged=false,signal_fire=false,facing=north,lit=true]"
+    },
+    {
+      "char": "r",
+      "block": "embellishcraft:sandstone_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "s",
+      "block": "embellishcraft:sandstone_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "t",
+      "block": "embellishcraft:sandstone_button[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "u",
+      "block": "moa_decor_art:reflector[facing=west]"
+    },
+    {
+      "char": "w",
+      "block": "embellishcraft:basalt_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "x",
+      "block": "embellishcraft:basalt_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "y",
+      "block": "zombie_extreme:dead_body[facing=west]",
+      "loot": "createcities:multi_filmworkstower_17/base3/dead_body"
+    },
+    {
+      "char": "A",
+      "block": "immersiveengineering:razor_wire[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "B",
+      "block": "apocalypsenow:sandbagsslab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "C",
+      "block": "immersiveengineering:razor_wire[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "D",
+      "block": "immersiveengineering:slab_coke[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "E",
+      "block": "immersiveengineering:razor_wire[waterlogged=false,facing=south]"
+    }
+  ]
+}

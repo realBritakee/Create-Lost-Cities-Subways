@@ -1,0 +1,45 @@
+{
+  "name": "multi_sunkenmonumentpark_5_floor1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "immersiveengineering:concrete_brick"
+    },
+    {
+      "char": "b",
+      "block": "create:display_board[waterlogged=false,up=true,facing=north,down=true]"
+    },
+    {
+      "char": "c",
+      "block": "quark:polished_calcite_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "immersiveengineering:concrete_pillar"
+    },
+    {
+      "char": "e",
+      "block": "quark:polished_calcite"
+    },
+    {
+      "char": "f",
+      "block": "immersiveengineering:concrete_brick_cracked"
+    },
+    {
+      "char": "g",
+      "block": "quark:polished_calcite_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "quark:polished_calcite_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "create:display_board[waterlogged=false,up=false,facing=north,down=true]"
+    },
+    {
+      "char": "j",
+      "block": "immersiveengineering:slab_concrete_brick[type=bottom,waterlogged=false]"
+    }
+  ]
+}

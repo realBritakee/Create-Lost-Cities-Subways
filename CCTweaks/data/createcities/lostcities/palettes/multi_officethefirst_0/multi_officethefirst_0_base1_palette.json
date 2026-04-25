@@ -1,0 +1,89 @@
+{
+  "name": "multi_officethefirst_0_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "quark:polished_calcite"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:chiseled_quartz_block"
+    },
+    {
+      "char": "c",
+      "block": "createdeco:industrial_iron_catwalk_stairs[waterlogged=false,railing_left=false,railing_right=true,facing=west]"
+    },
+    {
+      "char": "d",
+      "block": "createdeco:industrial_iron_catwalk[waterlogged=false,bottom=false]"
+    },
+    {
+      "char": "e",
+      "block": "refinedstorage:machine_casing"
+    },
+    {
+      "char": "f",
+      "block": "immersiveengineering:sheetmetal_colored_gray"
+    },
+    {
+      "char": "g",
+      "block": "refinedstorage:crafter[direction=up,connected=false]"
+    },
+    {
+      "char": "h",
+      "block": "buildersdelight:industrial_flat_2[state=off,waterlogged=false,facing=north,face=wall]"
+    },
+    {
+      "char": "i",
+      "block": "refinedstorage:cable[waterlogged=false,up=false,down=true]",
+      "tag": {
+        "id": "refinedstorage:cable"
+      }
+    },
+    {
+      "char": "j",
+      "block": "buildersdelight:industrial_flat_2[state=on,waterlogged=false,facing=north,face=wall]"
+    },
+    {
+      "char": "k",
+      "block": "refinedstorage:wireless_transmitter[direction=down,connected=false]"
+    },
+    {
+      "char": "l",
+      "block": "createdeco:industrial_iron_catwalk_railing[waterlogged=false,west=true,east=false,south=false,north=false]"
+    },
+    {
+      "char": "m",
+      "block": "create:polished_cut_calcite"
+    },
+    {
+      "char": "n",
+      "block": "simplylight:illuminant_block[on=false]"
+    },
+    {
+      "char": "o",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:illuminant_block_on[on=false]"
+        },
+        {
+          "random": 42,
+          "block": "simplylight:illuminant_block_on[on=true]"
+        }
+      ]
+    },
+    {
+      "char": "p",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "q",
+      "block": "create:polished_cut_scorchia"
+    },
+    {
+      "char": "r",
+      "block": "embellishcraft:basalt_paving"
+    }
+  ]
+}

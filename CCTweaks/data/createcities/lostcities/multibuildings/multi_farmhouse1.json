@@ -1,0 +1,21 @@
+{
+  "dimx": 3,
+  "dimz": 3,
+  "buildings": [
+    [
+      "createcities:multi_farmhouse1/multi_farmhouse1_0",
+      "createcities:multi_farmhouse1/multi_farmhouse1_1",
+      "createcities:multi_farmhouse1/multi_farmhouse1_2"
+    ],
+    [
+      "createcities:multi_farmhouse1/multi_farmhouse1_3",
+      "createcities:multi_farmhouse1/multi_farmhouse1_4",
+      "createcities:multi_farmhouse1/multi_farmhouse1_5"
+    ],
+    [
+      "createcities:multi_farmhouse1/multi_farmhouse1_6",
+      "createcities:multi_farmhouse1/multi_farmhouse1_7",
+      "createcities:multi_farmhouse1/multi_farmhouse1_8"
+    ]
+  ]
+}

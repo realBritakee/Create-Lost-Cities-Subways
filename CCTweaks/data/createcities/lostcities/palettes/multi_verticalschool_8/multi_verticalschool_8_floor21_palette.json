@@ -1,0 +1,149 @@
+{
+  "name": "multi_verticalschool_8_floor21_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "biomesoplenty:smooth_white_sandstone"
+    },
+    {
+      "char": "b",
+      "block": "buildersdelight:industrial_flat_5[waterlogged=false,facing=north,face=floor]"
+    },
+    {
+      "char": "c",
+      "block": "createdeco:zinc_window_pane[waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "createdeco:zinc_support_wedge[waterlogged=false,facing=north,orientation=1]"
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:smooth_gneiss"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:note_block[powered=false,instrument=harp,note=0]"
+    },
+    {
+      "char": "g",
+      "block": "quark:polished_tuff_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:spruce_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "simplylight:illuminant_block[on=false]"
+    },
+    {
+      "char": "k",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:illuminant_block_on[on=false]"
+        },
+        {
+          "random": 42,
+          "block": "simplylight:illuminant_block_on[on=true]"
+        }
+      ]
+    },
+    {
+      "char": "l",
+      "block": "buildersdelight:industrial_flat_8[waterlogged=false,facing=south,face=ceiling]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "n",
+      "block": "buildersdelight:jungle_planks_6"
+    },
+    {
+      "char": "o",
+      "block": "quark:polished_tuff"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:spruce_planks"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:chiseled_bookshelf[slot_5_occupied=false,slot_4_occupied=false,facing=east,slot_2_occupied=false,slot_1_occupied=false,slot_3_occupied=false,slot_0_occupied=false]"
+    },
+    {
+      "char": "r",
+      "block": "buildersdelight:oak_chair_2"
+    },
+    {
+      "char": "s",
+      "block": "embellishcraft:oak_terrace_table[waterlogged=false]"
+    },
+    {
+      "char": "t",
+      "block": "minecraft:polished_andesite_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "u",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "w",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "x",
+      "block": "minecraft:bookshelf"
+    },
+    {
+      "char": "y",
+      "block": "minecraft:oak_planks"
+    },
+    {
+      "char": "A",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "B",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=east]",
+      "loot": "createcities:multi_verticalschool_1/floor22/oak_drawer"
+    },
+    {
+      "char": "C",
+      "block": "moa_decor_science:documento[facing=east]"
+    },
+    {
+      "char": "D",
+      "block": "moa_decor_science:tintero[facing=east]"
+    },
+    {
+      "char": "E",
+      "block": "moa_decor_science:libroytintero[facing=north]"
+    },
+    {
+      "char": "F",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=east]",
+      "loot": "createcities:multi_verticalschool_1/floor22/oak_drawer"
+    },
+    {
+      "char": "I",
+      "block": "moa_decor_science:pergaminos[facing=east]"
+    },
+    {
+      "char": "J",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=east]",
+      "loot": "createcities:multi_verticalschool_1/floor22/oak_drawer"
+    },
+    {
+      "char": "K",
+      "block": "moa_decor_art:tocadiscos[facing=east]"
+    }
+  ]
+}

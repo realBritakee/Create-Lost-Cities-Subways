@@ -1,0 +1,49 @@
+{
+  "name": "multi_verticalschool_9_floor5_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "buildersdelight:jungle_planks_6"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:smooth_red_sandstone"
+    },
+    {
+      "char": "c",
+      "block": "quark:polished_tuff"
+    },
+    {
+      "char": "d",
+      "block": "createdeco:iron_support[waterlogged=false,facing=up]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "char": "f",
+      "block": "embellishcraft:polished_gneiss_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "g",
+      "block": "another_furniture:jungle_bench[waterlogged=false,back=true,horizontal_2=right,facing=north,horizontal_1=right]"
+    },
+    {
+      "char": "h",
+      "block": "another_furniture:jungle_bench[waterlogged=false,back=true,horizontal_2=middle,facing=north,horizontal_1=middle]"
+    },
+    {
+      "char": "i",
+      "block": "another_furniture:jungle_bench[waterlogged=false,back=true,horizontal_2=left,facing=north,horizontal_1=left]"
+    },
+    {
+      "char": "j",
+      "block": "embellishcraft:polished_basalt"
+    },
+    {
+      "char": "k",
+      "block": "quark:jungle_hedge[waterlogged=false,extend=false]"
+    }
+  ]
+}

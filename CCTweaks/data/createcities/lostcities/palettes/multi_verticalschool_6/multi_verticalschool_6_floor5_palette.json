@@ -1,0 +1,217 @@
+{
+  "name": "multi_verticalschool_6_floor5_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "buildersdelight:jungle_planks_6"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:smooth_red_sandstone"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:smooth_gneiss"
+    },
+    {
+      "char": "d",
+      "block": "quark:polished_tuff"
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:white_tiles"
+    },
+    {
+      "char": "f",
+      "block": "buildersdelight:industrial_8"
+    },
+    {
+      "char": "g",
+      "block": "createdeco:iron_support[waterlogged=false,facing=up]"
+    },
+    {
+      "char": "h",
+      "block": "create:fluid_tank[bottom=true,shape=window,top=false]"
+    },
+    {
+      "char": "i",
+      "block": "create:fluid_pipe[waterlogged=false,up=false,down=false]",
+      "tag": {
+        "id": "create:fluid_pipe"
+      }
+    },
+    {
+      "char": "j",
+      "block": "create:fluid_pipe[waterlogged=false,up=true,down=false]",
+      "tag": {
+        "id": "create:fluid_pipe"
+      }
+    },
+    {
+      "char": "k",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "char": "l",
+      "block": "create:mechanical_pump[waterlogged=false,facing=north]",
+      "tag": {
+        "id": "create:mechanical_pump"
+      }
+    },
+    {
+      "char": "m",
+      "block": "create:fluid_tank[bottom=true,shape=plain,top=false]"
+    },
+    {
+      "char": "n",
+      "block": "create:fluid_tank[bottom=false,shape=window,top=true]"
+    },
+    {
+      "char": "o",
+      "block": "create:fluid_pipe[waterlogged=false,up=true,down=true]",
+      "tag": {
+        "id": "create:fluid_pipe"
+      }
+    },
+    {
+      "char": "p",
+      "block": "create:fluid_tank[bottom=false,shape=plain,top=true]"
+    },
+    {
+      "char": "q",
+      "block": "create:polished_cut_diorite"
+    },
+    {
+      "char": "r",
+      "block": "createdeco:iron_support_wedge[waterlogged=false,facing=north,orientation=1]"
+    },
+    {
+      "char": "s",
+      "block": "refurbished_furniture:acacia_drawer[left=false,open=false,right=true,facing=south]",
+      "loot": "createcities:multi_verticalschool_6/floor5/iron_locker"
+    },
+    {
+      "char": "t",
+      "block": "refurbished_furniture:acacia_drawer[left=true,open=false,right=true,facing=south]",
+      "loot": "createcities:multi_verticalschool_6/floor5/iron_locker"
+    },
+    {
+      "char": "u",
+      "block": "refurbished_furniture:acacia_desk[left=true,right=true,facing=south]"
+    },
+    {
+      "char": "w",
+      "block": "refurbished_furniture:acacia_drawer[left=true,open=false,right=false,facing=south]",
+      "loot": "createcities:multi_verticalschool_6/floor5/iron_locker"
+    },
+    {
+      "char": "x",
+      "block": "moa_decor_bath:lavadora[facing=east]"
+    },
+    {
+      "char": "y",
+      "block": "minecraft:stripped_jungle_log[axis=y]"
+    },
+    {
+      "char": "A",
+      "block": "another_furniture:jungle_bench[waterlogged=false,back=true,horizontal_2=right,facing=north,horizontal_1=right]"
+    },
+    {
+      "char": "B",
+      "block": "another_furniture:jungle_bench[waterlogged=false,back=true,horizontal_2=middle,facing=north,horizontal_1=middle]"
+    },
+    {
+      "char": "C",
+      "block": "another_furniture:jungle_bench[waterlogged=false,back=true,horizontal_2=left,facing=north,horizontal_1=left]"
+    },
+    {
+      "char": "D",
+      "block": "apocalypsenow:iron_locker[waterlogged=false,facing=east]",
+      "loot": "createcities:multi_verticalschool_6/floor5/iron_locker"
+    },
+    {
+      "char": "E",
+      "block": "embellishcraft:jungle_plain_door[half=lower,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "F",
+      "block": "refurbished_furniture:white_toilet[facing=east]"
+    },
+    {
+      "char": "I",
+      "block": "refurbished_furniture:white_basin[facing=west]"
+    },
+    {
+      "char": "J",
+      "block": "quark:smooth_quartz_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "K",
+      "block": "quark:smooth_quartz_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "L",
+      "block": "moa_decor_bath:toallablancacolg[facing=east]"
+    },
+    {
+      "char": "M",
+      "block": "moa_decor_bath:toallablancacolg[facing=west]"
+    },
+    {
+      "char": "N",
+      "block": "minecraft:white_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "O",
+      "block": "create:large_cogwheel[waterlogged=false,axis=z]"
+    },
+    {
+      "char": "P",
+      "block": "moa_decor_bath:toallablancacolg[facing=north]"
+    },
+    {
+      "char": "Q",
+      "block": "moa_decor_bath:toallasnegras[facing=east]"
+    },
+    {
+      "char": "R",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=north]",
+      "loot": "createcities:multi_verticalschool_6/floor5/lootr_chest"
+    },
+    {
+      "char": "S",
+      "block": "biomesoplenty:smooth_white_sandstone"
+    },
+    {
+      "char": "T",
+      "block": "apocalypsenow:medical_storage[waterlogged=false,facing=south]",
+      "loot": "createcities:multi_verticalschool_6/floor5/medical_storage"
+    },
+    {
+      "char": "U",
+      "block": "quark:jungle_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "V",
+      "block": "moa_decor_bath:secadormanos[facing=south]"
+    },
+    {
+      "char": "W",
+      "block": "embellishcraft:jungle_plain_door[half=upper,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "X",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=east]",
+      "loot": "createcities:multi_verticalschool_6/floor5/lootr_chest"
+    },
+    {
+      "char": "Y",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=east]",
+      "loot": "createcities:multi_verticalschool_6/floor5/lootr_chest"
+    },
+    {
+      "char": "Z",
+      "block": "moa_decor_bath:llavesderegadera[facing=north]"
+    }
+  ]
+}

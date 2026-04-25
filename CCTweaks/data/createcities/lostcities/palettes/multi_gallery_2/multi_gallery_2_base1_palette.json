@@ -1,0 +1,98 @@
+{
+  "name": "multi_gallery_2_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:blue_concrete"
+    },
+    {
+      "char": "c",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "d",
+      "block": "v_slab_compat:embellishcraft/smooth_basalt_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "f",
+      "block": "v_slab_compat:embellishcraft/smooth_basalt_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "create:framed_glass"
+    },
+    {
+      "char": "h",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=0,facing=south,x_offset=0]",
+      "tag": {
+        "id": "fastpaintings:painting",
+        "variant": "minecraft:skull_and_roses"
+      }
+    },
+    {
+      "char": "i",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=0,facing=south,x_offset=1]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:chain[waterlogged=false,axis=y]"
+    },
+    {
+      "char": "k",
+      "block": "buildersdelight:crimson_chair_1[facing=west]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:yellow_concrete"
+    },
+    {
+      "char": "m",
+      "block": "createdeco:iron_support_wedge[waterlogged=false,facing=south,orientation=3]"
+    },
+    {
+      "char": "n",
+      "block": "embellishcraft:smooth_marble_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:white_concrete"
+    },
+    {
+      "char": "q",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:illuminant_block_on[on=false]"
+        },
+        {
+          "random": 42,
+          "block": "simplylight:illuminant_block_on[on=true]"
+        }
+      ]
+    },
+    {
+      "char": "r",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "s",
+      "block": "simplylight:illuminant_black_block_on[on=true]"
+    },
+    {
+      "char": "t",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    }
+  ]
+}

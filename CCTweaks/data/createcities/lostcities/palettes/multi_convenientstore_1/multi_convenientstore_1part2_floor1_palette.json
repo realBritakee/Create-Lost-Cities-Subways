@@ -1,0 +1,13 @@
+{
+  "name": "multi_convenientstore_1part2_floor1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "quark:framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "create:vertical_framed_glass_pane[waterlogged=false]"
+    }
+  ]
+}

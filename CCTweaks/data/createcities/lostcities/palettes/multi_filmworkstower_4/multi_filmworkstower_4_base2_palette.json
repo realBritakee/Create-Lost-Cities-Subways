@@ -1,0 +1,234 @@
+{
+  "name": "multi_filmworkstower_4_base2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:white_concrete"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:lime_concrete"
+    },
+    {
+      "char": "e",
+      "block": "immersiveengineering:hempcrete"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:stripped_dark_oak_log[axis=y]"
+    },
+    {
+      "char": "g",
+      "block": "refurbished_furniture:dark_oak_kitchen_drawer[open=false,facing=north]",
+      "loot": "createcities:multi_filmworkstower_4/base2/dark_oak_kitchen_drawer"
+    },
+    {
+      "char": "h",
+      "block": "refurbished_furniture:dark_oak_kitchen_cabinetry[facing=north,shape=default]"
+    },
+    {
+      "char": "i",
+      "block": "cfm:stripped_dark_oak_kitchen_counter[type=default,facing=east]"
+    },
+    {
+      "char": "j",
+      "block": "refurbished_furniture:dark_oak_kitchen_cabinetry[facing=south,shape=default]"
+    },
+    {
+      "char": "k",
+      "block": "refurbished_furniture:dark_oak_kitchen_sink[facing=south]"
+    },
+    {
+      "char": "l",
+      "block": "cfm:stripped_dark_oak_kitchen_counter[type=default,facing=north]"
+    },
+    {
+      "char": "m",
+      "block": "refurbished_furniture:gray_stool"
+    },
+    {
+      "char": "n",
+      "block": "createdeco:zinc_catwalk_railing[waterlogged=false,west=false,east=false,south=false,north=true]"
+    },
+    {
+      "char": "o",
+      "block": "v_slab_compat:immersiveengineering/hempcrete_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "p",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=west,orientation=3]"
+    },
+    {
+      "char": "q",
+      "block": "createdeco:andesite_support[waterlogged=false,facing=up]"
+    },
+    {
+      "char": "r",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=none,connect_up=other_post,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "s",
+      "block": "bakery:breadbox[facing=south]",
+      "tag": {
+        "id": "doapi:storage",
+        "Items": [],
+        "size": 4
+      }
+    },
+    {
+      "char": "t",
+      "block": "bakery:bread_crate[cuts=0,facing=west]"
+    },
+    {
+      "char": "u",
+      "block": "refurbished_furniture:dark_toaster[powered=false,facing=west]"
+    },
+    {
+      "char": "w",
+      "block": "refurbished_furniture:dark_microwave[open=false,facing=north]"
+    },
+    {
+      "char": "x",
+      "block": "vinery:storage_pot[open=false,facing=south]"
+    },
+    {
+      "char": "y",
+      "block": "vinery:fermentation_barrel[facing=north]"
+    },
+    {
+      "char": "A",
+      "block": "vinery:apple_press[half=lower,facing=south]"
+    },
+    {
+      "char": "B",
+      "block": "zombie_extreme:drinks_vending_machine[facing=south]"
+    },
+    {
+      "char": "C",
+      "block": "vinery:red_wine[facing=north,fake_model=true]"
+    },
+    {
+      "char": "D",
+      "block": "bakery:chocolate_jam[stack=1,facing=north]"
+    },
+    {
+      "char": "E",
+      "block": "vinery:clark_wine[facing=west,fake_model=true]",
+      "tag": {
+        "id": "vinery:storage",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "vinery:clark_wine",
+            "tag": {},
+            "Count": 1
+          },
+          {
+            "Slot": 1,
+            "id": "vinery:noir_wine",
+            "tag": {},
+            "Count": 1
+          }
+        ],
+        "size": 3
+      }
+    },
+    {
+      "char": "F",
+      "block": "displaydelight:melon_juice[facing=north]"
+    },
+    {
+      "char": "I",
+      "block": "vinery:apple_cider[facing=south,fake_model=true]",
+      "tag": {
+        "id": "vinery:storage",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "vinery:apple_cider",
+            "tag": {},
+            "Count": 1
+          }
+        ],
+        "size": 2
+      }
+    },
+    {
+      "char": "J",
+      "block": "displaydelight:apple_cider[facing=north]"
+    },
+    {
+      "char": "K",
+      "block": "displaydelight:hot_cocoa[facing=south]"
+    },
+    {
+      "char": "L",
+      "block": "bakery:chocolate_box[cuts=0,facing=south]"
+    },
+    {
+      "char": "M",
+      "block": "vinery:chenet_wine[facing=south,fake_model=true]",
+      "tag": {
+        "id": "vinery:storage",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "vinery:chenet_wine",
+            "tag": {},
+            "Count": 1
+          }
+        ],
+        "size": 2
+      }
+    },
+    {
+      "char": "N",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=none,connect_up=other_post,connect_down=other_post,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "O",
+      "block": "vinery:apple_press[half=upper,facing=south]"
+    },
+    {
+      "char": "P",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=other_post,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "Q",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:edge_light_top[waterlogged=false]"
+        },
+        {
+          "random": 42,
+          "block": "minecraft:air"
+        }
+      ]
+    },
+    {
+      "char": "R",
+      "block": "minecraft:dark_oak_button[powered=false,facing=north,face=ceiling]"
+    },
+    {
+      "char": "S",
+      "block": "refurbished_furniture:light_ceiling_light[powered=false,facing=west,face=wall]"
+    },
+    {
+      "char": "T",
+      "block": "quark:polished_calcite"
+    },
+    {
+      "char": "U",
+      "block": "quark:polished_calcite_slab[type=bottom,waterlogged=false]"
+    }
+  ]
+}

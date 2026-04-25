@@ -1,0 +1,117 @@
+{
+  "name": "multi_casino_4_base8_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:stone_slab[type=double,waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:quartz_pillar[axis=y]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:polished_diorite"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:black_wool"
+    },
+    {
+      "char": "h",
+      "block": "immersiveengineering:concrete_pillar"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:dark_oak_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "j",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "k",
+      "block": "embellishcraft:dark_oak_suspended_stairs[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "l",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=east,vertical=single]"
+    },
+    {
+      "char": "m",
+      "block": "buildersdelight:dark_oak_chair_1[facing=west]"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:polished_diorite_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "refurbished_furniture:dark_oak_chair[facing=north,tucked=false]"
+    },
+    {
+      "char": "p",
+      "block": "refurbished_furniture:dark_oak_chair[facing=west,tucked=false]"
+    },
+    {
+      "char": "q",
+      "block": "cfm:stripped_dark_oak_table[waterlogged=false]"
+    },
+    {
+      "char": "r",
+      "block": "refurbished_furniture:dark_oak_chair[facing=east,tucked=false]"
+    },
+    {
+      "char": "s",
+      "block": "refurbished_furniture:dark_oak_chair[facing=south,tucked=false]"
+    },
+    {
+      "char": "t",
+      "block": "buildersdelight:dark_oak_chair_1[facing=north]"
+    },
+    {
+      "char": "u",
+      "block": "quark:dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "w",
+      "block": "quark:gold_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "x",
+      "block": "redeco:dark_oak_stool[waterlogged=false,upholstery=black,facing=south]"
+    },
+    {
+      "char": "y",
+      "block": "moa_decor_art:pianodecola[facing=west]"
+    },
+    {
+      "char": "A",
+      "block": "moa_decor_art:violin[facing=south]"
+    },
+    {
+      "char": "B",
+      "block": "moa_decor_art:microfonoenpedestal[facing=south]"
+    },
+    {
+      "char": "C",
+      "block": "minecraft:dark_oak_trapdoor[waterlogged=false,half=bottom,powered=false,open=false,facing=east]"
+    },
+    {
+      "char": "D",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=up]"
+    }
+  ]
+}

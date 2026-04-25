@@ -1,0 +1,12 @@
+{
+  "bonustable": "createcities:empty",
+  "description": "item.createcities.dogtag.description",
+  "effects": [
+    {
+      "hidden": false,
+      "id": "createcities:dogtag_effect"
+    }
+  ],
+  "item": "apocalypsenow:dog_tags",
+  "name": "item.createcities.dogtag"
+}

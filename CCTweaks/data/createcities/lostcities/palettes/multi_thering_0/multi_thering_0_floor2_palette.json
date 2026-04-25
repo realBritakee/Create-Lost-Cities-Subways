@@ -1,0 +1,13 @@
+{
+  "name": "multi_thering_0_floor2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "farmersdelight:white_canvas_wall_sign[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "b",
+      "block": "create:calcite_pillar[axis=y]"
+    }
+  ]
+}

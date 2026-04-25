@@ -1,0 +1,230 @@
+{
+  "name": "multi_oasiscondo_13_floor9_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:dirt_path"
+    },
+    {
+      "char": "d",
+      "block": "create:polished_cut_limestone"
+    },
+    {
+      "char": "e",
+      "block": "v_slab_compat:create/polished_cut_limestone_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "create:tuff_pillar[axis=y]"
+    },
+    {
+      "char": "g",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:spruce_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "j",
+      "block": "quark:spruce_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:smooth_quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:smooth_quartz_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "n",
+      "block": "cfm:spruce_hedge[waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "moa_decor_bath:lavadora[facing=south]"
+    },
+    {
+      "char": "p",
+      "block": "moa_decor_bath:lavadoraabierta[facing=south]"
+    },
+    {
+      "char": "q",
+      "block": "embellishcraft:smooth_marble_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "char": "s",
+      "block": "zombie_extreme:shelf[facing=west]"
+    },
+    {
+      "char": "t",
+      "block": "create:framed_glass"
+    },
+    {
+      "char": "u",
+      "block": "redeco:oak_bench[waterlogged=false,upholstery=none,facing=south]"
+    },
+    {
+      "char": "w",
+      "block": "apocalypsenow:glass_door[half=lower,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "x",
+      "block": "apocalypsenow:glass_door[half=lower,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "y",
+      "block": "moa_decor_bath:tabladeplanchar[facing=west]"
+    },
+    {
+      "char": "A",
+      "block": "embellishcraft:marble_slab[type=double,waterlogged=false]"
+    },
+    {
+      "char": "B",
+      "block": "redeco:oak_bench[waterlogged=false,upholstery=none,facing=north]"
+    },
+    {
+      "char": "C",
+      "block": "moa_decor_bath:toallasblancas[facing=east]"
+    },
+    {
+      "char": "D",
+      "block": "apocalypsenow:washing_machine[facing=north]",
+      "loot": "createcities:multi_oasiscondo_13/floor9/washing_machine"
+    },
+    {
+      "char": "E",
+      "block": "embellishcraft:marble_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "F",
+      "block": "refurbished_furniture:oak_drawer[left=true,open=false,right=false,facing=north]",
+      "loot": "createcities:multi_oasiscondo_13/floor9/oak_drawer"
+    },
+    {
+      "char": "I",
+      "block": "refurbished_furniture:oak_desk[left=true,right=true,facing=north]"
+    },
+    {
+      "char": "J",
+      "block": "refurbished_furniture:oak_drawer[left=false,open=false,right=true,facing=north]",
+      "loot": "createcities:multi_oasiscondo_13/floor9/oak_drawer"
+    },
+    {
+      "char": "K",
+      "block": "interiors:kelp_floor_chair[waterlogged=false,armrests=both,facing=north,cropped_back=false]"
+    },
+    {
+      "char": "L",
+      "block": "quark:spruce_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "M",
+      "block": "create:andesite_bars[waterlogged=false]"
+    },
+    {
+      "char": "N",
+      "block": "minecraft:gray_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "O",
+      "block": "apocalypsenow:glass_door[half=upper,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "P",
+      "block": "apocalypsenow:glass_door[half=upper,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "Q",
+      "block": "moa_decor_bath:planch[facing=west]"
+    },
+    {
+      "char": "R",
+      "block": "moa_decor_bath:toallasblancas[facing=north]"
+    },
+    {
+      "char": "S",
+      "block": "another_furniture:oak_shelf[waterlogged=false,facing=north,horizontal=right]"
+    },
+    {
+      "char": "T",
+      "block": "another_furniture:oak_shelf[waterlogged=false,facing=north,horizontal=middle]"
+    },
+    {
+      "char": "U",
+      "block": "another_furniture:oak_shelf[waterlogged=false,facing=north,horizontal=left]"
+    },
+    {
+      "char": "V",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=south]",
+      "loot": "createcities:multi_oasiscondo_13/floor9/washing_machine"
+    },
+    {
+      "char": "W",
+      "block": "zombie_extreme:computer_monitor[facing=south]"
+    },
+    {
+      "char": "X",
+      "block": "simplylight:illuminant_slab[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "Y",
+      "block": "moa_decor_bath:toallasgrises[facing=south]"
+    },
+    {
+      "char": "Z",
+      "block": "moa_decor_bath:toallasblancas[facing=south]"
+    },
+    {
+      "char": "0",
+      "block": "moa_decor_bath:toallasblancas[facing=west]"
+    },
+    {
+      "char": "1",
+      "block": "moa_decor_bath:c_tblancas[facing=west]"
+    },
+    {
+      "char": "2",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=north]",
+      "loot": "createcities:multi_oasiscondo_13/floor9/washing_machine"
+    },
+    {
+      "char": "3",
+      "block": "moa_decor_bath:c_tgrisesclaras[facing=west]"
+    },
+    {
+      "char": "4",
+      "block": "moa_decor_bath:c_tgrises[facing=west]"
+    },
+    {
+      "char": "5",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "6",
+      "block": "minecraft:smooth_stone"
+    }
+  ]
+}

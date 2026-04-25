@@ -1,0 +1,53 @@
+{
+  "name": "multi_communitycenter_5_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "d",
+      "block": "refueled:side_corner[color=white,facing=south]"
+    },
+    {
+      "char": "e",
+      "block": "refueled:side_corner[color=white,facing=east]"
+    },
+    {
+      "char": "f",
+      "block": "refueled:side_corner[color=white,facing=west]"
+    },
+    {
+      "char": "g",
+      "block": "refueled:side_corner[color=white,facing=north]"
+    },
+    {
+      "char": "h",
+      "block": "create:framed_glass"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "j",
+      "block": "quark:stripped_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "k",
+      "block": "quark:stripped_dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    }
+  ]
+}

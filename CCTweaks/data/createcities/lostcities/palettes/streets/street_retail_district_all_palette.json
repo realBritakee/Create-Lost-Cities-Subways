@@ -1,0 +1,81 @@
+{
+  "name": "street_retail_district_all_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:cut_limestone_bricks"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "e",
+      "block": "create:polished_cut_limestone"
+    },
+    {
+      "char": "f",
+      "block": "biomesoplenty:fir_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "g",
+      "block": "create:polished_cut_deepslate_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "refueled:side[color=white,facing=south]"
+    },
+    {
+      "char": "i",
+      "block": "refueled:side[color=white,facing=north]"
+    },
+    {
+      "char": "j",
+      "block": "refueled:side_corner[color=white,facing=west]"
+    },
+    {
+      "char": "k",
+      "block": "refueled:corner[color=white,facing=east]"
+    },
+    {
+      "char": "l",
+      "block": "refueled:corner[color=white,facing=south]"
+    },
+    {
+      "char": "m",
+      "block": "refueled:side_corner[color=white,facing=north]"
+    },
+    {
+      "char": "n",
+      "block": "refueled:side[color=white,facing=west]"
+    },
+    {
+      "char": "o",
+      "block": "refueled:side[color=white,facing=east]"
+    },
+    {
+      "char": "p",
+      "block": "refueled:corner[color=white,facing=north]"
+    },
+    {
+      "char": "q",
+      "block": "refueled:corner[color=white,facing=west]"
+    },
+    {
+      "char": "r",
+      "block": "refueled:side_corner[color=white,facing=south]"
+    },
+    {
+      "char": "s",
+      "block": "refueled:side_corner[color=white,facing=east]"
+    }
+  ]
+}

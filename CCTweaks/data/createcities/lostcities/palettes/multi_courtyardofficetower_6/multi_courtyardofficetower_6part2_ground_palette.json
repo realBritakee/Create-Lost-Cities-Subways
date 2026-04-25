@@ -1,0 +1,13 @@
+{
+  "name": "multi_courtyardofficetower_6part2_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "buildersdelight:lantern_2[waterlogged=false,facing=east,face=floor]"
+    },
+    {
+      "char": "b",
+      "block": "buildersdelight:lantern_2[waterlogged=false,facing=west,face=floor]"
+    }
+  ]
+}

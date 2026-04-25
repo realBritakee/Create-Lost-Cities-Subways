@@ -1,0 +1,313 @@
+{
+  "name": "building_hoteld_floor3_palette_270",
+  "palette": [
+    {
+      "char": "a",
+      "block": "immersiveengineering:concrete_pillar"
+    },
+    {
+      "char": "b",
+      "block": "v_slab_compat:immersiveengineering/concrete_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "v_slab_compat:immersiveengineering/concrete_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:spruce_planks"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:brown_stained_glass"
+    },
+    {
+      "char": "f",
+      "block": "buildersdelight:diorite_7"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "h",
+      "block": "v_slab_compat:immersiveengineering/concrete_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "v_slab_compat:immersiveengineering/concrete_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:polished_deepslate_stairs[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:polished_deepslate_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "m",
+      "block": "refurbished_furniture:brown_bath[type=head,facing=north]"
+    },
+    {
+      "char": "n",
+      "block": "refurbished_furniture:brown_bath[type=bottom,facing=north]"
+    },
+    {
+      "char": "o",
+      "block": "quark:spruce_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "p",
+      "block": "redeco:dark_oak_cabinet[open=false,facing=north]",
+      "loot": "createcities:building_hoteld/floor1/dark_oak_cabinet"
+    },
+    {
+      "char": "q",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=north,vertical=single]"
+    },
+    {
+      "char": "r",
+      "block": "refurbished_furniture:dark_oak_storage_cabinet[open=false,hinge=left,facing=east]",
+      "loot": "createcities:building_hoteld/floor1/dark_oak_cabinet"
+    },
+    {
+      "char": "s",
+      "block": "refurbished_furniture:dark_oak_storage_cabinet[open=false,hinge=right,facing=east]",
+      "loot": "createcities:building_hoteld/floor1/dark_oak_cabinet"
+    },
+    {
+      "char": "t",
+      "block": "refurbished_furniture:dark_freezer[open=false,facing=west]"
+    },
+    {
+      "char": "u",
+      "block": "minecraft:dark_oak_door[half=lower,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "w",
+      "block": "refurbished_furniture:brown_basin[facing=north]"
+    },
+    {
+      "char": "x",
+      "block": "embellishcraft:spruce_plain_door[half=lower,powered=false,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "y",
+      "block": "redeco:light_gray_fluffy_carpet[waterlogged=false]"
+    },
+    {
+      "char": "A",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=south]"
+    },
+    {
+      "char": "B",
+      "block": "refurbished_furniture:brown_toilet[facing=north]"
+    },
+    {
+      "char": "C",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=right,facing=north,vertical=single]"
+    },
+    {
+      "char": "D",
+      "block": "redeco:light_gray_sofa[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "E",
+      "block": "embellishcraft:spruce_plain_door[half=lower,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "F",
+      "block": "refurbished_furniture:dark_oak_drawer[left=false,open=false,right=true,facing=north]",
+      "loot": "createcities:building_hoteld/floor1/dark_oak_drawer"
+    },
+    {
+      "char": "I",
+      "block": "another_furniture:dark_oak_drawer[open=false,facing=north]",
+      "loot": "createcities:building_hoteld/floor1/dark_oak_drawer"
+    },
+    {
+      "char": "J",
+      "block": "refurbished_furniture:dark_oak_desk[left=true,right=true,facing=north]"
+    },
+    {
+      "char": "K",
+      "block": "another_furniture:white_stool[waterlogged=false,low=false]"
+    },
+    {
+      "char": "L",
+      "block": "minecraft:red_bed[occupied=false,part=foot,facing=south]",
+      "tag": {
+        "id": "minecraft:bed"
+      }
+    },
+    {
+      "char": "M",
+      "block": "minecraft:red_bed[occupied=false,part=head,facing=south]",
+      "tag": {
+        "id": "minecraft:bed"
+      }
+    },
+    {
+      "char": "N",
+      "block": "embellishcraft:spruce_fancy_door[half=lower,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "O",
+      "block": "refurbished_furniture:dark_oak_drawer[left=true,open=false,right=false,facing=north]",
+      "loot": "createcities:building_hoteld/floor1/dark_oak_drawer"
+    },
+    {
+      "char": "P",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=south,vertical=bottom]"
+    },
+    {
+      "char": "Q",
+      "block": "minecraft:polished_deepslate_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "R",
+      "block": "moa_decor_bath:llavesderegadera[facing=south]"
+    },
+    {
+      "char": "S",
+      "block": "refurbished_furniture:dark_fridge[open=false,facing=west]",
+      "loot": "createcities:building_hoteld/floor1/dark_fridge"
+    },
+    {
+      "char": "T",
+      "block": "minecraft:dark_oak_door[half=upper,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "U",
+      "block": "embellishcraft:spruce_plain_door[half=upper,powered=false,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "V",
+      "block": "embellishcraft:spruce_plain_door[half=upper,powered=false,open=false,hinge=right,facing=east]"
+    },
+    {
+      "char": "W",
+      "block": "moa_decor_bath:batagrisclara[facing=west]"
+    },
+    {
+      "char": "X",
+      "block": "plushie_buddies:plushie_sniffer[facing=north]"
+    },
+    {
+      "char": "Y",
+      "block": "apocalypsenow:broken_plasma_tv[facing=south]"
+    },
+    {
+      "char": "Z",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=right,facing=east,vertical=bottom]"
+    },
+    {
+      "char": "0",
+      "block": "embellishcraft:spruce_fancy_door[half=upper,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "1",
+      "block": "apocalypsenow:safe[facing=south]",
+      "loot": "createcities:building_hoteld/floor1/safe"
+    },
+    {
+      "char": "2",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=south,vertical=middle]"
+    },
+    {
+      "char": "3",
+      "block": "minecraft:polished_deepslate_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "4",
+      "block": "moa_decor_bath:regadera[facing=south]"
+    },
+    {
+      "char": "5",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=east]",
+      "loot": "createcities:building_hoteld/floor1/lootr_chest"
+    },
+    {
+      "char": "6",
+      "block": "minecraft:spruce_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "7",
+      "block": "moa_decor_bath:esp_c[facing=south]"
+    },
+    {
+      "char": "8",
+      "block": "minecraft:spruce_stairs[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "9",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=0,facing=south,x_offset=1]"
+    },
+    {
+      "char": "#",
+      "block": "fastpaintings:painting[waterlogged=false,y_offset=0,facing=south,x_offset=0]",
+      "tag": {
+        "id": "fastpaintings:painting",
+        "variant": "minecraft:pool"
+      }
+    },
+    {
+      "char": "$",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=right,facing=east,vertical=middle]"
+    },
+    {
+      "char": "%",
+      "block": "buildersdelight:spruce_stairs_1[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "^",
+      "block": "another_furniture:dark_oak_shelf[waterlogged=false,facing=south,horizontal=single]",
+      "tag": {
+        "id": "another_furniture:shelf",
+        "Items": []
+      }
+    },
+    {
+      "char": "&",
+      "block": "minecraft:polished_deepslate_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "*",
+      "block": "minecraft:polished_deepslate_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "(",
+      "block": "redeco:light_gray_paper_lantern[waterlogged=false,hanging=true]"
+    },
+    {
+      "char": ")",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=right,facing=east,vertical=top]"
+    },
+    {
+      "char": "+",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=south,vertical=top]"
+    },
+    {
+      "char": "-",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "[",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:edge_light_top[waterlogged=false]"
+        },
+        {
+          "random": 42,
+          "block": "minecraft:air"
+        }
+      ]
+    }
+  ]
+}

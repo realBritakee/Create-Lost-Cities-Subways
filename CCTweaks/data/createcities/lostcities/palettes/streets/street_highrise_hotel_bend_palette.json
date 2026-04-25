@@ -1,0 +1,128 @@
+{
+  "name": "street_highrise_hotel_bend_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:polished_gneiss"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:quartz_bricks"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:gneiss_ornament"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:spruce_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "h",
+      "block": "create:polished_cut_deepslate_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "refueled:side[color=white,facing=south]"
+    },
+    {
+      "char": "j",
+      "block": "refueled:side[color=white,facing=north]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "l",
+      "block": "refurbished_furniture:spruce_lattice_fence[waterlogged=false]"
+    },
+    {
+      "char": "m",
+      "block": "refurbished_furniture:spruce_lattice_fence_gate[in_wall=false,powered=false,open=false,facing=west]"
+    },
+    {
+      "char": "n",
+      "block": "refueled:side_corner[color=white,facing=west]"
+    },
+    {
+      "char": "o",
+      "block": "refueled:corner[color=white,facing=east]"
+    },
+    {
+      "char": "p",
+      "block": "refueled:side[color=white,facing=west]"
+    },
+    {
+      "char": "q",
+      "block": "refueled:corner[color=white,facing=west]"
+    },
+    {
+      "char": "r",
+      "block": "refueled:side_corner[color=white,facing=east]"
+    },
+    {
+      "char": "s",
+      "block": "refueled:side[color=white,facing=east]"
+    },
+    {
+      "char": "t",
+      "block": "refurbished_furniture:spruce_lattice_fence_gate[in_wall=false,powered=false,open=false,facing=north]"
+    },
+    {
+      "char": "u",
+      "block": "refurbished_furniture:spruce_lattice_fence_gate[in_wall=false,powered=false,open=false,facing=east]"
+    },
+    {
+      "char": "w",
+      "blocks": [
+        {
+          "random": 22,
+          "block": "buildersdelight:lantern_4[waterlogged=false,facing=east,face=floor]"
+        },
+        {
+          "random": 106,
+          "block": "minecraft:air"
+        }
+      ]
+    },
+    {
+      "char": "x",
+      "blocks": [
+        {
+          "random": 22,
+          "block": "buildersdelight:lantern_4[waterlogged=false,facing=west,face=floor]"
+        },
+        {
+          "random": 106,
+          "block": "minecraft:air"
+        }
+      ]
+    },
+    {
+      "char": "y",
+      "blocks": [
+        {
+          "random": 22,
+          "block": "buildersdelight:lantern_4[waterlogged=false,facing=north,face=floor]"
+        },
+        {
+          "random": 106,
+          "block": "minecraft:air"
+        }
+      ]
+    }
+  ]
+}

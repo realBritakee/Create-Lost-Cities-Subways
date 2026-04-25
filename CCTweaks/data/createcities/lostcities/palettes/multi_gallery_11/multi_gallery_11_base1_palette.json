@@ -1,0 +1,62 @@
+{
+  "name": "multi_gallery_11_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:bamboo[leaves=large,age=1,stage=0]"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "c",
+      "block": "quark:bamboo_post[waterlogged=false,connect_west=none,connect_up=other_post,connect_down=other_post,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:deepslate[axis=y]"
+    },
+    {
+      "char": "g",
+      "block": "create:fluid_pipe[waterlogged=false,up=true,down=true]",
+      "tag": {
+        "id": "create:fluid_pipe"
+      }
+    },
+    {
+      "char": "h",
+      "block": "quark:bamboo_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=other_post,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "i",
+      "block": "embellishcraft:smooth_basalt_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "create:fluid_tank[bottom=true,shape=window,top=true]"
+    },
+    {
+      "char": "k",
+      "block": "create:fluid_pipe[waterlogged=false,up=false,down=false]",
+      "tag": {
+        "id": "create:fluid_pipe"
+      }
+    },
+    {
+      "char": "l",
+      "block": "create:fluid_pipe[waterlogged=false,up=false,down=true]",
+      "tag": {
+        "id": "create:fluid_pipe"
+      }
+    }
+  ]
+}

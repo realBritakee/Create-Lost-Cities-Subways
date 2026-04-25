@@ -1,0 +1,160 @@
+{
+  "name": "multi_verticalschool_6_floor16_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:smooth_gneiss"
+    },
+    {
+      "char": "b",
+      "block": "biomesoplenty:smooth_white_sandstone"
+    },
+    {
+      "char": "c",
+      "block": "quark:smooth_quartz_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "createdeco:zinc_window_pane[waterlogged=false]"
+    },
+    {
+      "char": "e",
+      "block": "quark:smooth_quartz_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "moa_decor_bath:esp_bder[facing=north]"
+    },
+    {
+      "char": "g",
+      "block": "moa_decor_bath:esp_bizq[facing=north]"
+    },
+    {
+      "char": "h",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "i",
+      "block": "moa_decor_bath:esp_bizq[facing=south]"
+    },
+    {
+      "char": "j",
+      "block": "moa_decor_bath:esp_bder[facing=south]"
+    },
+    {
+      "char": "k",
+      "block": "quark:smooth_quartz_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "l",
+      "block": "embellishcraft:light_gray_corrugated_metal_plate_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "m",
+      "block": "embellishcraft:light_gray_corrugated_metal_plate"
+    },
+    {
+      "char": "n",
+      "block": "embellishcraft:gray_corrugated_metal_plate_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "o",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=south]"
+    },
+    {
+      "char": "p",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=north]"
+    },
+    {
+      "char": "q",
+      "block": "embellishcraft:gray_corrugated_metal_plate_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "r",
+      "block": "embellishcraft:light_gray_corrugated_metal_plate_stairs[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "s",
+      "block": "createdeco:zinc_mesh_fence[waterlogged=false,up=false]"
+    },
+    {
+      "char": "t",
+      "block": "minecraft:dark_oak_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "u",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "w",
+      "block": "embellishcraft:light_gray_corrugated_metal_plate_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "x",
+      "block": "cfm:dark_oak_hedge[waterlogged=false]"
+    },
+    {
+      "char": "y",
+      "block": "quark:polished_tuff_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "A",
+      "block": "create:fluid_pipe[waterlogged=false,up=true,down=true]",
+      "tag": {
+        "id": "create:fluid_pipe"
+      }
+    },
+    {
+      "char": "B",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "C",
+      "block": "buildersdelight:jungle_planks_6"
+    },
+    {
+      "char": "D",
+      "block": "embellishcraft:gray_corrugated_metal_plate"
+    },
+    {
+      "char": "E",
+      "block": "buildersdelight:jungle_slab_6[type=top,waterlogged=false]"
+    },
+    {
+      "char": "F",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "char": "I",
+      "block": "createdeco:zinc_catwalk_railing[waterlogged=false,west=false,east=false,south=false,north=true]"
+    },
+    {
+      "char": "J",
+      "block": "createdeco:zinc_catwalk_railing[waterlogged=false,west=false,east=true,south=false,north=true]"
+    },
+    {
+      "char": "K",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=east]"
+    },
+    {
+      "char": "L",
+      "block": "createdeco:zinc_catwalk_railing[waterlogged=false,west=false,east=true,south=false,north=false]"
+    },
+    {
+      "char": "M",
+      "block": "createdeco:zinc_catwalk_railing[waterlogged=false,west=false,east=false,south=true,north=false]"
+    },
+    {
+      "char": "N",
+      "block": "createdeco:zinc_catwalk_railing[waterlogged=false,west=false,east=true,south=true,north=false]"
+    },
+    {
+      "char": "O",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "P",
+      "block": "quark:polished_tuff"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "name": "multi_courtyardofficetower_1_floor5_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:birch_planks"
+    },
+    {
+      "char": "c",
+      "block": "buildersdelight:birch_planks_6"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:gray_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:gray_stained_glass"
+    },
+    {
+      "char": "g",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=west]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:black_stained_glass"
+    },
+    {
+      "char": "i",
+      "block": "buildersdelight:spruce_chair_2"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:birch_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "k",
+      "block": "embellishcraft:spruce_terrace_table[waterlogged=false]"
+    },
+    {
+      "char": "l",
+      "block": "moa_decor_science:documento[facing=north]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:birch_button[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "n",
+      "block": "moa_decor_science:documento[facing=west]"
+    },
+    {
+      "char": "o",
+      "block": "moa_decor_science:documento[facing=south]"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:birch_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "q",
+      "block": "moa_decor_science:portapapeles[facing=east]"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "s",
+      "block": "minecraft:spruce_fence[waterlogged=false]"
+    },
+    {
+      "char": "t",
+      "block": "simplylight:illuminant_slab[waterlogged=false,facing=down]"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "multi_thering_6part2_floor9_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "redeco:white_fluffy_carpet[waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "quark:paper_wall[waterlogged=false]"
+    }
+  ]
+}

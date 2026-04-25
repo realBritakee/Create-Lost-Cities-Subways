@@ -1,0 +1,17 @@
+{
+  "apocalypsenow:mo4_forest_camo_helmet": [
+    {
+      "roundingType": "STANDARD",
+      "requiredHits": 1.0,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "autoGenerateFromRecipe": true,
+        "recipeId": "apocalypsenow:mo4_forest_camo_helmet",
+        "returnAmount": {
+          "min": 30.0,
+          "max": 70.0
+        }
+      }
+    }
+  ]
+}

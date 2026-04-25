@@ -1,0 +1,62 @@
+{
+  "name": "multi_thering_20_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:polished_gneiss"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:gneiss_paving"
+    },
+    {
+      "char": "e",
+      "block": "create:calcite_pillar[axis=y]"
+    },
+    {
+      "char": "f",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "g",
+      "block": "refueled:side_corner[color=white,facing=west]"
+    },
+    {
+      "char": "h",
+      "block": "refueled:side_corner[color=white,facing=north]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:command_block[facing=up,conditional=false]",
+      "tag": {
+        "conditionMet": 1,
+        "auto": 1,
+        "Command": "spawnCarBikeOrClassic"
+      }
+    },
+    {
+      "char": "j",
+      "block": "refueled:side_corner[color=white,facing=south]"
+    },
+    {
+      "char": "k",
+      "block": "refueled:side_corner[color=white,facing=east]"
+    },
+    {
+      "char": "l",
+      "block": "quark:dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:dark_oak_leaves[waterlogged=false,persistent=true]"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "name": "multi_courtyardofficetower_9_floor20_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:spruce_planks"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:gray_stained_glass"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:black_stained_glass"
+    },
+    {
+      "char": "e",
+      "block": "buildersdelight:spruce_planks_6"
+    },
+    {
+      "char": "f",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:mud"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:gray_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "buildersdelight:spruce_slab_6[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "quark:dark_oak_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "cfm:stripped_dark_oak_chair[facing=south]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:spruce_fence[waterlogged=false]"
+    },
+    {
+      "char": "m",
+      "block": "cfm:stripped_dark_oak_chair[facing=north]"
+    },
+    {
+      "char": "n",
+      "block": "cfm:stripped_dark_oak_chair[facing=west]"
+    },
+    {
+      "char": "o",
+      "block": "embellishcraft:steel_terrace_table[waterlogged=false]"
+    },
+    {
+      "char": "p",
+      "block": "cfm:stripped_dark_oak_chair[facing=east]"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:black_stained_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "r",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=north]"
+    },
+    {
+      "char": "s",
+      "block": "quark:hollow_spruce_log[waterlogged=false,axis=y]"
+    },
+    {
+      "char": "t",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=west]"
+    },
+    {
+      "char": "u",
+      "block": "cfm:stripped_dark_oak_table[waterlogged=false]"
+    },
+    {
+      "char": "w",
+      "block": "quark:gray_stool[waterlogged=false,big=false,sat_in=false]"
+    },
+    {
+      "char": "x",
+      "block": "embellishcraft:dark_oak_fancy_table[waterlogged=false,table_north=true,table_west=false,has_foot=true,table_south=false,table_east=true]"
+    },
+    {
+      "char": "y",
+      "block": "quark:light_gray_stool[waterlogged=false,big=false,sat_in=false]"
+    },
+    {
+      "char": "A",
+      "block": "embellishcraft:dark_oak_fancy_table[waterlogged=false,table_north=false,table_west=false,has_foot=false,table_south=false,table_east=false]"
+    },
+    {
+      "char": "B",
+      "block": "bakery:pudding[cuts=0,facing=south]"
+    },
+    {
+      "char": "C",
+      "block": "quark:spruce_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "D",
+      "block": "displaydelight:melon_juice[facing=south]"
+    },
+    {
+      "char": "E",
+      "block": "bakery:crusty_bread_block[stack=1,facing=west]"
+    },
+    {
+      "char": "F",
+      "block": "displaydelight:melon_juice[facing=west]"
+    },
+    {
+      "char": "I",
+      "block": "minecraft:spruce_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "J",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=down]"
+    }
+  ]
+}

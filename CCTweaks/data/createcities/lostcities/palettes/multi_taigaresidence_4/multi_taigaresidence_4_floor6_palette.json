@@ -1,0 +1,215 @@
+{
+  "name": "multi_taigaresidence_4_floor6_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:spruce_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:spruce_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "d",
+      "block": "create:polished_cut_diorite"
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:polished_andesite_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=bottom,facing=south,shape=outer_right]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:smooth_stone"
+    },
+    {
+      "char": "l",
+      "block": "create:display_link[powered=false,facing=south]",
+      "tag": {
+        "id": "create:display_link"
+      }
+    },
+    {
+      "char": "m",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=bottom,facing=north,shape=outer_left]"
+    },
+    {
+      "char": "p",
+      "block": "moa_decor_bath:portapapelhigienico[facing=east]"
+    },
+    {
+      "char": "q",
+      "block": "refurbished_furniture:recycle_bin[open=false,facing=south]"
+    },
+    {
+      "char": "r",
+      "block": "refurbished_furniture:white_basin[facing=south]"
+    },
+    {
+      "char": "s",
+      "block": "refurbished_furniture:white_bath[type=head,facing=south]"
+    },
+    {
+      "char": "t",
+      "block": "create:andesite_bars[waterlogged=false]"
+    },
+    {
+      "char": "u",
+      "block": "embellishcraft:sturdy_steel_door[half=lower,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "w",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "x",
+      "block": "embellishcraft:warning_steel_door[half=lower,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "y",
+      "block": "embellishcraft:warning_steel_door[half=lower,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "A",
+      "block": "buildersdelight:industrial_flat_2[state=off,waterlogged=false,facing=west,face=wall]"
+    },
+    {
+      "char": "B",
+      "block": "immersiveengineering:metal_barrel"
+    },
+    {
+      "char": "C",
+      "block": "refurbished_furniture:light_electricity_generator[powered=false,facing=south]"
+    },
+    {
+      "char": "D",
+      "block": "minecraft:black_stained_glass"
+    },
+    {
+      "char": "E",
+      "block": "create:train_door[half=lower,powered=false,visible=true,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "F",
+      "block": "create:train_door[half=lower,powered=false,visible=true,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "I",
+      "block": "quark:iron_button[powered=false,facing=west,face=wall]"
+    },
+    {
+      "char": "J",
+      "block": "embellishcraft:sturdy_steel_door[half=lower,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "K",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "L",
+      "block": "refurbished_furniture:recycle_bin[open=false,facing=west]"
+    },
+    {
+      "char": "M",
+      "block": "moa_decor_bath:portapapelhigienico[facing=south]"
+    },
+    {
+      "char": "N",
+      "block": "refurbished_furniture:white_toilet[facing=north]"
+    },
+    {
+      "char": "O",
+      "block": "refurbished_furniture:white_bath[type=head,facing=north]"
+    },
+    {
+      "char": "P",
+      "block": "moa_decor_bath:llavesderegadera[facing=north]"
+    },
+    {
+      "char": "Q",
+      "block": "embellishcraft:sturdy_steel_door[half=upper,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "R",
+      "block": "embellishcraft:warning_steel_door[half=upper,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "S",
+      "block": "embellishcraft:warning_steel_door[half=upper,powered=false,open=false,hinge=right,facing=north]"
+    },
+    {
+      "char": "T",
+      "block": "embellishcraft:air_duct"
+    },
+    {
+      "char": "U",
+      "block": "create:train_door[half=upper,powered=false,visible=true,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "V",
+      "block": "create:train_door[half=upper,powered=false,visible=true,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "W",
+      "block": "embellishcraft:sturdy_steel_door[half=upper,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "X",
+      "block": "moa_decor_bath:llavesderegadera[facing=south]"
+    },
+    {
+      "char": "Y",
+      "block": "moa_decor_bath:regadera[facing=north]"
+    },
+    {
+      "char": "Z",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "0",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "1",
+      "block": "create:nixie_tube[waterlogged=false,double_face=ceiling,facing=south]",
+      "tag": {
+        "id": "create:nixie_tube"
+      }
+    },
+    {
+      "char": "2",
+      "block": "moa_decor_bath:regadera[facing=south]"
+    }
+  ]
+}

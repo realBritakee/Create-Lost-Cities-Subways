@@ -1,0 +1,77 @@
+{
+  "name": "multi_oasiscondo_6_base3_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=west]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "c",
+      "block": "v_slab_compat:embellishcraft/smooth_marble_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "immersiveengineering:hempcrete_pillar"
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:stone_slab[type=double,waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "embellishcraft:air_duct"
+    },
+    {
+      "char": "h",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "i",
+      "block": "v_slab_compat:embellishcraft/smooth_marble_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "embellishcraft:smooth_basalt_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "embellishcraft:smooth_basalt_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "l",
+      "block": "embellishcraft:vent_air_duct[facing=east]"
+    },
+    {
+      "char": "m",
+      "block": "immersiveengineering:hempcrete"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "immersiveengineering:hempcrete_chiseled"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "q",
+      "block": "immersiveengineering:fluid_placer"
+    },
+    {
+      "char": "r",
+      "block": "embellishcraft:smooth_marble_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    }
+  ]
+}

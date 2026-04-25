@@ -1,0 +1,14 @@
+{
+  "dimx": 2,
+  "dimz": 2,
+  "buildings": [
+    [
+      "createcities:multi_convenientstore/multi_convenientstore_0",
+      "createcities:multi_convenientstore/multi_convenientstore_1"
+    ],
+    [
+      "createcities:multi_convenientstore/multi_convenientstore_2",
+      "createcities:multi_convenientstore/multi_convenientstore_3"
+    ]
+  ]
+}

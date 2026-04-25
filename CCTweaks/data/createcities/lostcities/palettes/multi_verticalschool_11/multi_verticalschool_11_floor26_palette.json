@@ -1,0 +1,189 @@
+{
+  "name": "multi_verticalschool_11_floor26_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "b",
+      "block": "buildersdelight:industrial_8"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:smooth_gneiss"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "e",
+      "block": "refurbished_furniture:andesite_stepping_stones[facing=east]"
+    },
+    {
+      "char": "f",
+      "block": "refurbished_furniture:andesite_stepping_stones[facing=south]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:bookshelf"
+    },
+    {
+      "char": "h",
+      "block": "another_furniture:oak_shelf[waterlogged=false,facing=south,horizontal=left]"
+    },
+    {
+      "char": "i",
+      "block": "another_furniture:oak_shelf[waterlogged=false,facing=south,horizontal=middle]"
+    },
+    {
+      "char": "j",
+      "block": "another_furniture:oak_shelf[waterlogged=false,facing=south,horizontal=right]"
+    },
+    {
+      "char": "k",
+      "block": "createdeco:zinc_door[half=lower,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "l",
+      "block": "createdeco:zinc_door[half=lower,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "m",
+      "block": "refurbished_furniture:white_stool"
+    },
+    {
+      "char": "n",
+      "block": "cfm:stripped_oak_table[waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "cfm:stripped_oak_coffee_table[waterlogged=false,tall=false]"
+    },
+    {
+      "char": "p",
+      "block": "refurbished_furniture:oak_crate[open=false]"
+    },
+    {
+      "char": "q",
+      "block": "refurbished_furniture:oak_drawer[left=false,open=false,right=true,facing=south]",
+      "loot": "createcities:multi_verticalschool_11/floor25/oak_drawer"
+    },
+    {
+      "char": "r",
+      "block": "refurbished_furniture:oak_drawer[left=true,open=false,right=false,facing=south]",
+      "loot": "createcities:multi_verticalschool_11/floor25/oak_drawer"
+    },
+    {
+      "char": "s",
+      "block": "biomesoplenty:smooth_white_sandstone"
+    },
+    {
+      "char": "t",
+      "block": "minecraft:bell[powered=false,facing=north,attachment=floor]"
+    },
+    {
+      "char": "u",
+      "block": "minecraft:potted_red_mushroom"
+    },
+    {
+      "char": "w",
+      "block": "minecraft:potted_crimson_fungus"
+    },
+    {
+      "char": "x",
+      "block": "moa_decor_science:lupa[facing=south]"
+    },
+    {
+      "char": "y",
+      "block": "minecraft:daylight_detector[power=1,inverted=false]"
+    },
+    {
+      "char": "A",
+      "block": "minecraft:flower_pot"
+    },
+    {
+      "char": "B",
+      "block": "naturalist:teddy_bear[facing=south]"
+    },
+    {
+      "char": "C",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=south]",
+      "loot": "createcities:multi_verticalschool_11/floor25/oak_drawer"
+    },
+    {
+      "char": "D",
+      "block": "createdeco:zinc_door[half=upper,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "E",
+      "block": "createdeco:zinc_door[half=upper,powered=false,open=false,hinge=left,facing=west]"
+    },
+    {
+      "char": "F",
+      "block": "createdeco:zinc_window_pane[waterlogged=false]"
+    },
+    {
+      "char": "I",
+      "block": "minecraft:oak_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "J",
+      "block": "apocalypsenow:iron_plate[facing=north]"
+    },
+    {
+      "char": "K",
+      "block": "minecraft:potted_jungle_sapling"
+    },
+    {
+      "char": "L",
+      "block": "minecraft:potted_bamboo"
+    },
+    {
+      "char": "M",
+      "block": "createdeco:zinc_support_wedge[waterlogged=false,facing=north,orientation=1]"
+    },
+    {
+      "char": "N",
+      "block": "moa_decor_science:libros[facing=east]"
+    },
+    {
+      "char": "O",
+      "block": "moa_decor_science:libros[facing=south]"
+    },
+    {
+      "char": "P",
+      "block": "securitycraft:projector[waterlogged=false,hanging=true,facing=north]"
+    },
+    {
+      "char": "Q",
+      "block": "minecraft:note_block[powered=false,instrument=harp,note=0]"
+    },
+    {
+      "char": "R",
+      "block": "quark:polished_tuff_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "S",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "T",
+      "block": "simplylight:illuminant_block[on=false]"
+    },
+    {
+      "char": "U",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:illuminant_block_on[on=false]"
+        },
+        {
+          "random": 42,
+          "block": "simplylight:illuminant_block_on[on=true]"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "name": "multi_oasiscondo_0_top_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "v_slab_compat:create/polished_cut_limestone_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "create:polished_cut_limestone"
+    },
+    {
+      "char": "c",
+      "block": "create:tuff_pillar[axis=y]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:spruce_planks"
+    },
+    {
+      "char": "e",
+      "block": "v_slab_compat:create/polished_cut_limestone_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:smooth_quartz_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "h",
+      "block": "minecraft:smooth_quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "embellishcraft:oak_fancy_table[waterlogged=false,table_north=true,table_west=true,has_foot=true,table_south=false,table_east=false]"
+    },
+    {
+      "char": "j",
+      "block": "embellishcraft:oak_fancy_table[waterlogged=false,table_north=false,table_west=false,has_foot=false,table_south=false,table_east=false]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:smooth_quartz_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "l",
+      "block": "redeco:oak_stool[waterlogged=false,upholstery=white,facing=south]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:stripped_oak_log[axis=y]"
+    },
+    {
+      "char": "n",
+      "block": "redeco:white_sofa[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "o",
+      "block": "create:andesite_bars[waterlogged=false]"
+    },
+    {
+      "char": "p",
+      "block": "displaydelight:grilled_salmon[facing=south]"
+    },
+    {
+      "char": "q",
+      "block": "refurbished_furniture:plate"
+    },
+    {
+      "char": "r",
+      "block": "displaydelight:steak_and_potatoes[facing=south]"
+    },
+    {
+      "char": "s",
+      "block": "displaydelight:apple_cider[facing=north]"
+    },
+    {
+      "char": "t",
+      "block": "refurbished_furniture:oak_hedge[waterlogged=false]"
+    },
+    {
+      "char": "u",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "w",
+      "block": "minecraft:oak_fence[waterlogged=false]"
+    },
+    {
+      "char": "x",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=up]"
+    },
+    {
+      "char": "y",
+      "block": "cfm:stripped_oak_blinds[open=true,facing=south,extension=false]"
+    },
+    {
+      "char": "A",
+      "block": "cfm:stripped_oak_blinds[open=true,facing=west,extension=false]"
+    },
+    {
+      "char": "B",
+      "block": "cfm:stripped_oak_blinds[open=true,facing=east,extension=false]"
+    },
+    {
+      "char": "C",
+      "block": "cfm:stripped_oak_blinds[open=true,facing=north,extension=false]"
+    },
+    {
+      "char": "D",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "E",
+      "block": "create:layered_tuff"
+    },
+    {
+      "char": "F",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "I",
+      "block": "createdeco:industrial_iron_mesh_fence[waterlogged=false,up=false]"
+    },
+    {
+      "char": "J",
+      "block": "embellishcraft:air_duct"
+    },
+    {
+      "char": "K",
+      "block": "createdeco:red_industrial_iron_lamp[waterlogged=false,inverted=true,facing=up,lit=true]"
+    }
+  ]
+}

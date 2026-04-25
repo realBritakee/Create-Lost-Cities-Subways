@@ -1,0 +1,175 @@
+{
+  "name": "multi_casino_1_base2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:stone_slab[type=double,waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:polished_diorite"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:red_wool"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:quartz_pillar[axis=y]"
+    },
+    {
+      "char": "h",
+      "block": "immersiveengineering:concrete_pillar"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:dark_oak_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "j",
+      "block": "create:controls[waterlogged=false,open=false,virtual=false,facing=south]"
+    },
+    {
+      "char": "k",
+      "block": "buildersdelight:dark_oak_chair_2"
+    },
+    {
+      "char": "l",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "m",
+      "block": "create:controls[waterlogged=false,open=false,virtual=false,facing=north]"
+    },
+    {
+      "char": "n",
+      "block": "another_furniture:green_tall_stool[waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "create:controls[waterlogged=false,open=false,virtual=false,facing=west]"
+    },
+    {
+      "char": "p",
+      "block": "create:brass_block"
+    },
+    {
+      "char": "q",
+      "block": "create:controls[waterlogged=false,open=false,virtual=false,facing=east]"
+    },
+    {
+      "char": "r",
+      "block": "moa_decor_art:maquinadediscos[facing=east]"
+    },
+    {
+      "char": "s",
+      "block": "create:brass_casing"
+    },
+    {
+      "char": "t",
+      "block": "simplylight:illuminant_panel[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "u",
+      "block": "simplylight:illuminant_panel[waterlogged=false,facing=north]"
+    },
+    {
+      "char": "w",
+      "block": "simplylight:illuminant_panel[waterlogged=false,facing=west]"
+    },
+    {
+      "char": "x",
+      "block": "simplylight:illuminant_panel[waterlogged=false,facing=east]"
+    },
+    {
+      "char": "y",
+      "block": "create:hand_crank[waterlogged=false,facing=north]",
+      "tag": {
+        "id": "create:hand_crank"
+      }
+    },
+    {
+      "char": "A",
+      "block": "minecraft:acacia_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=west]"
+    },
+    {
+      "char": "B",
+      "block": "create:sequenced_gearshift[state=0,axis=z,vertical=false]"
+    },
+    {
+      "char": "C",
+      "block": "minecraft:acacia_trapdoor[waterlogged=false,half=top,powered=false,open=true,facing=east]"
+    },
+    {
+      "char": "D",
+      "block": "create:hand_crank[waterlogged=false,facing=south]",
+      "tag": {
+        "id": "create:hand_crank"
+      }
+    },
+    {
+      "char": "E",
+      "block": "quark:gold_button[powered=false,facing=south,face=wall]"
+    },
+    {
+      "char": "F",
+      "block": "quark:gold_button[powered=false,facing=north,face=wall]"
+    },
+    {
+      "char": "I",
+      "block": "quark:gold_button[powered=false,facing=west,face=wall]"
+    },
+    {
+      "char": "J",
+      "block": "quark:gold_button[powered=false,facing=east,face=wall]"
+    },
+    {
+      "char": "K",
+      "block": "create:mechanical_crafter[pointing=down,facing=west]"
+    },
+    {
+      "char": "L",
+      "block": "create:mechanical_crafter[pointing=down,facing=east]"
+    },
+    {
+      "char": "M",
+      "block": "quark:dark_oak_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "N",
+      "block": "quark:dark_oak_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "O",
+      "block": "quark:dark_oak_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "P",
+      "block": "quark:dark_oak_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "Q",
+      "block": "create:train_trapdoor[waterlogged=false,half=bottom,powered=false,open=false,facing=east]"
+    },
+    {
+      "char": "R",
+      "block": "create:train_trapdoor[waterlogged=false,half=bottom,powered=false,open=false,facing=west]"
+    },
+    {
+      "char": "S",
+      "block": "simplylight:edge_light[waterlogged=false,west=false,east=false,south=false,north=false]"
+    }
+  ]
+}

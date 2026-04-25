@@ -1,0 +1,446 @@
+{
+  "name": "multi_residentialsurvivor_0_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:dirt_path"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:stripped_birch_log[axis=x]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:bricks"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "g",
+      "block": "quark:dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "h",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=top,facing=east,shape=outer_right]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "k",
+      "block": "create:cut_calcite"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "m",
+      "block": "quark:polished_calcite_vertical_slab[type=west,waterlogged=false]"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:water_cauldron[level=3]"
+    },
+    {
+      "char": "o",
+      "block": "refurbished_furniture:light_gray_kitchen_sink[facing=east]"
+    },
+    {
+      "char": "p",
+      "block": "quark:polished_calcite"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:dark_oak_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:birch_door[half=lower,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "s",
+      "block": "refurbished_furniture:light_gray_toilet[facing=east]"
+    },
+    {
+      "char": "t",
+      "block": "refurbished_furniture:dark_oak_kitchen_cabinetry[facing=north,shape=inside_corner_left]"
+    },
+    {
+      "char": "u",
+      "block": "refurbished_furniture:dark_oak_kitchen_cabinetry[facing=north,shape=default]"
+    },
+    {
+      "char": "w",
+      "block": "farmersdelight:basket[waterlogged=false,enabled=true,facing=south]"
+    },
+    {
+      "char": "x",
+      "block": "farmersdelight:basket[waterlogged=false,enabled=true,facing=up]"
+    },
+    {
+      "char": "y",
+      "block": "create:dark_oak_window"
+    },
+    {
+      "char": "A",
+      "block": "minecraft:dark_oak_planks"
+    },
+    {
+      "char": "B",
+      "block": "minecraft:dark_oak_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "C",
+      "block": "quark:polished_calcite_vertical_slab[type=north,waterlogged=false]"
+    },
+    {
+      "char": "D",
+      "block": "zombie_extreme:wooden_barricades[facing=north]"
+    },
+    {
+      "char": "E",
+      "block": "refurbished_furniture:dark_oak_kitchen_sink[facing=west]"
+    },
+    {
+      "char": "F",
+      "block": "zombie_extreme:wooden_barricades[facing=west]"
+    },
+    {
+      "char": "I",
+      "block": "create:dark_oak_window_pane[waterlogged=false]"
+    },
+    {
+      "char": "J",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "K",
+      "block": "minecraft:crafting_table"
+    },
+    {
+      "char": "L",
+      "block": "zombie_extreme:wooden_barricades[facing=south]"
+    },
+    {
+      "char": "M",
+      "block": "refurbished_furniture:dark_oak_kitchen_drawer[open=false,facing=west]"
+    },
+    {
+      "char": "N",
+      "block": "quark:dark_oak_bookshelf"
+    },
+    {
+      "char": "O",
+      "block": "minecraft:dark_oak_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "P",
+      "block": "minecraft:stone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "Q",
+      "block": "embellishcraft:dark_oak_fancy_door[half=lower,powered=false,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "R",
+      "block": "minecraft:dark_oak_button[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "S",
+      "block": "apocalypsenow:trashbag"
+    },
+    {
+      "char": "T",
+      "block": "embellishcraft:dark_oak_large_suspended_stairs[waterlogged=false,facing=south]"
+    },
+    {
+      "char": "U",
+      "block": "another_furniture:white_stool[waterlogged=false,low=false]"
+    },
+    {
+      "char": "V",
+      "block": "embellishcraft:dark_oak_fancy_door[half=lower,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "W",
+      "block": "minecraft:stone_stairs[waterlogged=false,half=top,facing=south,shape=straight]"
+    },
+    {
+      "char": "X",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "Y",
+      "block": "minecraft:dark_oak_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "Z",
+      "block": "apocalypsenow:broken_tv[facing=north]"
+    },
+    {
+      "char": "0",
+      "block": "minecraft:white_bed[occupied=false,part=head,facing=west]",
+      "tag": {
+        "id": "minecraft:bed"
+      }
+    },
+    {
+      "char": "1",
+      "block": "minecraft:white_bed[occupied=false,part=foot,facing=west]",
+      "tag": {
+        "id": "minecraft:bed"
+      }
+    },
+    {
+      "char": "2",
+      "block": "zombie_extreme:fridge[facing=east]",
+      "loot": "createcities:multi_residentialsurvivor_0/ground/fridge"
+    },
+    {
+      "char": "3",
+      "block": "refurbished_furniture:dark_oak_drawer[left=false,open=false,right=true,facing=south]",
+      "loot": "createcities:multi_residentialsurvivor_0/ground/dark_oak_drawer"
+    },
+    {
+      "char": "4",
+      "block": "refurbished_furniture:dark_oak_desk[left=true,right=true,facing=south]"
+    },
+    {
+      "char": "5",
+      "block": "refurbished_furniture:dark_oak_drawer[left=true,open=false,right=false,facing=south]",
+      "loot": "createcities:multi_residentialsurvivor_0/ground/dark_oak_drawer"
+    },
+    {
+      "char": "6",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=top,facing=east,shape=outer_left]"
+    },
+    {
+      "char": "7",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=top,facing=north,shape=straight]"
+    },
+    {
+      "char": "8",
+      "block": "minecraft:dark_oak_door[half=lower,powered=false,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "9",
+      "block": "minecraft:dark_oak_door[half=lower,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "#",
+      "block": "quark:stripped_spruce_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "$",
+      "block": "quark:paper_wall_big[waterlogged=false]"
+    },
+    {
+      "char": "%",
+      "block": "create:framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "^",
+      "block": "minecraft:birch_door[half=upper,powered=false,open=false,hinge=right,facing=west]"
+    },
+    {
+      "char": "&",
+      "block": "zombie_extreme:wooden_barricades[facing=east]"
+    },
+    {
+      "char": "*",
+      "block": "refurbished_furniture:light_stove[powered=false,open=false,facing=north,lit=false]"
+    },
+    {
+      "char": "(",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": ")",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "+",
+      "block": "embellishcraft:dark_oak_fancy_door[half=upper,powered=false,open=false,hinge=left,facing=east]"
+    },
+    {
+      "char": "-",
+      "block": "minecraft:smithing_table"
+    },
+    {
+      "char": "[",
+      "block": "embellishcraft:dark_oak_fancy_door[half=upper,powered=false,open=false,hinge=left,facing=north]"
+    },
+    {
+      "char": "]",
+      "block": "refurbished_furniture:light_lightswitch[enabled=false,powered=false,facing=east,face=wall]"
+    },
+    {
+      "char": "{",
+      "block": "minecraft:zombie_wall_head[facing=east]"
+    },
+    {
+      "char": "}",
+      "block": "another_furniture:white_sofa[type=right,waterlogged=false,facing=north]"
+    },
+    {
+      "char": "|",
+      "block": "another_furniture:white_sofa[type=left,waterlogged=false,facing=north]"
+    },
+    {
+      "char": ";",
+      "block": "apocalypsenow:brokenoldradio[facing=west]"
+    },
+    {
+      "char": ":",
+      "block": "minecraft:dark_oak_door[half=upper,powered=false,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "'",
+      "block": "minecraft:dark_oak_door[half=upper,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "<",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=bottom,facing=south,shape=inner_right]"
+    },
+    {
+      "char": ">",
+      "block": "quark:dark_oak_ladder[waterlogged=false,facing=east]"
+    },
+    {
+      "char": ",",
+      "block": "refurbished_furniture:oak_crate[open=false]",
+      "loot": "createcities:multi_residentialsurvivor_0/ground/oak_crate"
+    },
+    {
+      "char": ".",
+      "block": "refurbished_furniture:light_ceiling_light[powered=false,facing=north,face=ceiling]"
+    },
+    {
+      "char": "?",
+      "block": "createaddition:barbed_wire[facing=north,vertical=false]"
+    },
+    {
+      "char": "/",
+      "block": "cfm:stripped_dark_oak_blinds[open=true,facing=west,extension=false]"
+    },
+    {
+      "char": "`",
+      "block": "another_furniture:white_sofa[type=single,waterlogged=false,facing=east]"
+    },
+    {
+      "char": "\u0370",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=bottom,facing=north,shape=inner_left]"
+    },
+    {
+      "char": "\u0371",
+      "block": "minecraft:dark_oak_stairs[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "\u0372",
+      "block": "minecraft:lantern[waterlogged=false,hanging=false]"
+    },
+    {
+      "char": "\u0373",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=left,facing=west,vertical=bottom]"
+    },
+    {
+      "char": "\u0374",
+      "block": "minecraft:dark_oak_trapdoor[waterlogged=false,half=bottom,powered=false,open=false,facing=east]"
+    },
+    {
+      "char": "\u0375",
+      "block": "moa_decor_art:martilloycincel[facing=south]"
+    },
+    {
+      "char": "\u0376",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "\u0377",
+      "block": "minecraft:dark_oak_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=west]"
+    },
+    {
+      "char": "\u037a",
+      "block": "quark:paper_wall[waterlogged=false]"
+    },
+    {
+      "char": "\u037b",
+      "block": "minecraft:brewing_stand[has_bottle_2=false,has_bottle_0=false,has_bottle_1=false]"
+    },
+    {
+      "char": "\u037c",
+      "block": "zombie_extreme:tube_tv[facing=south]"
+    },
+    {
+      "char": "\u037d",
+      "block": "zombie_extreme:tool_box[facing=south]",
+      "loot": "createcities:multi_residentialsurvivor_0/ground/oak_crate"
+    },
+    {
+      "char": "\u037e",
+      "block": "refurbished_furniture:oak_storage_jar[facing=west]"
+    },
+    {
+      "char": "\u037f",
+      "block": "minecraft:command_block[facing=up,conditional=false]",
+      "tag": {
+        "conditionMet": 1,
+        "auto": 1,
+        "Command": "spawnGrampsBartleyNPC"
+      }
+    },
+    {
+      "char": "\u0384",
+      "block": "refurbished_furniture:light_electricity_generator[powered=false,facing=south]"
+    },
+    {
+      "char": "\u0385",
+      "block": "moa_decor_science:mapadeltesoro[facing=north]"
+    },
+    {
+      "char": "\u0386",
+      "block": "minecraft:grindstone[facing=east,face=floor]"
+    },
+    {
+      "char": "\u0387",
+      "block": "farmersdelight:potato_crate"
+    },
+    {
+      "char": "\u0388",
+      "block": "moa_decor_science:lupa[facing=west]"
+    },
+    {
+      "char": "\u0389",
+      "block": "minecraft:cartography_table"
+    },
+    {
+      "char": "\u038a",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=north]",
+      "loot": "createcities:multi_residentialsurvivor_0/ground/oak_crate"
+    },
+    {
+      "char": "\u038c",
+      "block": "moa_decor_science:telescopio[facing=south]"
+    },
+    {
+      "char": "\u038e",
+      "block": "another_furniture:dark_oak_shutter[variant=6,waterlogged=false,powered=false,open=false,hinge=right,facing=west,vertical=bottom]"
+    }
+  ]
+}

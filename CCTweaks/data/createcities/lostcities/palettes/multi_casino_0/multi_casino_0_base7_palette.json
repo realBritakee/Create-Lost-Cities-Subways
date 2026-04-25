@@ -1,0 +1,86 @@
+{
+  "name": "multi_casino_0_base7_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:stone"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:stone_slab[type=double,waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:quartz_pillar[axis=y]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:dark_oak_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "e",
+      "block": "immersiveengineering:concrete_pillar"
+    },
+    {
+      "char": "f",
+      "block": "simplylight:lightbulb[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "g",
+      "block": "quark:black_corundum_pane[waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "create:polished_cut_limestone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:edge_light_top[waterlogged=false]"
+        },
+        {
+          "random": 42,
+          "block": "minecraft:air"
+        }
+      ]
+    },
+    {
+      "char": "k",
+      "block": "minecraft:end_rod[facing=down]"
+    },
+    {
+      "char": "l",
+      "block": "quark:black_corundum_cluster[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "m",
+      "block": "quark:black_corundum"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:dark_oak_trapdoor[waterlogged=false,half=top,powered=false,open=false,facing=north]"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:dark_oak_trapdoor[waterlogged=false,half=top,powered=false,open=false,facing=west]"
+    },
+    {
+      "char": "p",
+      "block": "simplylight:illuminant_brown_block_on[on=true]"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "r",
+      "block": "quark:white_corundum"
+    }
+  ]
+}

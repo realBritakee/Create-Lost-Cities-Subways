@@ -1,0 +1,13 @@
+{
+  "name": "multi_thering_4_floor6_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:calcite_pillar[axis=y]"
+    },
+    {
+      "char": "b",
+      "block": "quark:polished_tuff_slab[type=top,waterlogged=false]"
+    }
+  ]
+}

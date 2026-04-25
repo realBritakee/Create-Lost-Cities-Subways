@@ -1,0 +1,139 @@
+{
+  "name": "street_highrise_hotel_straight_bus_stop_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:polished_gneiss"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:gneiss_ornament"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:quartz_bricks"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:smooth_basalt"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "h",
+      "block": "refurbished_furniture:spruce_lattice_fence_gate[in_wall=false,powered=false,open=false,facing=south]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:spruce_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "j",
+      "block": "create:polished_cut_deepslate_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "refueled:side[color=white,facing=west]"
+    },
+    {
+      "char": "l",
+      "block": "refueled:side[color=white,facing=east]"
+    },
+    {
+      "char": "m",
+      "block": "refueled:side_separated[color=white,facing=east]"
+    },
+    {
+      "char": "n",
+      "block": "refurbished_furniture:spruce_lattice_fence[waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:void_air"
+    },
+    {
+      "char": "p",
+      "block": "create:polished_cut_limestone_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "q",
+      "block": "create:polished_cut_limestone"
+    },
+    {
+      "char": "r",
+      "block": "create:polished_cut_limestone_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "s",
+      "block": "create:polished_cut_limestone_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "t",
+      "blocks": [
+        {
+          "random": 22,
+          "block": "buildersdelight:lantern_4[waterlogged=false,facing=south,face=floor]"
+        },
+        {
+          "random": 106,
+          "block": "minecraft:air"
+        }
+      ]
+    },
+    {
+      "char": "u",
+      "blocks": [
+        {
+          "random": 22,
+          "block": "buildersdelight:lantern_4[waterlogged=false,facing=east,face=floor]"
+        },
+        {
+          "random": 106,
+          "block": "minecraft:air"
+        }
+      ]
+    },
+    {
+      "char": "w",
+      "block": "immersiveengineering:steel_fence[waterlogged=false]"
+    },
+    {
+      "char": "x",
+      "block": "create:brown_seat[waterlogged=false]"
+    },
+    {
+      "char": "y",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "A",
+      "block": "create:polished_cut_scoria_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "B",
+      "block": "create:polished_cut_scoria_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "C",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    },
+    {
+      "char": "D",
+      "block": "create:polished_cut_scoria_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "E",
+      "block": "minecraft:polished_andesite_slab[type=bottom,waterlogged=false]"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "name": "multi_verticalschool_8_floor31_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:framed_glass_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=east]"
+    },
+    {
+      "char": "b",
+      "block": "createdeco:andesite_mesh_fence[waterlogged=false,up=false]"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:smooth_gneiss"
+    },
+    {
+      "char": "d",
+      "block": "securitycraft:security_camera[waterlogged=false,powered=false,facing=south,being_viewed=false]"
+    },
+    {
+      "char": "e",
+      "block": "create:display_board[waterlogged=false,up=true,facing=north,down=false]"
+    },
+    {
+      "char": "f",
+      "block": "create:display_board[waterlogged=false,up=false,facing=north,down=true]"
+    },
+    {
+      "char": "g",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=south,orientation=1]"
+    },
+    {
+      "char": "h",
+      "block": "createdeco:andesite_support_wedge[waterlogged=false,facing=north,orientation=3]"
+    },
+    {
+      "char": "i",
+      "block": "quark:polished_andesite_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:jungle_planks"
+    },
+    {
+      "char": "k",
+      "block": "embellishcraft:polished_basalt"
+    },
+    {
+      "char": "l",
+      "block": "simplylight:illuminant_block[on=false]"
+    },
+    {
+      "char": "m",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:illuminant_block_on[on=false]"
+        },
+        {
+          "random": 42,
+          "block": "simplylight:illuminant_block_on[on=true]"
+        }
+      ]
+    },
+    {
+      "char": "n",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "o",
+      "block": "create:andesite_alloy_block"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "r",
+      "block": "minecraft:polished_andesite_stairs[waterlogged=false,half=bottom,facing=east,shape=inner_right]"
+    },
+    {
+      "char": "s",
+      "block": "minecraft:polished_andesite"
+    }
+  ]
+}

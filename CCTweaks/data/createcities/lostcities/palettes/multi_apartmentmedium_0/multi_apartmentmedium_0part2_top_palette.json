@@ -1,0 +1,21 @@
+{
+  "name": "multi_apartmentmedium_0part2_top_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "createdeco:iron_window_pane[waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "embellishcraft:smooth_marble_wall[waterlogged=false,up=false]"
+    },
+    {
+      "char": "c",
+      "block": "create:vertical_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:smooth_marble_wall[waterlogged=false,up=true]"
+    }
+  ]
+}

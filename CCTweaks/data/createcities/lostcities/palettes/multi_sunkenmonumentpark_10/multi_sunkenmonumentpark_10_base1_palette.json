@@ -1,0 +1,121 @@
+{
+  "name": "multi_sunkenmonumentpark_10_base1_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "immersiveengineering:concrete_tile"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:dirt"
+    },
+    {
+      "char": "c",
+      "block": "create:scoria_pillar[axis=y]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:water[level=0]"
+    },
+    {
+      "char": "e",
+      "block": "embellishcraft:polished_paving"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:mud"
+    },
+    {
+      "char": "g",
+      "block": "immersiveengineering:concrete_sheet"
+    },
+    {
+      "char": "h",
+      "block": "embellishcraft:polished_paving_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "embellishcraft:polished_paving_stairs[waterlogged=false,half=bottom,facing=east,shape=straight]"
+    },
+    {
+      "char": "j",
+      "block": "justoutdoorstuffs:patio_iron_planter[facing=west]"
+    },
+    {
+      "char": "k",
+      "block": "minecraft:quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "l",
+      "block": "justoutdoorstuffs:garden_bench[part=foot,facing=south]"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "n",
+      "block": "justoutdoorstuffs:garden_bench[part=head,facing=south]"
+    },
+    {
+      "char": "o",
+      "block": "justoutdoorstuffs:garden_bench[part=head,facing=west]"
+    },
+    {
+      "char": "p",
+      "block": "justoutdoorstuffs:garden_bench[part=foot,facing=west]"
+    },
+    {
+      "char": "q",
+      "block": "embellishcraft:polished_paving_stairs[waterlogged=false,half=bottom,facing=south,shape=straight]"
+    },
+    {
+      "char": "r",
+      "block": "quark:dark_oak_hedge[waterlogged=false,extend=false]"
+    },
+    {
+      "char": "s",
+      "block": "quark:dark_oak_leaf_carpet"
+    },
+    {
+      "char": "t",
+      "block": "quark:dark_oak_post[waterlogged=false,connect_west=none,connect_up=other_post,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "u",
+      "block": "quark:dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=none,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "w",
+      "block": "create:polished_cut_scoria"
+    },
+    {
+      "char": "x",
+      "block": "create:layered_scoria"
+    },
+    {
+      "char": "y",
+      "block": "minecraft:dark_oak_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "A",
+      "block": "quark:dark_oak_post[waterlogged=false,connect_west=none,connect_up=none,connect_down=other_post,axis=y,connect_south=none,connect_north=none,connect_east=none]"
+    },
+    {
+      "char": "B",
+      "block": "simplylight:wall_lamp[waterlogged=false,facing=up]"
+    },
+    {
+      "char": "C",
+      "block": "quark:polished_calcite"
+    },
+    {
+      "char": "D",
+      "block": "quark:polished_calcite_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "E",
+      "block": "quark:polished_calcite_stairs[waterlogged=false,half=bottom,facing=north,shape=straight]"
+    }
+  ]
+}

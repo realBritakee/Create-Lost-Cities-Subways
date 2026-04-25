@@ -1,0 +1,13 @@
+{
+  "name": "multi_verticalschool_12part2_floor31_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:redstone_link[powered=false,receiver=false,facing=up]"
+    },
+    {
+      "char": "b",
+      "block": "create:redstone_link[powered=false,receiver=false,facing=north]"
+    }
+  ]
+}

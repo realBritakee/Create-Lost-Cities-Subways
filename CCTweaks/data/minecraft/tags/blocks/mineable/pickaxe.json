@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "rocks:geyser",
+    "rocks:nether_geyser",
+    "zombie_extreme:empty_cans"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "name": "multi_filmworkstower_11_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "embellishcraft:moist_paving"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "c",
+      "block": "embellishcraft:polished_paving"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:grass_block[snowy=false]"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:oak_leaves[waterlogged=false,persistent=true]"
+    },
+    {
+      "char": "f",
+      "block": "immersiveengineering:stairs_hempcrete[waterlogged=false,half=top,facing=east,shape=straight]"
+    },
+    {
+      "char": "g",
+      "block": "immersiveengineering:stairs_hempcrete[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "h",
+      "block": "immersiveengineering:stairs_hempcrete[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "i",
+      "block": "immersiveengineering:hempcrete"
+    }
+  ]
+}

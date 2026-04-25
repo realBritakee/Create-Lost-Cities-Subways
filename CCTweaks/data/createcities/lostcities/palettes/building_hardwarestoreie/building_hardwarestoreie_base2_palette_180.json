@@ -1,0 +1,179 @@
+{
+  "name": "building_hardwarestoreie_base2_palette_180",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:deepslate[axis=y]"
+    },
+    {
+      "char": "c",
+      "block": "minecraft:magma_block"
+    },
+    {
+      "char": "d",
+      "block": "immersiveengineering:hempcrete"
+    },
+    {
+      "char": "e",
+      "block": "quark:blaze_lantern"
+    },
+    {
+      "char": "f",
+      "block": "immersiveengineering:cokebrick"
+    },
+    {
+      "char": "g",
+      "block": "immersiveengineering:blastbrick"
+    },
+    {
+      "char": "h",
+      "block": "immersiveengineering:steel_scaffolding_wooden_top[waterlogged=false]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:fire[up=false,age=0]"
+    },
+    {
+      "char": "j",
+      "block": "immersiveengineering:slab_storage_steel[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "embellishcraft:polished_basalt"
+    },
+    {
+      "char": "l",
+      "block": "immersiveengineering:slab_sheetmetal_steel[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "m",
+      "block": "immersiveengineering:stairs_steel_scaffolding_wooden_top[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "n",
+      "block": "immersiveengineering:steel_scaffolding_standard[waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "apocalypsenow:iron_locker[waterlogged=false,facing=east]",
+      "loot": "createcities:building_hardwarestoreie/base2/iron_locker"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:stone_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "q",
+      "block": "minecraft:stone_button[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "r",
+      "block": "immersiveengineering:sheetmetal_steel"
+    },
+    {
+      "char": "s",
+      "block": "spore:reinforced_door[half=lower,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "t",
+      "block": "immersiveengineering:clinker_brick_sill"
+    },
+    {
+      "char": "u",
+      "block": "rocks:soul_soil_rock[waterlogged=false,variation=small]"
+    },
+    {
+      "char": "w",
+      "block": "embellishcraft:basalt_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "x",
+      "block": "minecraft:stone_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "y",
+      "block": "rocks:soul_soil_rock[waterlogged=false,variation=tiny]"
+    },
+    {
+      "char": "A",
+      "block": "embellishcraft:basalt_button[powered=false,facing=north,face=floor]"
+    },
+    {
+      "char": "B",
+      "block": "embellishcraft:basalt_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "C",
+      "block": "minecraft:iron_ore"
+    },
+    {
+      "char": "D",
+      "block": "minecraft:deepslate_iron_ore"
+    },
+    {
+      "char": "E",
+      "block": "embellishcraft:basalt_button[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "F",
+      "block": "minecraft:coal_ore"
+    },
+    {
+      "char": "I",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=east]",
+      "loot": "createcities:building_hardwarestoreie/base2/iron_locker"
+    },
+    {
+      "char": "J",
+      "block": "spore:reinforced_door[half=upper,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "K",
+      "block": "immersiveengineering:charging_station[facing=east]"
+    },
+    {
+      "char": "L",
+      "block": "justoutdoorstuffs:garden_shovel[facing=north]"
+    },
+    {
+      "char": "M",
+      "block": "minecraft:lever[powered=false,facing=north,face=wall]"
+    },
+    {
+      "char": "N",
+      "block": "immersiveengineering:redstone_breaker[waterlogged=false,active=true,facing=down]"
+    },
+    {
+      "char": "O",
+      "block": "immersiveengineering:breaker_switch[waterlogged=false,active=false,facing=down]"
+    },
+    {
+      "char": "P",
+      "block": "moa_decor_science:portapapeles[facing=east]"
+    },
+    {
+      "char": "Q",
+      "block": "createdeco:blue_industrial_iron_lamp[waterlogged=false,inverted=true,facing=north,lit=true]"
+    },
+    {
+      "char": "R",
+      "block": "embellishcraft:air_duct"
+    },
+    {
+      "char": "S",
+      "block": "immersiveengineering:slab_blastbrick[type=top,waterlogged=false]"
+    },
+    {
+      "char": "T",
+      "block": "minecraft:polished_andesite_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "U",
+      "block": "embellishcraft:vent_air_duct[facing=down]"
+    }
+  ]
+}

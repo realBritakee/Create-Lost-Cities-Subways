@@ -1,0 +1,8 @@
+{
+  "buildings": [
+    "createcities:villager_1/villager_1"
+  ],
+  "terrainheight": "highest",
+  "terrainfix": "none",
+  "heightoffset": -6
+}

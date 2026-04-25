@@ -1,0 +1,33 @@
+{
+  "name": "multi_verticalschool_18_floor2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:smooth_quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "buildersdelight:jungle_planks_6"
+    },
+    {
+      "char": "d",
+      "block": "buildersdelight:industrial_8"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "char": "f",
+      "block": "minecraft:smooth_quartz_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:white_stained_glass"
+    }
+  ]
+}

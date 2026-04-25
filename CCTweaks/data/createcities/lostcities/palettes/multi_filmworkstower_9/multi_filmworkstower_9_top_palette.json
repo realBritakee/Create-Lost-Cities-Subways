@@ -1,0 +1,73 @@
+{
+  "name": "multi_filmworkstower_9_top_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:oak_planks"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:black_stained_glass"
+    },
+    {
+      "char": "c",
+      "block": "buildersdelight:glass_pane_1[waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "minecraft:polished_deepslate"
+    },
+    {
+      "char": "e",
+      "block": "immersiveengineering:hempcrete"
+    },
+    {
+      "char": "f",
+      "block": "v_slab_compat:immersiveengineering/hempcrete_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "g",
+      "block": "minecraft:polished_deepslate_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "refurbished_furniture:gray_sofa[facing=east,shape=left]"
+    },
+    {
+      "char": "i",
+      "block": "refurbished_furniture:gray_sofa[facing=east,shape=right]"
+    },
+    {
+      "char": "j",
+      "block": "cfm:stripped_dark_oak_table[waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "quark:gray_framed_glass"
+    },
+    {
+      "char": "l",
+      "block": "moa_decor_science:libroytintero[facing=north]"
+    },
+    {
+      "char": "m",
+      "block": "embellishcraft:polished_basalt_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:dark_oak_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "o",
+      "block": "simplylight:illuminant_slab[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:polished_andesite"
+    },
+    {
+      "char": "q",
+      "block": "createdeco:red_industrial_iron_lamp[waterlogged=false,inverted=true,facing=up,lit=true]"
+    }
+  ]
+}

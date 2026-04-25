@@ -1,0 +1,17 @@
+{
+  "name": "multi_terraceplaza_27part2_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:polished_cut_deepslate_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "b",
+      "block": "create:vertical_framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "c",
+      "block": "create:polished_cut_deepslate_wall[waterlogged=false,up=false]"
+    }
+  ]
+}

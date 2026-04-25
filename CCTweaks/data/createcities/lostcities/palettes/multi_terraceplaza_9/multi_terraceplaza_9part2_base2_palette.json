@@ -1,0 +1,13 @@
+{
+  "name": "multi_terraceplaza_9part2_base2_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "create:framed_glass_pane[waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "buildersdelight:glass_pane_1[waterlogged=false]"
+    }
+  ]
+}

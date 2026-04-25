@@ -1,0 +1,202 @@
+{
+  "name": "multi_filmworkstower_9_floor10_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:oak_planks"
+    },
+    {
+      "char": "b",
+      "block": "minecraft:black_stained_glass"
+    },
+    {
+      "char": "c",
+      "block": "buildersdelight:glass_pane_1[waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "immersiveengineering:hempcrete"
+    },
+    {
+      "char": "e",
+      "block": "v_slab_compat:immersiveengineering/hempcrete_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "f",
+      "block": "refurbished_furniture:dark_oak_desk[left=true,right=true,facing=east]"
+    },
+    {
+      "char": "g",
+      "block": "interiors:kelp_floor_chair[waterlogged=false,armrests=both,facing=west,cropped_back=false]"
+    },
+    {
+      "char": "h",
+      "block": "refurbished_furniture:dark_oak_drawer[left=false,open=false,right=true,facing=east]",
+      "loot": "createcities:multi_filmworkstower_4/floor9/dark_oak_drawer"
+    },
+    {
+      "char": "i",
+      "block": "refurbished_furniture:dark_oak_desk[left=true,right=true,facing=south]"
+    },
+    {
+      "char": "j",
+      "block": "refurbished_furniture:dark_oak_desk[left=true,right=false,facing=south]"
+    },
+    {
+      "char": "k",
+      "block": "refurbished_furniture:dark_oak_desk[left=true,right=true,facing=north]"
+    },
+    {
+      "char": "l",
+      "block": "refurbished_furniture:dark_oak_desk[left=false,right=true,facing=north]"
+    },
+    {
+      "char": "m",
+      "block": "interiors:kelp_floor_chair[waterlogged=false,armrests=both,facing=north,cropped_back=false]"
+    },
+    {
+      "char": "n",
+      "block": "refurbished_furniture:dark_oak_drawer[left=true,open=false,right=false,facing=east]",
+      "loot": "createcities:multi_filmworkstower_4/floor9/dark_oak_drawer"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:dark_oak_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=south]"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:dark_oak_trapdoor[waterlogged=false,half=bottom,powered=false,open=true,facing=north]"
+    },
+    {
+      "char": "q",
+      "block": "interiors:kelp_floor_chair[waterlogged=false,armrests=both,facing=south,cropped_back=false]"
+    },
+    {
+      "char": "r",
+      "block": "moa_decor_science:documento[facing=west]"
+    },
+    {
+      "char": "s",
+      "block": "quark:gray_framed_glass"
+    },
+    {
+      "char": "t",
+      "block": "another_furniture:dark_oak_flower_box[attached=false,facing=west,horizontal=right]",
+      "tag": {
+        "id": "another_furniture:planter_box",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "quark:oak_hedge",
+            "Count": 1
+          }
+        ]
+      }
+    },
+    {
+      "char": "u",
+      "block": "refurbished_furniture:computer[powered=false,facing=south]"
+    },
+    {
+      "char": "w",
+      "block": "moa_decor_science:documentos[facing=north]"
+    },
+    {
+      "char": "x",
+      "block": "moa_decor_science:documentos[facing=west]"
+    },
+    {
+      "char": "y",
+      "block": "refurbished_furniture:computer[powered=false,facing=north]"
+    },
+    {
+      "char": "A",
+      "block": "minecraft:stone_button[powered=false,facing=east,face=floor]"
+    },
+    {
+      "char": "B",
+      "block": "moa_decor_science:documentos[facing=south]"
+    },
+    {
+      "char": "C",
+      "block": "another_furniture:dark_oak_flower_box[attached=false,facing=west,horizontal=left]",
+      "tag": {
+        "id": "another_furniture:planter_box",
+        "Items": [
+          {
+            "Slot": 0,
+            "id": "quark:oak_hedge",
+            "Count": 1
+          },
+          {
+            "Slot": 1,
+            "id": "quark:oak_hedge",
+            "Count": 1
+          }
+        ]
+      }
+    },
+    {
+      "char": "D",
+      "block": "another_furniture:dark_oak_flower_box[attached=false,facing=west,horizontal=right]",
+      "tag": {
+        "id": "another_furniture:planter_box",
+        "Items": []
+      }
+    },
+    {
+      "char": "E",
+      "block": "moa_decor_art:rollosdepelicula[facing=north]"
+    },
+    {
+      "char": "F",
+      "block": "minecraft:stone_button[powered=false,facing=west,face=floor]"
+    },
+    {
+      "char": "I",
+      "block": "moa_decor_art:rollosdepelicula[facing=south]"
+    },
+    {
+      "char": "J",
+      "block": "another_furniture:dark_oak_flower_box[attached=false,facing=west,horizontal=left]",
+      "tag": {
+        "id": "another_furniture:planter_box",
+        "Items": []
+      }
+    },
+    {
+      "char": "K",
+      "block": "another_furniture:dark_oak_flower_box[attached=false,facing=west,horizontal=right]",
+      "tag": {
+        "id": "another_furniture:planter_box",
+        "Items": [
+          {
+            "Slot": 1,
+            "id": "quark:oak_hedge",
+            "Count": 1
+          }
+        ]
+      }
+    },
+    {
+      "char": "L",
+      "block": "minecraft:potted_cactus"
+    },
+    {
+      "char": "M",
+      "block": "moa_decor_art:rollodepelicula[facing=west]"
+    },
+    {
+      "char": "N",
+      "block": "embellishcraft:polished_basalt_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "O",
+      "block": "simplylight:illuminant_slab[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "P",
+      "block": "minecraft:polished_deepslate"
+    }
+  ]
+}

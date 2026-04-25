@@ -1,0 +1,179 @@
+{
+  "name": "multi_timbertower_4_ground_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "minecraft:stone_slab[type=double,waterlogged=false]"
+    },
+    {
+      "char": "b",
+      "block": "create:display_link[powered=false,facing=west]",
+      "tag": {
+        "id": "create:display_link"
+      }
+    },
+    {
+      "char": "c",
+      "block": "minecraft:cyan_terracotta"
+    },
+    {
+      "char": "d",
+      "block": "embellishcraft:smooth_marble"
+    },
+    {
+      "char": "e",
+      "block": "minecraft:observer[powered=false,facing=south]"
+    },
+    {
+      "char": "f",
+      "block": "biomesoplenty:black_sandstone_stairs[waterlogged=false,half=bottom,facing=west,shape=straight]"
+    },
+    {
+      "char": "g",
+      "block": "biomesoplenty:black_sandstone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "h",
+      "block": "embellishcraft:yellow_corrugated_metal_plate_pressure_plate[powered=false]"
+    },
+    {
+      "char": "i",
+      "block": "minecraft:observer[powered=false,facing=north]"
+    },
+    {
+      "char": "j",
+      "block": "quark:stone_vertical_slab[type=east,waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "refurbished_furniture:spruce_crate[open=false]",
+      "loot": "createcities:multi_timbertower_0/ground/spruce_crate"
+    },
+    {
+      "char": "l",
+      "block": "apocalypsenow:iron_locker[waterlogged=false,facing=west]",
+      "loot": "createcities:multi_timbertower_0/ground/iron_locker"
+    },
+    {
+      "char": "m",
+      "block": "minecraft:moss_block"
+    },
+    {
+      "char": "n",
+      "block": "minecraft:tnt[unstable=false]"
+    },
+    {
+      "char": "o",
+      "block": "quark:potato_crate"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "char": "q",
+      "block": "quark:carrot_crate"
+    },
+    {
+      "char": "r",
+      "block": "immersiveengineering:sheetmetal_iron"
+    },
+    {
+      "char": "s",
+      "block": "embellishcraft:gray_corrugated_metal_plate_pressure_plate[powered=false]"
+    },
+    {
+      "char": "t",
+      "block": "quark:stone_vertical_slab[type=south,waterlogged=false]"
+    },
+    {
+      "char": "u",
+      "block": "quark:iron_button[powered=false,facing=south,face=wall]"
+    },
+    {
+      "char": "w",
+      "block": "embellishcraft:white_steel_door[half=lower,powered=false,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "x",
+      "block": "embellishcraft:white_steel_door[half=lower,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "y",
+      "block": "minecraft:glowstone"
+    },
+    {
+      "char": "A",
+      "block": "embellishcraft:black_corrugated_metal_plate_pressure_plate[powered=false]"
+    },
+    {
+      "char": "B",
+      "block": "create:andesite_bars[waterlogged=false]"
+    },
+    {
+      "char": "C",
+      "block": "minecraft:stone_brick_wall[waterlogged=false,up=true]"
+    },
+    {
+      "char": "D",
+      "block": "lootr:lootr_chest[type=single,waterlogged=false,facing=west]",
+      "loot": "createcities:multi_timbertower_0/ground/iron_locker"
+    },
+    {
+      "char": "E",
+      "block": "embellishcraft:white_steel_door[half=upper,powered=false,open=false,hinge=right,facing=south]"
+    },
+    {
+      "char": "F",
+      "block": "embellishcraft:white_steel_door[half=upper,powered=false,open=false,hinge=left,facing=south]"
+    },
+    {
+      "char": "I",
+      "block": "quark:apple_crate"
+    },
+    {
+      "char": "J",
+      "block": "minecraft:stone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "K",
+      "block": "create:nixie_tube[waterlogged=false,double_face=ceiling,facing=east]",
+      "tag": {
+        "id": "create:nixie_tube"
+      }
+    },
+    {
+      "char": "L",
+      "block": "minecraft:stone_stairs[waterlogged=false,half=top,facing=west,shape=straight]"
+    },
+    {
+      "char": "M",
+      "block": "embellishcraft:marble_button[powered=false,facing=south,face=floor]"
+    },
+    {
+      "char": "N",
+      "block": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]"
+    },
+    {
+      "char": "O",
+      "block": "simplylight:illuminant_block[on=false]"
+    },
+    {
+      "char": "P",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:illuminant_block_on[on=false]"
+        },
+        {
+          "random": 42,
+          "block": "simplylight:illuminant_block_on[on=true]"
+        }
+      ]
+    },
+    {
+      "char": "Q",
+      "block": "embellishcraft:marble_button[powered=false,facing=west,face=floor]"
+    }
+  ]
+}

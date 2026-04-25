@@ -1,0 +1,78 @@
+{
+  "name": "multi_casino_5_base7_palette",
+  "palette": [
+    {
+      "char": "a",
+      "block": "immersiveengineering:concrete_pillar"
+    },
+    {
+      "char": "b",
+      "block": "simplylight:lightbulb[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "c",
+      "block": "quark:black_corundum_pane[waterlogged=false]"
+    },
+    {
+      "char": "d",
+      "block": "securitycraft:security_camera[waterlogged=false,powered=false,facing=north,being_viewed=false]"
+    },
+    {
+      "char": "e",
+      "block": "securitycraft:security_camera[waterlogged=false,powered=false,facing=west,being_viewed=false]"
+    },
+    {
+      "char": "f",
+      "block": "securitycraft:security_camera[waterlogged=false,powered=false,facing=east,being_viewed=false]"
+    },
+    {
+      "char": "g",
+      "block": "securitycraft:security_camera[waterlogged=false,powered=false,facing=south,being_viewed=false]"
+    },
+    {
+      "char": "h",
+      "block": "quark:black_corundum"
+    },
+    {
+      "char": "i",
+      "block": "create:polished_cut_limestone_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "j",
+      "block": "minecraft:quartz_slab[type=top,waterlogged=false]"
+    },
+    {
+      "char": "k",
+      "block": "quark:black_corundum_cluster[waterlogged=false,facing=down]"
+    },
+    {
+      "char": "l",
+      "block": "minecraft:end_rod[facing=down]"
+    },
+    {
+      "char": "m",
+      "blocks": [
+        {
+          "random": 86,
+          "block": "simplylight:edge_light_top[waterlogged=false]"
+        },
+        {
+          "random": 42,
+          "block": "minecraft:air"
+        }
+      ]
+    },
+    {
+      "char": "n",
+      "block": "quark:white_corundum"
+    },
+    {
+      "char": "o",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "char": "p",
+      "block": "minecraft:polished_andesite"
+    }
+  ]
+}

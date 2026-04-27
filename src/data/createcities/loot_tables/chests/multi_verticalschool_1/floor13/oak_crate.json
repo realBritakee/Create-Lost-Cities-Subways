@@ -928,7 +928,7 @@
         {
           "type": "minecraft:item",
           "weight": 5,
-          "name": "createcities:basic_armor_component",
+          "name": "minecraft:leather",
           "conditions": [
             {
               "condition": "minecraft:random_chance",

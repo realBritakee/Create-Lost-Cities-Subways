@@ -271,7 +271,7 @@
         {
           "type": "minecraft:item",
           "weight": 1,
-          "name": "createcities:attachment_assembly_parts",
+          "name": "minecraft:iron_nugget",
           "conditions": [
             {
               "condition": "minecraft:random_chance",
@@ -283,7 +283,7 @@
         {
           "type": "minecraft:item",
           "weight": 1,
-          "name": "createcities:pistol_assembly_parts",
+          "name": "minecraft:iron_ingot",
           "conditions": [
             {
               "condition": "minecraft:random_chance",
@@ -334,7 +334,7 @@
         {
           "type": "minecraft:item",
           "weight": 5,
-          "name": "createcities:mold_bullet_casing_9mm",
+          "name": "minecraft:iron_ingot",
           "conditions": [
             {
               "condition": "minecraft:random_chance",
@@ -346,7 +346,7 @@
         {
           "type": "minecraft:item",
           "weight": 5,
-          "name": "createcities:mold_bullet_casing_45acp",
+          "name": "minecraft:iron_ingot",
           "conditions": [
             {
               "condition": "minecraft:random_chance",

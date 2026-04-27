@@ -230,7 +230,7 @@
         {
           "type": "minecraft:item",
           "weight": 3,
-          "name": "createcities:intermediate_armor_component",
+          "name": "minecraft:iron_ingot",
           "conditions": [
             {
               "condition": "minecraft:random_chance",
@@ -242,7 +242,7 @@
         {
           "type": "minecraft:item",
           "weight": 1,
-          "name": "createcities:mold_bullet_casing_556x45",
+          "name": "minecraft:iron_ingot",
           "functions": []
         }
       ]
@@ -342,7 +342,7 @@
         {
           "type": "minecraft:item",
           "weight": 10,
-          "name": "createcities:attachment_assembly_parts",
+          "name": "minecraft:iron_nugget",
           "functions": [
             {
               "function": "minecraft:set_count",

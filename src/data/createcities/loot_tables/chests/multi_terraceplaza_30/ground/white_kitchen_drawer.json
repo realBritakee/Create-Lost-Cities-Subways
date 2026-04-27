@@ -46,7 +46,7 @@
         {
           "type": "minecraft:item",
           "weight": 5,
-          "name": "createcities:medic_badge",
+          "name": "minecraft:gold_nugget",
           "conditions": [
             {
               "condition": "minecraft:random_chance",

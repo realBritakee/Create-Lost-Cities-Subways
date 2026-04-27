@@ -534,7 +534,7 @@
         {
           "type": "minecraft:item",
           "weight": 5,
-          "name": "createcities:research_paper_3",
+          "name": "minecraft:paper",
           "functions": []
         }
       ]

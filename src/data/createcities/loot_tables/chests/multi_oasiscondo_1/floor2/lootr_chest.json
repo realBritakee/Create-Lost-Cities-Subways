@@ -80,7 +80,7 @@
         {
           "type": "minecraft:item",
           "weight": 3,
-          "name": "createcities:rubber",
+          "name": "minecraft:slime_ball",
           "functions": [
             {
               "function": "minecraft:set_count",
@@ -400,7 +400,7 @@
         {
           "type": "minecraft:item",
           "weight": 10,
-          "name": "createcities:basic_precision_guide",
+          "name": "minecraft:book",
           "conditions": [
             {
               "condition": "minecraft:random_chance",
@@ -412,7 +412,7 @@
         {
           "type": "minecraft:item",
           "weight": 10,
-          "name": "createcities:basic_defense_guide",
+          "name": "minecraft:book",
           "conditions": [
             {
               "condition": "minecraft:random_chance",
@@ -424,7 +424,7 @@
         {
           "type": "minecraft:item",
           "weight": 10,
-          "name": "createcities:basic_endurance_guide",
+          "name": "minecraft:book",
           "conditions": [
             {
               "condition": "minecraft:random_chance",
@@ -436,7 +436,7 @@
         {
           "type": "minecraft:item",
           "weight": 10,
-          "name": "createcities:basic_spelunker_guide",
+          "name": "minecraft:book",
           "conditions": [
             {
               "condition": "minecraft:random_chance",
@@ -564,7 +564,7 @@
         {
           "type": "minecraft:item",
           "weight": 2,
-          "name": "createcities:outlaw_badge",
+          "name": "minecraft:gold_nugget",
           "conditions": [
             {
               "condition": "minecraft:random_chance",
@@ -595,7 +595,7 @@
         {
           "type": "minecraft:item",
           "weight": 1,
-          "name": "createcities:basic_armor_component",
+          "name": "minecraft:leather",
           "conditions": [
             {
               "condition": "minecraft:random_chance",

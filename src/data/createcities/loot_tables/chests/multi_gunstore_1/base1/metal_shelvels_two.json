@@ -260,7 +260,7 @@
         {
           "type": "minecraft:item",
           "weight": 10,
-          "name": "createcities:rifle_assembly_parts",
+          "name": "minecraft:iron_ingot",
           "conditions": [
             {
               "condition": "minecraft:random_chance",
@@ -272,7 +272,7 @@
         {
           "type": "minecraft:item",
           "weight": 10,
-          "name": "createcities:rifle_assembly_parts_blueprint",
+          "name": "minecraft:paper",
           "conditions": [
             {
               "condition": "minecraft:random_chance",

@@ -64,7 +64,7 @@
         {
           "type": "minecraft:item",
           "weight": 5,
-          "name": "createcities:flyer_multi_gallery",
+          "name": "minecraft:paper",
           "conditions": [
             {
               "condition": "minecraft:random_chance",
@@ -204,7 +204,7 @@
         {
           "type": "minecraft:item",
           "weight": 10,
-          "name": "createcities:intermediate_combat_guide",
+          "name": "minecraft:enchanted_book",
           "conditions": [
             {
               "condition": "minecraft:random_chance",
@@ -216,7 +216,7 @@
         {
           "type": "minecraft:item",
           "weight": 10,
-          "name": "createcities:intermediate_vitality_guide",
+          "name": "minecraft:enchanted_book",
           "conditions": [
             {
               "condition": "minecraft:random_chance",
@@ -228,7 +228,7 @@
         {
           "type": "minecraft:item",
           "weight": 10,
-          "name": "createcities:intermediate_athlete_guide",
+          "name": "minecraft:enchanted_book",
           "conditions": [
             {
               "condition": "minecraft:random_chance",
@@ -240,7 +240,7 @@
         {
           "type": "minecraft:item",
           "weight": 10,
-          "name": "createcities:intermediate_spelunker_guide",
+          "name": "minecraft:enchanted_book",
           "conditions": [
             {
               "condition": "minecraft:random_chance",

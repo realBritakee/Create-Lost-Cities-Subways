@@ -179,7 +179,7 @@
         {
           "type": "minecraft:item",
           "weight": 1,
-          "name": "createcities:mold_bullet_casing_762x39",
+          "name": "minecraft:iron_ingot",
           "conditions": [
             {
               "condition": "minecraft:random_chance",

@@ -129,7 +129,7 @@
         {
           "type": "minecraft:item",
           "weight": 5,
-          "name": "createcities:rifle_assembly_parts",
+          "name": "minecraft:iron_ingot",
           "conditions": [
             {
               "condition": "minecraft:random_chance",

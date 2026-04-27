@@ -182,7 +182,7 @@
         {
           "type": "minecraft:item",
           "weight": 25,
-          "name": "createcities:mold_basic_processor",
+          "name": "minecraft:iron_ingot",
           "conditions": [
             {
               "condition": "minecraft:random_chance",
@@ -194,7 +194,7 @@
         {
           "type": "minecraft:item",
           "weight": 25,
-          "name": "createcities:mold_improved_processor",
+          "name": "minecraft:iron_ingot",
           "conditions": [
             {
               "condition": "minecraft:random_chance",
@@ -206,7 +206,7 @@
         {
           "type": "minecraft:item",
           "weight": 25,
-          "name": "createcities:mold_advanced_processor",
+          "name": "minecraft:iron_ingot",
           "conditions": [
             {
               "condition": "minecraft:random_chance",

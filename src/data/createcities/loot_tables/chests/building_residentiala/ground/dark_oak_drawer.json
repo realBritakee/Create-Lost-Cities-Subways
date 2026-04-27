@@ -280,7 +280,7 @@
         {
           "type": "minecraft:item",
           "weight": 2,
-          "name": "createcities:horde_calendar",
+          "name": "minecraft:paper",
           "conditions": [
             {
               "condition": "minecraft:random_chance",
@@ -324,7 +324,7 @@
         {
           "type": "minecraft:item",
           "weight": 2,
-          "name": "createcities:survivor_radar",
+          "name": "minecraft:compass",
           "conditions": [
             {
               "condition": "minecraft:random_chance",
@@ -348,7 +348,7 @@
         {
           "type": "minecraft:item",
           "weight": 1,
-          "name": "createcities:flyer_multi_polyclinic",
+          "name": "minecraft:paper",
           "conditions": [
             {
               "condition": "minecraft:random_chance",

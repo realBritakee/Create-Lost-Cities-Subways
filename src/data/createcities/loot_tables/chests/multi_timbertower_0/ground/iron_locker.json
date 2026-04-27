@@ -283,13 +283,13 @@
         {
           "type": "minecraft:item",
           "weight": 10,
-          "name": "createcities:attachment_assembly_parts",
+          "name": "minecraft:iron_nugget",
           "functions": []
         },
         {
           "type": "minecraft:item",
           "weight": 10,
-          "name": "createcities:basic_armor_component",
+          "name": "minecraft:leather",
           "conditions": [
             {
               "condition": "minecraft:random_chance",

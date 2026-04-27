@@ -64,7 +64,7 @@
         {
           "type": "minecraft:item",
           "weight": 3,
-          "name": "createcities:flyer_multi_flatmedium",
+          "name": "minecraft:paper",
           "conditions": [
             {
               "condition": "minecraft:random_chance",
@@ -76,7 +76,7 @@
         {
           "type": "minecraft:item",
           "weight": 3,
-          "name": "createcities:flyer_multi_policeapartment",
+          "name": "minecraft:paper",
           "conditions": [
             {
               "condition": "minecraft:random_chance",

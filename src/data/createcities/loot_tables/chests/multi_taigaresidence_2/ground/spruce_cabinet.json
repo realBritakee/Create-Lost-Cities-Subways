@@ -64,7 +64,7 @@
         {
           "type": "minecraft:item",
           "weight": 5,
-          "name": "createcities:rubber",
+          "name": "minecraft:slime_ball",
           "functions": [
             {
               "function": "minecraft:set_count",

@@ -138,7 +138,7 @@
         {
           "type": "minecraft:item",
           "weight": 3,
-          "name": "createcities:rubber",
+          "name": "minecraft:slime_ball",
           "functions": []
         }
       ]

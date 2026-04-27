@@ -83,7 +83,7 @@
         {
           "type": "minecraft:item",
           "weight": 10,
-          "name": "createcities:intermediate_armor_component",
+          "name": "minecraft:iron_ingot",
           "conditions": [
             {
               "condition": "minecraft:random_chance",
@@ -95,7 +95,7 @@
         {
           "type": "minecraft:item",
           "weight": 10,
-          "name": "createcities:rifle_assembly_parts",
+          "name": "minecraft:iron_ingot",
           "conditions": [
             {
               "condition": "minecraft:random_chance",

@@ -138,7 +138,7 @@
         {
           "type": "minecraft:item",
           "weight": 3,
-          "name": "createcities:intermediate_armor_component",
+          "name": "minecraft:iron_ingot",
           "conditions": [
             {
               "condition": "minecraft:random_chance",

@@ -174,7 +174,7 @@
         {
           "type": "minecraft:item",
           "weight": 3,
-          "name": "createcities:rubber",
+          "name": "minecraft:slime_ball",
           "functions": []
         }
       ]
@@ -293,7 +293,7 @@
         {
           "type": "minecraft:item",
           "weight": 10,
-          "name": "createcities:basic_combat_guide",
+          "name": "minecraft:book",
           "conditions": [
             {
               "condition": "minecraft:random_chance",
@@ -305,7 +305,7 @@
         {
           "type": "minecraft:item",
           "weight": 10,
-          "name": "createcities:basic_vitality_guide",
+          "name": "minecraft:book",
           "conditions": [
             {
               "condition": "minecraft:random_chance",
@@ -317,7 +317,7 @@
         {
           "type": "minecraft:item",
           "weight": 10,
-          "name": "createcities:basic_athlete_guide",
+          "name": "minecraft:book",
           "conditions": [
             {
               "condition": "minecraft:random_chance",
@@ -329,7 +329,7 @@
         {
           "type": "minecraft:item",
           "weight": 10,
-          "name": "createcities:basic_spelunker_guide",
+          "name": "minecraft:book",
           "conditions": [
             {
               "condition": "minecraft:random_chance",

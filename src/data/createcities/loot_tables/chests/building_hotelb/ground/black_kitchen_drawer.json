@@ -48,7 +48,7 @@
         {
           "type": "minecraft:item",
           "weight": 5,
-          "name": "createcities:flyer_multi_thering",
+          "name": "minecraft:paper",
           "conditions": [
             {
               "condition": "minecraft:random_chance",

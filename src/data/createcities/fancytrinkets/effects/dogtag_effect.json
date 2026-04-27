@@ -1,8 +1,0 @@
-{
-  "params": {
-    "type": "attribute",
-    "amount": 0.25,
-    "effectId": "attack_damage",
-    "operation": "addition"
-  }
-}

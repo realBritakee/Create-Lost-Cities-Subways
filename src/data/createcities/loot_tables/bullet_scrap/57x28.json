@@ -7,7 +7,7 @@
         {
           "type": "minecraft:item",
           "weight": 1,
-          "name": "createcities:bullet_casing_57x28"
+          "name": "minecraft:iron_nugget"
         }
       ]
     },

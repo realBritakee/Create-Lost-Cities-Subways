@@ -446,7 +446,7 @@
         {
           "type": "minecraft:item",
           "weight": 5,
-          "name": "createcities:attachment_assembly_parts",
+          "name": "minecraft:iron_nugget",
           "functions": [
             {
               "function": "minecraft:set_count",
@@ -462,13 +462,13 @@
         {
           "type": "minecraft:item",
           "weight": 10,
-          "name": "createcities:smg_assembly_parts",
+          "name": "minecraft:iron_ingot",
           "functions": []
         },
         {
           "type": "minecraft:item",
           "weight": 5,
-          "name": "createcities:pistol_assembly_parts",
+          "name": "minecraft:iron_ingot",
           "functions": []
         }
       ]
@@ -488,13 +488,13 @@
         {
           "type": "minecraft:item",
           "weight": 5,
-          "name": "createcities:basic_armor_component",
+          "name": "minecraft:leather",
           "functions": []
         },
         {
           "type": "minecraft:item",
           "weight": 2,
-          "name": "createcities:mold_bullet_casing_9mm",
+          "name": "minecraft:iron_ingot",
           "conditions": [
             {
               "condition": "minecraft:random_chance",
@@ -506,7 +506,7 @@
         {
           "type": "minecraft:item",
           "weight": 2,
-          "name": "createcities:mold_bullet_casing_45acp",
+          "name": "minecraft:iron_ingot",
           "conditions": [
             {
               "condition": "minecraft:random_chance",
@@ -518,7 +518,7 @@
         {
           "type": "minecraft:item",
           "weight": 1,
-          "name": "createcities:police_badge",
+          "name": "minecraft:gold_nugget",
           "functions": [
             {
               "function": "minecraft:set_nbt",

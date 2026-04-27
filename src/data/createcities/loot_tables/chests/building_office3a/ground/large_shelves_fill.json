@@ -164,7 +164,7 @@
         {
           "type": "minecraft:item",
           "weight": 5,
-          "name": "createcities:basic_armor_component",
+          "name": "minecraft:leather",
           "conditions": [
             {
               "condition": "minecraft:random_chance",
@@ -222,7 +222,7 @@
         {
           "type": "minecraft:item",
           "weight": 5,
-          "name": "createcities:rubber",
+          "name": "minecraft:slime_ball",
           "functions": [
             {
               "function": "minecraft:set_count",

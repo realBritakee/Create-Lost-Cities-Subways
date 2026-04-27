@@ -563,7 +563,7 @@
         {
           "type": "minecraft:item",
           "weight": 10,
-          "name": "createcities:intermediate_precision_guide",
+          "name": "minecraft:enchanted_book",
           "conditions": [
             {
               "condition": "minecraft:random_chance",
@@ -575,7 +575,7 @@
         {
           "type": "minecraft:item",
           "weight": 10,
-          "name": "createcities:intermediate_defense_guide",
+          "name": "minecraft:enchanted_book",
           "conditions": [
             {
               "condition": "minecraft:random_chance",
@@ -587,7 +587,7 @@
         {
           "type": "minecraft:item",
           "weight": 10,
-          "name": "createcities:intermediate_endurance_guide",
+          "name": "minecraft:enchanted_book",
           "conditions": [
             {
               "condition": "minecraft:random_chance",
@@ -599,7 +599,7 @@
         {
           "type": "minecraft:item",
           "weight": 10,
-          "name": "createcities:intermediate_spelunker_guide",
+          "name": "minecraft:enchanted_book",
           "conditions": [
             {
               "condition": "minecraft:random_chance",
@@ -625,7 +625,7 @@
         {
           "type": "minecraft:item",
           "weight": 1,
-          "name": "createcities:medic_badge",
+          "name": "minecraft:gold_nugget",
           "conditions": [
             {
               "condition": "minecraft:random_chance",

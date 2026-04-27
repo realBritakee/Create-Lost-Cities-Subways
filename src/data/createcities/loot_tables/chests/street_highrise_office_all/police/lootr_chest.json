@@ -306,7 +306,7 @@
         {
           "type": "minecraft:item",
           "weight": 5,
-          "name": "createcities:attachment_assembly_parts",
+          "name": "minecraft:iron_nugget",
           "conditions": [
             {
               "condition": "minecraft:random_chance",
@@ -318,7 +318,7 @@
         {
           "type": "minecraft:item",
           "weight": 5,
-          "name": "createcities:pistol_assembly_parts",
+          "name": "minecraft:iron_ingot",
           "functions": []
         }
       ]

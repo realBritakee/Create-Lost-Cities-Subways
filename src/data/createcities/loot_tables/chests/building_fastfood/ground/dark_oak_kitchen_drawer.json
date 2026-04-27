@@ -233,7 +233,7 @@
         {
           "type": "minecraft:item",
           "weight": 5,
-          "name": "createcities:flyer_multi_convenientstore",
+          "name": "minecraft:paper",
           "conditions": [
             {
               "condition": "minecraft:random_chance",
@@ -245,7 +245,7 @@
         {
           "type": "minecraft:item",
           "weight": 5,
-          "name": "createcities:flyer_multi_cafe",
+          "name": "minecraft:paper",
           "conditions": [
             {
               "condition": "minecraft:random_chance",

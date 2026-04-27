@@ -94,7 +94,7 @@
         {
           "type": "minecraft:item",
           "weight": 5,
-          "name": "createcities:intermediate_armor_component",
+          "name": "minecraft:iron_ingot",
           "conditions": [
             {
               "condition": "minecraft:random_chance",
@@ -106,7 +106,7 @@
         {
           "type": "minecraft:item",
           "weight": 1,
-          "name": "createcities:intermediate_armor_component_blueprint",
+          "name": "minecraft:paper",
           "conditions": [
             {
               "condition": "minecraft:random_chance",

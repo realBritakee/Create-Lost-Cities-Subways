@@ -16,13 +16,13 @@
         {
           "type": "minecraft:item",
           "weight": 5,
-          "name": "createcities:rifle_assembly_parts",
+          "name": "minecraft:iron_ingot",
           "functions": []
         },
         {
           "type": "minecraft:item",
           "weight": 5,
-          "name": "createcities:intermediate_armor_component",
+          "name": "minecraft:iron_ingot",
           "conditions": [
             {
               "condition": "minecraft:random_chance",
@@ -34,7 +34,7 @@
         {
           "type": "minecraft:item",
           "weight": 2,
-          "name": "createcities:rifle_assembly_parts_blueprint",
+          "name": "minecraft:paper",
           "conditions": [
             {
               "condition": "minecraft:random_chance",

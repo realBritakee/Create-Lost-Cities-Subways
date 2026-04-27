@@ -46,7 +46,7 @@
         {
           "type": "minecraft:item",
           "weight": 5,
-          "name": "createcities:pistol_assembly_parts",
+          "name": "minecraft:iron_ingot",
           "conditions": [
             {
               "condition": "minecraft:random_chance",
@@ -82,7 +82,7 @@
         {
           "type": "minecraft:item",
           "weight": 5,
-          "name": "createcities:basic_armor_component",
+          "name": "minecraft:leather",
           "conditions": [
             {
               "condition": "minecraft:random_chance",
@@ -118,7 +118,7 @@
         {
           "type": "minecraft:item",
           "weight": 5,
-          "name": "createcities:pistol_assembly_parts_blueprint",
+          "name": "minecraft:paper",
           "conditions": [
             {
               "condition": "minecraft:random_chance",
@@ -130,7 +130,7 @@
         {
           "type": "minecraft:item",
           "weight": 5,
-          "name": "createcities:mold_bullet_casing_357magnum",
+          "name": "minecraft:iron_ingot",
           "conditions": [
             {
               "condition": "minecraft:random_chance",

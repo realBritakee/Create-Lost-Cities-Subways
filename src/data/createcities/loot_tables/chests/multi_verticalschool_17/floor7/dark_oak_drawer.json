@@ -314,7 +314,7 @@
         {
           "type": "minecraft:item",
           "weight": 10,
-          "name": "createcities:basic_precision_guide",
+          "name": "minecraft:book",
           "conditions": [
             {
               "condition": "minecraft:random_chance",
@@ -326,7 +326,7 @@
         {
           "type": "minecraft:item",
           "weight": 10,
-          "name": "createcities:basic_defense_guide",
+          "name": "minecraft:book",
           "conditions": [
             {
               "condition": "minecraft:random_chance",
@@ -338,7 +338,7 @@
         {
           "type": "minecraft:item",
           "weight": 10,
-          "name": "createcities:basic_endurance_guide",
+          "name": "minecraft:book",
           "conditions": [
             {
               "condition": "minecraft:random_chance",

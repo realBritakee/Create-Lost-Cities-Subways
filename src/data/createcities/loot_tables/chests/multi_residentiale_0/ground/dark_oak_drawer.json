@@ -332,7 +332,7 @@
         {
           "type": "minecraft:item",
           "weight": 2,
-          "name": "createcities:flyer_multi_timbertower",
+          "name": "minecraft:paper",
           "conditions": [
             {
               "condition": "minecraft:random_chance",

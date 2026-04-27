@@ -98,7 +98,7 @@
         {
           "type": "minecraft:item",
           "weight": 3,
-          "name": "createcities:attachment_assembly_parts",
+          "name": "minecraft:iron_nugget",
           "conditions": [
             {
               "condition": "minecraft:random_chance",
@@ -120,7 +120,7 @@
         {
           "type": "minecraft:item",
           "weight": 2,
-          "name": "createcities:shotgun_assembly_parts",
+          "name": "minecraft:iron_ingot",
           "conditions": [
             {
               "condition": "minecraft:random_chance",
@@ -132,7 +132,7 @@
         {
           "type": "minecraft:item",
           "weight": 1,
-          "name": "createcities:basic_armor_component",
+          "name": "minecraft:leather",
           "conditions": [
             {
               "condition": "minecraft:random_chance",
@@ -144,7 +144,7 @@
         {
           "type": "minecraft:item",
           "weight": 1,
-          "name": "createcities:basic_armor_component_blueprint",
+          "name": "minecraft:paper",
           "conditions": [
             {
               "condition": "minecraft:random_chance",

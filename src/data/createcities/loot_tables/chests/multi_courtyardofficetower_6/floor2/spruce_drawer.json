@@ -16,25 +16,25 @@
         {
           "type": "minecraft:item",
           "weight": 10,
-          "name": "createcities:basic_combat_guide",
+          "name": "minecraft:book",
           "functions": []
         },
         {
           "type": "minecraft:item",
           "weight": 10,
-          "name": "createcities:basic_vitality_guide",
+          "name": "minecraft:book",
           "functions": []
         },
         {
           "type": "minecraft:item",
           "weight": 10,
-          "name": "createcities:basic_athlete_guide",
+          "name": "minecraft:book",
           "functions": []
         },
         {
           "type": "minecraft:item",
           "weight": 10,
-          "name": "createcities:basic_spelunker_guide",
+          "name": "minecraft:book",
           "functions": []
         }
       ]

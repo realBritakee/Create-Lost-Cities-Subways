@@ -1,4 +1,8 @@
-# CreateCities
+# Create: Cities - no_kubejs branch
+
+> **Branch: `no_kubejs`** - This branch removes the KubeJS dependency. All 109 KubeJS scripts have been moved to `kubejs/notused/`. The core worldgen, buildings, palettes, loot tables and Lost Cities integration in `src/` work without KubeJS. Remove the `kubejs-forge`, `rhino`, `kubejs-create`, and `entityjs` mods when using this branch. Mods that were only referenced by KubeJS recipes are marked *(KubeJS only)* in the mod lists below.
+
+---
 
 **Minecraft 1.20.1 · NeoForge / Forge**
 
@@ -33,7 +37,7 @@ These mods **must** be installed. The datapack will not function correctly witho
 | Mod | Minimum Version | Purpose |
 |-----|----------------|---------|
 | [Lost Cities](https://www.curseforge.com/minecraft/mc-mods/the-lost-cities) | 1.20-7.4.11 | City world generation engine |
-| [KubeJS](https://www.curseforge.com/minecraft/mc-mods/kubejs) | 2001.x | Data pack scripting and resource loading |
+| [KubeJS](https://www.curseforge.com/minecraft/mc-mods/kubejs) | 2001.x | Data pack scripting and resource loading *(KubeJS only - not needed on no_kubejs branch)* |
 | [Apocalypse Now](https://www.curseforge.com/minecraft/mc-mods/apocalypse-now) | 3.0.1+ | Zombie waves, horde buildings, boss mobs |
 | [Zombie Extreme](https://www.curseforge.com/minecraft/mc-mods/zombie-extreme) | 0.2.6+ | Advanced zombie variants and AI |
 | [Biomes O' Plenty](https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty) | 19.0.0.96+ | Biome tags for district assignment |
@@ -46,9 +50,9 @@ These mods **must** be installed. The datapack will not function correctly witho
 | [Bakery](https://www.curseforge.com/minecraft/mc-mods/bakery) | 1.1.15+ | Food items in loot tables and recipes |
 | [Horror Element](https://www.curseforge.com/minecraft/mc-mods/horror-element) | 1.6.2+ | Horror mob types and structures |
 | [Spore](https://www.curseforge.com/minecraft/mc-mods/spore) | 2.1.5+ | Fungal biome content integration |
-| [FTB Quests](https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge) | 2001.4.16+ | Quest system for the guidebook and progression |
-| [Custom Portal API](https://www.curseforge.com/minecraft/mc-mods/custom-portal-api) | 0.0.1+ | Required by the Abyss portal KubeJS script (`logics/abyss_portal.js`) |
-| [DragN Vehicles](https://www.curseforge.com/minecraft/mc-mods/dragn-vehicles) | 1.3.2+ | Required dependency of Refueled (vehicle content) |
+| [FTB Quests](https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge) | 2001.4.16+ | Quest system for the guidebook and progression *(KubeJS only - not needed on no_kubejs branch)* |
+| [Custom Portal API](https://www.curseforge.com/minecraft/mc-mods/custom-portal-api) | 0.0.1+ | Required by the Abyss portal KubeJS script (`logics/abyss_portal.js`) *(KubeJS only - not needed on no_kubejs branch)* |
+| [DragN Vehicles](https://www.curseforge.com/minecraft/mc-mods/dragn-vehicles) | 1.3.2+ | Required dependency of Refueled *(KubeJS only - not needed on no_kubejs branch)* |
 | [Another Furniture](https://www.curseforge.com/minecraft/mc-mods/another-furniture) | 3.0.4+ | Furniture blocks used in building palettes — missing causes chunk gen errors |
 | [Craft Furniture Mod (CFM)](https://www.curseforge.com/minecraft/mc-mods/cfm) | 7.0.0-pre36+ | Furniture/hedge/bench blocks used in park and building palettes |
 | [Create Deco](https://www.curseforge.com/minecraft/mc-mods/create-deco) | 2.0.3+ | Decorative blocks (lamps, panels) used in city palettes |
@@ -96,7 +100,7 @@ These mods are supported but not required. Content will be added or enhanced whe
 | [Fancy Trinkets](https://www.curseforge.com/minecraft/mc-mods/fancy-trinkets) | Trinket loot in buildings (badges, dog tags, etc.) |
 | [Undead Revamp](https://www.curseforge.com/minecraft/mc-mods/undead-revamp) | Additional undead mob variants |
 | [Naturalist](https://www.curseforge.com/minecraft/mc-mods/naturalist) | Wildlife in scattered structures |
-| [Item Scrapper](https://www.curseforge.com/minecraft/mc-mods/item-scrapper) | Scrapping recipes for salvaged materials |
+| [Item Scrapper](https://www.curseforge.com/minecraft/mc-mods/item-scrapper) | Scrapping recipes for salvaged materials — scrappable tags defined in KubeJS *(reduced functionality on no_kubejs branch)* |
 | [Critters and Companions](https://www.curseforge.com/minecraft/mc-mods/critters-and-companions) | Small animal encounters near structures |
 | [Vanilla Music Discs](https://www.curseforge.com/minecraft/mc-mods/vanilla-music-discs) | Music discs in loot tables |
 | [Builders Delight](https://www.curseforge.com/minecraft/mc-mods/builders-delight) | Building material variety in structures |

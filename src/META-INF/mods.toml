@@ -46,7 +46,7 @@ description='A post-apocalyptic city overhaul for Lost Cities - custom districts
 
 [[dependencies.createcities]]
     modId="diet"
-    mandatory=true
+    mandatory=false
     versionRange="[2.1.1+1.20.1,)"
     ordering="AFTER"
     side="BOTH"

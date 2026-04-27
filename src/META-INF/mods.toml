@@ -6,8 +6,8 @@ authors="TqLxQuanZ"
 [[mods]]
 modId="createcities"
 version="5.10.14"
-displayName="CreateCities"
-description='Bunch of tags tweaks for CreateCities'
+displayName="Create: Cities"
+description='A post-apocalyptic city overhaul for Lost Cities - custom districts, subway systems, highways, weapons, vehicles, and survival mechanics.'
 
 [[dependencies.createcities]]
     modId="apocalypsenow"

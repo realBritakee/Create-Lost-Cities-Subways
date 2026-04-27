@@ -23,12 +23,6 @@ description='A post-apocalyptic city overhaul for Lost Cities - custom districts
     ordering="AFTER"
     side="BOTH"
 
-[[dependencies.createcities]]
-    modId="parcool"
-    mandatory=false
-    versionRange="[3.4.1.5,)"
-    ordering="AFTER"
-    side="BOTH"
 
 [[dependencies.createcities]]
     modId="biomesoplenty"
@@ -44,12 +38,6 @@ description='A post-apocalyptic city overhaul for Lost Cities - custom districts
     ordering="AFTER"
     side="BOTH"
 
-[[dependencies.createcities]]
-    modId="diet"
-    mandatory=false
-    versionRange="[2.1.1+1.20.1,)"
-    ordering="AFTER"
-    side="BOTH"
 
 [[dependencies.createcities]]
     modId="createbigcannons"
@@ -65,13 +53,6 @@ description='A post-apocalyptic city overhaul for Lost Cities - custom districts
     ordering="AFTER"
     side="BOTH"
 
-[[dependencies.createcities]]
-    modId="ftbquests"
-    mandatory=false
-    versionRange="[2001.4.16,)"
-    ordering="AFTER"
-    side="BOTH"
-    
 [[dependencies.createcities]]
     modId="bakery"
     mandatory=true

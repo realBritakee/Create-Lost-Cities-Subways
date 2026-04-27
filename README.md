@@ -48,8 +48,8 @@ These mods must be installed. Missing any will cause chunk generation errors or 
 | [Create](https://www.curseforge.com/minecraft/mc-mods/create) | 6.0.6+ | Core Create blocks used in industrial palettes |
 | [Create Big Cannons](https://www.curseforge.com/minecraft/mc-mods/create-big-cannons) | 5.9.1+ | Cannon structures and palette blocks |
 | [Ritchie's Projectile Lib](https://www.curseforge.com/minecraft/mc-mods/ritchies-projectile-lib) | 2.1.0+ | Required dependency of Create Big Cannons |
-| [Refueled](https://modrinth.com/mod/refueled) | 2.4.2+ | Vehicle blocks used in 310+ palette files — missing causes chunk gen errors |
-| [DragN Vehicles](https://www.curseforge.com/minecraft/mc-mods/dragn-vehicles) | 1.3.2+ | Required dependency of Refueled |
+| [Refueled](https://modrinth.com/mod/refueled) | 2.4.2 | Vehicle blocks used in 310+ palette files — missing causes chunk gen errors. **Use exactly 2.4.2** — newer versions may break. |
+| [DragN Vehicles](https://www.curseforge.com/minecraft/mc-mods/dragn-vehicles) | 1.3.2 | Required dependency of Refueled. **Use exactly 1.3.2** — version 1.4 moves the `Motorcycle` class and breaks Refueled's mixin, causing a crash at startup. |
 | [Legendary Survival Overhaul](https://www.curseforge.com/minecraft/mc-mods/legendary-survival-overhaul) | 1.20.1-2.3.23.1+ | Survival mechanics (temperature, limb damage, healing) |
 | [Nameless Trinkets](https://www.curseforge.com/minecraft/mc-mods/nameless-trinkets) | 1.20.1-1.8.5+ | Trinket items used in loot tables |
 | [Bakery](https://www.curseforge.com/minecraft/mc-mods/bakery) | 1.1.15+ | Food blocks and items in palettes and loot tables |
@@ -77,7 +77,7 @@ These mods must be installed. Missing any will cause chunk generation errors or 
 | [Texels Paintings](https://www.curseforge.com/minecraft/mc-mods/texels-paintings) | 10.3.1+ | Painting variants used in building palettes |
 | [Interiors](https://www.curseforge.com/minecraft/mc-mods/interiors) | 0.5.6+ | Interior decoration blocks in palettes |
 | [Chalk](https://www.curseforge.com/minecraft/mc-mods/chalk) | 1.6.7+ | Chalk marking blocks in building palettes |
-| [Create: Central Kitchen](https://www.curseforge.com/minecraft/mc-mods/create-central-kitchen) | 1.4.3+ | Kitchen appliance blocks in restaurant palettes |
+| [Create: Central Kitchen](https://www.curseforge.com/minecraft/mc-mods/create-central-kitchen) | 1.4.3b | Kitchen appliance blocks in restaurant palettes. **Requires Farmer's Delight 1.2.9** — FD 1.3.0 removed the `BASKET` field Central Kitchen depends on, causing a crash during modload. |
 | [Create: Diesel Generators](https://www.curseforge.com/minecraft/mc-mods/create-diesel-generators) | 1.3.5+ | Generator blocks in industrial palettes |
 | [Exposure](https://www.curseforge.com/minecraft/mc-mods/exposure) | 1.7.16+ | Camera and photo blocks in building palettes |
 | [TACZ](https://www.curseforge.com/minecraft/mc-mods/timeless-and-classics-zero) | 1.1.6+ | Gun rack and display blocks in building palettes |
@@ -96,7 +96,7 @@ These mods are supported via loot tables, loot modifiers, or structure data. Con
 |-----|---------|
 | [Animal Pen](https://www.curseforge.com/minecraft/mc-mods/animal-pen) | Animal pen structures in suburban areas |
 | [Vinery](https://www.curseforge.com/minecraft/mc-mods/vinery) | Winery buildings and wine loot in retail districts |
-| [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) | Food items in loot tables and kitchen palette blocks |
+| [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) | Food items in loot tables and kitchen palette blocks. **Use version 1.2.9** — version 1.3.0 breaks Create: Central Kitchen. |
 | [Builders Delight](https://www.curseforge.com/minecraft/mc-mods/builders-delight) | Building material variety in structures |
 | [Naturalist](https://www.curseforge.com/minecraft/mc-mods/naturalist) | Wildlife loot in scattered structures |
 | [Critters and Companions](https://www.curseforge.com/minecraft/mc-mods/critters-and-companions) | Small animal encounter loot near structures |

@@ -50,12 +50,10 @@ These mods must be installed. Missing any will cause chunk generation errors or 
 | [Ritchie's Projectile Lib](https://www.curseforge.com/minecraft/mc-mods/ritchies-projectile-lib) | 2.1.0+ | Required dependency of Create Big Cannons |
 | [Refueled](https://modrinth.com/mod/refueled) | 2.4.2 | Vehicle blocks used in 310+ palette files — missing causes chunk gen errors. **Use exactly 2.4.2** — newer versions may break. |
 | [DragN Vehicles](https://www.curseforge.com/minecraft/mc-mods/dragn-vehicles) | 1.3.2 | Required dependency of Refueled. **Use exactly 1.3.2** — version 1.4 moves the `Motorcycle` class and breaks Refueled's mixin, causing a crash at startup. |
-| [Legendary Survival Overhaul](https://www.curseforge.com/minecraft/mc-mods/legendary-survival-overhaul) | 1.20.1-2.3.23.1+ | Survival mechanics (temperature, limb damage, healing) |
 | [Nameless Trinkets](https://www.curseforge.com/minecraft/mc-mods/nameless-trinkets) | 1.20.1-1.8.5+ | Trinket items used in loot tables |
 | [Bakery](https://www.curseforge.com/minecraft/mc-mods/bakery) | 1.1.15+ | Food blocks and items in palettes and loot tables |
 | [Let's Do API](https://www.curseforge.com/minecraft/mc-mods/lets-do-api) | 1.2.15+ | Required dependency of Bakery and Vinery |
 | [Horror Element](https://www.curseforge.com/minecraft/mc-mods/horror-element) | 1.6.2+ | Horror mob structures |
-| [Spore](https://www.curseforge.com/minecraft/mc-mods/spore) | 2.1.5+ | Fungal biome palette blocks |
 | [Another Furniture](https://www.curseforge.com/minecraft/mc-mods/another-furniture) | 3.0.4+ | Furniture blocks in building palettes — missing causes chunk gen errors |
 | [Craft Furniture Mod (CFM)](https://www.curseforge.com/minecraft/mc-mods/cfm) | 7.0.0-pre36+ | Furniture and hedge blocks in park and building palettes |
 | [Create Deco](https://www.curseforge.com/minecraft/mc-mods/create-deco) | 2.0.3+ | Decorative blocks in city palettes |
@@ -63,7 +61,6 @@ These mods must be installed. Missing any will cause chunk generation errors or 
 | [Redeco](https://www.curseforge.com/minecraft/mc-mods/redeco) | 1.14.1+ | Gravestones and bench blocks in palettes |
 | [Refurbished Furniture](https://www.curseforge.com/minecraft/mc-mods/refurbished-furniture) | 1.0.20+ | Sofa and furniture blocks in building palettes |
 | [Simply Light](https://www.curseforge.com/minecraft/mc-mods/simply-light) | 1.4.6+ | Light fixture blocks — used in 3000+ palette entries |
-| [This Rocks!](https://www.curseforge.com/minecraft/mc-mods/this-rocks) | 1.5.1+ | Rock and stick blocks in scattered structure palettes |
 | [Quark](https://www.curseforge.com/minecraft/mc-mods/quark) | 4.0-462+ | `quark:iron_rod` in highway bridge palette — missing causes chunk gen errors |
 | [Zeta](https://www.curseforge.com/minecraft/mc-mods/zeta) | 1.0-31+ | Required dependency of Quark |
 | [Just Outdoor Stuffs](https://www.curseforge.com/minecraft/mc-mods/just-outdoor-stuffs) | 1.0.2+ | Outdoor decoration blocks in park and garden palettes |
@@ -76,10 +73,12 @@ These mods must be installed. Missing any will cause chunk generation errors or 
 | [Dark Paintings](https://www.curseforge.com/minecraft/mc-mods/dark-paintings) | 17.0.4+ | Painting variants used in building palettes |
 | [Texels Paintings](https://www.curseforge.com/minecraft/mc-mods/texels-paintings) | 10.3.1+ | Painting variants used in building palettes |
 | [Interiors](https://www.curseforge.com/minecraft/mc-mods/interiors) | 0.5.6+ | Interior decoration blocks in palettes |
-| [Chalk](https://www.curseforge.com/minecraft/mc-mods/chalk) | 1.6.7+ | Chalk marking blocks in building palettes |
 | [Create: Central Kitchen](https://www.curseforge.com/minecraft/mc-mods/create-central-kitchen) | 1.4.3b | Kitchen appliance blocks in restaurant palettes. **Requires Farmer's Delight 1.2.9** — FD 1.3.0 removed the `BASKET` field Central Kitchen depends on, causing a crash during modload. |
+| [MOAdecor ART](https://www.curseforge.com/minecraft/mc-mods/moadecor-art) | 1.20.1 | Art and music prop blocks (paintings, instruments, sculptures) used in building palettes — missing causes chunk gen errors |
+| [MOAdecor BATH](https://www.curseforge.com/minecraft/mc-mods/moadecor-bath) | 1.20.1 | Bathroom fixture blocks used in building palettes — missing causes chunk gen errors |
+| [MOAdecor SCIENCE](https://www.curseforge.com/minecraft/mc-mods/moadecor-science) | 1.20.1 | Lab and science prop blocks used in building palettes — missing causes chunk gen errors |
+| [Night Config Fixes](https://modrinth.com/mod/nightconfig-fixes) | 8.0.0+ | Fixes a Forge 1.20.1 bug where creating a second world in the same session causes a crash. Required on all Windows machines. |
 | [Create: Diesel Generators](https://www.curseforge.com/minecraft/mc-mods/create-diesel-generators) | 1.3.5+ | Generator blocks in industrial palettes |
-| [Exposure](https://www.curseforge.com/minecraft/mc-mods/exposure) | 1.7.16+ | Camera and photo blocks in building palettes |
 | [TACZ](https://www.curseforge.com/minecraft/mc-mods/timeless-and-classics-zero) | 1.1.6+ | Gun rack and display blocks in building palettes |
 | [Paladin's Furniture Mod](https://www.curseforge.com/minecraft/mc-mods/paladins-furniture) | 1.4.4+ | Sink, toilet, fridge, and freezer blocks in hospital and park palettes |
 | [SecurityCraft](https://www.curseforge.com/minecraft/mc-mods/security-craft) | 1.9.12+ | Security blocks used in building palettes |

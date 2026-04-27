@@ -327,7 +327,7 @@
     },
     {
       "char": ":",
-      "block": "displaydelight:mixed_salad[facing=south]"
+      "block": "minecraft:flower_pot[facing=south]"
     },
     {
       "char": "'",

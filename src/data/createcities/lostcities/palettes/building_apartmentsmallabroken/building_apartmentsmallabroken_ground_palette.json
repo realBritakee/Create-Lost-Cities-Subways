@@ -155,7 +155,7 @@
     },
     {
       "char": "Q",
-      "block": "rocks:nether_geyser[active=false]"
+      "block": "minecraft:magma_block[active=false]"
     },
     {
       "char": "R",

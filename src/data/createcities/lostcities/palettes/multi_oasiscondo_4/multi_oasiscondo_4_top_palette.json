@@ -96,11 +96,11 @@
     },
     {
       "char": "y",
-      "block": "displaydelight:melon_juice[facing=south]"
+      "block": "minecraft:flower_pot[facing=south]"
     },
     {
       "char": "A",
-      "block": "displaydelight:roast_chicken[facing=south]"
+      "block": "minecraft:cooked_chicken[facing=south]"
     },
     {
       "char": "B",

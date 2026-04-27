@@ -67,7 +67,7 @@
     },
     {
       "char": "q",
-      "block": "displaydelight:ratatouille[facing=south]"
+      "block": "minecraft:flower_pot[facing=south]"
     },
     {
       "char": "r",
@@ -75,15 +75,15 @@
     },
     {
       "char": "s",
-      "block": "displaydelight:hot_cocoa[facing=north]"
+      "block": "minecraft:brown_mushroom[facing=north]"
     },
     {
       "char": "t",
-      "block": "displaydelight:roast_chicken[facing=north]"
+      "block": "minecraft:cooked_chicken[facing=north]"
     },
     {
       "char": "u",
-      "block": "displaydelight:stuffed_pumpkin[facing=west]"
+      "block": "minecraft:flower_pot[facing=west]"
     },
     {
       "char": "w",

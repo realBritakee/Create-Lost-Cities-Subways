@@ -1,16 +1,16 @@
 {
     "type": "immersiveengineering:cloche",
     "input": {
-        "item": "legendarysurvivaloverhaul:sun_fern_seeds"
+        "item": "minecraft:wheat_seeds"
     },
     "render": {
         "type": "crop",
-        "block": "legendarysurvivaloverhaul:sun_fern_crop"
+        "block": "minecraft:wheat"
     },
     "results": [
         {
             "count": 2,
-            "item": "legendarysurvivaloverhaul:sun_fern_leaf"
+            "item": "minecraft:oak_leaves"
         }
     ],
     "soil": {

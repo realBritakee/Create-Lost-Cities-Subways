@@ -39,11 +39,11 @@
     },
     {
       "char": "j",
-      "block": "rocks:gravel_rock[waterlogged=false,variation=medium]"
+      "block": "minecraft:gravel[waterlogged=false,variation=medium]"
     },
     {
       "char": "k",
-      "block": "rocks:gravel_rock[waterlogged=false,variation=small]"
+      "block": "minecraft:gravel[waterlogged=false,variation=small]"
     }
   ]
 }

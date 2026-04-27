@@ -68,15 +68,15 @@
     },
     {
       "char": "q",
-      "block": "displaydelight:pasta_with_meatballs[facing=south]"
+      "block": "minecraft:flower_pot[facing=south]"
     },
     {
       "char": "r",
-      "block": "displaydelight:pasta_with_mutton_chop[facing=north]"
+      "block": "minecraft:flower_pot[facing=north]"
     },
     {
       "char": "s",
-      "block": "displaydelight:squid_ink_pasta[facing=south]"
+      "block": "minecraft:flower_pot[facing=south]"
     },
     {
       "char": "t",

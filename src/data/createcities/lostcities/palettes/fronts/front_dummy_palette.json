@@ -7,11 +7,11 @@
     },
     {
       "char": "b",
-      "block": "rocks:oak_stick[waterlogged=false,variation=small]"
+      "block": "minecraft:stick[waterlogged=false,variation=small]"
     },
     {
       "char": "c",
-      "block": "rocks:oak_stick[waterlogged=false,variation=large]"
+      "block": "minecraft:stick[waterlogged=false,variation=large]"
     },
     {
       "char": "d",
@@ -23,15 +23,15 @@
     },
     {
       "char": "f",
-      "block": "rocks:oak_stick[waterlogged=false,variation=medium]"
+      "block": "minecraft:stick[waterlogged=false,variation=medium]"
     },
     {
       "char": "g",
-      "block": "rocks:rock[waterlogged=false,variation=tiny]"
+      "block": "minecraft:cobblestone[waterlogged=false,variation=tiny]"
     },
     {
       "char": "h",
-      "block": "rocks:rock[waterlogged=false,variation=medium]"
+      "block": "minecraft:cobblestone[waterlogged=false,variation=medium]"
     },
     {
       "char": "i",

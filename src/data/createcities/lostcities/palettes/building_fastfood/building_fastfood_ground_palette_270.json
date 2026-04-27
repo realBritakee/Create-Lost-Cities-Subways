@@ -175,7 +175,7 @@
     },
     {
       "char": "U",
-      "block": "displaydelight:chicken_soup[facing=south]"
+      "block": "minecraft:cooked_chicken[facing=south]"
     },
     {
       "char": "V",

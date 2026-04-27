@@ -203,15 +203,15 @@
     },
     {
       "char": "1",
-      "block": "displaydelight:melon_juice[facing=north]"
+      "block": "minecraft:flower_pot[facing=north]"
     },
     {
       "char": "2",
-      "block": "displaydelight:apple_cider[facing=south]"
+      "block": "minecraft:flower_pot[facing=south]"
     },
     {
       "char": "3",
-      "block": "displaydelight:melon_juice[facing=south]"
+      "block": "minecraft:flower_pot[facing=south]"
     },
     {
       "char": "4",
@@ -231,7 +231,7 @@
     },
     {
       "char": "8",
-      "block": "displaydelight:mushroom_rice[facing=north]"
+      "block": "minecraft:brown_mushroom_block[facing=north]"
     },
     {
       "char": "9",

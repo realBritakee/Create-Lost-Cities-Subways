@@ -209,7 +209,7 @@
     },
     {
       "char": "3",
-      "block": "displaydelight:melon_juice[facing=east]"
+      "block": "minecraft:flower_pot[facing=east]"
     },
     {
       "char": "4",

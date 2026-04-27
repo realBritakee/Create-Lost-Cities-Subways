@@ -116,7 +116,7 @@
     },
     {
       "char": "E",
-      "block": "rocks:starfish[waterlogged=false,variation=red]"
+      "block": "minecraft:pink_concrete_powder[waterlogged=false,variation=red]"
     },
     {
       "char": "F",

@@ -251,7 +251,7 @@
     },
     {
       "char": "#",
-      "block": "displaydelight:bacon_and_eggs[facing=west]"
+      "block": "minecraft:flower_pot[facing=west]"
     },
     {
       "char": "$",
@@ -294,7 +294,7 @@
     },
     {
       "char": "+",
-      "block": "displaydelight:stuffed_pumpkin[facing=east]"
+      "block": "minecraft:flower_pot[facing=east]"
     },
     {
       "char": "-",

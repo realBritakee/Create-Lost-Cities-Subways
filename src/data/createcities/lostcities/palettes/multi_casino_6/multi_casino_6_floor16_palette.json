@@ -142,7 +142,7 @@
     },
     {
       "char": "E",
-      "block": "displaydelight:pasta_with_mutton_chop[facing=east]"
+      "block": "minecraft:flower_pot[facing=east]"
     },
     {
       "char": "F",
@@ -158,7 +158,7 @@
     },
     {
       "char": "K",
-      "block": "displaydelight:melon_juice[facing=south]"
+      "block": "minecraft:flower_pot[facing=south]"
     },
     {
       "char": "L",

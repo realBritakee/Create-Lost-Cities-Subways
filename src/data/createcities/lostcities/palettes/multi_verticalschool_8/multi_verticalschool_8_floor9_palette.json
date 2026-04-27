@@ -31,7 +31,7 @@
     },
     {
       "char": "h",
-      "block": "refinedstorage:machine_casing"
+      "block": "minecraft:iron_block"
     },
     {
       "char": "i",
@@ -76,14 +76,14 @@
     },
     {
       "char": "s",
-      "block": "refinedstorage:cable[waterlogged=false,up=false,down=false]",
+      "block": "minecraft:iron_bars[waterlogged=false,up=false,down=false]",
       "tag": {
-        "id": "refinedstorage:cable"
+        "id": "minecraft:iron_bars"
       }
     },
     {
       "char": "t",
-      "block": "refinedstorage:orange_controller[energy_type=on]"
+      "block": "minecraft:iron_block[energy_type=on]"
     },
     {
       "char": "u",
@@ -91,7 +91,7 @@
     },
     {
       "char": "w",
-      "block": "refinedstorage:orange_crafting_monitor[direction=east,connected=false]"
+      "block": "minecraft:comparator[direction=east,connected=false]"
     },
     {
       "char": "x",
@@ -99,7 +99,7 @@
     },
     {
       "char": "y",
-      "block": "refinedstorage:disk_drive[direction=east]"
+      "block": "minecraft:chiseled_stone_bricks[direction=east]"
     },
     {
       "char": "A",
@@ -111,11 +111,11 @@
     },
     {
       "char": "C",
-      "block": "refinedstorage:orange_disk_manipulator[direction=east,connected=false]"
+      "block": "minecraft:comparator[direction=east,connected=false]"
     },
     {
       "char": "D",
-      "block": "refinedstorage:orange_relay[connected=false]"
+      "block": "minecraft:repeater[connected=false]"
     },
     {
       "char": "E",
@@ -144,7 +144,7 @@
     },
     {
       "char": "M",
-      "block": "refinedstorage:orange_detector[powered=false]"
+      "block": "minecraft:comparator[powered=false]"
     },
     {
       "char": "N",

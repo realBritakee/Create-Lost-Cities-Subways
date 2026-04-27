@@ -111,7 +111,7 @@
     },
     {
       "char": "C",
-      "block": "rocks:nether_geyser[active=false]"
+      "block": "minecraft:magma_block[active=false]"
     },
     {
       "char": "D",

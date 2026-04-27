@@ -171,7 +171,7 @@
     },
     {
       "char": "O",
-      "block": "displaydelight:apple_cider[facing=west]"
+      "block": "minecraft:flower_pot[facing=west]"
     },
     {
       "char": "P",
@@ -179,19 +179,19 @@
     },
     {
       "char": "Q",
-      "block": "displaydelight:mushroom_rice[facing=east]"
+      "block": "minecraft:brown_mushroom_block[facing=east]"
     },
     {
       "char": "R",
-      "block": "displaydelight:apple_cider[facing=south]"
+      "block": "minecraft:flower_pot[facing=south]"
     },
     {
       "char": "S",
-      "block": "displaydelight:melon_juice[facing=east]"
+      "block": "minecraft:flower_pot[facing=east]"
     },
     {
       "char": "T",
-      "block": "displaydelight:grilled_salmon[facing=east]"
+      "block": "minecraft:cooked_salmon[facing=east]"
     },
     {
       "char": "U",
@@ -204,7 +204,7 @@
     },
     {
       "char": "W",
-      "block": "displaydelight:roast_chicken[facing=west]"
+      "block": "minecraft:cooked_chicken[facing=west]"
     },
     {
       "char": "X",
@@ -224,7 +224,7 @@
     },
     {
       "char": "1",
-      "block": "displaydelight:steak_and_potatoes[facing=north]"
+      "block": "minecraft:flower_pot[facing=north]"
     },
     {
       "char": "2",
@@ -232,15 +232,15 @@
     },
     {
       "char": "3",
-      "block": "displaydelight:melon_juice[facing=north]"
+      "block": "minecraft:flower_pot[facing=north]"
     },
     {
       "char": "4",
-      "block": "displaydelight:roast_chicken[facing=north]"
+      "block": "minecraft:cooked_chicken[facing=north]"
     },
     {
       "char": "5",
-      "block": "displaydelight:honey_glazed_ham[facing=north]"
+      "block": "minecraft:flower_pot[facing=north]"
     },
     {
       "char": "6",

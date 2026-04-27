@@ -87,11 +87,11 @@
     },
     {
       "char": "w",
-      "block": "refinedstorage:machine_casing"
+      "block": "minecraft:iron_block"
     },
     {
       "char": "x",
-      "block": "refinedstorage:white_crafter[direction=up,connected=false]"
+      "block": "minecraft:crafting_table[direction=up,connected=false]"
     },
     {
       "char": "y",
@@ -124,7 +124,7 @@
     },
     {
       "char": "I",
-      "block": "refinedstorage:disk_drive[direction=east]"
+      "block": "minecraft:chiseled_stone_bricks[direction=east]"
     },
     {
       "char": "J",
@@ -200,7 +200,7 @@
     },
     {
       "char": "1",
-      "block": "refinedstorage:portable_grid[direction=south,disk_state=none,active=false]"
+      "block": "minecraft:observer[direction=south,disk_state=none,active=false]"
     },
     {
       "char": "2",
@@ -212,7 +212,7 @@
     },
     {
       "char": "4",
-      "block": "displaydelight:melon_juice[facing=west]"
+      "block": "minecraft:flower_pot[facing=west]"
     },
     {
       "char": "5",
@@ -224,7 +224,7 @@
     },
     {
       "char": "7",
-      "block": "refinedstorage:portable_grid[direction=north,disk_state=none,active=false]"
+      "block": "minecraft:observer[direction=north,disk_state=none,active=false]"
     },
     {
       "char": "8",

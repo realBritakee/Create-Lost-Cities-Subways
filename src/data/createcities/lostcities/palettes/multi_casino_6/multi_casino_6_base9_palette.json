@@ -27,11 +27,11 @@
     },
     {
       "char": "g",
-      "block": "spore:reinforced_door[half=lower,powered=false,open=false,hinge=right,facing=west]"
+      "block": "minecraft:iron_door[half=lower,powered=false,open=false,hinge=right,facing=west]"
     },
     {
       "char": "h",
-      "block": "spore:reinforced_door[half=lower,powered=false,open=false,hinge=left,facing=north]"
+      "block": "minecraft:iron_door[half=lower,powered=false,open=false,hinge=left,facing=north]"
     },
     {
       "char": "i",
@@ -47,7 +47,7 @@
     },
     {
       "char": "l",
-      "block": "spore:reinforced_door[half=lower,powered=false,open=false,hinge=right,facing=east]"
+      "block": "minecraft:iron_door[half=lower,powered=false,open=false,hinge=right,facing=east]"
     },
     {
       "char": "m",
@@ -75,7 +75,7 @@
     },
     {
       "char": "s",
-      "block": "spore:reinforced_door[half=lower,powered=false,open=false,hinge=left,facing=south]"
+      "block": "minecraft:iron_door[half=lower,powered=false,open=false,hinge=left,facing=south]"
     },
     {
       "char": "t",
@@ -161,11 +161,11 @@
     },
     {
       "char": "R",
-      "block": "spore:reinforced_door[half=upper,powered=false,open=false,hinge=right,facing=west]"
+      "block": "minecraft:iron_door[half=upper,powered=false,open=false,hinge=right,facing=west]"
     },
     {
       "char": "S",
-      "block": "spore:reinforced_door[half=upper,powered=false,open=false,hinge=left,facing=north]"
+      "block": "minecraft:iron_door[half=upper,powered=false,open=false,hinge=left,facing=north]"
     },
     {
       "char": "T",
@@ -173,7 +173,7 @@
     },
     {
       "char": "U",
-      "block": "spore:reinforced_door[half=upper,powered=false,open=false,hinge=right,facing=east]"
+      "block": "minecraft:iron_door[half=upper,powered=false,open=false,hinge=right,facing=east]"
     },
     {
       "char": "V",
@@ -181,7 +181,7 @@
     },
     {
       "char": "W",
-      "block": "spore:reinforced_door[half=upper,powered=false,open=false,hinge=left,facing=south]"
+      "block": "minecraft:iron_door[half=upper,powered=false,open=false,hinge=left,facing=south]"
     },
     {
       "char": "X",

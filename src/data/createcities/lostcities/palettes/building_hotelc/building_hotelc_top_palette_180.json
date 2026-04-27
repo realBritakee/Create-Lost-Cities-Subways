@@ -179,7 +179,7 @@
     },
     {
       "char": "T",
-      "block": "displaydelight:stuffed_pumpkin[facing=east]"
+      "block": "minecraft:flower_pot[facing=east]"
     },
     {
       "char": "U",
@@ -187,11 +187,11 @@
     },
     {
       "char": "V",
-      "block": "displaydelight:stuffed_pumpkin[facing=west]"
+      "block": "minecraft:flower_pot[facing=west]"
     },
     {
       "char": "W",
-      "block": "displaydelight:roast_chicken[facing=east]"
+      "block": "minecraft:cooked_chicken[facing=east]"
     },
     {
       "char": "X",
@@ -199,7 +199,7 @@
     },
     {
       "char": "Y",
-      "block": "displaydelight:honey_glazed_ham[facing=west]"
+      "block": "minecraft:flower_pot[facing=west]"
     },
     {
       "char": "Z",

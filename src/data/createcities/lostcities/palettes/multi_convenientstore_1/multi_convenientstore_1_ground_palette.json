@@ -15,7 +15,7 @@
     },
     {
       "char": "d",
-      "block": "rocks:rock[waterlogged=false,variation=tiny]"
+      "block": "minecraft:cobblestone[waterlogged=false,variation=tiny]"
     },
     {
       "char": "e",
@@ -27,7 +27,7 @@
     },
     {
       "char": "g",
-      "block": "rocks:oak_stick[waterlogged=false,variation=small]"
+      "block": "minecraft:stick[waterlogged=false,variation=small]"
     },
     {
       "char": "h",
@@ -35,7 +35,7 @@
     },
     {
       "char": "i",
-      "block": "rocks:rock[waterlogged=false,variation=medium]"
+      "block": "minecraft:cobblestone[waterlogged=false,variation=medium]"
     },
     {
       "char": "j",

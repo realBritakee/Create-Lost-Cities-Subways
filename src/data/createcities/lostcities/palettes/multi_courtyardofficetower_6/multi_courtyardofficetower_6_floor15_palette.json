@@ -59,7 +59,7 @@
     },
     {
       "char": "o",
-      "block": "refinedstorage:machine_casing"
+      "block": "minecraft:iron_block"
     },
     {
       "char": "p",
@@ -71,11 +71,11 @@
     },
     {
       "char": "r",
-      "block": "refinedstorage:lime_crafter[direction=up,connected=false]"
+      "block": "minecraft:crafting_table[direction=up,connected=false]"
     },
     {
       "char": "s",
-      "block": "refinedstorage:yellow_crafter[direction=up,connected=false]"
+      "block": "minecraft:crafting_table[direction=up,connected=false]"
     },
     {
       "char": "t",
@@ -195,7 +195,7 @@
     },
     {
       "char": "Z",
-      "block": "refinedstorage:portable_grid[direction=east,disk_state=none,active=false]"
+      "block": "minecraft:observer[direction=east,disk_state=none,active=false]"
     },
     {
       "char": "0",

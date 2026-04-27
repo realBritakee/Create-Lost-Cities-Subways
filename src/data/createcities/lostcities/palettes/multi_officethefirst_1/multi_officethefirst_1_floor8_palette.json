@@ -140,7 +140,7 @@
     },
     {
       "char": "M",
-      "block": "rocks:end_stone_rock[waterlogged=false,variation=medium]"
+      "block": "minecraft:end_stone[waterlogged=false,variation=medium]"
     },
     {
       "char": "N",

@@ -3,7 +3,7 @@
   "palette": [
     {
       "char": "a",
-      "block": "rocks:oak_stick[waterlogged=false,variation=large]"
+      "block": "minecraft:stick[waterlogged=false,variation=large]"
     },
     {
       "char": "b",
@@ -11,11 +11,11 @@
     },
     {
       "char": "c",
-      "block": "rocks:rock[waterlogged=false,variation=medium]"
+      "block": "minecraft:cobblestone[waterlogged=false,variation=medium]"
     },
     {
       "char": "d",
-      "block": "rocks:oak_stick[waterlogged=false,variation=small]"
+      "block": "minecraft:stick[waterlogged=false,variation=small]"
     },
     {
       "char": "e",
@@ -23,15 +23,15 @@
     },
     {
       "char": "f",
-      "block": "rocks:rock[waterlogged=false,variation=tiny]"
+      "block": "minecraft:cobblestone[waterlogged=false,variation=tiny]"
     },
     {
       "char": "g",
-      "block": "rocks:rock[waterlogged=false,variation=large]"
+      "block": "minecraft:cobblestone[waterlogged=false,variation=large]"
     },
     {
       "char": "h",
-      "block": "rocks:rock[waterlogged=false,variation=small]"
+      "block": "minecraft:cobblestone[waterlogged=false,variation=small]"
     }
   ]
 }

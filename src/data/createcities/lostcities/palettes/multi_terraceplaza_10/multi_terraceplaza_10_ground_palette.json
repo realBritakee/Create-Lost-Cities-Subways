@@ -161,7 +161,7 @@
     },
     {
       "char": "R",
-      "block": "displaydelight:pasta_with_meatballs[facing=north]"
+      "block": "minecraft:flower_pot[facing=north]"
     },
     {
       "char": "S",
@@ -181,11 +181,11 @@
     },
     {
       "char": "W",
-      "block": "displaydelight:pasta_with_meatballs[facing=south]"
+      "block": "minecraft:flower_pot[facing=south]"
     },
     {
       "char": "X",
-      "block": "displaydelight:pasta_with_mutton_chop[facing=west]"
+      "block": "minecraft:flower_pot[facing=west]"
     },
     {
       "char": "Y",

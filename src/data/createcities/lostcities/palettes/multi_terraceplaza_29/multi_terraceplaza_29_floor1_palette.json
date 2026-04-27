@@ -153,7 +153,7 @@
     },
     {
       "char": "O",
-      "block": "refinedstorage:machine_casing"
+      "block": "minecraft:iron_block"
     },
     {
       "char": "P",
@@ -170,11 +170,11 @@
     },
     {
       "char": "S",
-      "block": "refinedstorage:quartz_enriched_iron_block"
+      "block": "minecraft:quartz_block"
     },
     {
       "char": "T",
-      "block": "refinedstorage:storage_monitor[direction=north,connected=false]"
+      "block": "minecraft:daylight_detector[direction=north,connected=false]"
     },
     {
       "char": "U",
@@ -202,7 +202,7 @@
     },
     {
       "char": "Z",
-      "block": "refinedstorage:interface[connected=false]"
+      "block": "minecraft:barrel[connected=false]"
     },
     {
       "char": "0",

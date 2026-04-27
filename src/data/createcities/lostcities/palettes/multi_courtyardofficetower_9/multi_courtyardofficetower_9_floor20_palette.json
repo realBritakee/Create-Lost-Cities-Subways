@@ -111,7 +111,7 @@
     },
     {
       "char": "D",
-      "block": "displaydelight:melon_juice[facing=south]"
+      "block": "minecraft:flower_pot[facing=south]"
     },
     {
       "char": "E",
@@ -119,7 +119,7 @@
     },
     {
       "char": "F",
-      "block": "displaydelight:melon_juice[facing=west]"
+      "block": "minecraft:flower_pot[facing=west]"
     },
     {
       "char": "I",

@@ -160,7 +160,7 @@
     },
     {
       "char": "Q",
-      "block": "refinedstorage:disk_drive[direction=south]"
+      "block": "minecraft:chiseled_stone_bricks[direction=south]"
     },
     {
       "char": "R",
@@ -310,11 +310,11 @@
     },
     {
       "char": "{",
-      "block": "refinedstorage:brown_disk_manipulator[direction=south,connected=false]"
+      "block": "minecraft:comparator[direction=south,connected=false]"
     },
     {
       "char": "}",
-      "block": "refinedstorage:brown_disk_manipulator[direction=south,connected=true]"
+      "block": "minecraft:comparator[direction=south,connected=true]"
     },
     {
       "char": "|",

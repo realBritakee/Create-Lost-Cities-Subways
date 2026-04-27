@@ -160,23 +160,23 @@
     },
     {
       "char": "P",
-      "block": "refinedstorage:portable_grid[direction=south,disk_state=none,active=false]"
+      "block": "minecraft:observer[direction=south,disk_state=none,active=false]"
     },
     {
       "char": "Q",
-      "block": "refinedstorage:red_detector[powered=false]"
+      "block": "minecraft:comparator[powered=false]"
     },
     {
       "char": "R",
-      "block": "refinedstorage:crafting_grid[direction=west,connected=false]"
+      "block": "minecraft:crafting_table[direction=west,connected=false]"
     },
     {
       "char": "S",
-      "block": "refinedstorage:storage_monitor[direction=east,connected=false]"
+      "block": "minecraft:daylight_detector[direction=east,connected=false]"
     },
     {
       "char": "T",
-      "block": "refinedstorage:network_transmitter[connected=false]"
+      "block": "minecraft:lightning_rod[connected=false]"
     },
     {
       "char": "U",
@@ -188,11 +188,11 @@
     },
     {
       "char": "W",
-      "block": "refinedstorage:storage_monitor[direction=west,connected=false]"
+      "block": "minecraft:daylight_detector[direction=west,connected=false]"
     },
     {
       "char": "X",
-      "block": "refinedstorage:machine_casing"
+      "block": "minecraft:iron_block"
     },
     {
       "char": "Y",
@@ -209,7 +209,7 @@
     },
     {
       "char": "1",
-      "block": "refinedstorage:storage_monitor[direction=north,connected=false]"
+      "block": "minecraft:daylight_detector[direction=north,connected=false]"
     },
     {
       "char": "2",
@@ -229,7 +229,7 @@
     },
     {
       "char": "6",
-      "block": "refinedstorage:wireless_transmitter[direction=down,connected=false]"
+      "block": "minecraft:lightning_rod[direction=down,connected=false]"
     },
     {
       "char": "7",

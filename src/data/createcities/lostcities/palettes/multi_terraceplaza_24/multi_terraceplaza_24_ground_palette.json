@@ -128,15 +128,15 @@
     },
     {
       "char": "J",
-      "block": "displaydelight:roast_chicken[facing=north]"
+      "block": "minecraft:cooked_chicken[facing=north]"
     },
     {
       "char": "K",
-      "block": "displaydelight:roast_chicken[facing=south]"
+      "block": "minecraft:cooked_chicken[facing=south]"
     },
     {
       "char": "L",
-      "block": "displaydelight:melon_juice[facing=west]"
+      "block": "minecraft:flower_pot[facing=west]"
     },
     {
       "char": "M",

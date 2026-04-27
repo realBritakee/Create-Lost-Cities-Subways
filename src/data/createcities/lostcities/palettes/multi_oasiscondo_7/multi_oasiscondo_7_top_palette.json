@@ -117,15 +117,15 @@
     },
     {
       "char": "D",
-      "block": "displaydelight:pasta_with_mutton_chop[facing=north]"
+      "block": "minecraft:flower_pot[facing=north]"
     },
     {
       "char": "E",
-      "block": "displaydelight:pasta_with_meatballs[facing=north]"
+      "block": "minecraft:flower_pot[facing=north]"
     },
     {
       "char": "F",
-      "block": "displaydelight:roasted_mutton_chops[facing=north]"
+      "block": "minecraft:cooked_mutton[facing=north]"
     },
     {
       "char": "I",
@@ -158,7 +158,7 @@
     },
     {
       "char": "P",
-      "block": "displaydelight:bacon_and_eggs[facing=east]"
+      "block": "minecraft:flower_pot[facing=east]"
     },
     {
       "char": "Q",

@@ -210,7 +210,7 @@
     },
     {
       "char": "2",
-      "block": "displaydelight:hot_cocoa[facing=east]"
+      "block": "minecraft:brown_mushroom[facing=east]"
     },
     {
       "char": "3",
@@ -252,7 +252,7 @@
     },
     {
       "char": "7",
-      "block": "displaydelight:apple_cider[facing=west]"
+      "block": "minecraft:flower_pot[facing=west]"
     },
     {
       "char": "8",

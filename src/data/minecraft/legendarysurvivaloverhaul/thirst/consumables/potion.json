@@ -7,7 +7,7 @@
                 "amplifier": 0,
                 "chance": 0.5,
                 "duration": 300,
-                "effect": "legendarysurvivaloverhaul:thirst"
+                "effect": "minecraft:glass_bottle"
             }
         ],
         "properties": {

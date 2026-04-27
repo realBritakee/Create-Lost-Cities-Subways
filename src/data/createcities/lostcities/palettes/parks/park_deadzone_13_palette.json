@@ -39,15 +39,15 @@
     },
     {
       "char": "j",
-      "block": "rocks:granite_rock[waterlogged=false,variation=small]"
+      "block": "minecraft:granite[waterlogged=false,variation=small]"
     },
     {
       "char": "k",
-      "block": "rocks:granite_rock[waterlogged=false,variation=medium]"
+      "block": "minecraft:granite[waterlogged=false,variation=medium]"
     },
     {
       "char": "l",
-      "block": "rocks:granite_rock[waterlogged=false,variation=tiny]"
+      "block": "minecraft:granite[waterlogged=false,variation=tiny]"
     },
     {
       "char": "m",

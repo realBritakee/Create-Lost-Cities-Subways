@@ -99,11 +99,11 @@
     },
     {
       "char": "A",
-      "block": "displaydelight:apple_cider[facing=east]"
+      "block": "minecraft:flower_pot[facing=east]"
     },
     {
       "char": "B",
-      "block": "displaydelight:melon_juice[facing=west]"
+      "block": "minecraft:flower_pot[facing=west]"
     },
     {
       "char": "C",
@@ -111,7 +111,7 @@
     },
     {
       "char": "D",
-      "block": "displaydelight:hot_cocoa[facing=north]"
+      "block": "minecraft:brown_mushroom[facing=north]"
     },
     {
       "char": "E",

@@ -86,11 +86,11 @@
     },
     {
       "char": "u",
-      "block": "refinedstorage:machine_casing"
+      "block": "minecraft:iron_block"
     },
     {
       "char": "w",
-      "block": "refinedstorage:lime_controller[energy_type=on]"
+      "block": "minecraft:iron_block[energy_type=on]"
     }
   ]
 }

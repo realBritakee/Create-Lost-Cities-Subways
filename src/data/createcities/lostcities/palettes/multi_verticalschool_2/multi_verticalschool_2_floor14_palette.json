@@ -19,11 +19,11 @@
     },
     {
       "char": "e",
-      "block": "refinedstorage:machine_casing"
+      "block": "minecraft:iron_block"
     },
     {
       "char": "f",
-      "block": "refinedstorage:orange_disk_manipulator[direction=south,connected=false]"
+      "block": "minecraft:comparator[direction=south,connected=false]"
     },
     {
       "char": "g",
@@ -31,14 +31,14 @@
     },
     {
       "char": "h",
-      "block": "refinedstorage:cable[waterlogged=false,up=false,down=false]",
+      "block": "minecraft:iron_bars[waterlogged=false,up=false,down=false]",
       "tag": {
-        "id": "refinedstorage:cable"
+        "id": "minecraft:iron_bars"
       }
     },
     {
       "char": "i",
-      "block": "refinedstorage:orange_network_receiver[connected=false]"
+      "block": "minecraft:iron_block[connected=false]"
     },
     {
       "char": "j",

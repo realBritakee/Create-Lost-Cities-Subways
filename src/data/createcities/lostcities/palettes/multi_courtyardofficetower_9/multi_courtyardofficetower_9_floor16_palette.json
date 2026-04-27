@@ -87,7 +87,7 @@
     },
     {
       "char": "w",
-      "block": "refinedstorage:machine_casing"
+      "block": "minecraft:iron_block"
     },
     {
       "char": "x",
@@ -189,11 +189,11 @@
     },
     {
       "char": "Y",
-      "block": "refinedstorage:gray_detector[powered=false]"
+      "block": "minecraft:comparator[powered=false]"
     },
     {
       "char": "Z",
-      "block": "refinedstorage:gray_crafting_grid[direction=south,connected=false]"
+      "block": "minecraft:crafting_table[direction=south,connected=false]"
     },
     {
       "char": "0",
@@ -226,11 +226,11 @@
     },
     {
       "char": "7",
-      "block": "refinedstorage:pink_detector[powered=false]"
+      "block": "minecraft:comparator[powered=false]"
     },
     {
       "char": "8",
-      "block": "refinedstorage:gray_crafting_grid[direction=north,connected=false]"
+      "block": "minecraft:crafting_table[direction=north,connected=false]"
     },
     {
       "char": "9",
@@ -251,11 +251,11 @@
     },
     {
       "char": "^",
-      "block": "refinedstorage:lime_detector[powered=false]"
+      "block": "minecraft:comparator[powered=false]"
     },
     {
       "char": "&",
-      "block": "refinedstorage:pink_crafting_grid[direction=south,connected=false]"
+      "block": "minecraft:crafting_table[direction=south,connected=false]"
     },
     {
       "char": "*",

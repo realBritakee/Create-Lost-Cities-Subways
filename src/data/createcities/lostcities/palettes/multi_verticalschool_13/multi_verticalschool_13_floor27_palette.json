@@ -229,7 +229,7 @@
     },
     {
       "char": "5",
-      "block": "rocks:geyser[snowy=false,active=false]"
+      "block": "minecraft:magma_block[snowy=false,active=false]"
     },
     {
       "char": "6",

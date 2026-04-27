@@ -98,15 +98,15 @@
     },
     {
       "char": "x",
-      "block": "rocks:end_stone_rock[waterlogged=false,variation=tiny]"
+      "block": "minecraft:end_stone[waterlogged=false,variation=tiny]"
     },
     {
       "char": "y",
-      "block": "rocks:end_stone_rock[waterlogged=false,variation=medium]"
+      "block": "minecraft:end_stone[waterlogged=false,variation=medium]"
     },
     {
       "char": "A",
-      "block": "rocks:end_stone_rock[waterlogged=false,variation=large]"
+      "block": "minecraft:end_stone[waterlogged=false,variation=large]"
     },
     {
       "char": "B",

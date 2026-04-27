@@ -71,7 +71,7 @@
     },
     {
       "char": "r",
-      "block": "displaydelight:honey_glazed_ham[facing=north]"
+      "block": "minecraft:flower_pot[facing=north]"
     },
     {
       "char": "s",
@@ -95,7 +95,7 @@
     },
     {
       "char": "u",
-      "block": "displaydelight:bacon_and_eggs[facing=south]"
+      "block": "minecraft:flower_pot[facing=south]"
     },
     {
       "char": "w",
@@ -115,11 +115,11 @@
     },
     {
       "char": "x",
-      "block": "displaydelight:apple_cider[facing=south]"
+      "block": "minecraft:flower_pot[facing=south]"
     },
     {
       "char": "y",
-      "block": "displaydelight:honey_glazed_ham[facing=east]"
+      "block": "minecraft:flower_pot[facing=east]"
     },
     {
       "char": "A",

@@ -176,7 +176,7 @@
     },
     {
       "char": "V",
-      "block": "displaydelight:mixed_salad[facing=west]"
+      "block": "minecraft:flower_pot[facing=west]"
     },
     {
       "char": "W",
@@ -184,7 +184,7 @@
     },
     {
       "char": "X",
-      "block": "displaydelight:fruit_salad[facing=south]"
+      "block": "minecraft:sweet_berries[facing=south]"
     },
     {
       "char": "Y",

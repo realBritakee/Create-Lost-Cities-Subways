@@ -146,11 +146,11 @@
     },
     {
       "char": "N",
-      "block": "refinedstorage:brown_relay[connected=false]"
+      "block": "minecraft:repeater[connected=false]"
     },
     {
       "char": "O",
-      "block": "refinedstorage:brown_security_manager[direction=east,connected=true]"
+      "block": "minecraft:iron_trapdoor[direction=east,connected=true]"
     },
     {
       "char": "P",
@@ -210,7 +210,7 @@
     },
     {
       "char": "3",
-      "block": "refinedstorage:portable_grid[direction=east,disk_state=none,active=false]"
+      "block": "minecraft:observer[direction=east,disk_state=none,active=false]"
     },
     {
       "char": "4",

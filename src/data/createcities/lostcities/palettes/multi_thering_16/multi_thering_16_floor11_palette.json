@@ -340,7 +340,7 @@
     },
     {
       "char": ".",
-      "block": "displaydelight:pasta_with_mutton_chop[facing=south]"
+      "block": "minecraft:flower_pot[facing=south]"
     },
     {
       "char": "?",

@@ -23,7 +23,7 @@
     },
     {
       "char": "f",
-      "block": "refinedstorage:disk_drive[direction=south]"
+      "block": "minecraft:chiseled_stone_bricks[direction=south]"
     },
     {
       "char": "g",
@@ -126,9 +126,9 @@
     },
     {
       "char": "I",
-      "block": "refinedstorage:disk_manipulator[direction=south,connected=false]",
+      "block": "minecraft:comparator[direction=south,connected=false]",
       "tag": {
-        "id": "refinedstorage:disk_manipulator"
+        "id": "minecraft:comparator"
       }
     },
     {
@@ -182,7 +182,7 @@
     },
     {
       "char": "V",
-      "block": "refinedstorage:crafting_monitor[direction=south,connected=false]"
+      "block": "minecraft:comparator[direction=south,connected=false]"
     },
     {
       "char": "W",

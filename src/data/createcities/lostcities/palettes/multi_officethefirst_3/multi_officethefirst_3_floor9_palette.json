@@ -146,7 +146,7 @@
     },
     {
       "char": "N",
-      "block": "rocks:starfish[waterlogged=false,variation=orange]"
+      "block": "minecraft:pink_concrete_powder[waterlogged=false,variation=orange]"
     },
     {
       "char": "O",

@@ -40,11 +40,11 @@
     },
     {
       "char": "j",
-      "block": "displaydelight:fruit_salad[facing=east]"
+      "block": "minecraft:sweet_berries[facing=east]"
     },
     {
       "char": "k",
-      "block": "displaydelight:hot_cocoa[facing=north]"
+      "block": "minecraft:brown_mushroom[facing=north]"
     }
   ]
 }

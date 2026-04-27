@@ -144,7 +144,7 @@
     },
     {
       "char": "N",
-      "block": "displaydelight:apple_cider[facing=east]"
+      "block": "minecraft:flower_pot[facing=east]"
     },
     {
       "char": "O",

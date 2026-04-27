@@ -143,7 +143,7 @@
     },
     {
       "char": "N",
-      "block": "rocks:netherrack_rock[waterlogged=false,variation=large]"
+      "block": "minecraft:netherrack[waterlogged=false,variation=large]"
     },
     {
       "char": "O",

@@ -234,11 +234,11 @@
     },
     {
       "char": "6",
-      "block": "displaydelight:bone_broth[facing=east]"
+      "block": "minecraft:bone_meal[facing=east]"
     },
     {
       "char": "7",
-      "block": "displaydelight:bone_broth[facing=south]"
+      "block": "minecraft:bone_meal[facing=south]"
     },
     {
       "char": "8",
@@ -344,7 +344,7 @@
     },
     {
       "char": "/",
-      "block": "displaydelight:melon_juice[facing=west]"
+      "block": "minecraft:flower_pot[facing=west]"
     },
     {
       "char": "`",

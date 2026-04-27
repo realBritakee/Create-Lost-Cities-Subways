@@ -112,7 +112,7 @@
     },
     {
       "char": "D",
-      "block": "displaydelight:roast_chicken[facing=south]"
+      "block": "minecraft:cooked_chicken[facing=south]"
     },
     {
       "char": "E",

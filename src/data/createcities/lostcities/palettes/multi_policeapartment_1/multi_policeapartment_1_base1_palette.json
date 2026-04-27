@@ -94,7 +94,7 @@
     },
     {
       "char": "x",
-      "block": "refinedstorage:blue_disk_manipulator[direction=east,connected=true]"
+      "block": "minecraft:comparator[direction=east,connected=true]"
     },
     {
       "char": "y",

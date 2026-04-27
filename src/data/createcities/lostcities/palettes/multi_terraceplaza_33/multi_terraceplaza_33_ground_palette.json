@@ -126,7 +126,7 @@
     },
     {
       "char": "F",
-      "block": "displaydelight:noodle_soup[facing=south]"
+      "block": "minecraft:flower_pot[facing=south]"
     },
     {
       "char": "I",
@@ -158,7 +158,7 @@
     },
     {
       "char": "P",
-      "block": "displaydelight:fried_rice[facing=north]"
+      "block": "minecraft:white_concrete[facing=north]"
     },
     {
       "char": "Q",
@@ -173,7 +173,7 @@
     },
     {
       "char": "R",
-      "block": "displaydelight:noodle_soup[facing=north]"
+      "block": "minecraft:flower_pot[facing=north]"
     },
     {
       "char": "S",

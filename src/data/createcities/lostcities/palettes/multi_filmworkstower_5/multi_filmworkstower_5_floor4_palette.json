@@ -114,7 +114,7 @@
     },
     {
       "char": "D",
-      "block": "displaydelight:roasted_mutton_chops[facing=north]"
+      "block": "minecraft:cooked_mutton[facing=north]"
     },
     {
       "char": "E",
@@ -130,7 +130,7 @@
     },
     {
       "char": "J",
-      "block": "displaydelight:melon_juice[facing=east]"
+      "block": "minecraft:flower_pot[facing=east]"
     },
     {
       "char": "K",

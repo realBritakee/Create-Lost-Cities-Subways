@@ -329,7 +329,7 @@
     },
     {
       "char": ">",
-      "block": "displaydelight:hot_cocoa[facing=north]"
+      "block": "minecraft:brown_mushroom[facing=north]"
     },
     {
       "char": ",",

@@ -255,7 +255,7 @@
     },
     {
       "char": "#",
-      "block": "displaydelight:honey_glazed_ham[facing=east]"
+      "block": "minecraft:flower_pot[facing=east]"
     },
     {
       "char": "$",

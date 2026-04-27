@@ -95,7 +95,7 @@
     },
     {
       "char": "w",
-      "block": "rocks:nether_geyser[active=false]"
+      "block": "minecraft:magma_block[active=false]"
     },
     {
       "char": "x",
@@ -359,7 +359,7 @@
     },
     {
       "char": "`",
-      "block": "displaydelight:hot_cocoa[facing=west]"
+      "block": "minecraft:brown_mushroom[facing=west]"
     },
     {
       "char": "\u0370",

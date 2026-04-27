@@ -236,7 +236,7 @@
     },
     {
       "char": "U",
-      "block": "displaydelight:ratatouille[facing=west]"
+      "block": "minecraft:flower_pot[facing=west]"
     },
     {
       "char": "V",

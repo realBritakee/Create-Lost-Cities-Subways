@@ -47,7 +47,7 @@
     },
     {
       "char": "l",
-      "block": "rocks:end_stone_rock[waterlogged=false,variation=small]"
+      "block": "minecraft:end_stone[waterlogged=false,variation=small]"
     },
     {
       "char": "m",
@@ -63,15 +63,15 @@
     },
     {
       "char": "p",
-      "block": "rocks:end_stone_rock[waterlogged=false,variation=tiny]"
+      "block": "minecraft:end_stone[waterlogged=false,variation=tiny]"
     },
     {
       "char": "q",
-      "block": "rocks:end_stone_rock[waterlogged=false,variation=medium]"
+      "block": "minecraft:end_stone[waterlogged=false,variation=medium]"
     },
     {
       "char": "r",
-      "block": "rocks:end_stone_rock[waterlogged=false,variation=large]"
+      "block": "minecraft:end_stone[waterlogged=false,variation=large]"
     },
     {
       "char": "s",

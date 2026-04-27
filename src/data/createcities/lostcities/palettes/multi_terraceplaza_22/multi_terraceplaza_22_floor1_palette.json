@@ -90,13 +90,13 @@
     },
     {
       "char": "w",
-      "block": "refinedstorage:disk_drive[direction=west]"
+      "block": "minecraft:chiseled_stone_bricks[direction=west]"
     },
     {
       "char": "x",
-      "block": "refinedstorage:disk_manipulator[direction=east,connected=false]",
+      "block": "minecraft:comparator[direction=east,connected=false]",
       "tag": {
-        "id": "refinedstorage:disk_manipulator"
+        "id": "minecraft:comparator"
       }
     },
     {
@@ -122,7 +122,7 @@
     },
     {
       "char": "E",
-      "block": "refinedstorage:quartz_enriched_iron_block"
+      "block": "minecraft:quartz_block"
     },
     {
       "char": "F",
@@ -158,11 +158,11 @@
     },
     {
       "char": "P",
-      "block": "refinedstorage:security_manager[direction=south,connected=false]"
+      "block": "minecraft:iron_trapdoor[direction=south,connected=false]"
     },
     {
       "char": "Q",
-      "block": "refinedstorage:security_manager[direction=east,connected=false]"
+      "block": "minecraft:iron_trapdoor[direction=east,connected=false]"
     },
     {
       "char": "R",
@@ -170,15 +170,15 @@
     },
     {
       "char": "S",
-      "block": "refinedstorage:security_manager[direction=north,connected=false]"
+      "block": "minecraft:iron_trapdoor[direction=north,connected=false]"
     },
     {
       "char": "T",
-      "block": "refinedstorage:interface[connected=false]"
+      "block": "minecraft:barrel[connected=false]"
     },
     {
       "char": "U",
-      "block": "refinedstorage:crafter[direction=south,connected=false]"
+      "block": "minecraft:crafting_table[direction=south,connected=false]"
     },
     {
       "char": "V",

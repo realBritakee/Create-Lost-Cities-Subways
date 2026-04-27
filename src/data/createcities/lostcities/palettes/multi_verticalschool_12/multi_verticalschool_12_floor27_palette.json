@@ -132,7 +132,7 @@
     },
     {
       "char": "I",
-      "block": "refinedstorage:portable_grid[direction=east,disk_state=none,active=false]"
+      "block": "minecraft:observer[direction=east,disk_state=none,active=false]"
     },
     {
       "char": "J",

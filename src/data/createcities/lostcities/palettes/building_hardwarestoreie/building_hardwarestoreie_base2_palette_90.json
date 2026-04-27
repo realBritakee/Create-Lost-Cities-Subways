@@ -76,7 +76,7 @@
     },
     {
       "char": "s",
-      "block": "spore:reinforced_door[half=lower,powered=false,open=false,hinge=left,facing=west]"
+      "block": "minecraft:iron_door[half=lower,powered=false,open=false,hinge=left,facing=west]"
     },
     {
       "char": "t",
@@ -84,7 +84,7 @@
     },
     {
       "char": "u",
-      "block": "rocks:soul_soil_rock[waterlogged=false,variation=small]"
+      "block": "minecraft:soul_sand[waterlogged=false,variation=small]"
     },
     {
       "char": "w",
@@ -96,7 +96,7 @@
     },
     {
       "char": "y",
-      "block": "rocks:soul_soil_rock[waterlogged=false,variation=tiny]"
+      "block": "minecraft:soul_sand[waterlogged=false,variation=tiny]"
     },
     {
       "char": "A",
@@ -129,7 +129,7 @@
     },
     {
       "char": "J",
-      "block": "spore:reinforced_door[half=upper,powered=false,open=false,hinge=left,facing=west]"
+      "block": "minecraft:iron_door[half=upper,powered=false,open=false,hinge=left,facing=west]"
     },
     {
       "char": "K",

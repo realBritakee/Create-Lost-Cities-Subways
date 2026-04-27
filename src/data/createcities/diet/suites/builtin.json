@@ -169,7 +169,7 @@
           "amount": 2.0
         },
         {
-          "name": "legendarysurvivaloverhaul:permanent_heart",
+          "name": "minecraft:target",
           "operation": "add",
           "amount": 1.0
         }
@@ -191,7 +191,7 @@
           "amount": 4.0
         },
         {
-          "name": "legendarysurvivaloverhaul:permanent_heart",
+          "name": "minecraft:target",
           "operation": "add",
           "amount": 2.0
         }
@@ -213,7 +213,7 @@
           "amount": 6.0
         },
         {
-          "name": "legendarysurvivaloverhaul:permanent_heart",
+          "name": "minecraft:target",
           "operation": "add",
           "amount": 3.0
         }

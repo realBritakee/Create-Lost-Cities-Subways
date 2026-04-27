@@ -85,7 +85,7 @@
     },
     {
       "char": "u",
-      "block": "displaydelight:fried_rice[facing=south]"
+      "block": "minecraft:white_concrete[facing=south]"
     },
     {
       "char": "w",

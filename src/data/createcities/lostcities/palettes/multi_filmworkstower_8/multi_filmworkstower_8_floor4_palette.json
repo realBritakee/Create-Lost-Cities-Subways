@@ -59,7 +59,7 @@
     },
     {
       "char": "o",
-      "block": "displaydelight:melon_juice[facing=north]"
+      "block": "minecraft:flower_pot[facing=north]"
     },
     {
       "char": "p",
@@ -67,7 +67,7 @@
     },
     {
       "char": "q",
-      "block": "displaydelight:roasted_mutton_chops[facing=north]"
+      "block": "minecraft:cooked_mutton[facing=north]"
     },
     {
       "char": "r",
@@ -75,11 +75,11 @@
     },
     {
       "char": "s",
-      "block": "displaydelight:steak_and_potatoes[facing=north]"
+      "block": "minecraft:flower_pot[facing=north]"
     },
     {
       "char": "t",
-      "block": "displaydelight:ratatouille[facing=south]"
+      "block": "minecraft:flower_pot[facing=south]"
     },
     {
       "char": "u",

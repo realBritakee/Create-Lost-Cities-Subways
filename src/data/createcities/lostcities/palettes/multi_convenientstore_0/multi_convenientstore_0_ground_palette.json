@@ -47,11 +47,11 @@
     },
     {
       "char": "l",
-      "block": "rocks:rock[waterlogged=false,variation=tiny]"
+      "block": "minecraft:cobblestone[waterlogged=false,variation=tiny]"
     },
     {
       "char": "m",
-      "block": "rocks:rock[waterlogged=false,variation=medium]"
+      "block": "minecraft:cobblestone[waterlogged=false,variation=medium]"
     },
     {
       "char": "n",

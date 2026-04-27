@@ -212,7 +212,7 @@
     },
     {
       "char": "Z",
-      "block": "displaydelight:pasta_with_meatballs[facing=west]"
+      "block": "minecraft:flower_pot[facing=west]"
     },
     {
       "char": "0",

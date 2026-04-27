@@ -217,7 +217,7 @@
     },
     {
       "char": "2",
-      "block": "displaydelight:mushroom_rice[facing=south]"
+      "block": "minecraft:brown_mushroom_block[facing=south]"
     },
     {
       "char": "3",

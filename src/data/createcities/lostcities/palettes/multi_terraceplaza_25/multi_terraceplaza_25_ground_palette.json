@@ -497,7 +497,7 @@
     },
     {
       "char": "]",
-      "block": "displaydelight:noodle_soup[facing=west]"
+      "block": "minecraft:flower_pot[facing=west]"
     },
     {
       "char": "{",

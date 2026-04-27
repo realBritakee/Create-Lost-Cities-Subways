@@ -365,7 +365,7 @@
     },
     {
       "char": "4",
-      "block": "displaydelight:hot_cocoa[facing=west]"
+      "block": "minecraft:brown_mushroom[facing=west]"
     },
     {
       "char": "5",
@@ -377,7 +377,7 @@
     },
     {
       "char": "7",
-      "block": "displaydelight:apple_cider[facing=west]"
+      "block": "minecraft:flower_pot[facing=west]"
     },
     {
       "char": "8",
@@ -385,7 +385,7 @@
     },
     {
       "char": "9",
-      "block": "displaydelight:hot_cocoa[facing=east]"
+      "block": "minecraft:brown_mushroom[facing=east]"
     },
     {
       "char": "#",
@@ -397,7 +397,7 @@
     },
     {
       "char": "%",
-      "block": "displaydelight:hot_cocoa[facing=south]"
+      "block": "minecraft:brown_mushroom[facing=south]"
     },
     {
       "char": "^",

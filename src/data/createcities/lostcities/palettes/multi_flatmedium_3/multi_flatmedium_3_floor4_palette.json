@@ -181,11 +181,11 @@
     },
     {
       "char": "U",
-      "block": "refinedstorage:relay[connected=false]"
+      "block": "minecraft:repeater[connected=false]"
     },
     {
       "char": "V",
-      "block": "refinedstorage:interface[connected=false]"
+      "block": "minecraft:barrel[connected=false]"
     },
     {
       "char": "W",
@@ -245,7 +245,7 @@
     },
     {
       "char": "#",
-      "block": "refinedstorage:storage_monitor[direction=north,connected=false]"
+      "block": "minecraft:daylight_detector[direction=north,connected=false]"
     },
     {
       "char": "$",
@@ -270,7 +270,7 @@
     },
     {
       "char": "(",
-      "block": "refinedstorage:wireless_transmitter[direction=down,connected=false]"
+      "block": "minecraft:lightning_rod[direction=down,connected=false]"
     },
     {
       "char": ")",

@@ -15,7 +15,7 @@
     },
     {
       "char": "d",
-      "block": "rocks:rock[waterlogged=false,variation=small]"
+      "block": "minecraft:cobblestone[waterlogged=false,variation=small]"
     },
     {
       "char": "e",
@@ -35,7 +35,7 @@
     },
     {
       "char": "i",
-      "block": "rocks:rock[waterlogged=false,variation=tiny]"
+      "block": "minecraft:cobblestone[waterlogged=false,variation=tiny]"
     },
     {
       "char": "j",

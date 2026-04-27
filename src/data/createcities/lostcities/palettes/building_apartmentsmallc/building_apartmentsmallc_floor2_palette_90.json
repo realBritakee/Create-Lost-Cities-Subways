@@ -271,7 +271,7 @@
     },
     {
       "char": "&",
-      "block": "displaydelight:roasted_mutton_chops[facing=west]"
+      "block": "minecraft:cooked_mutton[facing=west]"
     },
     {
       "char": "*",

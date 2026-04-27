@@ -151,11 +151,11 @@
     },
     {
       "char": "O",
-      "block": "rocks:soul_soil_rock[waterlogged=false,variation=large]"
+      "block": "minecraft:soul_sand[waterlogged=false,variation=large]"
     },
     {
       "char": "P",
-      "block": "rocks:netherrack_rock[waterlogged=false,variation=small]"
+      "block": "minecraft:netherrack[waterlogged=false,variation=small]"
     },
     {
       "char": "Q",

@@ -258,11 +258,11 @@
     },
     {
       "char": "1",
-      "block": "displaydelight:hot_cocoa[facing=south]"
+      "block": "minecraft:brown_mushroom[facing=south]"
     },
     {
       "char": "2",
-      "block": "displaydelight:glow_berry_custard[facing=south]"
+      "block": "minecraft:flower_pot[facing=south]"
     },
     {
       "char": "3",

@@ -216,7 +216,7 @@
     },
     {
       "char": "0",
-      "block": "displaydelight:hot_cocoa[facing=west]"
+      "block": "minecraft:brown_mushroom[facing=west]"
     },
     {
       "char": "1",

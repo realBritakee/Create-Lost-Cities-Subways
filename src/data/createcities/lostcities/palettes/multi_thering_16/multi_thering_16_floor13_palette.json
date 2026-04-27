@@ -319,7 +319,7 @@
     },
     {
       "char": ";",
-      "block": "displaydelight:steak_and_potatoes[facing=west]"
+      "block": "minecraft:flower_pot[facing=west]"
     },
     {
       "char": ":",

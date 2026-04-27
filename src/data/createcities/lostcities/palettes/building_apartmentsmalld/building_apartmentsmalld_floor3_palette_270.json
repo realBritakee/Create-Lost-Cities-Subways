@@ -346,7 +346,7 @@
     },
     {
       "char": "?",
-      "block": "displaydelight:fruit_salad[facing=north]"
+      "block": "minecraft:sweet_berries[facing=north]"
     },
     {
       "char": "/",

@@ -106,7 +106,7 @@
       "block": "fastpaintings:painting[waterlogged=false,y_offset=0,facing=south,x_offset=0]",
       "tag": {
         "id": "fastpaintings:painting",
-        "variant": "spore:change"
+        "variant": "minecraft:mushroom_stem"
       }
     },
     {

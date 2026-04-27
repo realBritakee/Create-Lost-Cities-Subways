@@ -158,7 +158,7 @@
     },
     {
       "char": "P",
-      "block": "rocks:rock[waterlogged=false,variation=small]"
+      "block": "minecraft:cobblestone[waterlogged=false,variation=small]"
     },
     {
       "char": "Q",
@@ -166,7 +166,7 @@
     },
     {
       "char": "R",
-      "block": "rocks:rock[waterlogged=false,variation=medium]"
+      "block": "minecraft:cobblestone[waterlogged=false,variation=medium]"
     },
     {
       "char": "S",
@@ -241,7 +241,7 @@
     },
     {
       "char": "2",
-      "block": "rocks:rock[waterlogged=false,variation=large]"
+      "block": "minecraft:cobblestone[waterlogged=false,variation=large]"
     },
     {
       "char": "3",

@@ -72,11 +72,11 @@
     },
     {
       "char": "r",
-      "block": "spore:reinforced_door[half=lower,powered=false,open=false,hinge=left,facing=north]"
+      "block": "minecraft:iron_door[half=lower,powered=false,open=false,hinge=left,facing=north]"
     },
     {
       "char": "s",
-      "block": "spore:reinforced_door[half=lower,powered=false,open=false,hinge=right,facing=north]"
+      "block": "minecraft:iron_door[half=lower,powered=false,open=false,hinge=right,facing=north]"
     },
     {
       "char": "t",
@@ -127,11 +127,11 @@
     },
     {
       "char": "I",
-      "block": "spore:reinforced_door[half=upper,powered=false,open=false,hinge=left,facing=north]"
+      "block": "minecraft:iron_door[half=upper,powered=false,open=false,hinge=left,facing=north]"
     },
     {
       "char": "J",
-      "block": "spore:reinforced_door[half=upper,powered=false,open=false,hinge=right,facing=north]"
+      "block": "minecraft:iron_door[half=upper,powered=false,open=false,hinge=right,facing=north]"
     },
     {
       "char": "K",

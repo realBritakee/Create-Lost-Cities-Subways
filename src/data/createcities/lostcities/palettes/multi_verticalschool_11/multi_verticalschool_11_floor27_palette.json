@@ -59,7 +59,7 @@
     },
     {
       "char": "o",
-      "block": "rocks:starfish[waterlogged=true,variation=orange]"
+      "block": "minecraft:pink_concrete_powder[waterlogged=true,variation=orange]"
     },
     {
       "char": "p",
@@ -79,7 +79,7 @@
     },
     {
       "char": "t",
-      "block": "rocks:starfish[waterlogged=true,variation=red]"
+      "block": "minecraft:pink_concrete_powder[waterlogged=true,variation=red]"
     },
     {
       "char": "u",
@@ -87,7 +87,7 @@
     },
     {
       "char": "w",
-      "block": "rocks:seashell[waterlogged=true,variation=yellow]"
+      "block": "minecraft:white_concrete_powder[waterlogged=true,variation=yellow]"
     },
     {
       "char": "x",

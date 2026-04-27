@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:desert",
+    "minecraft:stony_shore",
+    "biomesoplenty:wasteland",
+    "biomesoplenty:volcano",
+    "biomesoplenty:volcanic_plains",
+    "biomesoplenty:hot_springs",
+    "biomesoplenty:redwood_forest",
+    "biomesoplenty:cold_desert"
+  ]
+}

@@ -167,19 +167,19 @@
     },
     {
       "char": "R",
-      "block": "displaydelight:ratatouille[facing=east]"
+      "block": "minecraft:flower_pot[facing=east]"
     },
     {
       "char": "S",
-      "block": "displaydelight:stuffed_pumpkin[facing=east]"
+      "block": "minecraft:flower_pot[facing=east]"
     },
     {
       "char": "T",
-      "block": "displaydelight:pumpkin_soup[facing=east]"
+      "block": "minecraft:flower_pot[facing=east]"
     },
     {
       "char": "U",
-      "block": "displaydelight:vegetable_soup[facing=east]"
+      "block": "minecraft:flower_pot[facing=east]"
     },
     {
       "char": "V",

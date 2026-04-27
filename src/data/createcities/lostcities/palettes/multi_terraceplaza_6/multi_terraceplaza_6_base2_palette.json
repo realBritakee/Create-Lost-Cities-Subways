@@ -149,7 +149,7 @@
     },
     {
       "char": "N",
-      "block": "displaydelight:grilled_salmon[facing=east]"
+      "block": "minecraft:cooked_salmon[facing=east]"
     },
     {
       "char": "O",
@@ -161,11 +161,11 @@
     },
     {
       "char": "Q",
-      "block": "displaydelight:steak_and_potatoes[facing=west]"
+      "block": "minecraft:flower_pot[facing=west]"
     },
     {
       "char": "R",
-      "block": "displaydelight:bacon_and_eggs[facing=east]"
+      "block": "minecraft:flower_pot[facing=east]"
     },
     {
       "char": "S",
@@ -177,7 +177,7 @@
     },
     {
       "char": "U",
-      "block": "displaydelight:steak_and_potatoes[facing=east]"
+      "block": "minecraft:flower_pot[facing=east]"
     },
     {
       "char": "V",
@@ -189,7 +189,7 @@
     },
     {
       "char": "X",
-      "block": "displaydelight:roasted_mutton_chops[facing=east]"
+      "block": "minecraft:cooked_mutton[facing=east]"
     },
     {
       "char": "Y",
@@ -197,7 +197,7 @@
     },
     {
       "char": "Z",
-      "block": "displaydelight:grilled_salmon[facing=west]"
+      "block": "minecraft:cooked_salmon[facing=west]"
     },
     {
       "char": "0",

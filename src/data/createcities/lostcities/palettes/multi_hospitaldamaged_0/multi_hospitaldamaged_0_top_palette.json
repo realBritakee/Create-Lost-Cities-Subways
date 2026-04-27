@@ -110,7 +110,7 @@
     },
     {
       "char": "C",
-      "block": "displaydelight:bone_broth[facing=south]"
+      "block": "minecraft:bone_meal[facing=south]"
     },
     {
       "char": "D",

@@ -40,9 +40,9 @@
     },
     {
       "char": "j",
-      "block": "refinedstorage:cable[waterlogged=false,up=true,down=false]",
+      "block": "minecraft:iron_bars[waterlogged=false,up=true,down=false]",
       "tag": {
-        "id": "refinedstorage:cable"
+        "id": "minecraft:iron_bars"
       }
     },
     {
@@ -59,7 +59,7 @@
     },
     {
       "char": "n",
-      "block": "refinedstorage:disk_drive[direction=south]"
+      "block": "minecraft:chiseled_stone_bricks[direction=south]"
     },
     {
       "char": "o",
@@ -185,9 +185,9 @@
     },
     {
       "char": "V",
-      "block": "refinedstorage:cable[waterlogged=false,up=true,down=true]",
+      "block": "minecraft:iron_bars[waterlogged=false,up=true,down=true]",
       "tag": {
-        "id": "refinedstorage:cable"
+        "id": "minecraft:iron_bars"
       }
     },
     {
@@ -196,7 +196,7 @@
     },
     {
       "char": "X",
-      "block": "refinedstorage:pattern_grid[direction=west,connected=false]"
+      "block": "minecraft:crafting_table[direction=west,connected=false]"
     },
     {
       "char": "Y",
@@ -209,13 +209,13 @@
     },
     {
       "char": "0",
-      "block": "refinedstorage:machine_casing"
+      "block": "minecraft:iron_block"
     },
     {
       "char": "1",
-      "block": "refinedstorage:disk_manipulator[direction=south,connected=false]",
+      "block": "minecraft:comparator[direction=south,connected=false]",
       "tag": {
-        "id": "refinedstorage:disk_manipulator"
+        "id": "minecraft:comparator"
       }
     },
     {

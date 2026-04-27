@@ -131,11 +131,11 @@
     },
     {
       "char": "K",
-      "block": "displaydelight:pasta_with_mutton_chop[facing=south]"
+      "block": "minecraft:flower_pot[facing=south]"
     },
     {
       "char": "L",
-      "block": "displaydelight:squid_ink_pasta[facing=east]"
+      "block": "minecraft:flower_pot[facing=east]"
     },
     {
       "char": "M",

@@ -53,7 +53,7 @@
     },
     {
       "char": "m",
-      "block": "refinedstorage:machine_casing"
+      "block": "minecraft:iron_block"
     },
     {
       "char": "n",

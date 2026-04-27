@@ -141,7 +141,7 @@
     },
     {
       "char": "I",
-      "block": "spore:reinforced_door[half=lower,powered=false,open=false,hinge=left,facing=east]"
+      "block": "minecraft:iron_door[half=lower,powered=false,open=false,hinge=left,facing=east]"
     },
     {
       "char": "J",
@@ -207,7 +207,7 @@
     },
     {
       "char": "Y",
-      "block": "spore:reinforced_door[half=upper,powered=false,open=false,hinge=left,facing=east]"
+      "block": "minecraft:iron_door[half=upper,powered=false,open=false,hinge=left,facing=east]"
     },
     {
       "char": "Z",

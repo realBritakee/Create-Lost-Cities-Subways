@@ -39,7 +39,7 @@
     },
     {
       "char": "j",
-      "block": "refinedstorage:machine_casing"
+      "block": "minecraft:iron_block"
     },
     {
       "char": "k",
@@ -59,7 +59,7 @@
     },
     {
       "char": "o",
-      "block": "refinedstorage:orange_disk_manipulator[direction=south,connected=true]"
+      "block": "minecraft:comparator[direction=south,connected=true]"
     },
     {
       "char": "p",
@@ -79,9 +79,9 @@
     },
     {
       "char": "t",
-      "block": "refinedstorage:cable[waterlogged=false,up=false,down=false]",
+      "block": "minecraft:iron_bars[waterlogged=false,up=false,down=false]",
       "tag": {
-        "id": "refinedstorage:cable"
+        "id": "minecraft:iron_bars"
       }
     },
     {
@@ -103,7 +103,7 @@
     },
     {
       "char": "w",
-      "block": "refinedstorage:orange_network_transmitter[connected=true]"
+      "block": "minecraft:lightning_rod[connected=true]"
     },
     {
       "char": "x",
@@ -136,7 +136,7 @@
     },
     {
       "char": "D",
-      "block": "refinedstorage:orange_wireless_transmitter[direction=down,connected=true]"
+      "block": "minecraft:lightning_rod[direction=down,connected=true]"
     },
     {
       "char": "E",

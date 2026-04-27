@@ -144,7 +144,7 @@
     },
     {
       "char": "M",
-      "block": "displaydelight:vegetable_noodles[facing=east]"
+      "block": "minecraft:flower_pot[facing=east]"
     },
     {
       "char": "N",
@@ -152,7 +152,7 @@
     },
     {
       "char": "O",
-      "block": "displaydelight:noodle_soup[facing=east]"
+      "block": "minecraft:flower_pot[facing=east]"
     },
     {
       "char": "P",
@@ -164,7 +164,7 @@
     },
     {
       "char": "R",
-      "block": "displaydelight:cooked_rice[facing=west]"
+      "block": "minecraft:white_concrete[facing=west]"
     },
     {
       "char": "S",
@@ -176,11 +176,11 @@
     },
     {
       "char": "U",
-      "block": "displaydelight:fried_rice[facing=west]"
+      "block": "minecraft:white_concrete[facing=west]"
     },
     {
       "char": "V",
-      "block": "displaydelight:mushroom_rice[facing=east]"
+      "block": "minecraft:brown_mushroom_block[facing=east]"
     },
     {
       "char": "W",

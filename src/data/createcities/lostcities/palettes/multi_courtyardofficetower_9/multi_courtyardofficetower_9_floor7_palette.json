@@ -233,7 +233,7 @@
     },
     {
       "char": "9",
-      "block": "displaydelight:hot_cocoa[facing=north]"
+      "block": "minecraft:brown_mushroom[facing=north]"
     },
     {
       "char": "#",
@@ -246,7 +246,7 @@
     },
     {
       "char": "%",
-      "block": "refinedstorage:interface[connected=false]"
+      "block": "minecraft:barrel[connected=false]"
     },
     {
       "char": "^",

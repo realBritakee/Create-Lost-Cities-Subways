@@ -135,7 +135,7 @@
     },
     {
       "char": "L",
-      "block": "rocks:gravel_rock[waterlogged=false,variation=small]"
+      "block": "minecraft:gravel[waterlogged=false,variation=small]"
     },
     {
       "char": "M",

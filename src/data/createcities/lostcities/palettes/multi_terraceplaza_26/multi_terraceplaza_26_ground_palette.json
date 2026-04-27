@@ -136,7 +136,7 @@
     },
     {
       "char": "L",
-      "block": "displaydelight:noodle_soup[facing=west]"
+      "block": "minecraft:flower_pot[facing=west]"
     },
     {
       "char": "M",
@@ -155,7 +155,7 @@
     },
     {
       "char": "O",
-      "block": "displaydelight:cooked_rice[facing=west]"
+      "block": "minecraft:white_concrete[facing=west]"
     },
     {
       "char": "P",
@@ -167,11 +167,11 @@
     },
     {
       "char": "R",
-      "block": "displaydelight:bone_broth[facing=north]"
+      "block": "minecraft:bone_meal[facing=north]"
     },
     {
       "char": "S",
-      "block": "displaydelight:fried_rice[facing=west]"
+      "block": "minecraft:white_concrete[facing=west]"
     },
     {
       "char": "T",
@@ -198,7 +198,7 @@
     },
     {
       "char": "X",
-      "block": "displaydelight:cooked_rice[facing=north]"
+      "block": "minecraft:white_concrete[facing=north]"
     },
     {
       "char": "Y",

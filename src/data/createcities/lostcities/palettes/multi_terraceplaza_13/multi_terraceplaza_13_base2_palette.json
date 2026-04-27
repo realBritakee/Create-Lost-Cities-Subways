@@ -63,11 +63,11 @@
     },
     {
       "char": "p",
-      "block": "displaydelight:shepherds_pie[facing=west]"
+      "block": "minecraft:flower_pot[facing=west]"
     },
     {
       "char": "q",
-      "block": "displaydelight:bacon_and_eggs[facing=north]"
+      "block": "minecraft:flower_pot[facing=north]"
     },
     {
       "char": "r",

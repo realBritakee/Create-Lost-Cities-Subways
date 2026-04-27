@@ -63,7 +63,7 @@
     },
     {
       "char": "p",
-      "block": "displaydelight:grilled_salmon[facing=south]"
+      "block": "minecraft:cooked_salmon[facing=south]"
     },
     {
       "char": "q",
@@ -71,11 +71,11 @@
     },
     {
       "char": "r",
-      "block": "displaydelight:steak_and_potatoes[facing=south]"
+      "block": "minecraft:flower_pot[facing=south]"
     },
     {
       "char": "s",
-      "block": "displaydelight:apple_cider[facing=north]"
+      "block": "minecraft:flower_pot[facing=north]"
     },
     {
       "char": "t",

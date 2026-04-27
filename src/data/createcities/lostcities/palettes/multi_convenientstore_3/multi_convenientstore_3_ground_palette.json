@@ -118,7 +118,7 @@
     },
     {
       "char": "E",
-      "block": "rocks:oak_stick[waterlogged=false,variation=large]"
+      "block": "minecraft:stick[waterlogged=false,variation=large]"
     },
     {
       "char": "F",

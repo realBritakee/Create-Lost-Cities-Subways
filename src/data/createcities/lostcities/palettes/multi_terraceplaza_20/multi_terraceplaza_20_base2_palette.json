@@ -180,7 +180,7 @@
     },
     {
       "char": "T",
-      "block": "displaydelight:bacon_and_eggs[facing=west]"
+      "block": "minecraft:flower_pot[facing=west]"
     },
     {
       "char": "U",
@@ -188,7 +188,7 @@
     },
     {
       "char": "V",
-      "block": "displaydelight:bone_broth[facing=south]"
+      "block": "minecraft:bone_meal[facing=south]"
     },
     {
       "char": "W",

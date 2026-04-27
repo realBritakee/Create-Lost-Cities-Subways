@@ -3,9 +3,9 @@
   "palette": [
     {
       "char": "a",
-      "block": "refinedstorage:cable[waterlogged=false,up=false,down=true]",
+      "block": "minecraft:iron_bars[waterlogged=false,up=false,down=true]",
       "tag": {
-        "id": "refinedstorage:cable"
+        "id": "minecraft:iron_bars"
       }
     },
     {
@@ -22,7 +22,7 @@
     },
     {
       "char": "e",
-      "block": "refinedstorage:crafter[direction=up,connected=false]"
+      "block": "minecraft:crafting_table[direction=up,connected=false]"
     },
     {
       "char": "f",
@@ -30,7 +30,7 @@
     },
     {
       "char": "g",
-      "block": "refinedstorage:machine_casing"
+      "block": "minecraft:iron_block"
     },
     {
       "char": "h",
@@ -74,7 +74,7 @@
     },
     {
       "char": "r",
-      "block": "refinedstorage:wireless_transmitter[direction=down,connected=false]"
+      "block": "minecraft:lightning_rod[direction=down,connected=false]"
     },
     {
       "char": "s",

@@ -32,24 +32,9 @@ description='A post-apocalyptic city overhaul for Lost Cities - custom districts
     side="BOTH"
 
 [[dependencies.createcities]]
-    modId="nameless_trinkets"
-    mandatory=true
-    versionRange="[1.20.1-1.8.5,)"
-    ordering="AFTER"
-    side="BOTH"
-
-
-[[dependencies.createcities]]
     modId="createbigcannons"
     mandatory=true
     versionRange="[5.9.1,)"
-    ordering="AFTER"
-    side="BOTH"
-
-[[dependencies.createcities]]
-    modId="legendarysurvivaloverhaul"
-    mandatory=true
-    versionRange="[1.20.1-2.3.23.1,)"
     ordering="AFTER"
     side="BOTH"
 
@@ -74,16 +59,17 @@ description='A post-apocalyptic city overhaul for Lost Cities - custom districts
     ordering="AFTER"
     side="BOTH"
 
-[[dependencies.createcities]]
-    modId="spore"
-    mandatory=true
-    versionRange="[2.1.5,)"
-    ordering="AFTER"
-    side="BOTH"
 
 [[dependencies.createcities]]
     modId="zombie_extreme"
     mandatory=true
     versionRange="[0.2.6,)"
     ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.createcities]]
+    modId="nightconfigfixes"
+    mandatory=true
+    versionRange="[1,)"
+    ordering="BEFORE"
     side="BOTH"

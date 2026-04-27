@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:compass"
+    },
+    "title": {
+      "translate": "createcities.advancement.title.abyss_district"
+    },
+    "description": {
+      "translate": "createcities.advancement.description.abyss_district"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "abyss_district": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "createcities:large_building/large_building"
+}

@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:compass"
+    },
+    "title": {
+      "translate": "createcities.advancement.title.highrise_hotel"
+    },
+    "description": {
+      "translate": "createcities.advancement.description.highrise_hotel"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "highrise_hotel": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "createcities:building/highrise_office"
+}

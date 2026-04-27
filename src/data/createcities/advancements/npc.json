@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:player_head"
+    },
+    "title": {
+      "translate": "createcities.advancement.title.npc"
+    },
+    "description": {
+      "translate": "createcities.advancement.description.npc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "background": "embellishcraft:textures/block/polished_gneiss.png"
+  },
+  "criteria": {
+    "npc": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

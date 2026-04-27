@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:oak_planks"
+    },
+    "title": {
+      "translate": "createcities.advancement.title.multi_communitycenter"
+    },
+    "description": {
+      "translate": "createcities.advancement.description.multi_communitycenter"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "multi_communitycenter": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "createcities:large_building/suburb_residential"
+}

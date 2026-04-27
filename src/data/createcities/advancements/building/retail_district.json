@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:compass"
+    },
+    "title": {
+      "translate": "createcities.advancement.title.retail_district"
+    },
+    "description": {
+      "translate": "createcities.advancement.description.retail_district"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "retail_district": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "createcities:building/highrise_residential"
+}

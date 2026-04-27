@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:stone_bricks"
+    },
+    "title": {
+      "translate": "createcities.advancement.title.building_office3c"
+    },
+    "description": {
+      "translate": "createcities.advancement.description.building_office3c"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "building_office3c": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "createcities:building/highrise_office"
+}

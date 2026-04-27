@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:bricks"
+    },
+    "title": {
+      "translate": "createcities.advancement.title.building_apartmentsmallb"
+    },
+    "description": {
+      "translate": "createcities.advancement.description.building_apartmentsmallb"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "building_apartmentsmallb": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "createcities:building/highrise_residential"
+}

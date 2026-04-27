@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:compass"
+    },
+    "title": {
+      "translate": "createcities.advancement.title.suburb_residential"
+    },
+    "description": {
+      "translate": "createcities.advancement.description.suburb_residential"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "suburb_residential": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "createcities:large_building/large_building"
+}

@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:compass"
+    },
+    "title": {
+      "translate": "createcities.advancement.title.highrise_office"
+    },
+    "description": {
+      "translate": "createcities.advancement.description.highrise_office"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "highrise_office": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "createcities:building/suburb_residential"
+}

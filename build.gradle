@@ -1,0 +1,33 @@
+plugins {
+    id 'base'
+}
+
+// Read version from src/META-INF/mods.toml
+def modVersion = '5.10.14'
+def modsToml = file('src/META-INF/mods.toml')
+if (modsToml.exists()) {
+    modsToml.eachLine { line ->
+        def match = line =~ /^version\s*=\s*"(.+)"/
+        if (match) {
+            modVersion = match[0][1]
+        }
+    }
+}
+
+version = modVersion
+group = 'net.createcities'
+
+tasks.register('packageMod', Zip) {
+    archiveBaseName = 'Create-Cities'
+    archiveVersion = modVersion
+    archiveExtension = 'jar'
+    destinationDirectory = layout.buildDirectory.dir('libs')
+
+    from('src') {
+        into('')
+    }
+}
+
+tasks.named('build') {
+    dependsOn('packageMod')
+}

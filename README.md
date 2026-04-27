@@ -37,7 +37,6 @@ These mods **must** be installed. The datapack will not function correctly witho
 | [Apocalypse Now](https://www.curseforge.com/minecraft/mc-mods/apocalypse-now) | 3.0.1+ | Zombie waves, horde buildings, boss mobs |
 | [Zombie Extreme](https://www.curseforge.com/minecraft/mc-mods/zombie-extreme) | 0.2.6+ | Advanced zombie variants and AI |
 | [Biomes O' Plenty](https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty) | 19.0.0.96+ | Biome tags for district assignment |
-| [Create: Steam 'n' Rails](https://www.curseforge.com/minecraft/mc-mods/create-steam-n-rails) | latest | Train tracks for the railway system |
 | [Create Big Cannons](https://www.curseforge.com/minecraft/mc-mods/create-big-cannons) | 5.9.1+ | Cannon structures, loot, and recipes |
 | [Ritchie's Projectile Lib](https://www.curseforge.com/minecraft/mc-mods/ritchies-projectile-lib) | 2.1.0+ | Required dependency of Create Big Cannons |
 | [Lost Worlds](https://www.curseforge.com/minecraft/mc-mods/lost-worlds) | 1.20-0.0.3+ | Abyss dimension chunk generator (used by the createcities:abyss dimension) |
@@ -207,7 +206,7 @@ The `kubejs/` folder contains startup, server, and client scripts that power Cre
 | Mod | Scripts that support it |
 |-----|-------------------------|
 | [Immersive Engineering](https://www.curseforge.com/minecraft/mc-mods/immersive-engineering) | Tier 3 armor rebalancing, arc furnace recipes, glider durability |
-| [Create: Steam 'n' Rails](https://www.curseforge.com/minecraft/mc-mods/create-steam-n-rails) | Tier 2/3 armor rebalancing, item removals |
+| [Create: Steam 'n' Rails](https://www.curseforge.com/minecraft/mc-mods/create-steam-n-rails) | Tier 2/3 armor rebalancing, item removals *(optional, skipped if absent)* |
 | [Legendary Survival Overhaul](https://www.curseforge.com/minecraft/mc-mods/legendary-survival-overhaul) | Medical recipes, entity attributes |
 | [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) | Food value rebalancing |
 | [Zombie Extreme](https://www.curseforge.com/minecraft/mc-mods/zombie-extreme) | Ore removal, mod item purge |

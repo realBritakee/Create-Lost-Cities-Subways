@@ -101,6 +101,10 @@ These mods are supported but not required. Content will be added or enhanced whe
 | [Critters and Companions](https://www.curseforge.com/minecraft/mc-mods/critters-and-companions) | Small animal encounters near structures |
 | [Vanilla Music Discs](https://www.curseforge.com/minecraft/mc-mods/vanilla-music-discs) | Music discs in loot tables |
 | [Builders Delight](https://www.curseforge.com/minecraft/mc-mods/builders-delight) | Building material variety in structures |
+| [Enhanced AI](https://www.curseforge.com/minecraft/mc-mods/enhanced-ai) | AI entity type tags used for mob behaviour overrides |
+| [Lost Radar](https://www.curseforge.com/minecraft/mc-mods/lost-radar) | Radar item loot and GUI texture overrides |
+| [Create: Radar](https://www.curseforge.com/minecraft/mc-mods/create-radar) | Loot tables for radar block drops |
+| [Zombie Awareness](https://www.curseforge.com/minecraft/mc-mods/zombie-awareness) | Custom sound overrides for zombie awareness behaviour |
 
 ---
 

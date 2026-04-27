@@ -67,7 +67,7 @@ description='A post-apocalyptic city overhaul for Lost Cities - custom districts
 
 [[dependencies.createcities]]
     modId="ftbquests"
-    mandatory=true
+    mandatory=false
     versionRange="[2001.4.16,)"
     ordering="AFTER"
     side="BOTH"

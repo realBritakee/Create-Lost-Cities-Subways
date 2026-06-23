@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.1.0] - 2026-06-23
+
+### Added
+- **Lost Cities Autoloader:** Integrated automatic world-generation profile selection. New worlds will now automatically generate as Lost Cities worlds without requiring the player to manually select the profile in the world creation menu.
+- **Configuration File:** Added config files inside the `config/lost_cities_autoloader` directory to allow toggling the automatic profile feature.
+
+### Changed
+- **Architectural Shift:** Transitioned the mod from a zero-code `lowcodefml` datapack into a fully compiled Java mod to support the new Autoloader logic and event listeners.
+
 ## [1.0.0] - 2026-06-23
 
 ### Added
@@ -19,4 +28,3 @@ All notable changes to this project will be documented in this file.
 - Fixed an issue where the 16x16 tunnels were filled with raw world generation blocks (stone bricks, ores, dirt) by migrating from `minecraft:air` to `minecraft:structure_void` in part palettes.
 - Fixed a visual bug where raised lines of stone bricks appeared on the east and west axes next to the tracks by overriding the hardcoded `railmain` block placement in the city style.
 - Fixed biome-related registry crashes by deleting the redundant `modern.json` worldstyle that contained outdated 1.20.1 biome references.
-- Fixed a fatal startup crash on Forge 1.20.1 ("0 mods constructed") by explicitly configuring the mod to use Forge's `lowcodefml` datapack loader instead of `javafml`.

@@ -9,6 +9,7 @@ It seamlessly integrates fully functional **Create** train tracks into the under
 - **Watertight Tunnels:** Includes custom end-caps and seal mechanics to prevent ocean flooding when tunnels generate under water biomes.
 - **Clean Carving:** Uses custom `minecraft:structure_void` mapping to ensure tunnels cleanly overwrite existing world terrain blocks (stone, dirt, ores, and city foundations) without leaving stray blocks behind.
 - **Standalone:** Specifically tailored to only modify the railway system, leaving the rest of the standard Lost Cities world generation completely intact.
+- **Data-Driven:** Built as a lightweight, zero-code datapack packaged as a mod (using `lowcodefml` on Forge), ensuring maximum performance and compatibility without injecting new Java classes.
 
 ## Dependencies
 - NeoForge 1.21.1 / Forge 1.20.1

@@ -8,7 +8,7 @@ version = modVersion
 group = 'net.createcities'
 
 tasks.register('packageMod1_21', Zip) {
-    archiveFileName = "CreateCities-Subways-1.21-${modVersion}.jar"
+    archiveFileName = "Create-City-Subways-1.21-${modVersion}.jar"
     destinationDirectory = layout.buildDirectory.dir('libs')
 
     from('src/data') { into('data') }
@@ -20,7 +20,7 @@ tasks.register('packageMod1_21', Zip) {
 }
 
 tasks.register('packageMod1_20', Zip) {
-    archiveFileName = "CreateCities-Subways-1.20-${modVersion}.jar"
+    archiveFileName = "Create-City-Subways-1.20-${modVersion}.jar"
     destinationDirectory = layout.buildDirectory.dir('libs')
 
     from('src/data') { into('data') }

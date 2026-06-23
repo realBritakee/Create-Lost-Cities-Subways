@@ -4,7 +4,7 @@ license="MIT"
 [[mods]]
 modId="createcities_subways"
 version="1.0.0"
-displayName="CreateCities Subways"
+displayName="Create: City Subways"
 description="Replaces LostCities subways and railways with Create Mod tracks."
 authors="Knusp"
 

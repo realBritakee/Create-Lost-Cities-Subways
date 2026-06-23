@@ -1,6 +1,6 @@
 # Required Mods
 
-As of version 1.0.0, **CreateCities - Subways** is focused strictly on the railway and subway generation. All other custom building palettes and parts from previous versions have been removed to allow the default Lost Cities generation to take over.
+As of version 1.0.0, **Create: City Subways** is focused strictly on the railway and subway generation. All other custom building palettes and parts from previous versions have been removed to allow the default Lost Cities generation to take over.
 
 This means you **NO LONGER** need the massive list of dependency mods.
 

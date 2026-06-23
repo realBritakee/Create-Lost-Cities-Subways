@@ -58,7 +58,7 @@ public class AutoloaderConfig {
 
             LOGGER.info("STEP 4: Defining configFileName...");
             LOGGER.info("Builder before configFileName: hashCode={}", System.identityHashCode(builder));
-            ModConfigSpec.Builder tempBuilder2 = builder.comment("Name of the configuration file to load from config/lost_cities_autoloader/ directory (without .json extension)");
+            ModConfigSpec.Builder tempBuilder2 = builder.comment("Name of the configuration file to load from config/createcities_subways/ directory (without .json extension)");
             LOGGER.info("Builder after comment: hashCode={}", System.identityHashCode(tempBuilder2));
             configFileName = tempBuilder2.define("configFileName", "survival_cities");
             LOGGER.info("configFileName defined: {}", configFileName);

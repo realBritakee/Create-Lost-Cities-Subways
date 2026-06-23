@@ -38,7 +38,7 @@ public class AutoloaderConfigNew {
             LOGGER.info("enableAutoloader defined: {} (path: {})", enableAutoloader, enableAutoloader.getPath());
 
             configFileName = builder
-                    .comment("Name of the configuration file to load from config/lost_cities_autoloader/ directory (without .json extension)")
+                    .comment("Name of the configuration file to load from config/createcities_subways/ directory (without .json extension)")
                     .define("configFileName", "survival_cities");
             LOGGER.info("configFileName defined: {} (path: {})", configFileName, configFileName.getPath());
 

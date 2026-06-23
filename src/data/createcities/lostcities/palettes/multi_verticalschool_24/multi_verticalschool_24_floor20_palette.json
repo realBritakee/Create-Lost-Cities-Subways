@@ -1,9 +1,0 @@
-{
-  "name": "multi_verticalschool_24_floor20_palette",
-  "palette": [
-    {
-      "char": "a",
-      "block": "farmersdelight:white_canvas_wall_sign[waterlogged=false,facing=north]"
-    }
-  ]
-}

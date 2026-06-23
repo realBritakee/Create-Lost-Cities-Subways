@@ -1,9 +1,0 @@
-{
-  "name": "building_office3apart2_ground_palette",
-  "palette": [
-    {
-      "char": "a",
-      "block": "redeco:black_paper_lantern[waterlogged=false,hanging=true]"
-    }
-  ]
-}

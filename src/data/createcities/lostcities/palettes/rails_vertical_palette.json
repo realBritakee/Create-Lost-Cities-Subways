@@ -3,7 +3,7 @@
   "palette": [
     {
       "char": "!",
-      "block": "minecraft:diamond_block",
+      "block": "minecraft:spawner",
       "mob": "easymobs"
     },
     {
@@ -16,7 +16,7 @@
     },
     {
       "char": "H",
-      "block": "biomesoplenty:black_sandstone"
+      "block": "minecraft:polished_deepslate"
     },
     {
       "char": "@",
@@ -24,11 +24,11 @@
     },
     {
       "char": "=",
-      "block": "immersiveengineering:concrete"
+      "block": "minecraft:light_gray_concrete"
     },
     {
       "char": "_",
-      "block": "embellishcraft:gneiss_large_bricks_wall"
+      "block": "minecraft:stone_brick_wall"
     },
     {
       "char": "v",
@@ -36,11 +36,11 @@
     },
     {
       "char": "z",
-      "block": "biomesoplenty:dried_salt"
+      "block": "minecraft:smooth_quartz"
     },
     {
       "char": " ",
-      "block": "minecraft:air"
+      "block": "minecraft:structure_void"
     },
     {
       "char": "a",
@@ -52,7 +52,7 @@
     },
     {
       "char": "c",
-      "block": "quark:black_framed_glass"
+      "block": "minecraft:black_stained_glass"
     },
     {
       "char": "d",
@@ -64,7 +64,7 @@
     },
     {
       "char": "f",
-      "block": "immersiveengineering:slab_steel_scaffolding_standard[type=bottom,waterlogged=false]"
+      "block": "minecraft:deepslate_bricks"
     },
     {
       "char": "g",
@@ -80,3 +80,5 @@
     }
   ]
 }
+
+

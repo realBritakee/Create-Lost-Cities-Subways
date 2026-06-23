@@ -1,9 +1,0 @@
-{
-  "name": "building_hoteldpart2_floor1_palette_270",
-  "palette": [
-    {
-      "char": "a",
-      "block": "redeco:light_gray_fluffy_carpet[waterlogged=false]"
-    }
-  ]
-}

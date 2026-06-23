@@ -1,9 +1,0 @@
-{
-  "name": "building_office3cpart2_top_palette_180",
-  "palette": [
-    {
-      "char": "a",
-      "block": "redeco:gray_fluffy_carpet[waterlogged=false]"
-    }
-  ]
-}

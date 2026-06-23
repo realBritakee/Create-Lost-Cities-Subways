@@ -8,7 +8,7 @@
     },
     {
       "char": "~",
-      "block": "minecraft:structure_void"
+      "block": "minecraft:air"
     },
     {
       "char": "G",
@@ -16,7 +16,7 @@
     },
     {
       "char": "H",
-      "block": "biomesoplenty:black_sandstone"
+      "block": "minecraft:polished_deepslate"
     },
     {
       "char": "@",
@@ -24,11 +24,11 @@
     },
     {
       "char": "=",
-      "block": "immersiveengineering:concrete"
+      "block": "minecraft:light_gray_concrete"
     },
     {
       "char": "_",
-      "block": "embellishcraft:gneiss_large_bricks_wall"
+      "block": "minecraft:stone_brick_wall"
     },
     {
       "char": "v",
@@ -36,7 +36,7 @@
     },
     {
       "char": "z",
-      "block": "biomesoplenty:dried_salt"
+      "block": "minecraft:smooth_quartz"
     },
     {
       "char": " ",
@@ -56,7 +56,7 @@
     },
     {
       "char": "d",
-      "block": "quark:stone_brick_vertical_slab[type=west,waterlogged=false]"
+      "block": "minecraft:deepslate_bricks"
     },
     {
       "char": "e",
@@ -103,11 +103,11 @@
       "blocks": [
         {
           "random": 42,
-          "block": "simplylight:illuminant_block_on[on=false]"
+          "block": "minecraft:deepslate_bricks"
         },
         {
           "random": 86,
-          "block": "simplylight:illuminant_block_on[on=true]"
+          "block": "minecraft:deepslate_bricks"
         }
       ]
     },
@@ -129,7 +129,8 @@
     },
     {
       "char": "t",
-      "block": "quark:polished_calcite"
+      "block": "minecraft:calcite"
     }
   ]
 }
+

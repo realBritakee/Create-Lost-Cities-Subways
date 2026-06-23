@@ -1,9 +1,0 @@
-{
-  "name": "building_office4part2_base2_palette_180",
-  "palette": [
-    {
-      "char": "a",
-      "block": "simplylight:wall_lamp[waterlogged=false,facing=up]"
-    }
-  ]
-}

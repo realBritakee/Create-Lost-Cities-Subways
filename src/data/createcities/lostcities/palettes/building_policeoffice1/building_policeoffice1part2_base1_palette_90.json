@@ -1,9 +1,0 @@
-{
-  "name": "building_policeoffice1part2_base1_palette_90",
-  "palette": [
-    {
-      "char": "a",
-      "block": "minecraft:redstone_wall_torch[facing=west,lit=true]"
-    }
-  ]
-}

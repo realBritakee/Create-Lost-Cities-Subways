@@ -3,7 +3,7 @@
   "palette": [
     {
       "char": "!",
-      "block": "minecraft:diamond_block",
+      "block": "minecraft:spawner",
       "mob": "easymobs"
     },
     {
@@ -16,7 +16,7 @@
     },
     {
       "char": "H",
-      "block": "biomesoplenty:black_sandstone"
+      "block": "minecraft:polished_deepslate"
     },
     {
       "char": "@",
@@ -24,11 +24,11 @@
     },
     {
       "char": "=",
-      "block": "immersiveengineering:concrete"
+      "block": "minecraft:light_gray_concrete"
     },
     {
       "char": "_",
-      "block": "embellishcraft:gneiss_large_bricks_wall"
+      "block": "minecraft:stone_brick_wall"
     },
     {
       "char": "v",
@@ -36,11 +36,11 @@
     },
     {
       "char": "z",
-      "block": "biomesoplenty:dried_salt"
+      "block": "minecraft:smooth_quartz"
     },
     {
       "char": " ",
-      "block": "minecraft:air"
+      "block": "minecraft:structure_void"
     },
     {
       "char": "a",
@@ -48,7 +48,7 @@
     },
     {
       "char": "b",
-      "block": "embellishcraft:smooth_marble"
+      "block": "minecraft:smooth_quartz"
     },
     {
       "char": "c",
@@ -56,7 +56,7 @@
     },
     {
       "char": "d",
-      "block": "embellishcraft:polished_marble"
+      "block": "minecraft:diorite"
     },
     {
       "char": "e",
@@ -68,11 +68,11 @@
     },
     {
       "char": "g",
-      "block": "immersiveengineering:steel_scaffolding_standard[waterlogged=false]"
+      "block": "minecraft:deepslate_bricks"
     },
     {
       "char": "h",
-      "block": "quark:oak_hedge[waterlogged=false,extend=false]"
+      "block": "minecraft:deepslate_bricks"
     },
     {
       "char": "i",
@@ -84,7 +84,7 @@
     },
     {
       "char": "k",
-      "block": "quark:oak_hedge[waterlogged=false,extend=true]"
+      "block": "minecraft:deepslate_bricks"
     },
     {
       "char": "l",
@@ -96,7 +96,7 @@
     },
     {
       "char": "n",
-      "block": "immersiveengineering:slab_steel_scaffolding_standard[type=top,waterlogged=false]"
+      "block": "minecraft:deepslate_bricks"
     },
     {
       "char": "o",
@@ -104,3 +104,5 @@
     }
   ]
 }
+
+

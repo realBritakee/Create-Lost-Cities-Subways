@@ -1,9 +1,0 @@
-{
-  "name": "multi_filmworkstower_5part2_floor5_palette",
-  "palette": [
-    {
-      "char": "a",
-      "block": "create:redstone_contact[powered=false,facing=west]"
-    }
-  ]
-}

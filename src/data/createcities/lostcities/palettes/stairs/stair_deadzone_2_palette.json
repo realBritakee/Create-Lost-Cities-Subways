@@ -11,7 +11,7 @@
     },
     {
       "char": "c",
-      "block": "biomesoplenty:dead_grass"
+      "block": "minecraft:dead_bush"
     },
     {
       "char": "d",
@@ -31,3 +31,4 @@
     }
   ]
 }
+

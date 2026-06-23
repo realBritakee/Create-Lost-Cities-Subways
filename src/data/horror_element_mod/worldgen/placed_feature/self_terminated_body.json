@@ -1,9 +1,0 @@
-{
-  "feature": "horror_element_mod:self_terminated_body",
-  "placement": [
-    {
-      "type": "minecraft:count",
-      "count": 0
-    }
-  ]
-}

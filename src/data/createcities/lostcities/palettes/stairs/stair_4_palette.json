@@ -11,7 +11,7 @@
     },
     {
       "char": "c",
-      "block": "quark:oak_hedge[waterlogged=false,extend=false]"
+      "block": "minecraft:deepslate_bricks"
     },
     {
       "char": "d",
@@ -35,15 +35,16 @@
     },
     {
       "char": "i",
-      "block": "immersiveengineering:steel_fence[waterlogged=false]"
+      "block": "minecraft:deepslate_bricks"
     },
     {
       "char": "j",
-      "block": "simplylight:wall_lamp[waterlogged=false,facing=down]"
+      "block": "minecraft:deepslate_bricks"
     },
     {
       "char": "k",
-      "block": "embellishcraft:polished_paving_slab[type=bottom,waterlogged=false]"
+      "block": "minecraft:deepslate_bricks"
     }
   ]
 }
+

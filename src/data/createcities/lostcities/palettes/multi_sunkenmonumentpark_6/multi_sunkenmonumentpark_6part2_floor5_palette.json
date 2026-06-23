@@ -1,9 +1,0 @@
-{
-  "name": "multi_sunkenmonumentpark_6part2_floor5_palette",
-  "palette": [
-    {
-      "char": "a",
-      "block": "create:cut_scorchia_brick_wall[waterlogged=false,up=true]"
-    }
-  ]
-}

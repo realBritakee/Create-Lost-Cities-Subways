@@ -1,9 +1,0 @@
-{
-  "name": "building_office3apart2_floor4_palette_270",
-  "palette": [
-    {
-      "char": "a",
-      "block": "minecraft:lantern[waterlogged=false,hanging=false]"
-    }
-  ]
-}

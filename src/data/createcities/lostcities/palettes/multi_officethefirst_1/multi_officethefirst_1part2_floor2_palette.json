@@ -1,9 +1,0 @@
-{
-  "name": "multi_officethefirst_1part2_floor2_palette",
-  "palette": [
-    {
-      "char": "a",
-      "block": "create:redstone_contact[powered=false,facing=south]"
-    }
-  ]
-}

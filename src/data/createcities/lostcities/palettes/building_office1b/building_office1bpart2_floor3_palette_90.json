@@ -1,9 +1,0 @@
-{
-  "name": "building_office1bpart2_floor3_palette_90",
-  "palette": [
-    {
-      "char": "a",
-      "block": "minecraft:redstone_torch[lit=true]"
-    }
-  ]
-}

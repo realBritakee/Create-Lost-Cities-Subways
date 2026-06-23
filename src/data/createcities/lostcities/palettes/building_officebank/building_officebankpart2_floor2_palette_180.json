@@ -1,9 +1,0 @@
-{
-  "name": "building_officebankpart2_floor2_palette_180",
-  "palette": [
-    {
-      "char": "a",
-      "block": "embellishcraft:smooth_marble_wall[waterlogged=false,up=true]"
-    }
-  ]
-}

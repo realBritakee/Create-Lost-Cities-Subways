@@ -8,7 +8,7 @@
     },
     {
       "char": "~",
-      "block": "minecraft:structure_void"
+      "block": "minecraft:air"
     },
     {
       "char": "G",
@@ -16,7 +16,7 @@
     },
     {
       "char": "H",
-      "block": "biomesoplenty:black_sandstone"
+      "block": "minecraft:polished_deepslate"
     },
     {
       "char": "@",
@@ -24,11 +24,11 @@
     },
     {
       "char": "=",
-      "block": "immersiveengineering:concrete"
+      "block": "minecraft:light_gray_concrete"
     },
     {
       "char": "_",
-      "block": "embellishcraft:gneiss_large_bricks_wall"
+      "block": "minecraft:stone_brick_wall"
     },
     {
       "char": "v",
@@ -36,7 +36,7 @@
     },
     {
       "char": "z",
-      "block": "biomesoplenty:dried_salt"
+      "block": "minecraft:smooth_quartz"
     },
     {
       "char": " ",
@@ -52,11 +52,11 @@
     },
     {
       "char": "c",
-      "block": "embellishcraft:smooth_marble"
+      "block": "minecraft:smooth_quartz"
     },
     {
       "char": "d",
-      "block": "embellishcraft:polished_marble"
+      "block": "minecraft:diorite"
     },
     {
       "char": "e",
@@ -68,7 +68,7 @@
     },
     {
       "char": "g",
-      "block": "immersiveengineering:steel_scaffolding_standard[waterlogged=false]"
+      "block": "minecraft:deepslate_bricks"
     },
     {
       "char": "h",
@@ -76,27 +76,27 @@
     },
     {
       "char": "i",
-      "block": "cfm:oak_park_bench[type=left,facing=north]"
+      "block": "minecraft:deepslate_bricks"
     },
     {
       "char": "j",
-      "block": "cfm:oak_park_bench[type=middle,facing=north]"
+      "block": "minecraft:deepslate_bricks"
     },
     {
       "char": "k",
-      "block": "cfm:oak_park_bench[type=right,facing=north]"
+      "block": "minecraft:deepslate_bricks"
     },
     {
       "char": "l",
-      "block": "cfm:oak_park_bench[type=right,facing=south]"
+      "block": "minecraft:deepslate_bricks"
     },
     {
       "char": "m",
-      "block": "cfm:oak_park_bench[type=middle,facing=south]"
+      "block": "minecraft:deepslate_bricks"
     },
     {
       "char": "n",
-      "block": "cfm:oak_park_bench[type=left,facing=south]"
+      "block": "minecraft:deepslate_bricks"
     },
     {
       "char": "o",
@@ -112,7 +112,7 @@
     },
     {
       "char": "r",
-      "block": "immersiveengineering:slab_steel_scaffolding_standard[type=top,waterlogged=false]"
+      "block": "minecraft:deepslate_bricks"
     },
     {
       "char": "s",
@@ -120,3 +120,4 @@
     }
   ]
 }
+

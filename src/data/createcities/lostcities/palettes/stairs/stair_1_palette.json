@@ -23,7 +23,7 @@
     },
     {
       "char": "f",
-      "block": "quark:framed_glass_pane[waterlogged=false]"
+      "block": "minecraft:deepslate_bricks"
     },
     {
       "char": "g",
@@ -35,7 +35,7 @@
     },
     {
       "char": "i",
-      "block": "quark:oak_hedge[waterlogged=false,extend=false]"
+      "block": "minecraft:deepslate_bricks"
     },
     {
       "char": "j",
@@ -55,3 +55,4 @@
     }
   ]
 }
+

@@ -1,9 +1,0 @@
-{
-  "name": "multi_casino_0part2_base7_palette",
-  "palette": [
-    {
-      "char": "a",
-      "block": "quark:black_corundum_pane[waterlogged=false]"
-    }
-  ]
-}

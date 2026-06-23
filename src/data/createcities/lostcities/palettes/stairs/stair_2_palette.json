@@ -23,15 +23,15 @@
     },
     {
       "char": "f",
-      "block": "embellishcraft:smooth_basalt"
+      "block": "minecraft:polished_basalt"
     },
     {
       "char": "g",
-      "block": "embellishcraft:smooth_basalt_slab[type=bottom,waterlogged=false]"
+      "block": "minecraft:deepslate_bricks"
     },
     {
       "char": "h",
-      "block": "biomesoplenty:black_sandstone_slab[type=bottom,waterlogged=false]"
+      "block": "minecraft:deepslate_bricks"
     },
     {
       "char": "i",
@@ -39,32 +39,33 @@
     },
     {
       "char": "j",
-      "block": "quark:oak_leaf_carpet"
+      "block": "minecraft:moss_carpet"
     },
     {
       "char": "k",
-      "block": "quark:oak_hedge[waterlogged=false,extend=false]"
+      "block": "minecraft:deepslate_bricks"
     },
     {
       "char": "l",
-      "block": "quark:framed_glass"
+      "block": "minecraft:glass"
     },
     {
       "char": "m",
       "blocks": [
         {
           "random": 86,
-          "block": "simplylight:illuminant_block_on[on=false]"
+          "block": "minecraft:deepslate_bricks"
         },
         {
           "random": 42,
-          "block": "simplylight:illuminant_block_on[on=true]"
+          "block": "minecraft:deepslate_bricks"
         }
       ]
     },
     {
       "char": "n",
-      "block": "quark:oak_hedge[waterlogged=false,extend=true]"
+      "block": "minecraft:deepslate_bricks"
     }
   ]
 }
+

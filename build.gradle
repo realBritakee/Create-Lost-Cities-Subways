@@ -2,23 +2,13 @@ plugins {
     id 'base'
 }
 
-// Read version from src/META-INF/mods.toml
-def modVersion = '5.10.14'
-def modsToml = file('src/META-INF/mods.toml')
-if (modsToml.exists()) {
-    modsToml.eachLine { line ->
-        def match = line =~ /^version\s*=\s*"(.+)"/
-        if (match) {
-            modVersion = match[0][1]
-        }
-    }
-}
+def modVersion = '1.0.0'
 
 version = modVersion
 group = 'net.createcities'
 
 tasks.register('packageMod', Zip) {
-    archiveBaseName = 'Create-Cities'
+    archiveBaseName = 'CreateCities-Subways'
     archiveVersion = modVersion
     archiveExtension = 'jar'
     destinationDirectory = layout.buildDirectory.dir('libs')

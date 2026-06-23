@@ -11,7 +11,7 @@
     },
     {
       "char": "c",
-      "block": "embellishcraft:polished_paving_slab[type=bottom,waterlogged=false]"
+      "block": "minecraft:deepslate_bricks"
     },
     {
       "char": "d",
@@ -47,7 +47,7 @@
     },
     {
       "char": "l",
-      "block": "quark:dark_oak_hedge[waterlogged=false,extend=false]"
+      "block": "minecraft:deepslate_bricks"
     },
     {
       "char": "m",
@@ -59,3 +59,4 @@
     }
   ]
 }
+

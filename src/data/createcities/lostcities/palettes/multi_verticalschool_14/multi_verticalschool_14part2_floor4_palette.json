@@ -1,9 +1,0 @@
-{
-  "name": "multi_verticalschool_14part2_floor4_palette",
-  "palette": [
-    {
-      "char": "a",
-      "block": "buildersdelight:lantern_2[waterlogged=false,facing=north,face=floor]"
-    }
-  ]
-}

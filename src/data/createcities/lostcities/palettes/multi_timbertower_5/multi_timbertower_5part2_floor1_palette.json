@@ -1,9 +1,0 @@
-{
-  "name": "multi_timbertower_5part2_floor1_palette",
-  "palette": [
-    {
-      "char": "a",
-      "block": "create:polished_cut_dripstone_wall[waterlogged=false,up=true]"
-    }
-  ]
-}

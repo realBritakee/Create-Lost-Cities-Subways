@@ -1,9 +1,0 @@
-{
-  "name": "multi_sunkenmonumentpark_9_top_palette",
-  "palette": [
-    {
-      "char": "a",
-      "block": "quark:polished_calcite_slab[type=bottom,waterlogged=false]"
-    }
-  ]
-}

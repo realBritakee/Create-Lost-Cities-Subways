@@ -1,9 +1,0 @@
-{
-  "name": "multi_thering_22_floor9_palette",
-  "palette": [
-    {
-      "char": "a",
-      "block": "create:calcite_pillar[axis=y]"
-    }
-  ]
-}

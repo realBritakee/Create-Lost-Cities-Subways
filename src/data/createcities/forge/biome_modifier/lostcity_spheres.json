@@ -1,6 +1,0 @@
-{
-  "type": "forge:add_features",
-  "biomes": "#createcities:is_abyss",
-  "features": "lostcities:spheres",
-  "step": "top_layer_modification"
-}

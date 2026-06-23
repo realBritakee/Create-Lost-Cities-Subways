@@ -1,9 +1,0 @@
-{
-  "name": "multi_casino_9part2_base2_palette",
-  "palette": [
-    {
-      "char": "a",
-      "block": "create:vertical_framed_glass_pane[waterlogged=false]"
-    }
-  ]
-}

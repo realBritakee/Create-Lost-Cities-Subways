@@ -1,9 +1,0 @@
-{
-  "name": "front_highrise_office_2_palette",
-  "palette": [
-    {
-      "char": "a",
-      "block": "cfm:stripped_spruce_table[waterlogged=false]"
-    }
-  ]
-}

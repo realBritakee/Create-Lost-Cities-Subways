@@ -1,9 +1,0 @@
-{
-  "name": "multi_casino_2part2_floor19_palette",
-  "palette": [
-    {
-      "char": "a",
-      "block": "create:redstone_contact[powered=false,facing=west]"
-    }
-  ]
-}

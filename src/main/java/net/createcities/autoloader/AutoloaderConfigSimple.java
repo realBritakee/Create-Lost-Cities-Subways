@@ -25,7 +25,7 @@ public class AutoloaderConfigSimple {
             
         CONFIG_FILE_NAME = BUILDER
             .comment("Name of the configuration file to load from config/createcities_subways/ directory (without .json extension)")
-            .define("config_file_name", "survival_cities");
+            .define("config_file_name", "example_preset");
             
         LOST_CITY_DIMENSION = BUILDER
             .comment("Dimension where Lost Cities should generate",

@@ -10,6 +10,7 @@ All notable changes to this project will be documented in this file.
 
 ### Changed
 - **Architectural Shift:** Transitioned the mod from a zero-code `lowcodefml` datapack into a fully compiled Java mod to support the new Autoloader logic and event listeners.
+- **Independent Builds:** Split the project into two entirely standalone projects (`forge-1.20.1` and `neoforge-1.21.1`) to allow parallel development and clean GitHub branching.
 
 ## [1.0.0] - 2026-06-23
 

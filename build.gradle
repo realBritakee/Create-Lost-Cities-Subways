@@ -7,17 +7,30 @@ def modVersion = '1.0.0'
 version = modVersion
 group = 'net.createcities'
 
-tasks.register('packageMod', Zip) {
-    archiveBaseName = 'CreateCities-Subways'
-    archiveVersion = modVersion
-    archiveExtension = 'jar'
+tasks.register('packageMod1_21', Zip) {
+    archiveFileName = "CreateCities-Subways-1.21-${modVersion}.jar"
     destinationDirectory = layout.buildDirectory.dir('libs')
 
-    from('src') {
-        into('')
+    from('src/data') { into('data') }
+    from('src/META-INF/neoforge.mods.toml') { into('META-INF') }
+    from('src/pack_1_21_1.mcmeta') { 
+        rename('.*', 'pack.mcmeta')
+        into('') 
+    }
+}
+
+tasks.register('packageMod1_20', Zip) {
+    archiveFileName = "CreateCities-Subways-1.20-${modVersion}.jar"
+    destinationDirectory = layout.buildDirectory.dir('libs')
+
+    from('src/data') { into('data') }
+    from('src/META-INF/mods.toml') { into('META-INF') }
+    from('src/pack_1_20_1.mcmeta') { 
+        rename('.*', 'pack.mcmeta')
+        into('') 
     }
 }
 
 tasks.named('build') {
-    dependsOn('packageMod')
+    dependsOn('packageMod1_21', 'packageMod1_20')
 }

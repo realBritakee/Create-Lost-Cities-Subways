@@ -5,6 +5,7 @@ All notable changes to this project will be documented in this file.
 ## [1.0.0] - 2026-06-23
 
 ### Added
+- **Multi-Version Support:** Added an automated build system to simultaneously generate compiled jars for both **NeoForge 1.21.1** and **Forge 1.20.1** using explicit format specifications.
 - **Create Subway Integration:** Added custom 16x16 parts for horizontal, vertical, and split railways using `create:track`.
 - **Sealed End-Caps:** Added `rails_horizontal_end.json` and `rails_vertical_end.json` parts to properly seal off the ends of railway tunnels, preventing ocean water from flooding into the tunnels and crashing the game when contacting Create tracks.
 

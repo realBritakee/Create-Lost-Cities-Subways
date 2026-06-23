@@ -25,7 +25,7 @@ import java.nio.file.Paths;
 @Mod(LostCitiesAutoloaderMod.MODID)
 public class LostCitiesAutoloaderMod {
     // Define mod id in a common place for everything to reference
-    public static final String MODID = "lostcitiesautoloader";
+    public static final String MODID = "createcities_subways";
     // Directly reference a slf4j logger
     private static final Logger LOGGER = LogUtils.getLogger();
 

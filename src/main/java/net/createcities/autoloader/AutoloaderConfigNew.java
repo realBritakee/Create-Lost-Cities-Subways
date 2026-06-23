@@ -39,7 +39,7 @@ public class AutoloaderConfigNew {
 
             configFileName = builder
                     .comment("Name of the configuration file to load from config/createcities_subways/ directory (without .json extension)")
-                    .define("configFileName", "survival_cities");
+                    .define("configFileName", "example_preset");
             LOGGER.info("configFileName defined: {} (path: {})", configFileName, configFileName.getPath());
 
             builder.pop();

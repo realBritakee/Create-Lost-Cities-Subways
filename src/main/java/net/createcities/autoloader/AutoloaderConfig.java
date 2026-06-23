@@ -60,7 +60,7 @@ public class AutoloaderConfig {
             LOGGER.info("Builder before configFileName: hashCode={}", System.identityHashCode(builder));
             ModConfigSpec.Builder tempBuilder2 = builder.comment("Name of the configuration file to load from config/createcities_subways/ directory (without .json extension)");
             LOGGER.info("Builder after comment: hashCode={}", System.identityHashCode(tempBuilder2));
-            configFileName = tempBuilder2.define("configFileName", "survival_cities");
+            configFileName = tempBuilder2.define("configFileName", "example_preset");
             LOGGER.info("configFileName defined: {}", configFileName);
             LOGGER.info("configFileName class: {}", configFileName.getClass());
             LOGGER.info("configFileName path: {}", configFileName.getPath());

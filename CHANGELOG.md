@@ -6,7 +6,7 @@ All notable changes to this project will be documented in this file.
 
 ### Added
 - **Lost Cities Autoloader:** Integrated automatic world-generation profile selection. New worlds will now automatically generate as Lost Cities worlds without requiring the player to manually select the profile in the world creation menu.
-- **Configuration File:** Added config files inside the `config/lost_cities_autoloader` directory to allow toggling the automatic profile feature.
+- **Configuration File:** Added config files inside the `config/createcities_subways` directory to allow toggling the automatic profile feature.
 
 ### Changed
 - **Architectural Shift:** Transitioned the mod from a zero-code `lowcodefml` datapack into a fully compiled Java mod to support the new Autoloader logic and event listeners.

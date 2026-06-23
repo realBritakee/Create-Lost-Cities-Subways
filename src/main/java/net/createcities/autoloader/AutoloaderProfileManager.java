@@ -108,7 +108,7 @@ public class AutoloaderProfileManager {
         }
 
         try {
-            Path configDir = Paths.get("config", "lost_cities_autoloader");
+            Path configDir = Paths.get("config", "createcities_subways");
             if (!Files.exists(configDir)) {
                 LOGGER.info("No autoloader configuration directory found - no profile will be applied");
                 return;

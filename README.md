@@ -8,7 +8,7 @@ It seamlessly integrates fully functional **Create** train tracks into the under
 - **Integrated Create Tracks:** Standard rails inside The Lost Cities' underground tunnels have been completely overhauled and replaced with 16x16 Create track subway tunnels.
 - **Watertight Tunnels:** Includes custom end-caps and seal mechanics to prevent ocean flooding when tunnels generate under water biomes.
 - **Clean Carving:** Uses custom `minecraft:structure_void` mapping to ensure tunnels cleanly overwrite existing world terrain blocks (stone, dirt, ores, and city foundations) without leaving stray blocks behind.
-- **Automatic Profile Selection (New in v1.1.0!):** No need to manually select the Lost Cities profile during world creation anymore! The mod automatically enables the default Lost Cities profile so you can just hit "Create New World". (Configurable via `config/lost_cities_autoloader/`)
+- **Automatic Profile Selection (New in v1.1.0!):** No need to manually select the Lost Cities profile during world creation anymore! The mod automatically enables the default Lost Cities profile so you can just hit "Create New World". (Configurable via `config/createcities_subways/`)
 
 ## Dependencies
 - Forge 1.20.1

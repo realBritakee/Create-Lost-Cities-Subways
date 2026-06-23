@@ -24,7 +24,7 @@ public class AutoloaderConfigSimple {
             .define("enable_autoloader", true);
             
         CONFIG_FILE_NAME = BUILDER
-            .comment("Name of the configuration file to load from config/lost_cities_autoloader/ directory (without .json extension)")
+            .comment("Name of the configuration file to load from config/createcities_subways/ directory (without .json extension)")
             .define("config_file_name", "survival_cities");
             
         LOST_CITY_DIMENSION = BUILDER

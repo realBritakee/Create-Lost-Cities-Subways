@@ -64,7 +64,7 @@ public class LostCitiesAutoloaderMod {
 
     private void setupConfigDirectory() {
         try {
-            Path configDir = Paths.get("config", "lost_cities_autoloader");
+            Path configDir = Paths.get("config", "createcities_subways");
             if (!Files.exists(configDir)) {
                 Files.createDirectories(configDir);
                 LOGGER.info("Created Lost Cities Autoloader configuration directory: {}", configDir);

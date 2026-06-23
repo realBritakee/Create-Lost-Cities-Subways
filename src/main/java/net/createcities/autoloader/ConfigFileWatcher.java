@@ -52,7 +52,7 @@ public class ConfigFileWatcher {
                                 Path fileName = pathEvent.context();
                                 
                                 // Only log our config files
-                                if (fileName.toString().contains("lostcitiesautoloader")) {
+                                if (fileName.toString().contains("createcities_subways")) {
                                     LOGGER.info("*** CONFIG FILE EVENT: {} - {} ***", kind.name(), fileName);
                                     LOGGER.info("    Event count: {}", event.count());
                                     LOGGER.info("    Full path: {}", configDir.resolve(fileName));

@@ -54,7 +54,7 @@ Secondly, it serves as a robust background utility: it includes an Autoloader to
 
 ---
 
-## ✦ DEVELOPMENT
+![Development](https://raw.githubusercontent.com/realBritakee/mc-publish/main/images/Development.png)
 
 ### Building from Source
 

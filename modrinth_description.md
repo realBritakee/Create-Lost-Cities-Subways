@@ -46,14 +46,6 @@ Secondly, it serves as a robust background utility: it includes an Autoloader to
 
 ---
 
-![Data Packs](https://raw.githubusercontent.com/realBritakee/mc-publish/main/images/Data%20Packs.png)
-
-Create: Lost Cities Subways features a dedicated configuration file at `config/create_cities_subways-common.toml` where you can configure the Profile Autoloader, set the custom player spawn dimension/coordinates, and toggle the autoloader functionality.
-
-📄 Full documentation: **[GUIDE.md](GUIDE.md)**
-
----
-
 ![Dependencies](https://raw.githubusercontent.com/realBritakee/mc-publish/main/images/Dependencies.png)
 
 ### Required

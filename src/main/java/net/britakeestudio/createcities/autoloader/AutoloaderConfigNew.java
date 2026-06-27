@@ -1,4 +1,4 @@
-package net.createcities.autoloader;
+package net.britakeestudio.createcities.autoloader;
 
 import net.neoforged.neoforge.common.ModConfigSpec;
 import org.apache.commons.lang3.tuple.Pair;
@@ -38,7 +38,7 @@ public class AutoloaderConfigNew {
             LOGGER.info("enableAutoloader defined: {} (path: {})", enableAutoloader, enableAutoloader.getPath());
 
             configFileName = builder
-                    .comment("Name of the configuration file to load from config/createcities_subways/ directory (without .json extension)")
+                    .comment("Name of the configuration file to load from config/create_cities_subways/ directory (without .json extension)")
                     .define("configFileName", "example_preset");
             LOGGER.info("configFileName defined: {} (path: {})", configFileName, configFileName.getPath());
 

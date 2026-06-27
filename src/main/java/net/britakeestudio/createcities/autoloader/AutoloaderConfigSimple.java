@@ -1,4 +1,4 @@
-package net.createcities.autoloader;
+package net.britakeestudio.createcities.autoloader;
 
 import net.neoforged.neoforge.common.ModConfigSpec;
 
@@ -24,7 +24,7 @@ public class AutoloaderConfigSimple {
             .define("enable_autoloader", true);
             
         CONFIG_FILE_NAME = BUILDER
-            .comment("Name of the configuration file to load from config/createcities_subways/ directory (without .json extension)")
+            .comment("Name of the configuration file to load from config/create_cities_subways/ directory (without .json extension)")
             .define("config_file_name", "example_preset");
             
         LOST_CITY_DIMENSION = BUILDER

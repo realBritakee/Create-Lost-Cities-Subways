@@ -1,4 +1,4 @@
-package net.createcities.autoloader;
+package net.britakeestudio.createcities.autoloader;
 
 import com.mojang.logging.LogUtils;
 import net.neoforged.neoforge.common.ModConfigSpec;
@@ -58,7 +58,7 @@ public class AutoloaderConfig {
 
             LOGGER.info("STEP 4: Defining configFileName...");
             LOGGER.info("Builder before configFileName: hashCode={}", System.identityHashCode(builder));
-            ModConfigSpec.Builder tempBuilder2 = builder.comment("Name of the configuration file to load from config/createcities_subways/ directory (without .json extension)");
+            ModConfigSpec.Builder tempBuilder2 = builder.comment("Name of the configuration file to load from config/create_cities_subways/ directory (without .json extension)");
             LOGGER.info("Builder after comment: hashCode={}", System.identityHashCode(tempBuilder2));
             configFileName = tempBuilder2.define("configFileName", "example_preset");
             LOGGER.info("configFileName defined: {}", configFileName);

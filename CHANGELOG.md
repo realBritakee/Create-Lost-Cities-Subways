@@ -2,11 +2,17 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.1.1] - 2026-06-25
+
+### Fixed
+- **Chunk Generation Crash:** Fixed a critical chunk generation crash that occurred when spawning subway stations. Create 1.21.1 removed the `powered` block state property from their `create:train_door` block. All `"powered=false"` properties were stripped from the palette JSONs to prevent the game from throwing a block state parsing exception.
+- **Ghost Block Entity Lag / Freeze:** Fixed an issue where Lost Cities leaves behind "ghost" block entities when it uses `minecraft:structure_void` to clear blocks (e.g. slicing through a library). These ghost entities caused massive log spam (`Failed to create block entity`) that would freeze world generation and crash the JVM. Added a `ChunkCleanupListener` that automatically scrubs corrupt block entities from `pendingBlockEntities` during chunk loading.
+
 ## [1.1.0] - 2026-06-23
 
 ### Added
 - **Lost Cities Autoloader:** Integrated automatic world-generation profile selection. New worlds will now automatically generate as Lost Cities worlds without requiring the player to manually select the profile in the world creation menu.
-- **Configuration File:** Added config files inside the `config/createcities_subways` directory to allow toggling the automatic profile feature.
+- **Configuration File:** Added config files inside the `config/create_cities_subways` directory to allow toggling the automatic profile feature.
 
 ### Changed
 - **Architectural Shift:** Transitioned the mod from a zero-code `lowcodefml` datapack into a fully compiled Java mod to support the new Autoloader logic and event listeners.

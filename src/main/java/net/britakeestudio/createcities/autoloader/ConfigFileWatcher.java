@@ -1,4 +1,4 @@
-package net.createcities.autoloader;
+package net.britakeestudio.createcities.autoloader;
 
 import com.mojang.logging.LogUtils;
 import org.slf4j.Logger;
@@ -52,7 +52,7 @@ public class ConfigFileWatcher {
                                 Path fileName = pathEvent.context();
                                 
                                 // Only log our config files
-                                if (fileName.toString().contains("createcities_subways")) {
+                                if (fileName.toString().contains("create_cities_subways")) {
                                     LOGGER.info("*** CONFIG FILE EVENT: {} - {} ***", kind.name(), fileName);
                                     LOGGER.info("    Event count: {}", event.count());
                                     LOGGER.info("    Full path: {}", configDir.resolve(fileName));

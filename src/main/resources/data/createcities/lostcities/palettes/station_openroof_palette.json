@@ -136,7 +136,7 @@
     },
     {
       "char": "y",
-      "block": "create:train_door[half=lower,powered=false,visible=false,open=true,hinge=left,facing=north]"
+      "block": "create:train_door[half=lower,visible=false,open=true,hinge=left,facing=north]"
     },
     {
       "char": "A",
@@ -160,15 +160,15 @@
     },
     {
       "char": "F",
-      "block": "create:train_door[half=lower,powered=false,visible=true,open=false,hinge=left,facing=south]"
+      "block": "create:train_door[half=lower,visible=true,open=false,hinge=left,facing=south]"
     },
     {
       "char": "I",
-      "block": "create:train_door[half=upper,powered=false,visible=false,open=true,hinge=left,facing=north]"
+      "block": "create:train_door[half=upper,visible=false,open=true,hinge=left,facing=north]"
     },
     {
       "char": "J",
-      "block": "create:train_door[half=upper,powered=false,visible=true,open=false,hinge=left,facing=south]"
+      "block": "create:train_door[half=upper,visible=true,open=false,hinge=left,facing=south]"
     },
     {
       "char": "K",
@@ -220,5 +220,3 @@
     }
   ]
 }
-
-

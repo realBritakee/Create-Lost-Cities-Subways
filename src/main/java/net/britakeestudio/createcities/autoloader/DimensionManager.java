@@ -1,4 +1,4 @@
-package net.createcities.autoloader;
+package net.britakeestudio.createcities.autoloader;
 
 import com.mojang.logging.LogUtils;
 import net.minecraft.core.registries.Registries;

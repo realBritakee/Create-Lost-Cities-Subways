@@ -1,4 +1,4 @@
-package net.createcities.autoloader;
+package net.britakeestudio.createcities.autoloader;
 
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
@@ -108,7 +108,7 @@ public class AutoloaderProfileManager {
         }
 
         try {
-            Path configDir = Paths.get("config", "createcities_subways");
+            Path configDir = Paths.get("config", "create_cities_subways");
             if (!Files.exists(configDir)) {
                 LOGGER.info("No autoloader configuration directory found - no profile will be applied");
                 return;

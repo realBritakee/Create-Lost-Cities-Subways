@@ -1,4 +1,4 @@
-package net.createcities.autoloader;
+package net.britakeestudio.createcities.autoloader;
 
 import com.mojang.logging.LogUtils;
 import net.minecraftforge.eventbus.api.IEventBus;
@@ -16,6 +16,14 @@ import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 import net.minecraftforge.fml.ModLoadingContext;
 import org.slf4j.Logger;
 
+import net.minecraft.server.packs.PackType;
+import net.minecraft.server.packs.repository.Pack;
+import net.minecraft.server.packs.repository.PackSource;
+import net.minecraftforge.resource.PathPackResources;
+import net.minecraft.network.chat.Component;
+import net.minecraftforge.fml.ModList;
+import net.minecraftforge.event.AddPackFindersEvent;
+
 import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
@@ -25,7 +33,7 @@ import java.nio.file.Paths;
 @Mod(LostCitiesAutoloaderMod.MODID)
 public class LostCitiesAutoloaderMod {
     // Define mod id in a common place for everything to reference
-    public static final String MODID = "createcities_subways";
+    public static final String MODID = "create_cities_subways";
     // Directly reference a slf4j logger
     private static final Logger LOGGER = LogUtils.getLogger();
 
@@ -46,6 +54,9 @@ public class LostCitiesAutoloaderMod {
         // Register our mod's ForgeConfigSpec so that FML can create and load the config file for us
         ModLoadingContext.get().registerConfig(ModConfig.Type.COMMON, AutoloaderConfigSimple.SPEC);
         
+        // Register the built-in compatibility datapack finder
+        modEventBus.addListener(this::onAddPackFinders);
+        
         LOGGER.info("Lost Cities Autoloader: Mod initialization complete");
     }
 
@@ -64,7 +75,7 @@ public class LostCitiesAutoloaderMod {
 
     private void setupConfigDirectory() {
         try {
-            Path configDir = Paths.get("config", "createcities_subways");
+            Path configDir = Paths.get("config", "create_cities_subways");
             if (!Files.exists(configDir)) {
                 Files.createDirectories(configDir);
                 LOGGER.info("Created Lost Cities Autoloader configuration directory: {}", configDir);
@@ -122,6 +133,46 @@ public class LostCitiesAutoloaderMod {
             }
         } catch (IOException e) {
             LOGGER.error("Failed to create example configuration", e);
+        }
+    }
+
+    public void onAddPackFinders(AddPackFindersEvent event) {
+        if (event.getPackType() == PackType.SERVER_DATA) {
+            // Core Overrides
+            Path corePath = ModList.get().getModFileById(MODID).getFile().findResource("resourcepacks", "subways_core");
+            if (Files.exists(corePath)) {
+                Pack corePack = Pack.readMetaAndCreate(
+                    "builtin/subways_core",
+                    Component.literal("CreateCities Subways Core Overrides"),
+                    true, // isRequired = true
+                    (name) -> new PathPackResources(name, true, corePath),
+                    PackType.SERVER_DATA,
+                    Pack.Position.TOP,
+                    PackSource.BUILT_IN
+                );
+                if (corePack != null) {
+                    event.addRepositorySource((packConsumer) -> packConsumer.accept(corePack));
+                    LOGGER.info("Lost Cities Autoloader: Registered subways_core built-in datapack");
+                }
+            }
+
+            // Optional LCMT Compat
+            Path resourcePath = ModList.get().getModFileById(MODID).getFile().findResource("resourcepacks", "lcmt_compat");
+            if (Files.exists(resourcePath)) {
+                Pack pack = Pack.readMetaAndCreate(
+                    "builtin/lcmt_compat",
+                    Component.literal("CreateCities LCMT Compatibility"),
+                    false, // isRequired = false, meaning it is an optional pack
+                    (name) -> new PathPackResources(name, true, resourcePath),
+                    PackType.SERVER_DATA,
+                    Pack.Position.TOP,
+                    PackSource.BUILT_IN
+                );
+                if (pack != null) {
+                    event.addRepositorySource((packConsumer) -> packConsumer.accept(pack));
+                    LOGGER.info("Lost Cities Autoloader: Registered CreateCities LCMT Compatibility built-in datapack");
+                }
+            }
         }
     }
 

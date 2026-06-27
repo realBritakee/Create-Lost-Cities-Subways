@@ -1,6 +1,11 @@
-# Changelog
+# Create: Lost Cities Subways Changelog
 
-All notable changes to this project will be documented in this file.
+## [1.1.1] - 2026-06-25
+
+### Changed
+- Fixed broken chunk generation issues.
+- Added various compatibility updates.
+- Bumped version to `1.1.1` for both Forge 1.20.1 and NeoForge 1.21.1 distributions.
 
 ## [1.1.0] - 2026-06-23
 

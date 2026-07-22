@@ -1,0 +1,69 @@
+name: Bug Report
+description: File a bug report
+title: "[Bug] Describe your issue"
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug! Please fill in as much detail as possible so we can reproduce and fix the issue.
+        Make sure you are using the latest version of Create: Cities and all required mods.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the bug and what you expected to happen instead. Include steps to reproduce.
+      placeholder: Describe the issue and how to reproduce it.
+    validations:
+      required: true
+  - type: dropdown
+    id: mc-version
+    attributes:
+      label: Minecraft Version
+      options:
+        - 1.21.1
+        - 1.21
+        - 1.20.1
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: createcities-version
+    attributes:
+      label: Create Cities Version
+      placeholder: e.g. 5.10.14
+    validations:
+      required: true
+  - type: input
+    id: neoforge-version
+    attributes:
+      label: NeoForge Version
+      placeholder: e.g. 21.1.80
+    validations:
+      required: true
+  - type: input
+    id: create-version
+    attributes:
+      label: Create Version
+      placeholder: e.g. 6.0.0
+    validations:
+      required: true
+  - type: input
+    id: lostcities-version
+    attributes:
+      label: Lost Cities Version
+      placeholder: e.g. 5.0.0
+    validations:
+      required: true
+  - type: textarea
+    id: other-mods
+    attributes:
+      label: Other Relevant Mods
+      description: List any optional mods installed that might be related.
+      placeholder: e.g. DeceasedCraft, Apocalypse Now, TFMG
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant Log Output
+      description: Paste any relevant crash report or log output here.
+      render: text

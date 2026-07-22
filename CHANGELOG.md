@@ -1,5 +1,11 @@
 # Create: Lost Cities Subways Changelog
 
+## [1.1.2] - 2026-07-22
+
+### Added
+- Added support for Minecraft 1.18.2 (Forge).
+- Synced core subway autoloader logic with main version.
+
 ## [1.1.1] - 2026-06-25
 
 ### Changed

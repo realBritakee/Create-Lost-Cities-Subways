@@ -1,9 +1,9 @@
 modLoader="javafml"
-loaderVersion="[43,)"
+loaderVersion="[40,)"
 license="MIT"
 [[mods]]
 modId="create_cities_subways"
-version="1.1.1"
+version="1.1.2"
 displayName="Create: Lost Cities Subways"
 description="Replaces LostCities subways and railways with Create Mod tracks."
 authors="Britakee Studio"
@@ -11,14 +11,14 @@ authors="Britakee Studio"
 [[dependencies.create_cities_subways]]
     modId="forge"
     mandatory=true
-    versionRange="[43.0.0,)"
+    versionRange="[40.0.0,)"
     ordering="NONE"
     side="BOTH"
 
 [[dependencies.create_cities_subways]]
     modId="minecraft"
     mandatory=true
-    versionRange="[1.19.2,1.20)"
+    versionRange="[1.18.2,1.19)"
     ordering="NONE"
     side="BOTH"
 
@@ -32,6 +32,6 @@ authors="Britakee Studio"
 [[dependencies.create_cities_subways]]
     modId="lostcities"
     mandatory=true
-    versionRange="[1.19,)"
+    versionRange="[1.18,)"
     ordering="AFTER"
     side="BOTH"

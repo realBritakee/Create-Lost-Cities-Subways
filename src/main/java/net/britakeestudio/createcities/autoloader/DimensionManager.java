@@ -153,15 +153,15 @@ public class DimensionManager {
                     LOGGER.debug("Using custom coordinates: ({}, {}, {})", x, y, z);
                 } catch (Exception e) {
                     LOGGER.warn("Invalid coordinates format '{}', using default spawn", coordinates);
-                    x = targetLevel.getSharedSpawnPos().getX();
-                    y = targetLevel.getSharedSpawnPos().getY();
-                    z = targetLevel.getSharedSpawnPos().getZ();
+                    x = targetLevel.getLevelData().getXSpawn();
+                    y = targetLevel.getLevelData().getYSpawn();
+                    z = targetLevel.getLevelData().getZSpawn();
                 }
             } else {
                 LOGGER.debug("No custom coordinates specified, using default spawn");
-                x = targetLevel.getSharedSpawnPos().getX();
-                y = targetLevel.getSharedSpawnPos().getY();
-                z = targetLevel.getSharedSpawnPos().getZ();
+                x = targetLevel.getLevelData().getXSpawn();
+                y = targetLevel.getLevelData().getYSpawn();
+                z = targetLevel.getLevelData().getZSpawn();
             }
 
             float yRot = player.getYRot();
@@ -179,7 +179,7 @@ public class DimensionManager {
                 }
             }
 
-            if (player.getLevel().dimension().equals(dimensionKey) && useCustomCoordinates &&
+            if (player.level.dimension().equals(dimensionKey) && useCustomCoordinates &&
                 Math.abs(player.getX() - x) < 1.0 &&
                 Math.abs(player.getY() - y) < 1.0 &&
                 Math.abs(player.getZ() - z) < 1.0) {

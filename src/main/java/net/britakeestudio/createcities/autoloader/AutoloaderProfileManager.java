@@ -335,7 +335,7 @@ public class AutoloaderProfileManager {
     public static void applyToNewWorld() {
         // Check if config is available and enabled before proceeding
         try {
-            if (!AutoloaderConfig.CONFIG.enableAutoloader.get()) {
+            if (!AutoloaderConfigSimple.SPEC.isLoaded() || !AutoloaderConfigSimple.ENABLE_AUTOLOADER.get()) {
                 return;
             }
         } catch (Exception e) {

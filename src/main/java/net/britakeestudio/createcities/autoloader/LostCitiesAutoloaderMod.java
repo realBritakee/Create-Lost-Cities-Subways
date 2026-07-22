@@ -8,6 +8,7 @@ import net.neoforged.fml.common.Mod;
 import net.neoforged.fml.config.ModConfig;
 import net.neoforged.fml.event.config.ModConfigEvent;
 import net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent;
+import net.neoforged.fml.loading.FMLPaths;
 import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.event.level.LevelEvent;
 import net.neoforged.neoforge.event.server.ServerAboutToStartEvent;
@@ -18,6 +19,7 @@ import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.nio.file.Paths;
+import java.util.stream.Stream;
 
 // The value here should match an entry in the META-INF/neoforge.mods.toml file
 @Mod(LostCitiesAutoloaderMod.MODID)
@@ -141,16 +143,73 @@ public class LostCitiesAutoloaderMod {
             );
             LOGGER.info("Lost Cities Autoloader: Registered subways_core built-in datapack");
 
-            // Register optional LCMT compatibility
-            event.addPackFinders(
-                net.minecraft.resources.ResourceLocation.fromNamespaceAndPath(MODID, "resourcepacks/lcmt_compat"),
-                net.minecraft.server.packs.PackType.SERVER_DATA,
-                net.minecraft.network.chat.Component.literal("CreateCities LCMT Compatibility"),
-                net.minecraft.server.packs.repository.PackSource.BUILT_IN,
-                false, // alwaysActive = false
-                net.minecraft.server.packs.repository.Pack.Position.TOP
-            );
-            LOGGER.info("Lost Cities Autoloader: Registered CreateCities LCMT Compatibility built-in datapack");
+            // Only register LCMT compatibility pack if LCMT is actually present.
+            // LCMT is a pure datapack (no mod ID), so we detect it by scanning the mods directory
+            // for jar/zip files whose names match known LCMT distribution names.
+            if (isLcmtPresent()) {
+                event.addPackFinders(
+                    net.minecraft.resources.ResourceLocation.fromNamespaceAndPath(MODID, "resourcepacks/lcmt_compat"),
+                    net.minecraft.server.packs.PackType.SERVER_DATA,
+                    net.minecraft.network.chat.Component.literal("CreateCities LCMT Compatibility"),
+                    net.minecraft.server.packs.repository.PackSource.BUILT_IN,
+                    true, // alwaysActive when LCMT is present
+                    net.minecraft.server.packs.repository.Pack.Position.TOP
+                );
+                LOGGER.info("Lost Cities Autoloader: LCMT detected - registered LCMT compatibility datapack");
+            } else {
+                LOGGER.info("Lost Cities Autoloader: LCMT not detected - skipping LCMT compatibility datapack");
+            }
+        }
+    }
+
+    /**
+     * Detects whether the Lost Cities Modern Tweaks (LCMT) datapack is present.
+     * LCMT is a pure datapack (not a NeoForge mod), so we cannot use ModList.get().isLoaded().
+     * Instead, we scan the mods directory and the global datapacks directory for files
+     * whose names match known LCMT distribution patterns.
+     */
+    private boolean isLcmtPresent() {
+        // First check if loaded as a NeoForge mod (e.g. mod ID 'lcmt' or 'lostcities_modern_tweaks')
+        if (net.neoforged.fml.ModList.get().isLoaded("lcmt") || net.neoforged.fml.ModList.get().isLoaded("lostcities_modern_tweaks")) {
+            LOGGER.debug("Found LCMT via ModList");
+            return true;
+        }
+
+        // Check the mods directory for LCMT jar/zip files or folders
+        Path modsDir = FMLPaths.MODSDIR.get();
+        if (scanDirectoryForLcmt(modsDir)) {
+            LOGGER.debug("Found LCMT in mods directory: {}", modsDir);
+            return true;
+        }
+
+        // Check the global datapacks directory
+        Path globalDatapacks = FMLPaths.GAMEDIR.get().resolve("datapacks");
+        if (scanDirectoryForLcmt(globalDatapacks)) {
+            LOGGER.debug("Found LCMT in global datapacks directory: {}", globalDatapacks);
+            return true;
+        }
+
+        return false;
+    }
+
+    /**
+     * Scans a directory for files or subdirectories that match known LCMT naming patterns.
+     */
+    private boolean scanDirectoryForLcmt(Path directory) {
+        if (!Files.isDirectory(directory)) {
+            return false;
+        }
+        try (Stream<Path> entries = Files.list(directory)) {
+            return entries.anyMatch(path -> {
+                String name = path.getFileName().toString().toLowerCase();
+                return name.contains("lostcities-modern-tweaks")
+                    || name.contains("lost-cities-modern-tweaks")
+                    || name.contains("lostcitiesmoderntweaks")
+                    || (name.startsWith("lcmt") && (name.endsWith(".jar") || name.endsWith(".zip")));
+            });
+        } catch (IOException e) {
+            LOGGER.debug("Error scanning directory for LCMT: {}", directory, e);
+            return false;
         }
     }
 

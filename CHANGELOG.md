@@ -1,5 +1,11 @@
 # Create: Lost Cities Subways Changelog
 
+## [1.1.2] - 2026-07-22
+
+### Fixed
+- Gated `lcmt_compat` built-in datapack registration behind multi-layer detection for Lost Cities Modern Tweaks (mod ID or file scanning in `mods/` and `datapacks/`), resolving chunk generation errors when LCMT is not installed.
+- Fixed stale config spec reference in `AutoloaderProfileManager`.
+
 ## [1.1.1] - 2026-06-25
 
 ### Changed

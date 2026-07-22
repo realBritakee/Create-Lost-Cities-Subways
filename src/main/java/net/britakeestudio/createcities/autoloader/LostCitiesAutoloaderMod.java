@@ -24,6 +24,9 @@ import net.minecraft.network.chat.Component;
 import net.minecraftforge.fml.ModList;
 import net.minecraftforge.event.AddPackFindersEvent;
 
+import net.minecraftforge.fml.loading.FMLPaths;
+import java.util.stream.Stream;
+
 import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
@@ -156,23 +159,66 @@ public class LostCitiesAutoloaderMod {
                 }
             }
 
-            // Optional LCMT Compat
-            Path resourcePath = ModList.get().getModFileById(MODID).getFile().findResource("resourcepacks", "lcmt_compat");
-            if (Files.exists(resourcePath)) {
-                Pack pack = Pack.readMetaAndCreate(
-                    "builtin/lcmt_compat",
-                    Component.literal("CreateCities LCMT Compatibility"),
-                    false, // isRequired = false, meaning it is an optional pack
-                    (name) -> new PathPackResources(name, true, resourcePath),
-                    PackType.SERVER_DATA,
-                    Pack.Position.TOP,
-                    PackSource.BUILT_IN
-                );
-                if (pack != null) {
-                    event.addRepositorySource((packConsumer) -> packConsumer.accept(pack));
-                    LOGGER.info("Lost Cities Autoloader: Registered CreateCities LCMT Compatibility built-in datapack");
+            // Optional LCMT Compat (Gated)
+            if (isLcmtPresent()) {
+                Path resourcePath = ModList.get().getModFileById(MODID).getFile().findResource("resourcepacks", "lcmt_compat");
+                if (Files.exists(resourcePath)) {
+                    Pack pack = Pack.readMetaAndCreate(
+                        "builtin/lcmt_compat",
+                        Component.literal("CreateCities LCMT Compatibility"),
+                        true, // isRequired = true when LCMT is present
+                        (name) -> new PathPackResources(name, true, resourcePath),
+                        PackType.SERVER_DATA,
+                        Pack.Position.TOP,
+                        PackSource.BUILT_IN
+                    );
+                    if (pack != null) {
+                        event.addRepositorySource((packConsumer) -> packConsumer.accept(pack));
+                        LOGGER.info("Lost Cities Autoloader: LCMT detected - registered LCMT compatibility datapack");
+                    }
                 }
+            } else {
+                LOGGER.info("Lost Cities Autoloader: LCMT not detected - skipping LCMT compatibility datapack");
             }
+        }
+    }
+
+    private boolean isLcmtPresent() {
+        if (ModList.get().isLoaded("lcmt") || ModList.get().isLoaded("lostcities_modern_tweaks")) {
+            LOGGER.debug("Found LCMT via ModList");
+            return true;
+        }
+
+        Path modsDir = FMLPaths.MODSDIR.get();
+        if (scanDirectoryForLcmt(modsDir)) {
+            LOGGER.debug("Found LCMT in mods directory: {}", modsDir);
+            return true;
+        }
+
+        Path globalDatapacks = FMLPaths.GAMEDIR.get().resolve("datapacks");
+        if (scanDirectoryForLcmt(globalDatapacks)) {
+            LOGGER.debug("Found LCMT in global datapacks directory: {}", globalDatapacks);
+            return true;
+        }
+
+        return false;
+    }
+
+    private boolean scanDirectoryForLcmt(Path directory) {
+        if (!Files.isDirectory(directory)) {
+            return false;
+        }
+        try (Stream<Path> entries = Files.list(directory)) {
+            return entries.anyMatch(path -> {
+                String name = path.getFileName().toString().toLowerCase();
+                return name.contains("lostcities-modern-tweaks")
+                    || name.contains("lost-cities-modern-tweaks")
+                    || name.contains("lostcitiesmoderntweaks")
+                    || (name.startsWith("lcmt") && (name.endsWith(".jar") || name.endsWith(".zip")));
+            });
+        } catch (IOException e) {
+            LOGGER.debug("Error scanning directory for LCMT: {}", directory, e);
+            return false;
         }
     }
 

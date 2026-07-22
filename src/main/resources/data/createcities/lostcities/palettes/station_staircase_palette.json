@@ -8,7 +8,7 @@
     },
     {
       "char": "~",
-      "block": "minecraft:air"
+      "block": "minecraft:structure_void"
     },
     {
       "char": "G",
@@ -40,7 +40,7 @@
     },
     {
       "char": " ",
-      "block": "minecraft:air"
+      "block": "minecraft:structure_void"
     },
     {
       "char": "a",

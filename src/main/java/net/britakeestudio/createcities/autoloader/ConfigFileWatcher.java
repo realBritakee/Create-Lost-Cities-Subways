@@ -1,17 +1,17 @@
 package net.britakeestudio.createcities.autoloader;
 
-import com.mojang.logging.LogUtils;
-import org.slf4j.Logger;
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
 
 import java.io.IOException;
 import java.nio.file.*;
 import java.util.concurrent.atomic.AtomicBoolean;
 
 /**
- * Watches the config directory for file changes to debug the .bak file creation issue
+ * Watches the config directory for file changes.
  */
 public class ConfigFileWatcher {
-    private static final Logger LOGGER = LogUtils.getLogger();
+    private static final Logger LOGGER = LogManager.getLogger();
     private static final AtomicBoolean watching = new AtomicBoolean(false);
     private static WatchService watchService;
     private static Thread watchThread;
@@ -27,9 +27,8 @@ public class ConfigFileWatcher {
 
                 LOGGER.info("=== Starting config file watcher on: {} ===", configDir.toAbsolutePath());
                 watchService = FileSystems.getDefault().newWatchService();
-                
-                // Register the config directory for all types of events
-                configDir.register(watchService, 
+
+                configDir.register(watchService,
                     StandardWatchEventKinds.ENTRY_CREATE,
                     StandardWatchEventKinds.ENTRY_DELETE,
                     StandardWatchEventKinds.ENTRY_MODIFY);
@@ -39,35 +38,26 @@ public class ConfigFileWatcher {
                     try {
                         while (!Thread.currentThread().isInterrupted()) {
                             WatchKey key = watchService.take();
-                            
+
                             for (WatchEvent<?> event : key.pollEvents()) {
                                 WatchEvent.Kind<?> kind = event.kind();
-                                
+
                                 if (kind == StandardWatchEventKinds.OVERFLOW) {
                                     continue;
                                 }
-                                
+
                                 @SuppressWarnings("unchecked")
                                 WatchEvent<Path> pathEvent = (WatchEvent<Path>) event;
                                 Path fileName = pathEvent.context();
-                                
-                                // Only log our config files
+
                                 if (fileName.toString().contains("create_cities_subways")) {
                                     LOGGER.info("*** CONFIG FILE EVENT: {} - {} ***", kind.name(), fileName);
                                     LOGGER.info("    Event count: {}", event.count());
                                     LOGGER.info("    Full path: {}", configDir.resolve(fileName));
                                     LOGGER.info("    Timestamp: {}", java.time.Instant.now());
-                                    LOGGER.info("    Thread: {}", Thread.currentThread().getName());
-                                    
-                                    // Print stack trace to see what's causing the file operation
-                                    LOGGER.info("    Stack trace:");
-                                    StackTraceElement[] stackTrace = Thread.currentThread().getStackTrace();
-                                    for (int i = 0; i < Math.min(15, stackTrace.length); i++) {
-                                        LOGGER.info("      [{}] {}", i, stackTrace[i]);
-                                    }
                                 }
                             }
-                            
+
                             boolean valid = key.reset();
                             if (!valid) {
                                 LOGGER.warn("Config watcher key became invalid");
@@ -83,11 +73,11 @@ public class ConfigFileWatcher {
                         LOGGER.info("Config file watcher thread ending");
                     }
                 }, "ConfigFileWatcher");
-                
+
                 watchThread.setDaemon(true);
                 watchThread.start();
                 LOGGER.info("Config file watcher started successfully");
-                
+
             } catch (IOException e) {
                 LOGGER.error("Failed to start config file watcher", e);
                 watching.set(false);

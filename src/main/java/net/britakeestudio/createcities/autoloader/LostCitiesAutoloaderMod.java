@@ -7,20 +7,10 @@ import net.minecraftforge.fml.config.ModConfig;
 import net.minecraftforge.fml.event.config.ModConfigEvent;
 import net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.minecraftforge.common.MinecraftForge;
-import net.minecraftforge.event.level.LevelEvent;
 import net.minecraftforge.event.server.ServerAboutToStartEvent;
 import net.minecraftforge.event.server.ServerStartingEvent;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 import net.minecraftforge.fml.ModLoadingContext;
-
-import net.minecraft.network.chat.Component;
-import net.minecraft.server.packs.PackType;
-import net.minecraft.server.packs.metadata.pack.PackMetadataSection;
-import net.minecraft.server.packs.repository.Pack;
-import net.minecraft.server.packs.repository.PackSource;
-import net.minecraftforge.resource.PathPackResources;
-import net.minecraftforge.fml.ModList;
-import net.minecraftforge.event.AddPackFindersEvent;
 
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
@@ -47,8 +37,6 @@ public class LostCitiesAutoloaderMod {
         MinecraftForge.EVENT_BUS.register(this);
 
         ModLoadingContext.get().registerConfig(ModConfig.Type.COMMON, AutoloaderConfigSimple.SPEC);
-
-        modEventBus.addListener(this::onAddPackFinders);
 
         LOGGER.info("Lost Cities Autoloader: Mod initialization complete");
     }
@@ -120,55 +108,6 @@ public class LostCitiesAutoloaderMod {
         }
     }
 
-    /**
-     * Register built-in datapacks.
-     *
-     * In Forge 43.x (1.19.2), RepositorySource is a BiConsumer:
-     *   (Consumer<Pack> packConsumer, Pack.PackConstructor packConstructor) -> { ... }
-     *
-     * Pack is created via:
-     *   packConstructor.create(String id, Component displayName, boolean required,
-     *       Supplier<PackResources> factory, PackMetadataSection metadata,
-     *       Pack.Position position, PackSource source, boolean hidden)
-     *
-     * PathPackResources in 1.19.2 takes (String fileName, Path path).
-     * The fileName is just for display/logging - use the jar filename + path.
-     *
-     * PackMetadataSection must be read from the pack's pack.mcmeta file via
-     * PathPackResources#getMetadataSection(PackMetadataSection.SERIALIZER).
-     */
-    public void onAddPackFinders(AddPackFindersEvent event) {
-        if (event.getPackType() == PackType.SERVER_DATA) {
-            // Core Overrides (required)
-            Path corePath = ModList.get().getModFileById(MODID).getFile().findResource("resourcepacks", "subways_core");
-            if (Files.exists(corePath)) {
-                try {
-                    var packResources = new PathPackResources(
-                            ModList.get().getModFileById(MODID).getFile().getFileName() + ":resourcepacks/subways_core",
-                            corePath);
-                    var metadata = packResources.getMetadataSection(PackMetadataSection.SERIALIZER);
-                    if (metadata != null) {
-                        event.addRepositorySource((packConsumer, packConstructor) ->
-                                packConsumer.accept(packConstructor.create(
-                                        "builtin/subways_core",
-                                        Component.nullToEmpty("CreateCities Subways Core Overrides"),
-                                        true,
-                                        () -> packResources,
-                                        metadata,
-                                        Pack.Position.TOP,
-                                        PackSource.BUILT_IN,
-                                        false)));
-                        LOGGER.info("Lost Cities Autoloader: Registered subways_core built-in datapack");
-                    } else {
-                        LOGGER.error("Lost Cities Autoloader: subways_core pack.mcmeta not found or invalid");
-                    }
-                } catch (Exception e) {
-                    LOGGER.error("Lost Cities Autoloader: Failed to register subways_core datapack", e);
-                }
-            }
-        }
-    }
-
     @SubscribeEvent
     public void onServerAboutToStart(ServerAboutToStartEvent event) {
         LOGGER.info("Lost Cities Autoloader - Server About To Start (applying configuration early)");
@@ -178,15 +117,6 @@ public class LostCitiesAutoloaderMod {
     @SubscribeEvent
     public void onServerStarting(ServerStartingEvent event) {
         LOGGER.info("Lost Cities Autoloader - Server Starting");
-        AutoloaderProfileManager.loadAndApplyConfiguration();
-    }
-
-    @SubscribeEvent
-    public void onLevelLoad(LevelEvent.Load event) {
-        if (event.getLevel().isClientSide()) {
-            return;
-        }
-        LOGGER.debug("Level loaded: {}", event.getLevel());
         AutoloaderProfileManager.loadAndApplyConfiguration();
     }
 

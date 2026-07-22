@@ -166,34 +166,6 @@ public class LostCitiesAutoloaderMod {
                     LOGGER.error("Lost Cities Autoloader: Failed to register subways_core datapack", e);
                 }
             }
-
-            // Optional LCMT Compat
-            Path lcmtPath = ModList.get().getModFileById(MODID).getFile().findResource("resourcepacks", "lcmt_compat");
-            if (Files.exists(lcmtPath)) {
-                try {
-                    var packResources = new PathPackResources(
-                            ModList.get().getModFileById(MODID).getFile().getFileName() + ":resourcepacks/lcmt_compat",
-                            lcmtPath);
-                    var metadata = packResources.getMetadataSection(PackMetadataSection.SERIALIZER);
-                    if (metadata != null) {
-                        event.addRepositorySource((packConsumer, packConstructor) ->
-                                packConsumer.accept(packConstructor.create(
-                                        "builtin/lcmt_compat",
-                                        Component.literal("CreateCities LCMT Compatibility"),
-                                        false,
-                                        () -> packResources,
-                                        metadata,
-                                        Pack.Position.TOP,
-                                        PackSource.BUILT_IN,
-                                        false)));
-                        LOGGER.info("Lost Cities Autoloader: Registered CreateCities LCMT Compatibility built-in datapack");
-                    } else {
-                        LOGGER.error("Lost Cities Autoloader: lcmt_compat pack.mcmeta not found or invalid");
-                    }
-                } catch (Exception e) {
-                    LOGGER.error("Lost Cities Autoloader: Failed to register lcmt_compat datapack", e);
-                }
-            }
         }
     }
 

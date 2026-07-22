@@ -1,5 +1,11 @@
 # Create: Lost Cities Subways Changelog
 
+## [1.1.2] - 2026-07-22
+
+### Changed
+- Synced core subway autoloader logic with main version.
+- Removed unused/unsupported LCMT datapack resources for 1.19.2.
+
 ## [1.1.1] - 2026-06-25
 
 ### Changed

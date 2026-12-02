@@ -9,7 +9,9 @@ Updated: 2026-12-02
 - [x] Check railmain: in Lost Cities 7.5.9 `common.json` the char `" "` is `minecraft:air` (upstream default for railmain is `"y"`). Scan of both 1.20.1 test worlds (8416 chunks, 520 with ramp track): 0 chunks contain `minecraft:structure_void`. So railmain causes no void blocks; no change needed (UNVERIFIED on 1.21.1; same data).
 - [x] Check dead code: `AutoloaderConfig`, `AutoloaderConfigNew`, `ConfigFileWatcher` are referenced nowhere. `DimensionManager` IS used by `AutoloaderProfileManager` (lines 156, 376): the PLAN entry was wrong, keep it.
 - [x] Deleted the 3 unused classes (`git rm`, staged, not committed; Chris OK 2026-12-02). Proof: `gradlew test build` green on 1.20.1: 57 tests, 0 failures, 0 errors; jar `create-lost-cities-subways-1.20.1-1.1.3.jar` has no test classes and none of the removed classes.
-- [ ] Not done: same deletion on `mc_1211` (1.21.1), commit, push, then release prep (PLAN.md "Release").
+- [x] Same deletion on `mc_1211` (commit `16e6a784`); both branches are pushed (checked 2026-12-02: `origin/mc_1201` = `79c9e44d`, `origin/mc_1211` = `16e6a784`). Ramp parts, palettes, `TrackShapeFix` and tests are identical on both branches; only the loader API differs in `TrackMirrorListener`.
+- [x] 1.1.3 CHANGELOG entry and README known-limitation note added on `mc_1201` (matches `mc_1211`, plus a "Removed" line).
+- [ ] Next: release prep (PLAN.md "Release"): `release.yml` with `mc-publish`, README version table, then Chris checks both sites and says OK before any tag. Nothing is published before that OK.
 
 ## Done: Step 5a: Port to 1.20.1 (branch `ramp-port-1.20.1`, based on `origin/mc_1201`)
 Done when: the same ramps, `TrackMirrorListener`/`TrackShapeFix` (Forge event names!), tests and version 1.1.3 work on 1.20.1; in-game check in `Create Cities 1.20.1` (new world, both ramp directions, water sealing).

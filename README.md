@@ -37,6 +37,8 @@ Secondly, it serves as a robust background utility: it includes an Autoloader to
 - **Custom Spawn Director** - Allows modpack makers to explicitly define the exact dimension, coordinates, and facing direction where players will spawn upon world creation.
 - **Ghost Block Cleanup** - Includes a background `ChunkCleanupListener` that actively hunts down and removes ghost block entities caused by Lost Cities' `structure_void` carving, significantly reducing log spam and lag.
 
+> **Known limitation:** Create trains cannot ride down the ramps between the surface and the tunnels yet. The ramps are walkable and look complete; making them train-ready is planned.
+
 ---
 
 ![Features](https://raw.githubusercontent.com/realBritakee/mc-publish/main/images/Features.png)

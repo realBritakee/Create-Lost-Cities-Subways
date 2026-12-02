@@ -1,5 +1,24 @@
 # Create: Lost Cities Subways Changelog
 
+## [Unreleased] - 2026-12-02 - ramp hotfix 1.1.3 (Forge 1.20.1)
+
+### Fixed
+- Both ramp parts (`rails_down1`, 6 blocks, and `rails_down2`, 12 blocks) are rebuilt: closed tunnel with floor, walls, roof and lights, and a continuous Create slope track (`shape=ae`), no more missing blocks or sand walls where the ramps meet.
+- Tunnel interior is carved with `cave_air`. Lost Cities skips plain air in parts, so the old ramps stayed full of terrain.
+- Ramps that Lost Cities places mirrored (rising west) had slope track pointing the wrong way. `TrackMirrorListener` turns `ae` to `aw` shortly after the chunk loads.
+- Tunnel cells at a chunk edge that touch water in the neighbouring chunk are closed with quartz, so a flooded neighbour cannot pour into a ramp.
+- A launcher-disabled `lostcities-modern-tweaks-*.jar.disabled` no longer counts as "LCMT installed" (it made every chunk fail).
+
+### Added
+- Automatic check of all railway parts and palettes (`gradlew test`, 57 tests, not part of the jar).
+
+### Removed
+- Unused classes `AutoloaderConfig`, `AutoloaderConfigNew` and `ConfigFileWatcher`.
+
+### Known limitations
+- Create trains cannot ride down the ramps yet: the 1:1 slope is too steep for them and the flat and slope track are probably not connected. The ramps are walkable and look complete. Train-ready ramps need a different way to place the track without breaking the tunnels again.
+- Not yet tested on 1.20.1: the slope seen from the side, and the LCMT compatibility pack in game.
+
 ## [1.1.2] - 2026-07-22
 
 ### Fixed

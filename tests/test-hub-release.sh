@@ -71,6 +71,19 @@ EOF
 run "unreleased section"     0 "### Added - Next thing." changelog 1.2.0
 run "version section"        0 "### Fixed - Old fix." changelog 1.1.0
 run "version section, minecraft suffix ignored" 0 "### Fixed - Old fix." changelog 1.1.0+1.20.1
+run "test version shows the real notes" 0 "### Fixed - Old fix." changelog 1.1.0-test.1
+run "test version with minecraft suffix" 0 "### Fixed - Old fix." changelog 1.1.0-test.2+1.21.1
+run "beta version with minecraft suffix" 0 "### Fixed - Old fix." changelog 1.1.0-beta.1+1.20.1
+run "exact: section found"   0 "### Fixed - Old fix." changelog --exact 1.1.0-test.1+1.21.1
+run "exact: no Unreleased fallback" 1 "" changelog --exact 1.2.0
+check() { bash "$scripts/check-changelog.sh" "$@"; }
+run "check: release with section" 0 "CHANGELOG has a section for 1.1.0." check 1.1.0+1.21.1 release
+run "check: release without section stops" 1 "" check 1.2.0+1.21.1 release
+run "check: test without section only warns" 0 "::warning::CHANGELOG.md has no text under \"## [1.2.0]\". Raise the heading together with mod_version in gradle.properties." check 1.2.0-test.1+1.21.1 none
+run "check: beta without section only warns" 0 "::warning::CHANGELOG.md has no text under \"## [1.2.0]\". Raise the heading together with mod_version in gradle.properties." check 1.2.0-beta.1+1.21.1 beta
+run "check: missing argument" 1 "" check 1.2.0
+printf '# Changelog\n\n## [Unreleased]\n\n## [1.1.0] - 2026-01-01\n\n## [1.0.0]\n- Older.\n' > CHANGELOG.md
+run "check: empty section counts as missing" 1 "" check 1.1.0 release
 printf '# Changelog\n\n## [Unreleased]\n\n## [1.1.0] - 2026-01-01\n- Old fix.\n' > CHANGELOG.md
 echo x > file.txt; git add file.txt && git commit -q -m "second change"
 run "empty unreleased falls back to commits since the last tag" 0 "- second change" changelog 1.2.0

@@ -29,7 +29,7 @@ found=0
 for jar in "$libs"/*.jar; do
   [ -e "$jar" ] || continue
   case "$jar" in *-sources.jar|*-javadoc.jar|*-dev.jar) continue ;; esac
-  cp "$jar" "$dist/"
+  [ "$(cd "$libs" && pwd)" = "$(cd "$dist" && pwd)" ] || cp "$jar" "$dist/"
   found=$((found + 1))
 done
 [ "$found" -gt 0 ] || fail "No jar found in $libs."

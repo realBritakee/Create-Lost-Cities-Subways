@@ -2,17 +2,22 @@
 
 Status: IN PROGRESS
 Task: Hotfix 1.1.3
-Plan step: Step 2 done, Step 3 next (PLAN.md)
+Plan step: Steps 1-3 done (working version on branch `ramp-rebuild-1.1.3`), Step 5 (1.20.1 port) next, Step 4 (railmain fix, cleanup) before the release (PLAN.md)
 Updated: 2026-12-02
 
-## Current step: Step 3: Rebuild the 12-block ramp (rails_down2)
+## Current step: Step 5: Port to 1.20.1 (branch `mc_1201`)
+Done when: the same ramps, `TrackMirrorListener`/`TrackShapeFix` (Forge event names!), tests and version 1.1.3 work on 1.20.1; in-game check in `Create Cities 1.20.1` (new world, both ramp directions, water sealing).
+Open before starting: read `mc_1201` and its Forge API (ChunkEvent.Load, TickEvent.ServerTickEvent, Create 1.20.1 track block id/`shape` property); `Lost Cities` 1.20.1 may differ (rarecity profile report is still UNVERIFIED).
+Order after it: Step 4 (railmain fix, dead code), release like `fallout-gunpack` (PLAN.md "Release"), then the "train-ready ramps" version (PLAN.md).
+
+## Done: Step 3: Rebuild the 12-block ramp (rails_down2)
 Done when: the check passes for all parts, and in-game the full descent surface -> tunnel looks complete in both directions.
 
 - [x] Build: new `rails_down2` (core + LCMT pack): drop 12, slope x=2..13 (`shape=ae`), flat x=0..1 at y=1 and x=14..15 at y=13; 22 slices. Generated with scratchpad `genramp.js 12 2 ...`; the same generator with `6 4` reproduces `rails_down1` byte for byte.
 - [x] Build: `rails_down2_palette.json` = same blocks as `rails_down1_palette.json` (real ids only).
 - [x] Test (automatic): `gradlew test` fully green. Proof: 48 tests, 0 failures, 0 errors (4 ramp checks incl. both `rails_down2` files).
-- [ ] Test (in game): new 1.21.1 world, check the 12-block ramp, and the join with `rails_down1` (the sand wall and the 1-wide slot seen at the old `rails_down2` must be gone).
-- [ ] Handoff check.
+- [x] Test (in game): new 1.21.1 world, both ramps, both directions, checked by Chris; mirrored track and water sealing confirmed (see notes below).
+- [x] Handoff check: branch `ramp-rebuild-1.1.3`, commits up to `e3864685`, README/CHANGELOG note the train limitation.
 
 Notes:
 - Run Gradle with `-Dorg.gradle.java.home="C:/Program Files/Java/jdk-21.0.12.1"` until Step 4.

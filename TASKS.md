@@ -5,6 +5,12 @@ Task: Hotfix 1.1.3
 Plan step: Steps 1-3 done (working version on branch `ramp-rebuild-1.1.3`), Step 5 (1.20.1 port) next, Step 4 (railmain fix, cleanup) before the release (PLAN.md)
 Updated: 2026-12-02
 
+## Current: Step 4: railmain and dead code (2026-12-02, branch `mc_1201`; 1.20.1 port is committed as `a33bf84c`, not pushed)
+- [x] Check railmain: in Lost Cities 7.5.9 `common.json` the char `" "` is `minecraft:air` (upstream default for railmain is `"y"`). Scan of both 1.20.1 test worlds (8416 chunks, 520 with ramp track): 0 chunks contain `minecraft:structure_void`. So railmain causes no void blocks; no change needed (UNVERIFIED on 1.21.1; same data).
+- [x] Check dead code: `AutoloaderConfig`, `AutoloaderConfigNew`, `ConfigFileWatcher` are referenced nowhere. `DimensionManager` IS used by `AutoloaderProfileManager` (lines 156, 376): the PLAN entry was wrong, keep it.
+- [x] Deleted the 3 unused classes (`git rm`, staged, not committed; Chris OK 2026-12-02). Proof: `gradlew test build` green on 1.20.1: 57 tests, 0 failures, 0 errors; jar `create-lost-cities-subways-1.20.1-1.1.3.jar` has no test classes and none of the removed classes.
+- [ ] Not done: same deletion on `mc_1211` (1.21.1), commit, push, then release prep (PLAN.md "Release").
+
 ## Done: Step 5a: Port to 1.20.1 (branch `ramp-port-1.20.1`, based on `origin/mc_1201`)
 Done when: the same ramps, `TrackMirrorListener`/`TrackShapeFix` (Forge event names!), tests and version 1.1.3 work on 1.20.1; in-game check in `Create Cities 1.20.1` (new world, both ramp directions, water sealing).
 

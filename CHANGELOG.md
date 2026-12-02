@@ -1,6 +1,6 @@
 # Create: Lost Cities Subways Changelog
 
-## [Unreleased] - 2026-12-02 - ramp hotfix 1.1.3 (NeoForge 1.21.1 done, Forge 1.20.1 not yet)
+## [1.1.3] - 2026-12-02 - ramp hotfix (NeoForge 1.21.1)
 
 ### Fixed
 - Both ramp parts (`rails_down1`, 6 blocks, and `rails_down2`, 12 blocks) are rebuilt: closed tunnel with floor, walls, roof and lights, and a continuous Create slope track (`shape=ae`), no more missing blocks or sand walls where the ramps meet.

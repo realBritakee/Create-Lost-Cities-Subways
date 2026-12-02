@@ -1,6 +1,6 @@
 modLoader="lowcodefml"
 loaderVersion="[47,)"
-license="MIT"
+license="All Rights Reserved"
 [[mods]]
 modId="create_cities_subways"
 version="1.0.0"

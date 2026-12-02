@@ -33,6 +33,10 @@ Notes:
 - [x] Test pre-releases and tags deleted. Hub `publish` job failed at Modrinth (empty `modrinth_id` is not skipped, `400 invalid_input`); CurseForge was already done.
 - Open: Chris sets the CurseForge Relations tab by hand (Create, The Lost Cities); Chris creates the Modrinth project, then `modrinth_id` goes into the hub's `mods/createcities.yml`.
 
+## Later (Chris, 2026-12-02)
+- A Create: Lost Cities Subways version for each Lost Cities version and each loader (today only NeoForge 1.21.1 and Forge 1.20.1; `mc_1182` and `mc_1192` branches exist).
+- Train-ready ramps (PLAN.md), slope seen from the side, LCMT compatibility pack and 1.20.1 in-game checks.
+
 ## Decisions
 - If a train cannot drive the ramp, release anyway; train-ready ramps go to the new mod (Chris, 2026-12-02).
 - Step 2 ticked without a train test (Chris, 2026-12-02); train test moves to Step 3/5.

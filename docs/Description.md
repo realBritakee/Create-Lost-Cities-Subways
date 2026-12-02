@@ -14,7 +14,7 @@ Differences to Description-Modrinth.md: the Almanac and dependency links.
 <a href="https://github.com/realBritakee/Create-Lost-Cities-Subways"><img src="https://img.shields.io/badge/Source-GitHub-2d2d2d?style=for-the-badge&logo=github&logoColor=181717&labelColor=dddddd" alt="Source"></a>
 <a href="https://github.com/realBritakee/Create-Lost-Cities-Subways/issues"><img src="https://img.shields.io/badge/Report-Bugs-2d2d2d?style=for-the-badge&logo=github&logoColor=181717&labelColor=dddddd" alt="Report bugs"></a>
 <a href="https://www.curseforge.com/minecraft/mc-mods/create-lost-cities-subways"><img src="https://img.shields.io/curseforge/dt/1585303?label=&color=2d2d2d&labelColor=dddddd&style=for-the-badge&logo=curseforge&logoColor=f16436" alt="CurseForge downloads"></a>
-<a href="https://modrinth.com/mod/create-lost-cities-subways"><img src="https://img.shields.io/modrinth/dt/create-lost-cities-subways?label=&color=2d2d2d&labelColor=dddddd&style=for-the-badge&logo=modrinth&logoColor=1bd96a" alt="Modrinth downloads"></a>
+<a href="https://modrinth.com/mod/create-lost-cities-subways"><img src="https://img.shields.io/modrinth/dt/WxbltRme?label=&color=2d2d2d&labelColor=dddddd&style=for-the-badge&logo=modrinth&logoColor=1bd96a" alt="Modrinth downloads"></a>
 </p>
 
 <p style="text-align:center" align="center">
@@ -27,12 +27,10 @@ Differences to Description-Modrinth.md: the Almanac and dependency links.
 <p><b>Please report bugs with this project to Britakee.</b> Use the Report Bugs button above.</p>
 
 <h3>Gallery</h3>
-<table align="center">
-<tr>
-<td align="center" valign="bottom"><img src="https://raw.githubusercontent.com/realBritakee/Create-Lost-Cities-Subways/mc_1211/docs/items/top-view.png" alt="Top view" height="150"><br><b>Top view</b></td>
-<td align="center" valign="bottom"><img src="https://raw.githubusercontent.com/realBritakee/Create-Lost-Cities-Subways/mc_1211/docs/items/underground-subway.png" alt="Underground subway" height="150"><br><b>Underground subway</b></td>
-</tr>
-</table>
+<div class="spoiler">
+<p style="text-align:center" align="center"><img src="https://raw.githubusercontent.com/realBritakee/Create-Lost-Cities-Subways/mc_1211/docs/items/top-view.png" alt="Top view" width="100%"></p>
+<p style="text-align:center" align="center"><img src="https://raw.githubusercontent.com/realBritakee/Create-Lost-Cities-Subways/mc_1211/docs/items/underground-subway.png" alt="Underground subway" width="100%"></p>
+</div>
 
 <h3>Features</h3>
 <ul>
@@ -56,4 +54,4 @@ Differences to Description-Modrinth.md: the Almanac and dependency links.
 <p>Neither mod is required. <a href="https://www.curseforge.com/minecraft/mc-mods/dungeonconfig">Dungeon Config</a> or <a href="https://www.curseforge.com/minecraft/mc-mods/almanac-lib">Almanac</a> adds a settings menu for Create: Lost Cities Subways (Dungeon Configs, under "Create: Lost Cities Subways"). Without them, edit <code>config/create_cities_subways-common.toml</code>.</p>
 
 <h3>License</h3>
-<p>All rights reserved. You may use the mod for free, also in modpacks, with credit to Britakee Studios. Do not modify it, re-upload it or redistribute it under another name without written permission.</p>
+<p>All rights reserved. You may use the mod for free, for personal use and in modpacks, and no credit is needed. Ask Britakee Studios for written permission before you modify it or publish it on its own as a new project.</p>

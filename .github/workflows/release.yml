@@ -1,0 +1,141 @@
+# Builds the mod and hands the jars to the Britakee release hub (realBritakee/mc-publish),
+# which uploads them to CurseForge and Modrinth. Use this instead of release-curseforge-modrinth.yml
+# and release-github-only.yml; the platform tokens then live only in the hub.
+#
+# Three ways to start it, all do the same:
+#   1. Actions tab, "Run workflow", pick release, beta, alpha or test. The tag is built from
+#      mod_version in gradle.properties; beta/alpha/test numbers count up by themselves.
+#   2. Push a tag: vX.Y.Z+MC, vX.Y.Z-beta.N+MC, vX.Y.Z-alpha.N+MC or vX.Y.Z-test.N+MC (MC = minecraft_version).
+#   3. Publish a GitHub release with such a tag.
+# Every tag ends with +<minecraft_version> (like v1.2.0+1.21.1), so each Minecraft-version branch has its own
+# releases. The tag must match mod_version and minecraft_version in gradle.properties. A -test.N release is built and
+# checked by the hub but uploaded nowhere.
+#
+# Release notes: the CHANGELOG.md section for the version, else its "Unreleased" section, else the commits
+# since the last tag.
+# The build must leave dist/*.jar and dist/targets.json (see .github/scripts/make-dist.sh: a one-jar
+# Gradle mod gets targets.json from gradle.properties).
+# Needs the repository secret HUB_TOKEN (fine-grained token, write access to the hub's contents only).
+# If anything fails nothing is released. A pushed tag is removed again so the push can be repeated.
+name: Release via hub
+
+on:
+  workflow_dispatch:
+    inputs:
+      kind:
+        description: What to release
+        type: choice
+        options: [release, beta, alpha, test]
+        default: test
+  push:
+    tags: ["v*"]
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-${{ github.event.release.tag_name || github.ref_name }}
+  cancel-in-progress: false
+
+env:
+  JAVA_VERSION: "21"
+  HUB_REPO: realBritakee/mc-publish
+  HUB_SLUG: "createcities"
+  PROJECT_NAME: "Create: Lost Cities Subways"
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - name: Check the hub token
+        env:
+          HUB_TOKEN: ${{ secrets.HUB_TOKEN }}
+        run: |
+          if [ -z "$HUB_TOKEN" ]; then
+            echo "The repository secret HUB_TOKEN is missing (see README.md, first release)." >&2
+            exit 1
+          fi
+      - name: Work out the tag and version
+        id: info
+        env:
+          EVENT_TAG: ${{ github.event.release.tag_name }}
+          INPUT_KIND: ${{ inputs.kind }}
+        run: |
+          tag=""
+          case "$GITHUB_EVENT_NAME" in
+            release) tag="$EVENT_TAG" ;;
+            push) tag="$GITHUB_REF_NAME" ;;
+          esac
+          bash .github/scripts/hub-release-info.sh "$HUB_SLUG" "$tag" "$INPUT_KIND" | tee -a "$GITHUB_OUTPUT"
+      - name: Skip a release the hub already has
+        id: hub
+        env:
+          GH_TOKEN: ${{ secrets.HUB_TOKEN }}
+          HUB_TAG: ${{ steps.info.outputs.hub_tag }}
+          TAG_EXISTS: ${{ steps.info.outputs.tag_exists }}
+        run: |
+          if gh release view "$HUB_TAG" --repo "$HUB_REPO" >/dev/null 2>&1; then
+            if [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ]; then
+              echo "The hub already has $HUB_TAG. Raise mod_version or pick another kind." >&2
+              exit 1
+            fi
+            echo "::notice::The hub already has $HUB_TAG (another trigger of this release finished first). Nothing to do."
+            echo "exists=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          if [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ] && [ "$TAG_EXISTS" = "true" ]; then
+            echo "The tag ${{ steps.info.outputs.tag }} already exists in this repository. Raise mod_version or pick another kind." >&2
+            exit 1
+          fi
+          echo "exists=false" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-java@v5
+        if: steps.hub.outputs.exists != 'true'
+        with:
+          distribution: temurin
+          java-version: ${{ env.JAVA_VERSION }}
+      - uses: gradle/actions/wrapper-validation@v4
+        if: steps.hub.outputs.exists != 'true'
+      - uses: gradle/actions/setup-gradle@v4
+        if: steps.hub.outputs.exists != 'true'
+      - name: Build and test
+        if: steps.hub.outputs.exists != 'true'
+        run: |
+          chmod +x ./gradlew
+          ./gradlew build -Dorg.gradle.java.home="$JAVA_HOME"
+      - name: Collect the jars and targets.json
+        if: steps.hub.outputs.exists != 'true'
+        run: bash .github/scripts/make-dist.sh
+      - name: Write the release notes
+        if: steps.hub.outputs.exists != 'true'
+        env:
+          VERSION: ${{ steps.info.outputs.version }}
+        run: bash .github/scripts/read-changelog.sh "$VERSION" | tee changelog.md
+      - name: Create the hub release
+        if: steps.hub.outputs.exists != 'true'
+        env:
+          GH_TOKEN: ${{ secrets.HUB_TOKEN }}
+          HUB_TAG: ${{ steps.info.outputs.hub_tag }}
+          VERSION: ${{ steps.info.outputs.version }}
+          VERSION_TYPE: ${{ steps.info.outputs.version_type }}
+        run: |
+          flags=()
+          if [ "$VERSION_TYPE" != "release" ]; then flags+=(--prerelease); fi
+          gh release create "$HUB_TAG" dist/* --repo "$HUB_REPO" \
+            --title "$PROJECT_NAME $VERSION" --notes-file changelog.md "${flags[@]}"
+      - name: Tag this repository
+        if: steps.hub.outputs.exists != 'true' && github.event_name == 'workflow_dispatch'
+        env:
+          TAG: ${{ steps.info.outputs.tag }}
+        run: |
+          git tag "$TAG"
+          git push origin "refs/tags/$TAG"
+      - name: Remove the pushed tag after a failure
+        if: failure() && github.event_name == 'push'
+        env:
+          TAG: ${{ github.ref_name }}
+        run: git push origin ":refs/tags/$TAG"

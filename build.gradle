@@ -116,5 +116,6 @@ tasks.register('copyToUnifiedMods', Copy) {
     into file("${project.projectDir}/../../Mods/${mcVersion}")
     include "*.jar"
     exclude "*-dev.jar", "*-sources.jar", "*-javadoc.jar"
+    onlyIf { System.getenv('CI') == null } // local convenience only, GitHub sets CI=true
 }
 tasks.build.finalizedBy('copyToUnifiedMods')

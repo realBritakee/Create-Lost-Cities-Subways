@@ -34,6 +34,9 @@ Notes:
 
 - In-game result (Chris, 2026-12-02, new world): mirrored ramp now has `shape=aw` (seen at 182,71,-168), log shows the "turned ... mirrored slope track" line twice; two quartz corner blocks per ramp end seen on both orientations (e.g. 127,79,-164/-172 and 176,79,-164/-172). Full quartz row at x=0 was dropped (hung under the roof in joined tunnels). Open: train test, `rails_down1` slope from the side, 1.20.1 port of the listener.
 
+- Train test (Chris, 2026-12-02): trains do not pass the ramp (too steep, track probably not connected). Not fixed in 1.1.3; documented as a known limitation in README and CHANGELOG. Train-ready ramps = later work (new mod or a new track approach).
+- Step 3 closed by Chris: "this is a working version". Next: 1.20.1 port, then release prep like `fallout-gunpack` (release.yml with `mc-publish`, tag decides release type, CHANGELOG, README version table, Chris checks both sites and gives the OK before the tag).
+
 ## Ruled out (with why)
 - `minecraft:smooth_stone_stairs` (does not exist; chunk generation failed) -> `polished_andesite_stairs`.
 

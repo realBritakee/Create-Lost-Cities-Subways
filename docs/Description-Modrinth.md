@@ -1,0 +1,59 @@
+<!--
+Project page text for Modrinth (HTML). CurseForge uses Description.md.
+Modrinth: paste this file into the description field.
+Differences to Description-Modrinth.md: the Almanac and dependency links.
+-->
+<p style="text-align:center" align="center">
+<img src="https://img.shields.io/badge/Forge-1.20.1-df8c4a?style=for-the-badge&labelColor=1e2a3a" alt="Forge">
+<img src="https://img.shields.io/badge/NeoForge-1.21.1-d7742f?style=for-the-badge&labelColor=3a2418" alt="NeoForge">
+</p>
+
+<p style="text-align:center" align="center">
+<a href="https://modrinth.com/mod/create"><img src="https://img.shields.io/badge/Requires-Create-2d2d2d?style=for-the-badge&labelColor=dddddd" alt="Requires Create"></a>
+<a href="https://modrinth.com/mod/the-lost-cities"><img src="https://img.shields.io/badge/Requires-The_Lost_Cities-2d2d2d?style=for-the-badge&labelColor=dddddd" alt="Requires The Lost Cities"></a>
+<a href="https://github.com/realBritakee/Create-Lost-Cities-Subways"><img src="https://img.shields.io/badge/Source-GitHub-2d2d2d?style=for-the-badge&logo=github&logoColor=181717&labelColor=dddddd" alt="Source"></a>
+<a href="https://github.com/realBritakee/Create-Lost-Cities-Subways/issues"><img src="https://img.shields.io/badge/Report-Bugs-2d2d2d?style=for-the-badge&logo=github&logoColor=181717&labelColor=dddddd" alt="Report bugs"></a>
+<a href="https://www.curseforge.com/minecraft/mc-mods/create-lost-cities-subways"><img src="https://img.shields.io/curseforge/dt/1585303?label=&color=2d2d2d&labelColor=dddddd&style=for-the-badge&logo=curseforge&logoColor=f16436" alt="CurseForge downloads"></a>
+<a href="https://modrinth.com/mod/create-lost-cities-subways"><img src="https://img.shields.io/modrinth/dt/create-lost-cities-subways?label=&color=2d2d2d&labelColor=dddddd&style=for-the-badge&logo=modrinth&logoColor=1bd96a" alt="Modrinth downloads"></a>
+</p>
+
+<p style="text-align:center" align="center">
+<a href="https://www.curseforge.com/minecraft/mc-mods/dungeonconfig"><img src="https://img.shields.io/badge/Optional-Dungeon_Config-2d2d2d?style=for-the-badge&labelColor=dddddd" alt="Optional: Dungeon Config"></a>
+<a href="https://modrinth.com/mod/almanac"><img src="https://img.shields.io/badge/Optional-Almanac-2d2d2d?style=for-the-badge&labelColor=dddddd" alt="Optional: Almanac"></a>
+</p>
+
+<h3>About</h3>
+<p>Adds Create subway tunnels to The Lost Cities. The small vanilla minecart railways under the city are replaced by wide 16x16 tunnels with Create tracks, and ramps lead down from the surface. It also gives modpack makers a profile autoloader, a custom spawn point and a ghost block cleanup for Lost Cities worlds.</p>
+<p><b>Please report bugs with this project to Britakee.</b> Use the Report Bugs button above.</p>
+
+<h3>Gallery</h3>
+<table align="center">
+<tr>
+<td align="center" valign="bottom"><img src="https://raw.githubusercontent.com/realBritakee/Create-Lost-Cities-Subways/mc_1211/docs/items/top-view.png" alt="Top view" height="150"><br><b>Top view</b></td>
+<td align="center" valign="bottom"><img src="https://raw.githubusercontent.com/realBritakee/Create-Lost-Cities-Subways/mc_1211/docs/items/underground-subway.png" alt="Underground subway" height="150"><br><b>Underground subway</b></td>
+</tr>
+</table>
+
+<h3>Features</h3>
+<ul>
+<li><b>Create subway tunnels:</b> 16x16 tunnels with walls, floor, roof, lights and <code>create:track</code> rails replace the vanilla railways.</li>
+<li><b>Ramps:</b> two ramp parts (6 and 12 blocks deep) connect the surface with the tunnels, also when Lost Cities mirrors them. Create trains cannot ride the ramps yet; they are walkable. Train-ready ramps are planned.</li>
+<li><b>Profile autoloader:</b> new worlds load a chosen Lost Cities profile by themselves, so players do not pick it in the world creation menu.</li>
+<li><b>Custom spawn:</b> set the dimension, coordinates and facing direction where players spawn in a new world.</li>
+<li><b>Ghost block cleanup:</b> removes ghost block entities left by Lost Cities carving, which reduces log spam and lag.</li>
+<li><b>Lost Cities Modern Tweaks:</b> a built-in compatibility pack is used when that mod is installed.</li>
+<li><b>Settings:</b> switch the autoloader and the custom spawn on or off and change their values. With Dungeon Config or Almanac they show in the Dungeon Configs menu; otherwise edit <code>config/create_cities_subways-common.toml</code>.</li>
+</ul>
+
+<h3>Supported versions</h3>
+<table>
+<tr><th>Minecraft</th><th>Loader</th><th>Needs</th></tr>
+<tr><td>1.21.1</td><td>NeoForge</td><td>Create, The Lost Cities</td></tr>
+<tr><td>1.20.1</td><td>Forge</td><td>Create, The Lost Cities</td></tr>
+</table>
+
+<h3>Optional compatibility</h3>
+<p>Neither mod is required. <a href="https://www.curseforge.com/minecraft/mc-mods/dungeonconfig">Dungeon Config</a> or <a href="https://modrinth.com/mod/almanac">Almanac</a> adds a settings menu for Create: Lost Cities Subways (Dungeon Configs, under "Create: Lost Cities Subways"). Without them, edit <code>config/create_cities_subways-common.toml</code>.</p>
+
+<h3>License</h3>
+<p>All rights reserved. You may use the mod for free, also in modpacks, with credit to Britakee Studios. Do not modify it, re-upload it or redistribute it under another name without written permission.</p>

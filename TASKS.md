@@ -26,6 +26,13 @@ Notes:
 - Use only real block ids (Lessons 2026-12-02: `smooth_stone_stairs` does not exist; `polished_andesite_stairs` is used).
 - To test a build: copy jar to `...\Instances\Create Cities 1.21.1\mods\create-lost-cities-subways-1.21.1-1.1.2-ramptest.jar` (my own test file) only with Minecraft closed. The old jar there is `.disabled`, LCMT jar is `.disabled` too.
 
+## Done: Step 4: Release 1.1.3 via the hub (2026-12-02)
+- [x] Scripts and `release.yml` brought to template 0.2.0 on `mc_1211` and `mc_1201`; hub test runs `test.2` green on both.
+- [x] Licence set to `All Rights Reserved` (gradle.properties, mods.toml, neoforge.mods.toml) to match `LICENSE`.
+- [x] Real `v1.1.3+1.21.1` and `v1.1.3+1.20.1` uploaded to CurseForge (accepted the `+`; 1.21.1 under review, 1.20.1 malware scan).
+- [x] Test pre-releases and tags deleted. Hub `publish` job failed at Modrinth (empty `modrinth_id` is not skipped, `400 invalid_input`); CurseForge was already done.
+- Open: Chris sets the CurseForge Relations tab by hand (Create, The Lost Cities); Chris creates the Modrinth project, then `modrinth_id` goes into the hub's `mods/createcities.yml`.
+
 ## Decisions
 - If a train cannot drive the ramp, release anyway; train-ready ramps go to the new mod (Chris, 2026-12-02).
 - Step 2 ticked without a train test (Chris, 2026-12-02); train test moves to Step 3/5.

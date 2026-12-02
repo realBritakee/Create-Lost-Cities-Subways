@@ -44,6 +44,7 @@ public class LostCitiesAutoloaderMod {
         // Register ourselves for server and other game events we are interested in.
         NeoForge.EVENT_BUS.register(this);
         NeoForge.EVENT_BUS.register(new ChunkCleanupListener());
+        NeoForge.EVENT_BUS.register(new TrackMirrorListener());
 
         // Register our mod's ModConfigSpec so that FML can create and load the config file for us
         modContainer.registerConfig(ModConfig.Type.COMMON, AutoloaderConfigSimple.SPEC);

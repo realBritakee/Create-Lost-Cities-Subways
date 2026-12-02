@@ -28,6 +28,12 @@ Notes:
 
 - First in-game test of `rails_down2` (2026-12-02): tunnel interior full of terrain (stone/dirt), track inside solid ground. Cause: Lost Cities does not place plain `minecraft:air` from a part; the original parts used `minecraft:cave_air`. Fix: `.` = `minecraft:cave_air` in both ramp palettes + test `rampsCarveWithCaveAir`. This also affects `rails_down1` (Step 2's in-game proof was in a hollow spot). Retest both ramps in a NEW world.
 
+- cave_air fix confirmed in game by Chris (2026-12-02), committed on branch `ramp-rebuild-1.1.3`. Next tweak: the stairs at z=7 and z=9 beside the slope track are removed (`.`), because the Create track model is 3 wide; built and tested automatically (52 green), in-game check open.
+
+- Mirrored ramps (2026-12-02, Chris): Lost Cities keeps `shape=ae` after mirroring, so the slope pointed the wrong way (seen at chunk 12,-11). Java fix with Chris's OK: `TrackMirrorListener` + `TrackShapeFix` (+ `TrackShapeFixTest`) flips `ae`/`aw` on chunk load from where the next higher track is. Also stopped the low-end corner leak with solid blocks at x=0. Built, 57 tests green; in-game check open (also 1.20.1 port later).
+
+- In-game result (Chris, 2026-12-02, new world): mirrored ramp now has `shape=aw` (seen at 182,71,-168), log shows the "turned ... mirrored slope track" line twice; two quartz corner blocks per ramp end seen on both orientations (e.g. 127,79,-164/-172 and 176,79,-164/-172). Full quartz row at x=0 was dropped (hung under the roof in joined tunnels). Open: train test, `rails_down1` slope from the side, 1.20.1 port of the listener.
+
 ## Ruled out (with why)
 - `minecraft:smooth_stone_stairs` (does not exist; chunk generation failed) -> `polished_andesite_stairs`.
 

@@ -53,6 +53,7 @@ public class LostCitiesAutoloaderMod {
 
         // Register ourselves for server and other game events we are interested in.
         MinecraftForge.EVENT_BUS.register(this);
+        MinecraftForge.EVENT_BUS.register(new TrackMirrorListener());
 
         // Register our mod's ForgeConfigSpec so that FML can create and load the config file for us
         ModLoadingContext.get().registerConfig(ModConfig.Type.COMMON, AutoloaderConfigSimple.SPEC);
@@ -209,13 +210,8 @@ public class LostCitiesAutoloaderMod {
             return false;
         }
         try (Stream<Path> entries = Files.list(directory)) {
-            return entries.anyMatch(path -> {
-                String name = path.getFileName().toString().toLowerCase();
-                return name.contains("lostcities-modern-tweaks")
-                    || name.contains("lost-cities-modern-tweaks")
-                    || name.contains("lostcitiesmoderntweaks")
-                    || (name.startsWith("lcmt") && (name.endsWith(".jar") || name.endsWith(".zip")));
-            });
+            return entries.anyMatch(path ->
+                LcmtFileNames.matches(path.getFileName().toString(), Files.isDirectory(path)));
         } catch (IOException e) {
             LOGGER.debug("Error scanning directory for LCMT: {}", directory, e);
             return false;

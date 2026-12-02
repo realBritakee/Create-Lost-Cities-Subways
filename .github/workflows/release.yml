@@ -11,8 +11,9 @@
 # releases. The tag must match mod_version and minecraft_version in gradle.properties. A -test.N release is built and
 # checked by the hub but uploaded nowhere.
 #
-# Release notes: the CHANGELOG.md section for the version, else its "Unreleased" section, else the commits
-# since the last tag.
+# Release notes: the CHANGELOG.md section for the version (a -test.N or -beta.N run uses the section of the
+# plain version), else its "Unreleased" section, else the commits since the last tag. A real release stops
+# when CHANGELOG.md has no "## [mod_version]" section; other runs only warn.
 # The build must leave dist/*.jar and dist/targets.json (see .github/scripts/make-dist.sh: a one-jar
 # Gradle mod gets targets.json from gradle.properties).
 # Needs the repository secret HUB_TOKEN (fine-grained token, write access to the hub's contents only).
@@ -93,6 +94,12 @@ jobs:
             exit 1
           fi
           echo "exists=false" >> "$GITHUB_OUTPUT"
+      - name: Check the changelog heading
+        if: steps.hub.outputs.exists != 'true'
+        env:
+          VERSION: ${{ steps.info.outputs.version }}
+          VERSION_TYPE: ${{ steps.info.outputs.version_type }}
+        run: bash .github/scripts/check-changelog.sh "$VERSION" "$VERSION_TYPE"
       - uses: actions/setup-java@v5
         if: steps.hub.outputs.exists != 'true'
         with:

@@ -2,49 +2,24 @@
   "name": "rails_down2_palette",
   "palette": [
     {
-      "char": "!",
-      "block": "minecraft:spawner",
-      "mob": "easymobs"
-    },
-    {
-      "char": "~",
+      "char": " ",
       "block": "minecraft:structure_void"
     },
     {
-      "char": "G",
-      "block": "minecraft:grass_block"
+      "char": ".",
+      "block": "minecraft:cave_air"
+    },
+    {
+      "char": "a",
+      "block": "minecraft:cyan_terracotta"
     },
     {
       "char": "H",
       "block": "minecraft:polished_deepslate"
     },
     {
-      "char": "@",
-      "block": "minecraft:tinted_glass"
-    },
-    {
-      "char": "=",
-      "block": "minecraft:light_gray_concrete"
-    },
-    {
-      "char": "_",
-      "block": "minecraft:stone_brick_wall"
-    },
-    {
-      "char": "v",
-      "block": "minecraft:stone_bricks"
-    },
-    {
-      "char": "z",
-      "block": "minecraft:smooth_quartz"
-    },
-    {
-      "char": " ",
-      "block": "minecraft:structure_void"
-    },
-    {
-      "char": "a",
-      "block": "minecraft:cyan_terracotta"
+      "char": "e",
+      "block": "minecraft:quartz_block"
     },
     {
       "char": "b",
@@ -52,43 +27,19 @@
     },
     {
       "char": "c",
-      "block": "minecraft:deepslate_bricks"
-    },
-    {
-      "char": "d",
-      "block": "minecraft:black_stained_glass"
-    },
-    {
-      "char": "e",
-      "block": "minecraft:cave_air"
-    },
-    {
-      "char": "f",
       "block": "minecraft:smooth_stone_slab[type=bottom,waterlogged=false]"
     },
     {
-      "char": "g",
-      "block": "minecraft:smooth_stone"
+      "char": "s",
+      "block": "minecraft:polished_andesite_stairs[facing=east,half=bottom,shape=straight,waterlogged=false]"
     },
     {
       "char": "h",
-      "block": "minecraft:smooth_quartz"
-    },
-    {
-      "char": "i",
       "block": "create:track[waterlogged=false,turn=false,shape=xo]"
     },
     {
-      "char": "j",
-      "block": "minecraft:smooth_quartz_slab[type=top,waterlogged=false]"
-    },
-    {
-      "char": "k",
-      "block": "minecraft:smooth_stone_slab[type=top,waterlogged=false]"
-    },
-    {
-      "char": "l",
-      "block": "minecraft:stone_brick_slab[type=top,waterlogged=false]"
+      "char": "r",
+      "block": "create:track[waterlogged=false,turn=false,shape=ae]"
     }
   ]
 }

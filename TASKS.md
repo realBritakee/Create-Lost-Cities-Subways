@@ -1,0 +1,44 @@
+# TASKS
+
+Status: IN PROGRESS
+Task: Hotfix 1.1.3
+Plan step: Step 2 done, Step 3 next (PLAN.md)
+Updated: 2026-12-02
+
+## Current step: Step 3: Rebuild the 12-block ramp (rails_down2)
+Done when: the check passes for all parts, and in-game the full descent surface -> tunnel looks complete in both directions.
+
+- [x] Build: new `rails_down2` (core + LCMT pack): drop 12, slope x=2..13 (`shape=ae`), flat x=0..1 at y=1 and x=14..15 at y=13; 22 slices. Generated with scratchpad `genramp.js 12 2 ...`; the same generator with `6 4` reproduces `rails_down1` byte for byte.
+- [x] Build: `rails_down2_palette.json` = same blocks as `rails_down1_palette.json` (real ids only).
+- [x] Test (automatic): `gradlew test` fully green. Proof: 48 tests, 0 failures, 0 errors (4 ramp checks incl. both `rails_down2` files).
+- [ ] Test (in game): new 1.21.1 world, check the 12-block ramp, and the join with `rails_down1` (the sand wall and the 1-wide slot seen at the old `rails_down2` must be gone).
+- [ ] Handoff check.
+
+Notes:
+- Run Gradle with `-Dorg.gradle.java.home="C:/Program Files/Java/jdk-21.0.12.1"` until Step 4.
+- Ramp rules the test enforces: track row z=8, low end x=0 at y=1, high end x=15 at y=1+drop, one block up per step at most, `shape=ae`/`aw` on rising steps, solid block under every track.
+- Generator (not in the repo; rewritten 2026-12-02 in the session scratchpad, may be gone): scratchpad `genramp.js <drop> <riseStartX> <name> <palette> <out>`. Layout of `rails_down1` for reference: walls z=2..3 / 13..14 (cyan terracotta), floor polished deepslate, roof quartz at trackY+8, air inside, glowstone at trackY+3 every 4 blocks, flat track `xo`, slope track `ae`, stairs beside the slope.
+- Use only real block ids (Lessons 2026-12-02: `smooth_stone_stairs` does not exist; `polished_andesite_stairs` is used).
+- To test a build: copy jar to `...\Instances\Create Cities 1.21.1\mods\create-lost-cities-subways-1.21.1-1.1.2-ramptest.jar` (my own test file) only with Minecraft closed. The old jar there is `.disabled`, LCMT jar is `.disabled` too.
+
+## Decisions
+- If a train cannot drive the ramp, release anyway; train-ready ramps go to the new mod (Chris, 2026-12-02).
+- Step 2 ticked without a train test (Chris, 2026-12-02); train test moves to Step 3/5.
+- Extra fix (2026-12-02): a launcher-disabled `lostcities-modern-tweaks-*.jar.disabled` counted as "LCMT present", so every chunk failed. Fixed with `LcmtFileNames` + `LcmtFileNamesTest`.
+
+- First in-game test of `rails_down2` (2026-12-02): tunnel interior full of terrain (stone/dirt), track inside solid ground. Cause: Lost Cities does not place plain `minecraft:air` from a part; the original parts used `minecraft:cave_air`. Fix: `.` = `minecraft:cave_air` in both ramp palettes + test `rampsCarveWithCaveAir`. This also affects `rails_down1` (Step 2's in-game proof was in a hollow spot). Retest both ramps in a NEW world.
+
+## Ruled out (with why)
+- `minecraft:smooth_stone_stairs` (does not exist; chunk generation failed) -> `polished_andesite_stairs`.
+
+## Next
+- [ ] Step 4: railmain fix and code cleanup
+- [ ] Step 5: Port to 1.20.1 and release prep
+
+## Later
+- Train test over the flat -> slope kinks (open, unverified).
+- Look at the `rails_down1` slope from the side in game (only tunnel interior and roof seen so far).
+
+## Done
+- [x] Step 1: Automatic part check. Proof: `gradlew test` ran 44 checks, 4 failed on the old ramps; jar had no test classes.
+- [x] Step 2: Rebuild the 6-block ramp (`rails_down1`). Proof: `gradlew test` passes for `rails_down1` in core and LCMT pack (48 checks, only `rails_down2` red); in game (1.21.1, new world, core pack) no chunk error, closed tunnel with roof, lights and continuous flat track seen in screenshots. Unverified: slope seen from the side, train, mirrored direction, LCMT pack in game.

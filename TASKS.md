@@ -12,7 +12,13 @@ Mode: "build all first, test at the end": each port stays "built, untested" unti
   Not checked: ChunkCleanupListener and LCMT compat pack format (`pack_format` 15 in `common`) on 26.x, `min_format`/`max_format` integer form, Lost Cities and Create: Adapted version ranges in `neoforge.mods.toml` (loose `[1,)` / `[0.5.1,)`), everything in game.
 - Next: Step 4 (Fabric). Open a new chat and type "continue".
 
-## Step 4 (in progress): Fabric
+## Step 5: Forge 1.19.2
+- [x] Forge 1.19.2 BUILT (UNVERIFIED in game): `targets/forge-1.19.2` (Forge 1.19.2-43.4.0, ForgeGradle 6, Java 17, Lost Cities 1.19.2 from CurseMaven file 5627001). Copy of `forge-1.20.1` with: `Registry.DIMENSION_REGISTRY` / `Registry.BLOCK` instead of `Registries` / `BuiltInRegistries`, `player.level` field, pack registration through the Forge 43 `BiConsumer` repository source with `PathPackResources(name, path)` (shared `registerPack` helper), `mods.toml` ranges Forge `[43,)`, Lost Cities `[1.19,)`, Create `[0.5.0,)`, pack format 9 (also for the `lcmt_compat` override), same 4-palette overlay as 1.20.1. Root `settings.gradle` includes it.
+  Proof: `gradlew :common:test :targets:forge-1.19.2:build` green (JDK 21 for Gradle, Java 17 toolchain, `CI=1`); jar `create-lost-cities-subways-1.19.2-1.1.3.jar` holds 114 files, 8 classes, overlay palette with `structure_void`.
+  Not checked: Create 1.19.2 mod id and range, `minecraft` range in `mods.toml` (none set, old branch used `[1.19.2,1.20)`), data pack format 10 vs 9, `ChunkCleanupListener` not present, everything in game.
+- Next: Step 6 (Forge 1.18.2). Open a new chat and type "continue".
+
+## Step 4 (closed): Fabric
 Chris decided (2026-12-03): Fabric gets the full feature set (autoloader, custom spawn, ghost cleanup, mirror fix), start with 26.3, then the rest.
 - [x] Fabric 26.3 BUILT (UNVERIFIED in game): `targets/fabric-26.3` (Loom 1.19.7, loader 0.20.1, Fabric API 0.168.0+26.3, Java 25). Own Gradle build in `fabric/` (own wrapper, Gradle 9.8.2) because Loom needs Gradle 9.8 and ForgeGradle needs 8.x; it includes `../targets/fabric-26.3`, data comes from `common/`. The root build does not include Fabric targets.
   Glue code: `ModInitializer`, Fabric API events (`ServerChunkEvents.CHUNK_LOAD`, `ServerTickEvents.END_SERVER_TICK`, `ServerPlayConnectionEvents.JOIN`, `ServerLifecycleEvents.SERVER_STARTING`, `ServerLevelEvents.LOAD`), built-in packs via `ResourceLoader.registerBuiltinPack` (signatures read from the real jars with javap). Own tiny config `config/create_cities_subways-common.toml` (same keys, defaults and comments as the NeoForge config; `AutoloaderConfigSimple`).

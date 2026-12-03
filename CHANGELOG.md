@@ -1,8 +1,13 @@
 # Create: Lost Cities Subways Changelog
 
-## [Unreleased] - multi-version release (untested in game)
+## [1.2.0] - 2026-12-03 - multi-version release (mostly untested in game)
+
+### Fixed
+- Fabric 26.2 and 26.3: station chunks failed with `Block create:train_door does not have property 'visible'`. Create Fly 26.x removed that property, so these two jars use their own `station_openroof_palette` without it.
+- Forge 1.18.2: stair and station palettes failed with `Block minecraft:..._leaves does not have property 'waterlogged'` (leaves are not waterloggable in 1.18.2). These palettes are now overridden for that jar, which also stopped the Lost Cities `huge1`/`huge2` chunk errors.
 
 ### Added
+- Fabric 26.x needs the Forge Config API Port mod (Lost Cities Fabric requires it).
 - Ten more jars from one code base: NeoForge 26.1.2, 26.2 and 26.3; Fabric 1.20.1, 1.21.8, 1.21.10, 1.21.11, 26.2 and 26.3; Forge 1.19.2 and 1.18.2. Fabric has the full feature set (autoloader, custom spawn, ghost cleanup, mirror fix). The Fabric config is `config/create_cities_subways-common.toml` with the same keys as the other loaders.
 - One release now holds all jars (tag `vX.Y.Z`, no `+<minecraft>`).
 

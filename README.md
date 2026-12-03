@@ -76,6 +76,7 @@ One release holds one jar per row. Pick the jar for your Minecraft version and l
 ### Required
 - [Create](https://modrinth.com/mod/create) - Required for train tracks and blocks. On some newer versions Create comes as a separate build (for example Create Fly or Create: Adapted); use the one that matches your Minecraft version and loader.
 - [The Lost Cities](https://modrinth.com/mod/the-lost-cities) - The core framework being integrated. On Fabric it is an unofficial port.
+- [Forge Config API Port](https://www.curseforge.com/minecraft/mc-mods/forge-config-api-port) - Fabric 26.x only: the Lost Cities Fabric port needs it.
 
 ---
 

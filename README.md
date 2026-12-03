@@ -1,93 +1,84 @@
-# Create: Lost Cities Subways
+<p align="center">
+<img src="https://img.shields.io/badge/Forge-1.18.2_|_1.19.2_|_1.20.1-df8c4a?style=for-the-badge&labelColor=1e2a3a" alt="Forge">
+<img src="https://img.shields.io/badge/Fabric-1.20.1_|_1.21.8_to_1.21.11_|_26.2_|_26.3-dbd0b4?style=for-the-badge&labelColor=38342a" alt="Fabric">
+<img src="https://img.shields.io/badge/NeoForge-1.21.1_|_26.1.2_|_26.2_|_26.3-d7742f?style=for-the-badge&labelColor=3a2418" alt="NeoForge">
+</p>
 
-![Banner](https://raw.githubusercontent.com/realBritakee/mc-publish/main/images/Overview.png)
+<p align="center">
+<a href="https://www.curseforge.com/minecraft/mc-mods/create"><img src="https://img.shields.io/badge/Requires-Create-2d2d2d?style=for-the-badge&labelColor=dddddd" alt="Requires Create"></a>
+<a href="https://www.curseforge.com/minecraft/mc-mods/the-lost-cities"><img src="https://img.shields.io/badge/Requires-The_Lost_Cities-2d2d2d?style=for-the-badge&labelColor=dddddd" alt="Requires The Lost Cities"></a>
+<a href="https://github.com/realBritakee/Create-Lost-Cities-Subways"><img src="https://img.shields.io/badge/Source-GitHub-2d2d2d?style=for-the-badge&logo=github&logoColor=181717&labelColor=dddddd" alt="Source"></a>
+<a href="https://github.com/realBritakee/Create-Lost-Cities-Subways/issues"><img src="https://img.shields.io/badge/Report-Bugs-2d2d2d?style=for-the-badge&logo=github&logoColor=181717&labelColor=dddddd" alt="Report bugs"></a>
+<a href="https://www.curseforge.com/minecraft/mc-mods/create-lost-cities-subways"><img src="https://img.shields.io/curseforge/dt/1585303?label=&color=2d2d2d&labelColor=dddddd&style=for-the-badge&logo=curseforge&logoColor=f16436" alt="CurseForge downloads"></a>
+<a href="https://modrinth.com/mod/create-lost-cities-subways"><img src="https://img.shields.io/modrinth/dt/WxbltRme?label=&color=2d2d2d&labelColor=dddddd&style=for-the-badge&logo=modrinth&logoColor=1bd96a" alt="Modrinth downloads"></a>
+</p>
 
----
+<p align="center">
+<a href="https://www.curseforge.com/minecraft/mc-mods/dungeonconfig"><img src="https://img.shields.io/badge/Optional-Dungeon_Config-2d2d2d?style=for-the-badge&labelColor=dddddd" alt="Optional: Dungeon Config"></a>
+<a href="https://modrinth.com/mod/almanac"><img src="https://img.shields.io/badge/Optional-Almanac-2d2d2d?style=for-the-badge&labelColor=dddddd" alt="Optional: Almanac"></a>
+</p>
 
-<div align="center">
+## About
 
-[![Discord](https://img.shields.io/badge/DISCORD-SERVER-F16436?labelColor=2d2d2d&logo=discord&logoColor=white&style=flat-square)](https://discord.gg/gCRv62araB) &nbsp; [![CurseForge](https://img.shields.io/badge/CURSEFORGE-PROJECT-F16436?labelColor=2d2d2d&logo=curseforge&logoColor=white&style=flat-square)](https://www.curseforge.com/minecraft/mc-mods/create-lost-cities-subways) &nbsp; [![Modrinth](https://img.shields.io/badge/MODRINTH-PROJECTS-00AF5C?labelColor=2d2d2d&logo=modrinth&logoColor=white&style=flat-square)](https://modrinth.com/user/britakee)
+Adds Create subway tunnels to The Lost Cities. The small vanilla minecart railways under the city are replaced by wide 16x16 tunnels with Create tracks, and ramps lead down from the surface. It also gives modpack makers a profile autoloader, a custom spawn point and a ghost block cleanup for Lost Cities worlds.
 
-<br>
+**Please report bugs with this project to Britakee.** Use the [issues tab](https://github.com/realBritakee/Create-Lost-Cities-Subways/issues).
 
-[![Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/britakeestudio)
+## Gallery
 
-</div>
+<table align="center">
+<tr>
+<td align="center" valign="bottom"><img src="docs/items/top-view.png" alt="Top view" height="200"><br><b>Top view</b></td>
+<td align="center" valign="bottom"><img src="docs/items/underground-subway.png" alt="Underground subway" height="200"><br><b>Underground subway</b></td>
+</tr>
+</table>
 
----
+## Features
 
-**Overhauls Lost Cities underground railways with Create tracks and provides powerful autoloader & spawning utilities.**
+- **Create subway tunnels:** 16x16 tunnels with walls, floor, roof, lights and `create:track` rails replace the vanilla railways.
+- **Ramps:** two ramp parts (6 and 12 blocks deep) connect the surface with the tunnels, also when Lost Cities mirrors them. Create trains cannot ride the ramps yet; they are walkable. Train-ready ramps are planned.
+- **Profile autoloader:** new worlds load a chosen Lost Cities profile by themselves, so players do not pick it in the world creation menu.
+- **Custom spawn:** set the dimension, coordinates and facing direction where players spawn in a new world.
+- **Ghost block cleanup:** removes ghost block entities left by Lost Cities carving, which reduces log spam and lag.
+- **Lost Cities Modern Tweaks:** a built-in compatibility pack is used when that mod is installed.
+- **Settings:** switch the autoloader and the custom spawn on or off and change their values. With Dungeon Config or Almanac they show in the Dungeon Configs menu; otherwise edit `config/create_cities_subways-common.toml`.
 
-> Supports **NeoForge** | **Forge** | **Fabric** - Minecraft **1.18.2 to 26.3** (see the version table below)
+## Installation
 
----
-
-Create: Lost Cities Subways is a powerful utility and integration mod designed specifically for modpack developers building around *The Lost Cities* and *Create*.
-
-First, it fundamentally transforms the underground landscape by replacing tiny vanilla minecart tunnels with massive, functional 16x16 subway tunnels explicitly designed for your *Create* trains.
-
-Secondly, it serves as a robust background utility: it includes an Autoloader to force default profile selection, a custom player spawn director, and a background cleanup script to fix Lost Cities ghost block entities.
-
----
-
-![Structures](https://raw.githubusercontent.com/realBritakee/mc-publish/main/images/Structures.png)
-
-- **Massive Create Tunnels** - Vanilla minecart railways are fully replaced with custom 16x16 subway tunnels, complete with integrated `create:track` rails.
-- **Profile Autoloader** - Automatically forces The Lost Cities to load a specific configuration profile (bypassing the need for players to manually configure world creation settings).
-- **Custom Spawn Director** - Allows modpack makers to explicitly define the exact dimension, coordinates, and facing direction where players will spawn upon world creation.
-- **Ghost Block Cleanup** - Includes a background `ChunkCleanupListener` that actively hunts down and removes ghost block entities caused by Lost Cities' `structure_void` carving, significantly reducing log spam and lag.
-
-> **Known limitation:** Create trains cannot ride down the ramps between the surface and the tunnels yet. The ramps are walkable and look complete; making them train-ready is planned.
-
----
-
-![Features](https://raw.githubusercontent.com/realBritakee/mc-publish/main/images/Features.png)
-
-- **Modpack Ready** - Built specifically to give modpack makers fine-grained control over how their Lost Cities worlds are initialized.
-- **Built-in Datapack** - Railway replacements are handled natively via a built-in `createcities` resource/datapack.
-
----
-
-![Versions](https://raw.githubusercontent.com/realBritakee/mc-publish/main/images/Dependencies.png)
+- Download the jar for your Minecraft version and loader and place it in your `mods` folder.
+- Install Create and The Lost Cities for the same version (see the table for the exact builds).
+- Start the game once, then change the settings if you want.
 
 ### Supported versions
 
-One release holds one jar per row. Pick the jar for your Minecraft version and loader.
+| Minecraft | Loader | Needs |
+|---|---|---|
+| 26.3 | NeoForge | Create: Adapted, The Lost Cities |
+| 26.2 | NeoForge | Create: Adapted, The Lost Cities |
+| 26.1.2 | NeoForge | Create: Adapted, The Lost Cities |
+| 26.3 | Fabric | Create Fly, The Lost Cities (unofficial Fabric port), Forge Config API Port |
+| 26.2 | Fabric | Create Fly, The Lost Cities (unofficial Fabric port), Forge Config API Port |
+| 1.21.11 | Fabric | Create Fly, The Lost Cities (unofficial Fabric port) |
+| 1.21.10 | Fabric | Create Fly, The Lost Cities (unofficial Fabric port) |
+| 1.21.8 | Fabric | Create Fly, The Lost Cities (unofficial Fabric port) |
+| 1.21.1 | NeoForge | Create, The Lost Cities |
+| 1.20.1 | Forge | Create, The Lost Cities |
+| 1.20.1 | Fabric | Create (Fabric), The Lost Cities (unofficial Fabric port) |
+| 1.19.2 | Forge | Create, The Lost Cities |
+| 1.18.2 | Forge | Create, The Lost Cities |
 
-| Minecraft | NeoForge | Forge | Fabric |
-|-----------|:--------:|:-----:|:------:|
-| 26.3      | yes      |       | yes    |
-| 26.2      | yes      |       | yes    |
-| 26.1.2    | yes      |       |        |
-| 1.21.11   |          |       | yes    |
-| 1.21.10   |          |       | yes    |
-| 1.21.8    |          |       | yes    |
-| 1.21.1    | yes      |       |        |
-| 1.20.1    |          | yes   | yes    |
-| 1.19.2    |          | yes   |        |
-| 1.18.2    |          | yes   |        |
+Jar names are `create-lost-cities-subways-<minecraft>-<version>.jar` for Forge and NeoForge and `create-lost-cities-subways-fabric-<minecraft>-<version>.jar` for Fabric. Played in game without chunk errors: NeoForge 1.21.1 and 26.3, Forge 1.18.2, 1.19.2 and 1.20.1, Fabric 1.20.1 and 26.3. The other jars are built and checked by tests but not played yet.
 
-> **Status:** 1.21.1 (NeoForge) and 1.20.1 (Forge) were released and played before. The other jars build and pass the data checks but are **not yet tested in game**.
+## Optional compatibility
 
----
+Neither mod is required. [Dungeon Config](https://www.curseforge.com/minecraft/mc-mods/dungeonconfig) or [Almanac](https://modrinth.com/mod/almanac) adds a settings menu for Create: Lost Cities Subways (Dungeon Configs, under "Create: Lost Cities Subways"). Without them, edit `config/create_cities_subways-common.toml`.
 
-![Dependencies](https://raw.githubusercontent.com/realBritakee/mc-publish/main/images/Dependencies.png)
-
-### Required
-- [Create](https://modrinth.com/mod/create) - Required for train tracks and blocks. On some newer versions Create comes as a separate build (for example Create Fly or Create: Adapted); use the one that matches your Minecraft version and loader.
-- [The Lost Cities](https://modrinth.com/mod/the-lost-cities) - The core framework being integrated. On Fabric it is an unofficial port.
-- [Forge Config API Port](https://www.curseforge.com/minecraft/mc-mods/forge-config-api-port) - Fabric 26.x only: the Lost Cities Fabric port needs it.
-
----
-
-![Development](https://raw.githubusercontent.com/realBritakee/mc-publish/main/images/Development.png)
-
-### Building from Source
+## Building from source
 
 The code is split into `common/` (all data and shared code, with the tests) and one folder per jar in `targets/`. NeoForge and Forge targets build in the root Gradle, the Fabric targets in their own Gradle build in `fabric/` (Fabric Loom needs a newer Gradle than ForgeGradle).
 
 ```bash
-git clone https://github.com/realBritakee/Workspace.git
+git clone https://github.com/realBritakee/Create-Lost-Cities-Subways.git
 cd Create-Lost-Cities-Subways
 ./gradlew --no-parallel build
 ./fabric/gradlew -p fabric build
@@ -95,12 +86,6 @@ cd Create-Lost-Cities-Subways
 
 Each jar is written to `targets/<loader>-<minecraft>/build/libs`. Use JDK 21 for the first command (it finds the Java 17 and 25 toolchains) and JDK 25 for the Fabric build.
 
----
+## License
 
-![Support](https://raw.githubusercontent.com/realBritakee/mc-publish/main/images/Support.png)
-
-The fastest way to reach me is the Discord server.
-
-- 💬 [Discord](https://discord.gg/gCRv62araB)
-- 🐛 [Issue Tracker](https://github.com/realBritakee/Workspace/issues)
-- ☕ [Ko-fi](https://ko-fi.com/britakeestudio)
+All rights reserved. You may use the mod for free, for personal use and in modpacks, and no credit is needed. Ask Britakee Studios for written permission before you modify it or publish it on its own as a new project.

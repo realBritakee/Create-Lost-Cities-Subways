@@ -4,8 +4,9 @@ CurseForge: description editor, WYSIWYG mode, click the </> button, paste this f
 Differences to Description-Modrinth.md: the Almanac and dependency links.
 -->
 <p style="text-align:center" align="center">
-<img src="https://img.shields.io/badge/Forge-1.20.1-df8c4a?style=for-the-badge&labelColor=1e2a3a" alt="Forge">
-<img src="https://img.shields.io/badge/NeoForge-1.21.1-d7742f?style=for-the-badge&labelColor=3a2418" alt="NeoForge">
+<img src="https://img.shields.io/badge/Forge-1.18.2_|_1.19.2_|_1.20.1-df8c4a?style=for-the-badge&labelColor=1e2a3a" alt="Forge">
+<img src="https://img.shields.io/badge/Fabric-1.20.1_|_1.21.8_to_1.21.11_|_26.2_|_26.3-dbd0b4?style=for-the-badge&labelColor=38342a" alt="Fabric">
+<img src="https://img.shields.io/badge/NeoForge-1.21.1_|_26.1.2_|_26.2_|_26.3-d7742f?style=for-the-badge&labelColor=3a2418" alt="NeoForge">
 </p>
 
 <p style="text-align:center" align="center">
@@ -46,8 +47,19 @@ Differences to Description-Modrinth.md: the Almanac and dependency links.
 <h3>Supported versions</h3>
 <table>
 <tr><th>Minecraft</th><th>Loader</th><th>Needs</th></tr>
+<tr><td>26.3</td><td>NeoForge</td><td>Create: Adapted, The Lost Cities</td></tr>
+<tr><td>26.2</td><td>NeoForge</td><td>Create: Adapted, The Lost Cities</td></tr>
+<tr><td>26.1.2</td><td>NeoForge</td><td>Create: Adapted, The Lost Cities</td></tr>
+<tr><td>26.3</td><td>Fabric</td><td>Create Fly, The Lost Cities (unofficial Fabric port), Forge Config API Port</td></tr>
+<tr><td>26.2</td><td>Fabric</td><td>Create Fly, The Lost Cities (unofficial Fabric port), Forge Config API Port</td></tr>
+<tr><td>1.21.11</td><td>Fabric</td><td>Create Fly, The Lost Cities (unofficial Fabric port)</td></tr>
+<tr><td>1.21.10</td><td>Fabric</td><td>Create Fly, The Lost Cities (unofficial Fabric port)</td></tr>
+<tr><td>1.21.8</td><td>Fabric</td><td>Create Fly, The Lost Cities (unofficial Fabric port)</td></tr>
 <tr><td>1.21.1</td><td>NeoForge</td><td>Create, The Lost Cities</td></tr>
 <tr><td>1.20.1</td><td>Forge</td><td>Create, The Lost Cities</td></tr>
+<tr><td>1.20.1</td><td>Fabric</td><td>Create (Fabric), The Lost Cities (unofficial Fabric port)</td></tr>
+<tr><td>1.19.2</td><td>Forge</td><td>Create, The Lost Cities</td></tr>
+<tr><td>1.18.2</td><td>Forge</td><td>Create, The Lost Cities</td></tr>
 </table>
 
 <h3>Optional compatibility</h3>

@@ -1,6 +1,6 @@
 # Create: Lost Cities Subways Changelog
 
-## [1.2.0] - 2026-12-03 - multi-version release (mostly untested in game)
+## [1.2.0] - 2026-12-03 - multi-version release
 
 ### Fixed
 - Fabric 26.2 and 26.3: station chunks failed with `Block create:train_door does not have property 'visible'`. Create Fly 26.x removed that property, so these two jars use their own `station_openroof_palette` without it.
@@ -15,7 +15,7 @@
 - Source layout: shared data, code and tests in `common/`, loader code in `targets/<loader>-<minecraft>/`. The 1.21.1 and 1.20.1 jars have the same data as 1.1.3.
 
 ### Known limitations
-- Only the 1.21.1 and 1.20.1 jars were played. All new jars build and pass the data checks but are not yet tested in game (loader events, pack formats, Lost Cities and Create mod ids on Fabric, config file name on 26.x).
+- Played in game without chunk errors: NeoForge 1.21.1 and 26.3; Forge 1.18.2, 1.19.2 and 1.20.1; Fabric 1.20.1 and 26.3. Built and checked by tests but not played: NeoForge 26.1.2 and 26.2, Fabric 1.21.8, 1.21.10, 1.21.11 and 26.2.
 - Create trains still cannot ride down the ramps (unchanged from 1.1.3).
 
 ## [1.1.3] - 2026-12-02 - ramp hotfix (NeoForge 1.21.1)

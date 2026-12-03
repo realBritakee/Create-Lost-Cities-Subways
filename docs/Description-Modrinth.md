@@ -65,6 +65,16 @@ Differences to Description-Modrinth.md: the Almanac and dependency links.
 <tr><td>1.18.2</td><td>Forge</td><td>Create, The Lost Cities</td></tr>
 </table>
 
+<h3>Where to get the required mods</h3>
+<p>Not every Create or Lost Cities build for these versions is on both sites.</p>
+<ul>
+<li><b>Create</b> (Forge 1.18.2, 1.19.2, 1.20.1, NeoForge 1.21.1, Fabric 1.20.1): the official <a href="https://modrinth.com/mod/create">Create</a>. Take the file for your Minecraft version and loader.</li>
+<li><b>Create Fly</b> (Fabric 1.21.8 and newer): the Fabric port of Create for newer versions, <a href="https://modrinth.com/mod/create-fly">Create Fly</a>. Use it instead of Create.</li>
+<li><b>Create: Adapted</b> (NeoForge 26.1.2, 26.2, 26.3): download it on CurseForge: <a href="https://www.curseforge.com/minecraft/mc-mods/create-adapted">Create: Adapted</a>. It does not run alone: download the Create 1.21.1 jar (6.0.10) from the official Create page and put it into <code>config/create-adapted/external-assets</code>, <b>not</b> into <code>mods</code>, as the Create: Adapted page describes.</li>
+<li><b>The Lost Cities</b> (Forge, NeoForge): <a href="https://modrinth.com/mod/the-lost-cities">The Lost Cities</a>. The 26.x NeoForge builds are in the Files tab of its <a href="https://www.curseforge.com/minecraft/mc-mods/the-lost-cities">CurseForge page</a>.</li>
+<li><b>The Lost Cities for Fabric</b> (unofficial port, not by McJty): <a href="https://modrinth.com/project/tsxv5KHT">Lost Cities (Fabric)</a>. For 26.2 and 26.3 take the file from its <a href="https://www.curseforge.com/minecraft/mc-mods/lostcities-fabric">CurseForge page</a>. It needs Fabric API and <a href="https://www.curseforge.com/minecraft/mc-mods/forge-config-api-port">Forge Config API Port</a>.</li>
+</ul>
+
 <h3>Optional compatibility</h3>
 <p>Neither mod is required. <a href="https://www.curseforge.com/minecraft/mc-mods/dungeonconfig">Dungeon Config</a> or <a href="https://modrinth.com/mod/almanac">Almanac</a> adds a settings menu for Create: Lost Cities Subways (Dungeon Configs, under "Create: Lost Cities Subways"). Without them, edit <code>config/create_cities_subways-common.toml</code>.</p>
 

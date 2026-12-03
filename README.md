@@ -69,6 +69,16 @@ Adds Create subway tunnels to The Lost Cities. The small vanilla minecart railwa
 
 Jar names are `create-lost-cities-subways-<minecraft>-<version>.jar` for Forge and NeoForge and `create-lost-cities-subways-fabric-<minecraft>-<version>.jar` for Fabric. Played in game without chunk errors: NeoForge 1.21.1 and 26.3, Forge 1.18.2, 1.19.2 and 1.20.1, Fabric 1.20.1 and 26.3. The other jars are built and checked by tests but not played yet.
 
+### Where to get the required mods
+
+Not every Create or Lost Cities build for these versions is on both sites.
+
+- **Create** (Forge 1.18.2, 1.19.2, 1.20.1, NeoForge 1.21.1, Fabric 1.20.1): the official [Create](https://www.curseforge.com/minecraft/mc-mods/create) on CurseForge or [Modrinth](https://modrinth.com/mod/create). Take the file for your Minecraft version and loader.
+- **Create Fly** (Fabric 1.21.8 and newer): the Fabric port of Create for newer versions, on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-fly) and [Modrinth](https://modrinth.com/mod/create-fly). Use it instead of Create.
+- **Create: Adapted** (NeoForge 26.1.2, 26.2, 26.3): download it on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-adapted). It does not run alone: download the Create 1.21.1 jar (6.0.10) from the official Create page and put it into `config/create-adapted/external-assets`, **not** into `mods`, as the Create: Adapted page describes.
+- **The Lost Cities** (Forge, NeoForge): [CurseForge](https://www.curseforge.com/minecraft/mc-mods/the-lost-cities) or [Modrinth](https://modrinth.com/mod/the-lost-cities). The 26.x NeoForge builds are in the Files tab on CurseForge.
+- **The Lost Cities for Fabric** (unofficial port, not by McJty): [CurseForge](https://www.curseforge.com/minecraft/mc-mods/lostcities-fabric) or [Modrinth](https://modrinth.com/project/tsxv5KHT). For 26.2 and 26.3 take the file from the CurseForge Files tab. It needs Fabric API and [Forge Config API Port](https://www.curseforge.com/minecraft/mc-mods/forge-config-api-port).
+
 ## Optional compatibility
 
 Neither mod is required. [Dungeon Config](https://www.curseforge.com/minecraft/mc-mods/dungeonconfig) or [Almanac](https://modrinth.com/mod/almanac) adds a settings menu for Create: Lost Cities Subways (Dungeon Configs, under "Create: Lost Cities Subways"). Without them, edit `config/create_cities_subways-common.toml`.

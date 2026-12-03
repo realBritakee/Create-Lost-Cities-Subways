@@ -1,6 +1,7 @@
 pluginManagement {
     repositories {
         gradlePluginPortal()
+        maven { url = 'https://maven.minecraftforge.net' }
     }
 }
 
@@ -13,3 +14,4 @@ rootProject.name = 'create-lost-cities-subways'
 // common: all data and the Minecraft-free code, with the tests. Each target builds one jar.
 include 'common'
 include 'targets:neoforge-1.21.1'
+include 'targets:forge-1.20.1'

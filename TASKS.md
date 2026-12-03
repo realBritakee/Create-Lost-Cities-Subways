@@ -11,7 +11,9 @@ Done when: Chris approves the layout in PLAN.md "Shared layout" (one branch `mul
 - [x] Chris approved the layout (2026-12-03): branch `multi`, `common/` + `targets/`, one release with all jars.
 - [x] Built (uncommitted) on branch `multi`: `common/` (data, `TrackShapeFix`, `LcmtFileNames`, all tests), `targets/neoforge-1.21.1/` (loader Java, mod descriptors, pack metadata, its own `gradle.properties`), root `settings.gradle` includes both. Files moved with `git mv`.
   Proof: `gradlew :common:test :targets:neoforge-1.21.1:build` green (Java 21 JDK); 57 tests, 0 failures; the new jar has the same 88 files with identical hashes as the jar built from `mc_1211` before the move.
-- [ ] Next sub-step: bring `mc_1201` into the layout as `targets/forge-1.20.1` (its 4 different palette files, pack formats and Forge imports become per-target overlays; compare the jar with the `mc_1201` one).
+- [x] Built (BUILT, untested in game): `targets/forge-1.20.1` from `mc_1201` (5 Forge Java files, `mods.toml`, pack formats 15, the 4 palettes with `powered=false` / `structure_void` as per-target overlay; ForgeGradle 6, Java 17). Root `settings.gradle` includes it, root `org.gradle.configuration-cache` is now `false` (ForgeGradle does not support it).
+  Proof: `gradlew :common:test :targets:forge-1.20.1:build` green; the jar holds the same 76 data files as `mc_1201` with identical content (line endings aside), 8 classes. Not run in game: UNVERIFIED. Not copied: `ChunkCleanupListener` (not in `mc_1201`) and the stray `neoforge.mods.toml` (`lowcodefml`, 1.0.0) from `mc_1201`.
+- [ ] Next sub-step: Step 2 is complete after this; next is Step 3 (NeoForge 26.x). Open a new chat and type "continue".
 - Known gap: `release.yml` and `make-dist.sh` still expect one jar in `build/libs` at the root; `multi` is not releasable until Step 7 adapts them (`mc_1211` and `mc_1201` still release as before).
 - Jar build uses the root `org.gradle.java.home` (jdk-21.0.11, may not exist): run with `-Dorg.gradle.java.home="C:/Program Files/Java/jdk-21.0.12.1"` and `CI=1` (skips `copyToUnifiedMods`).
 

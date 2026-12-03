@@ -1,6 +1,6 @@
 # TASKS
 
-Status: ports planned, plan approved by Chris 2026-12-03; nothing built yet
+Status: branch `multi`, Step 2 in progress: `common/` + `targets/neoforge-1.21.1` built and committed; next `mc_1201` -> `targets/forge-1.20.1`
 Task: Ports to more Minecraft versions and loaders (see PLAN.md for the target table). 1.1.3 is released on `mc_1211` and `mc_1201`.
 Updated: 2026-12-03
 Mode: "build all first, test at the end": each port stays "built, untested" until tested in game.

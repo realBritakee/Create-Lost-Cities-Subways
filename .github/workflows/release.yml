@@ -5,14 +5,14 @@
 # Three ways to start it, all do the same:
 #   1. Actions tab, "Run workflow", pick release, beta, alpha or test. The tag is built from
 #      mod_version in gradle.properties; beta/alpha/test numbers count up by themselves.
-#   2. Push a tag: vX.Y.Z+MC, vX.Y.Z-beta.N+MC, vX.Y.Z-alpha.N+MC or vX.Y.Z-test.N+MC (MC = minecraft_version).
+#   2. Push a tag: vX.Y.Z, vX.Y.Z-beta.N, vX.Y.Z-alpha.N or vX.Y.Z-test.N (no +<minecraft>: one release holds
+#      the jars of all targets in targets/).
 #   3. Publish a GitHub release with such a tag.
-# Every tag ends with +<minecraft_version> (like v1.2.0+1.21.1), so each Minecraft-version branch has its own
-# releases. The tag must match mod_version and minecraft_version in gradle.properties. A -test.N release is built and
+# The tag must match mod_version in gradle.properties (and fabric/gradle.properties). A -test.N release is built and
 # checked by the hub but uploaded nowhere.
 #
-# A project whose build is not one Gradle jar (many Minecraft versions in one release, a Python build) sets
-# TAG_MC_SUFFIX, VERSION_COMMAND and JARS_DIR below and replaces the "Build and test" step; the rest stays.
+# This project builds many jars (13 targets, two Gradle builds), so TAG_MC_SUFFIX is "false" and the build and
+# collect steps differ from the one-jar template; make-dist-targets.sh writes dist/targets.json from the target folders.
 #
 # Release notes: the CHANGELOG.md section for the version (a -test.N or -beta.N run uses the section of the
 # plain version), else its "Unreleased" section, else the commits since the last tag. A real release stops
@@ -49,9 +49,8 @@ env:
   HUB_SLUG: "createcities"
   PROJECT_NAME: "Create: Lost Cities Subways"
   # Defaults fit a one-jar Gradle mod. A project with another build changes only these and the "Build and test" step:
-  TAG_MC_SUFFIX: "true"   # "false": tags are v1.2.0 without +<minecraft_version> (one release, many Minecraft versions)
+  TAG_MC_SUFFIX: "false"  # one release (v1.2.0) holds the jars of all targets, so no +<minecraft_version>
   VERSION_COMMAND: ""     # a command that prints the version, instead of mod_version in gradle.properties
-  JARS_DIR: build/libs    # where the build leaves the jars (make-dist.sh copies them to dist/)
 
 jobs:
   release:
@@ -111,19 +110,35 @@ jobs:
         if: steps.hub.outputs.exists != 'true'
         with:
           distribution: temurin
-          java-version: ${{ env.JAVA_VERSION }}
+          java-version: |
+            25
+            17
+            ${{ env.JAVA_VERSION }}
       - uses: gradle/actions/wrapper-validation@v4
         if: steps.hub.outputs.exists != 'true'
       - uses: gradle/actions/setup-gradle@v4
         if: steps.hub.outputs.exists != 'true'
-      - name: Build and test
+      # The last java-version above (21) is the default JAVA_HOME. The NeoForge and Forge targets build in the root
+      # Gradle (Java 25 and 17 toolchains are found from the installed JDKs); the Fabric targets are a separate
+      # Gradle build in fabric/ (Loom needs Gradle 9.8), run on JDK 25. CI=1 skips the local copyToUnifiedMods task.
+      # --no-parallel: ForgeGradle fails on 1.18.2 when projects run in parallel.
+      - name: Build and test (NeoForge and Forge targets)
         if: steps.hub.outputs.exists != 'true'
+        env:
+          CI: "1"
         run: |
           chmod +x ./gradlew
-          ./gradlew build -Dorg.gradle.java.home="$JAVA_HOME"
+          ./gradlew --no-parallel build -Dorg.gradle.java.home="$JAVA_HOME"
+      - name: Build and test (Fabric targets)
+        if: steps.hub.outputs.exists != 'true'
+        env:
+          CI: "1"
+        run: |
+          chmod +x ./fabric/gradlew
+          ./fabric/gradlew -p fabric build -Dorg.gradle.java.home="$JAVA_HOME_25_X64"
       - name: Collect the jars and targets.json
         if: steps.hub.outputs.exists != 'true'
-        run: BUILD_DIR="$JARS_DIR" bash .github/scripts/make-dist.sh
+        run: bash .github/scripts/make-dist-targets.sh
       - name: Write the release notes
         if: steps.hub.outputs.exists != 'true'
         env:

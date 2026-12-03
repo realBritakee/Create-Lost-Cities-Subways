@@ -1,5 +1,18 @@
 # Create: Lost Cities Subways Changelog
 
+## [Unreleased] - multi-version release (untested in game)
+
+### Added
+- Ten more jars from one code base: NeoForge 26.1.2, 26.2 and 26.3; Fabric 1.20.1, 1.21.8, 1.21.10, 1.21.11, 26.2 and 26.3; Forge 1.19.2 and 1.18.2. Fabric has the full feature set (autoloader, custom spawn, ghost cleanup, mirror fix). The Fabric config is `config/create_cities_subways-common.toml` with the same keys as the other loaders.
+- One release now holds all jars (tag `vX.Y.Z`, no `+<minecraft>`).
+
+### Changed
+- Source layout: shared data, code and tests in `common/`, loader code in `targets/<loader>-<minecraft>/`. The 1.21.1 and 1.20.1 jars have the same data as 1.1.3.
+
+### Known limitations
+- Only the 1.21.1 and 1.20.1 jars were played. All new jars build and pass the data checks but are not yet tested in game (loader events, pack formats, Lost Cities and Create mod ids on Fabric, config file name on 26.x).
+- Create trains still cannot ride down the ramps (unchanged from 1.1.3).
+
 ## [1.1.3] - 2026-12-02 - ramp hotfix (NeoForge 1.21.1)
 
 ### Fixed

@@ -18,7 +18,7 @@
 
 **Overhauls Lost Cities underground railways with Create tracks and provides powerful autoloader & spawning utilities.**
 
-> Supports **NeoForge** | **Forge** - Minecraft **1.21.1 & 1.20.1**
+> Supports **NeoForge** | **Forge** | **Fabric** - Minecraft **1.18.2 to 26.3** (see the version table below)
 
 ---
 
@@ -48,11 +48,34 @@ Secondly, it serves as a robust background utility: it includes an Autoloader to
 
 ---
 
+![Versions](https://raw.githubusercontent.com/realBritakee/mc-publish/main/images/Dependencies.png)
+
+### Supported versions
+
+One release holds one jar per row. Pick the jar for your Minecraft version and loader.
+
+| Minecraft | NeoForge | Forge | Fabric |
+|-----------|:--------:|:-----:|:------:|
+| 26.3      | yes      |       | yes    |
+| 26.2      | yes      |       | yes    |
+| 26.1.2    | yes      |       |        |
+| 1.21.11   |          |       | yes    |
+| 1.21.10   |          |       | yes    |
+| 1.21.8    |          |       | yes    |
+| 1.21.1    | yes      |       |        |
+| 1.20.1    |          | yes   | yes    |
+| 1.19.2    |          | yes   |        |
+| 1.18.2    |          | yes   |        |
+
+> **Status:** 1.21.1 (NeoForge) and 1.20.1 (Forge) were released and played before. The other jars build and pass the data checks but are **not yet tested in game**.
+
+---
+
 ![Dependencies](https://raw.githubusercontent.com/realBritakee/mc-publish/main/images/Dependencies.png)
 
 ### Required
-- [Create](https://modrinth.com/mod/create) - Required for train tracks and blocks.
-- [The Lost Cities](https://modrinth.com/mod/the-lost-cities) - The core framework being integrated.
+- [Create](https://modrinth.com/mod/create) - Required for train tracks and blocks. On some newer versions Create comes as a separate build (for example Create Fly or Create: Adapted); use the one that matches your Minecraft version and loader.
+- [The Lost Cities](https://modrinth.com/mod/the-lost-cities) - The core framework being integrated. On Fabric it is an unofficial port.
 
 ---
 
@@ -60,15 +83,16 @@ Secondly, it serves as a robust background utility: it includes an Autoloader to
 
 ### Building from Source
 
-To build this mod from source, clone the repository and run the standard Gradle build command:
+The code is split into `common/` (all data and shared code, with the tests) and one folder per jar in `targets/`. NeoForge and Forge targets build in the root Gradle, the Fabric targets in their own Gradle build in `fabric/` (Fabric Loom needs a newer Gradle than ForgeGradle).
 
 ```bash
 git clone https://github.com/realBritakee/Workspace.git
 cd Create-Lost-Cities-Subways
-./gradlew build
+./gradlew --no-parallel build
+./fabric/gradlew -p fabric build
 ```
 
-The compiled `.jar` file will be located in the `build/libs` directory.
+Each jar is written to `targets/<loader>-<minecraft>/build/libs`. Use JDK 21 for the first command (it finds the Java 17 and 25 toolchains) and JDK 25 for the Fabric build.
 
 ---
 

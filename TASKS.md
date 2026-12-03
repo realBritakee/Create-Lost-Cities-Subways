@@ -1,6 +1,6 @@
 # TASKS
 
-Status: branch `multi`, Step 2 done, Step 3 (NeoForge 26.1.2, 26.2, 26.3) BUILT, untested in game; Step 4 (Fabric): 26.3, 26.2, 1.21.11, 1.21.10, 1.21.8 and 1.20.1 BUILT (untested in game), Step 4 only needs the release chain (Step 7)
+Status: branch `multi`, Steps 5 and 6 (Forge 1.19.2, 1.18.2) BUILT untested; only Step 7 (release chain and game tests) is left. Step 2 done, Step 3 (NeoForge 26.1.2, 26.2, 26.3) BUILT, untested in game; Step 4 (Fabric): 26.3, 26.2, 1.21.11, 1.21.10, 1.21.8 and 1.20.1 BUILT (untested in game), Step 4 only needs the release chain (Step 7)
 Task: Ports to more Minecraft versions and loaders (see PLAN.md for the target table). 1.1.3 is released on `mc_1211` and `mc_1201`.
 Updated: 2026-12-03
 Mode: "build all first, test at the end": each port stays "built, untested" until tested in game.
@@ -11,6 +11,13 @@ Mode: "build all first, test at the end": each port stays "built, untested" unti
   Proof: `gradlew :common:test :targets:neoforge-26.1.2:build :targets:neoforge-26.2:build :targets:neoforge-26.3:build` green (run with JDK 21 and `CI=1`; the Java 25 toolchain is found by Gradle); each jar holds the same files as the 1.21.1 jar except `mods.toml`.
   Not checked: ChunkCleanupListener and LCMT compat pack format (`pack_format` 15 in `common`) on 26.x, `min_format`/`max_format` integer form, Lost Cities and Create: Adapted version ranges in `neoforge.mods.toml` (loose `[1,)` / `[0.5.1,)`), everything in game.
 - Next: Step 4 (Fabric). Open a new chat and type "continue".
+
+## Step 6: Forge 1.18.2
+- [x] Forge 1.18.2 BUILT (UNVERIFIED in game): `targets/forge-1.18.2` (Forge 1.18.2-40.3.0, ForgeGradle 6.0.+, Java 17, Lost Cities 1.18-5.3.29 = CurseMaven file 5368860, found via cfwidget). Copy of `forge-1.19.2` with: events in `net.minecraftforge.event.world` (`WorldEvent.Load`, `ChunkEvent.Load`, `getWorld()`), `PathResourcePack` instead of `PathPackResources`, `new TextComponent(..)` instead of `Component.literal`, 7-argument `PackConstructor.create` (no `hidden` flag), `mods.toml` ranges Forge `[40,)`, Lost Cities `[1.18,)`, Create `[0.5.0,)`, pack format 8 (also `lcmt_compat`), same 4-palette overlay. Root `settings.gradle` includes it. Every block id in the data exists in vanilla 1.18.2 (checked by list, not in game).
+  Proof: `gradlew --no-parallel :common:test :targets:forge-1.18.2:build` green (JDK 21 for Gradle, Java 17 toolchain, `CI=1`); jar `create-lost-cities-subways-1.18.2-1.1.3.jar` holds 114 files, 8 classes.
+  Gradle note: without `--no-parallel` ForgeGradle fails on 1.18.2 ("project services has been closed" in the toolchain spec, then a broken MCP setup). Older ForgeGradle (6.0.20, 6.0.30) does not work with Gradle 8.14, so the version stays `6.0.+`.
+  Not checked: pack format 8 vs 9 for data packs on 1.18.2, Forge 40.3.0 `AddPackFindersEvent` pack registration at runtime, Create 1.18.2 mod id and range, `minecraft` range in `mods.toml` (none), `ChunkCleanupListener` not present, everything in game.
+- Next: Step 7 (release chain, test all in game, README table, CHANGELOG, descriptions). Open a new chat and type "continue".
 
 ## Step 5: Forge 1.19.2
 - [x] Forge 1.19.2 BUILT (UNVERIFIED in game): `targets/forge-1.19.2` (Forge 1.19.2-43.4.0, ForgeGradle 6, Java 17, Lost Cities 1.19.2 from CurseMaven file 5627001). Copy of `forge-1.20.1` with: `Registry.DIMENSION_REGISTRY` / `Registry.BLOCK` instead of `Registries` / `BuiltInRegistries`, `player.level` field, pack registration through the Forge 43 `BiConsumer` repository source with `PathPackResources(name, path)` (shared `registerPack` helper), `mods.toml` ranges Forge `[43,)`, Lost Cities `[1.19,)`, Create `[0.5.0,)`, pack format 9 (also for the `lcmt_compat` override), same 4-palette overlay as 1.20.1. Root `settings.gradle` includes it.
@@ -57,8 +64,8 @@ Done when: PLAN.md "Risks" lists, for every row of the target table, what the ja
 - [ ] Step 2: shared layout for data and per-loader Java, without breaking `mc_1211` and `mc_1201`
 - [x] Step 3: NeoForge 26.x (built, untested)
 - [ ] Step 4: Fabric (26.3 built; open: 26.2, 1.21.8, 1.21.10, 1.21.11, 1.20.1)
-- [ ] Step 5: Forge 1.19.2 (`mc_1192`)
-- [ ] Step 6: Forge 1.18.2 (`mc_1182`)
+- [x] Step 5: Forge 1.19.2 (built, untested)
+- [x] Step 6: Forge 1.18.2 (built, untested)
 - [ ] Step 7: test all in game, README version table, CHANGELOG, descriptions with the download notes, release
 
 ## Open by hand (Chris)

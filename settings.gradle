@@ -7,3 +7,9 @@ pluginManagement {
 plugins {
     id 'org.gradle.toolchains.foojay-resolver-convention' version '0.9.0'
 }
+
+rootProject.name = 'create-lost-cities-subways'
+
+// common: all data and the Minecraft-free code, with the tests. Each target builds one jar.
+include 'common'
+include 'targets:neoforge-1.21.1'

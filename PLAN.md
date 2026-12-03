@@ -1,107 +1,105 @@
-# PLAN: Create: Lost Cities Subways - hotfix 1.1.3
+# PLAN: Create: Lost Cities Subways - ports to more versions and loaders
 
-Updated: 2026-12-02
+Updated: 2026-12-03
+The hotfix plan for 1.1.3 (finished, released) is in the git history of this file.
 
 ## Goal
-Players of the mod (about 16,700 downloads) get working subway ramps: the track runs from the
-surface station down into the tunnel without holes, missing blocks or flooding. The LCMT confusion
-and the leftover debug code are cleaned up. Same fix for NeoForge 1.21.1 and Forge 1.20.1.
+Players of Create and The Lost Cities get the subway mod on every Minecraft version and loader where
+Create with trains and The Lost Cities both exist, from 1.18.2 upward. Each port has the same content as 1.1.3.
 
-## Version 1
-- Both ramp parts (`rails_down1` = 6 blocks down, `rails_down2` = 12 blocks down) are rebuilt:
-  closed floor, walls and roof, water-tight, and continuous Create track on the slope.
-- The same fixed ramps are used in the LCMT compatibility pack.
-- No more invisible `structure_void` blocks placed into tunnels by the `railmain` setting.
-- Dead code removed, build works on this PC.
-- An automatic check that fails when a part uses a block that is missing in its palette, or when a
-  ramp has no continuous track. It runs with one command and is not part of the released jar.
-- Release 1.1.3 for both versions with changelog.
+## Briefing (confirmed with Chris, 2026-12-03)
+1. For whom: players who run Create and The Lost Cities on any of the versions below.
+2. Problem: today only NeoForge 1.21.1 and Forge 1.20.1 exist; `mc_1182` and `mc_1192` hold old code without the 1.1.3 fixes.
+3. Version 1: one jar per row of the table, same content as 1.1.3 (ramps, parts, part check, release chain).
+4. Not building: train-ready ramps, new features.
 
-## Out of scope
-- The new standalone subway mod (planned separately afterwards).
-- Smooth curved slopes (Create "bezier" track that needs Java code) - belongs to the new mod.
-- brita-cities, new station designs, sewers.
-- Removing the autoloader or spawn director (players may rely on them).
-- Uploading to CurseForge/Modrinth and changing the CurseForge "Relations" tab (Chris does that).
+## Target table (read from CurseForge and Modrinth, 2026-12-03)
+| Minecraft | Loader | Create | Lost Cities | Status |
+|---|---|---|---|---|
+| 1.18.2 | Forge | Create | yes | port from old `mc_1182` |
+| 1.19.2 | Forge | Create | yes | port from old `mc_1192` |
+| 1.20.1 | Forge | Create | yes | DONE (1.1.3) |
+| 1.21.1 | NeoForge | Create | yes | DONE (1.1.3) |
+| 26.1.2, 26.2, 26.3 | NeoForge | Create: Adapted | yes | new |
+| 26.2, 26.3 | Fabric | Create Fly | yes (Fabric build by McJty) | new (26.1.2 dropped: no Lost Cities Fabric build) |
+| 1.21.8 | Fabric | Create Fly | unofficial port by Sunshainy (1.2.0, MIT) | new |
+| 1.21.10, 1.21.11 | Fabric | Create Fly | unofficial port by Sunshainy | new |
+| 1.20.1 | Fabric | Create Fabric (official fork) | unofficial port by Sunshainy | new; Create train content UNVERIFIED |
 
-## Assumptions
-- The ramp keeps the Lost Cities geometry: 1 block up per block forward, like the original
-  minecart ramps (Lost Cities fixes the height difference per chunk at 6 or 12 blocks).
-- Create's straight slope track (`shape=ae/aw`) is used on the slope; the look of the tunnel
-  (quartz, glass roof) stays close to the current style.
-- Version number 1.1.3 for both loaders.
-- Testing happens in the instances `Create Cities 1.21.1` and `Create Cities 1.20.1` with a new
-  world; the mod jar there is replaced only after asking and only when the game is closed.
+Dropped (Chris, 2026-12-03): Fabric 1.21.1 (only the unofficial Create UfoPort exists, one more unofficial port is not worth supporting);
+NeoForge 1.21.8-1.21.11 (no Create, no official Lost Cities); Fabric 1.19.2 and 1.18.2 (Create Fabric exists there, Lost Cities Fabric does not);
+1.18.1 and older (no Create trains, not checked).
+Fabric Lost Cities for 1.20 to 1.21.11 is the unofficial port, its description needs a note like the Create port notes (Chris, 2026-12-03).
+Fabric train check (2026-12-03, web only): Create Fabric lists 1.18.2/1.19.2/1.20.1, Create Fly 1.21.8 to 26.3. That both contain trains and
+`create:track` with `shape=ae/aw` is UNVERIFIED until step 1 reads the jars.
 
-## Technical decisions
-- Ramp parts stay data files (no Java) so the hotfix stays small and safe.
-- The part check is a JUnit test under `src/test` (test-only dependency, never in the jar), run with
-  `gradlew test`. It reads every part and palette JSON of both packs.
-- `railmain` is pointed at a palette entry with a real block that blends into the tunnel floor,
-  so Lost Cities no longer writes `structure_void` into the world.
-- `org.gradle.java.home` in `gradle.properties` points to an existing JDK 21 (`jdk-21.0.12.1`).
-- Unused classes removed: `AutoloaderConfig`, `AutoloaderConfigNew`, `ConfigFileWatcher`,
-  `DimensionManager`, and the editor lock file `.LCKLostCitiesAutoloaderMod.java~`.
-- `ChunkCleanupListener` keeps working but logs a failure once instead of hiding it.
-- 1.21.1 (`mc_1211`) is fixed first, then the same data changes go to `mc_1201`.
+## Decisions (Chris)
+- Create: Adapted is not on Modrinth (UNVERIFIED), Create Fly is not on CurseForge for all versions (UNVERIFIED).
+  Like TACZ Reforged: the description says in a note which site to download that Create port from.
+- Order: 26.x first (NeoForge, then Fabric), then 1.19.2, then 1.18.2.
+- "Build all first, test at the end": each port stays "built, untested" in `TASKS.md` until tested in game.
 
-## Risks and unknowns
-- UNVERIFIED: whether a Create train drives over the hard kink between flat track and slope
-  track (Create normally wants a curved transition). Tested first, in Step 2. If trains derail or
-  stop, the ramp stays walkable and visually complete, and train-ready ramps move to the new mod.
-- UNVERIFIED: whether Lost Cities' mirroring (ramps facing east) turns `ae` into `aw` correctly
-  for Create track. Tested in both directions.
-- UNVERIFIED: the "rarecity profile does not work" report on 1.20.1 - checked in Step 5, fixed only
-  if it is small.
-- The railway parts come from DeceasedCraft (DCTweaks). Permission and the LICENSE/MIT mismatch are
-  Chris's decision; the rebuilt ramps are new work.
+## Scope
+- Data (parts and palettes) is shared. Java (`TrackMirrorListener`, `TrackShapeFix`, autoloader) is per loader.
+- Each Minecraft version and loader has its own branch; Fabric and NeoForge on the same version need loader in the name.
+- Release chain: the existing `release.yml` and hub (`createcities`), tags `v<version>+<minecraft_version>`.
 
-## Next version: train-ready ramps (planned 2026-12-02, after 1.1.3)
-Why: in 1.1.3 the ramps are walkable but Create trains cannot ride them (1:1 steps are too steep and the
-flat and slope track are not connected). Chris connected the track by hand with Create's track tool and got
-a working ramp, but the roof was in the way and the floor under the round curve was empty.
-What we learned (read from the saved world, New World 12, 2026-12-02):
-- A Create curve is stored in the two end track blocks (`Connections`: Starts, Normals, Axes, Positions, Material, Primary)
-  plus invisible `create:fake_track` helper blocks along the curve. Example: 13 blocks long, rising 7.
-- A code step could write the same data when a ramp generates (Java, NeoForge and Forge).
-Plan (to be refined with Chris before building):
-- New ramp geometry around one gentle curve (about 13 blocks for 6 up, a longer one for 12 up): floor filled
-  under the curve, roof and walls following it with train headroom, closed and water-tight like 1.1.3.
-- Java places the track connection and the helper blocks after the chunk is generated (the same queue as
-  `TrackMirrorListener`, never inside the chunk load event: that deadlocked world loading).
-- Mirrored ramps must work too. Tests: part check, a unit test for the curve data, a real train ride in game.
-- Risks: Create's internal classes differ per version (1.21.1 and 1.20.1); the 12-block ramp may need two curves.
-- Alternative: leave it to the new standalone subway mod (the original plan).
+## Risks and unknowns (all UNVERIFIED until checked)
+- Create: Adapted and Create Fly are unofficial ports: are the track block ids and `shape=ae/aw` the same? Checked first, from the real jars.
+- Create: Adapted needs the official Create jar in a separate folder; test setup and description note must say so.
+- Does one jar cover 26.1.2, 26.2 and 26.3, or does each need its own build?
+- Fabric has no NeoForge events: the chunk listener needs another way; fallback is a data-only port without the ramp mirror fix.
+- Lost Cities API and parts format on 26.x and on 1.18.2/1.19.2 (older parts format?).
+- 1.18.2 and 1.19.2: Java 17 and old Forge; the old branches may not build today.
+- Dungeon Config / Almanac: not part of this task (no new features).
 
-## Release (how `fallout-gunpack` does it, to be copied for this mod)
-- A GitHub Actions workflow `release.yml` builds all jars and uploads them with `mc-publish` to CurseForge,
-  Modrinth and the GitHub release; the tag decides release, beta or alpha.
-- README has a version table, CHANGELOG follows Keep a Changelog, uploads share one naming scheme.
-- Chris checks both sites and says OK before the tag is pushed. Nothing is published without that OK.
+## Step 1 findings (jars read 2026-12-03, from `C:\Users\Britakee\Downloads`, nothing run in game)
+Read: Create Fly 26.3 and 1.21.8, Create: Adapted 26.3, Create Fabric 1.20.1 (6.0.8.1), Create Forge 1.18.2 and 1.19.2 (0.5.1.i),
+Lost Cities NeoForge 26.3, Fabric 26.3 (McJty), Fabric 1.21.8 and 1.20.1 (Sunshainy 1.2.0).
+- Trains and track: all six Create jars contain `TrackBlock`, `TrackShape` with the same shapes (`XO, ZO, PD, ND, AE, AW, AN, AS, TE..., CR_*`) and `Train`.
+  Blockstates `create:track` use `shape=...,turn=...,waterlogged=...` (checked in Fly 26.3, Fly 1.21.8, Forge 1.19.2/1.18.2, Fabric 1.20.1; Adapted has no blockstate files, its assets are external).
+  So the parts' `create:track` entries with `shape=ae/aw` can stay as they are (block ids from the blockstate list; not yet placed in game).
+- Mod id is `create` in Create Fly and Create: Adapted too, so our dependency id `create` stays; only the download site differs.
+  Package names differ (Fly: `com.zurrtum.create`, others `com.simibubi.create`). Our Java imports no Create class and only uses the id `create:track`
+  (grep of `src/main/java`), so the ports do not depend on these packages.
+- Lost Cities: all four jars hold the same part names and folders (`data/lostcities/lostcities/parts`, `palettes`, with `rails_down1/2`), the same API classes
+  (`LostCityEvent` with `PostGenCityChunkEvent` etc.). Only the tag folder differs: `tags/block` on 26.x, `tags/blocks` on 1.20.1 and 1.21.8.
+- One jar per Minecraft version: Create Fly 26.3 needs `minecraft >=26.3 <26.4`, Adapted `[26.3]`, Lost Cities `26.3`, Java >= 25 on 26.x.
+  Lost Cities Fabric 1.21.8 is built for `1.21.5-1.21.8` (Java 21), 1.20.1 for `1.20-1.20.1` (Java 17).
+  So 26.1.2, 26.2 and 26.3 are probably separate builds (not checked for 26.1.2 and 26.2, no jars read).
+- Second batch (read 2026-12-03): Lost Cities Forge 1.18 (5.3.29, Forge >= 40.1.50) and 1.19 (6.2.2, Forge >= 43.1.30), NeoForge 26.1.2 (10.0.8) and 26.2 (11.0.5),
+  Fabric 26.2 (11.0.5), Sunshainy Fabric 1.21.9-1.21.11 (1.2.0, Java 21); Create Fly 1.21.10, 1.21.11, 26.1.2, 26.2; Create: Adapted 26.1.2, 26.2.
+  - Part format is the same in Lost Cities 1.18, 1.19 and 26.3 (`xsize`, `zsize`, `refpalette`, `slices`), `rails_down1/2` exist everywhere, `LostCityEvent` exists everywhere.
+    Our palette files (`name`, `palette` with `char` and `block`) therefore can stay one shared data set.
+  - Create Fly and Create: Adapted have trains and `TrackShape` in all four new jars. Every Create build is pinned to one Minecraft version
+    (Fly 26.1.2 `>=26.1 <26.2`, 26.2 `>=26.2 <26.3`, 1.21.10 and 1.21.11 separate files; Adapted 26.1.2 `[26.1.2]`, 26.2 `[26.2]`), Java 25 on 26.x, Java 21 on 1.21.x.
+    So our jars are one per Minecraft version, too, even if the code is the same.
+  - Lost Cities for Fabric 26.1.2 does not exist on CurseForge (Chris's filter check, 2026-12-03; Modrinth not checked): Fabric 26.1.2 is dropped.
+  - Sunshainy's 1.21.9-1.21.11 jar covers 1.21.10 and 1.21.11 in one file; the two copies in Downloads are byte-identical (same hash).
+- Still UNVERIFIED: loader events for the chunk listener on Fabric (`TrackMirrorListener` uses NeoForge/Forge events), the Forge 1.18/1.19 jar's exact Minecraft range
+  (Forge 40 and 43 are 1.18.2 and 1.19.2 by my knowledge, not read from the jar), everything in game.
 
-## Steps
-Progress is not tracked here, only in `TASKS.md`.
+## Shared layout (Step 2, proposed 2026-12-03, waiting for Chris's OK)
+Today: one branch per Minecraft version (`mc_1211`, `mc_1201`), each with its own copy of data and Java; they already differ in 28 files
+(build files, pack formats, 4 palette files, listener imports). With about 17 jars this would drift: every ramp fix would need 17 merges.
+Facts: the parts and palettes are the same everywhere (Step 1). The Java is 1319 lines; only `TrackShapeFix` and `LcmtFileNames` use no Minecraft or loader class.
+The rest uses NeoForge/Forge events, config and `ModList` (and Minecraft names that change between versions, UNVERIFIED for 26.x).
+Proposal (one new branch `multi`, cut from `mc_1211`; `mc_1211` and `mc_1201` stay untouched until `multi` builds the same jars):
+- `common/`: all data (parts, palettes, packs, pack metadata with placeholders per version), `TrackShapeFix`, `LcmtFileNames`, and the tests (part check, shape fix).
+  One place for every ramp fix.
+- `targets/<loader>-<minecraft>/`: one small Gradle project per jar with only the loader glue (mod entry, config, chunk and tick listener, `ModList` check).
+  Targets that share a Minecraft version and loader family share one source folder where the code compiles unchanged (for example Fabric 1.21.10 and 1.21.11).
+- One release per mod version with all jars (hub tag without `+<minecraft>`, as the release template allows); old tags stay.
+- Each jar keeps its dependency note per site (Create / Create Fly / Create: Adapted, Lost Cities or its unofficial Fabric port).
+- Order inside Step 2: first move `mc_1211` into `common` + `targets/neoforge-1.21.1`, prove the jar is identical in data and tests are green, then `mc_1201`, then the new targets.
+- Risk: three build plugins (NeoForge, Fabric Loom, Forge) and Java 17, 21, 25 in one repository; a change on one target must not break the others (CI builds all).
+- Alternative if this grows too heavy: keep the branch-per-version model and add a script that copies `common/` data into every branch.
 
-### Step 1: Automatic part check
-- Goal: `gradlew test` checks all parts and palettes; it fails today on the two ramps.
-- Done when: the test runs with one command and reports exactly the broken ramps.
-
-### Step 2: Rebuild the 6-block ramp (rails_down1)
-- Goal: new `rails_down1` with closed tunnel and slope track, in core and LCMT pack.
-- Done when: the check passes for it, and in a new 1.21.1 world the ramp shows continuous track,
-  no holes, no water, in both directions; a train test result is written down.
-
-### Step 3: Rebuild the 12-block ramp (rails_down2)
-- Goal: same for `rails_down2`.
-- Done when: the check passes for all parts, and in-game the full descent surface -> tunnel looks
-  complete in both directions.
-
-### Step 4: railmain fix and code cleanup
-- Goal: no `structure_void` written into tunnels, dead code gone, build works on this PC.
-- Done when: `gradlew build` and `gradlew test` pass, and a tunnel with fewer than 3 rails shows no
-  invisible blocks in-game.
-
-### Step 5: Port to 1.20.1 and release prep
-- Goal: same fixes on `mc_1201`, version 1.1.3 on both branches, changelog written.
-- Done when: both jars build, both instances generate the fixed ramps, and Chris has a short note
-  for the CurseForge "Relations" change (LCMT -> optional).
+## Steps (progress only in `TASKS.md`)
+1. Research: read the real jars of Lost Cities, Create: Adapted and Create Fly (ids, parts format, events). Write the findings and the jar-per-version answer here.
+2. Common base: decide the shared layout (data in one place, per-loader Java) without breaking `mc_1211` and `mc_1201`.
+3. NeoForge 26.x (one or three jars).
+4. Fabric 26.x (one or three jars).
+5. Forge 1.19.2 (`mc_1192`).
+6. Forge 1.18.2 (`mc_1182`).
+7. Test all in game (new worlds, both mirror directions, with and without LCMT), fix, then README version table, CHANGELOG, descriptions with the download notes, release.

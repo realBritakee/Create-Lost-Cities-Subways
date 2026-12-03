@@ -1,11 +1,18 @@
 # TASKS
 
-Status: branch `multi`, Step 2 in progress: `common/` + `targets/neoforge-1.21.1` built and committed; next `mc_1201` -> `targets/forge-1.20.1`
+Status: branch `multi`, Step 2 done, Step 3 (NeoForge 26.1.2, 26.2, 26.3) BUILT, untested in game; next Step 4 (Fabric)
 Task: Ports to more Minecraft versions and loaders (see PLAN.md for the target table). 1.1.3 is released on `mc_1211` and `mc_1201`.
 Updated: 2026-12-03
 Mode: "build all first, test at the end": each port stays "built, untested" until tested in game.
 
-## Current step: Step 2, shared layout (design only, no code yet)
+## Current step: Step 3 done (built, untested in game); Step 2 below is closed
+- [x] Step 3 BUILT (UNVERIFIED in game): `targets/neoforge-26.3` (NeoForge 26.3.0.119), `neoforge-26.2` (26.2.0.95), `neoforge-26.1.2` (26.1.2.130), ModDevGradle 2.0.149, Java 25 toolchain, no Parchment. One shared Java source folder (`neoforge-26.3/src/main/java`, the other two add it as `srcDir`); own `neoforge.mods.toml` and pack formats per target (data format read from the game jars: 26.1.2 = 101, 26.2 = 107, 26.3 = 121, set as `min_format`/`max_format`).
+  Code changes vs 1.21.1 (from the real 26.3 jar): `ResourceLocation` -> `Identifier`, `ChunkPos.x/z` -> `x()/z()`, `getMinBuildHeight/getMaxBuildHeight` -> `getMinY/getMaxY` (inclusive max, loop uses `<=`), `getSharedSpawnPos()` -> `getRespawnData().pos()`, `player.getServer()` -> `player.level().getServer()`, `teleportTo` with `Set.of()` and `true`, `ModConfig.Type.COMMON` -> `STARTUP` (config file name may change, UNVERIFIED).
+  Proof: `gradlew :common:test :targets:neoforge-26.1.2:build :targets:neoforge-26.2:build :targets:neoforge-26.3:build` green (run with JDK 21 and `CI=1`; the Java 25 toolchain is found by Gradle); each jar holds the same files as the 1.21.1 jar except `mods.toml`.
+  Not checked: ChunkCleanupListener and LCMT compat pack format (`pack_format` 15 in `common`) on 26.x, `min_format`/`max_format` integer form, Lost Cities and Create: Adapted version ranges in `neoforge.mods.toml` (loose `[1,)` / `[0.5.1,)`), everything in game.
+- Next: Step 4 (Fabric). Open a new chat and type "continue".
+
+## Step 2 (closed): shared layout
 Done when: Chris approves the layout in PLAN.md "Shared layout" (one branch `multi` with `common/` plus `targets/`, or keep one branch per version). Then Step 2 moves `mc_1211` into the new layout with identical data and green tests.
 - [x] Step 1 closed (research below, proof in PLAN.md "Step 1 findings" and "Second batch").
 - [x] Chris approved the layout (2026-12-03): branch `multi`, `common/` + `targets/`, one release with all jars.
@@ -28,7 +35,7 @@ Done when: PLAN.md "Risks" lists, for every row of the target table, what the ja
 
 ## Next steps (from PLAN.md)
 - [ ] Step 2: shared layout for data and per-loader Java, without breaking `mc_1211` and `mc_1201`
-- [ ] Step 3: NeoForge 26.x
+- [x] Step 3: NeoForge 26.x (built, untested)
 - [ ] Step 4: Fabric (26.2, 26.3, 1.21.8, 1.21.10, 1.21.11, 1.20.1)
 - [ ] Step 5: Forge 1.19.2 (`mc_1192`)
 - [ ] Step 6: Forge 1.18.2 (`mc_1182`)

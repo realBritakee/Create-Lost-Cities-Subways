@@ -1,6 +1,6 @@
 # TASKS
 
-Status: branch `multi`, Step 2 done, Step 3 (NeoForge 26.1.2, 26.2, 26.3) BUILT, untested in game; next Step 4 (Fabric)
+Status: branch `multi`, Step 2 done, Step 3 (NeoForge 26.1.2, 26.2, 26.3) BUILT, untested in game; Step 4 (Fabric): 26.3, 26.2, 1.21.11, 1.21.10, 1.21.8 and 1.20.1 BUILT (untested in game), Step 4 only needs the release chain (Step 7)
 Task: Ports to more Minecraft versions and loaders (see PLAN.md for the target table). 1.1.3 is released on `mc_1211` and `mc_1201`.
 Updated: 2026-12-03
 Mode: "build all first, test at the end": each port stays "built, untested" until tested in game.
@@ -11,6 +11,20 @@ Mode: "build all first, test at the end": each port stays "built, untested" unti
   Proof: `gradlew :common:test :targets:neoforge-26.1.2:build :targets:neoforge-26.2:build :targets:neoforge-26.3:build` green (run with JDK 21 and `CI=1`; the Java 25 toolchain is found by Gradle); each jar holds the same files as the 1.21.1 jar except `mods.toml`.
   Not checked: ChunkCleanupListener and LCMT compat pack format (`pack_format` 15 in `common`) on 26.x, `min_format`/`max_format` integer form, Lost Cities and Create: Adapted version ranges in `neoforge.mods.toml` (loose `[1,)` / `[0.5.1,)`), everything in game.
 - Next: Step 4 (Fabric). Open a new chat and type "continue".
+
+## Step 4 (in progress): Fabric
+Chris decided (2026-12-03): Fabric gets the full feature set (autoloader, custom spawn, ghost cleanup, mirror fix), start with 26.3, then the rest.
+- [x] Fabric 26.3 BUILT (UNVERIFIED in game): `targets/fabric-26.3` (Loom 1.19.7, loader 0.20.1, Fabric API 0.168.0+26.3, Java 25). Own Gradle build in `fabric/` (own wrapper, Gradle 9.8.2) because Loom needs Gradle 9.8 and ForgeGradle needs 8.x; it includes `../targets/fabric-26.3`, data comes from `common/`. The root build does not include Fabric targets.
+  Glue code: `ModInitializer`, Fabric API events (`ServerChunkEvents.CHUNK_LOAD`, `ServerTickEvents.END_SERVER_TICK`, `ServerPlayConnectionEvents.JOIN`, `ServerLifecycleEvents.SERVER_STARTING`, `ServerLevelEvents.LOAD`), built-in packs via `ResourceLoader.registerBuiltinPack` (signatures read from the real jars with javap). Own tiny config `config/create_cities_subways-common.toml` (same keys, defaults and comments as the NeoForge config; `AutoloaderConfigSimple`).
+  Proof: `fabric/gradlew :fabric-26.3:test :fabric-26.3:build` green with JDK 25 and `CI=1` (2 config tests, 0 failures); jar holds 115 files, `fabric.mod.json`, same data and the 3 resource packs as the NeoForge jars.
+  Not checked: Lost Cities Fabric mod id (`lostcities` assumed) and whether `mcjty.lostcities.setup.Config` / `config/lostcities/common.toml` exist the same on Fabric (the autoloader reflects on them), Create Fly mod id `create`, built-in pack path `resourcepacks/<name>`, `minecraft` range `26.3.*`, pack format 121 for the packs, everything in game.
+- [x] Fabric 26.2 BUILT (UNVERIFIED in game): `targets/fabric-26.2` (Fabric API 0.161.0+26.2, loader 0.20.1, Java 25), copy of 26.3 with `minecraft` range `26.2.*` and pack format 107; added to `fabric/settings.gradle`. Proof: `fabric/gradlew :fabric-26.2:test :fabric-26.2:build` green (JDK 25, `CI=1`). The code compiled unchanged against 26.2. Duplicated Java with 26.3 for now (like Forge); could become a shared srcDir later.
+- [x] Fabric 1.21.11 BUILT (UNVERIFIED in game): `targets/fabric-1.21.11` (Fabric API 0.141.6+1.21.11, Java 21, Loom plugin `fabric-loom` with Mojang mappings, `modImplementation`). Code changes vs 26.3: `ServerLevelEvents` -> `ServerWorldEvents`, `CHUNK_LOAD` lambda has 2 args (no `generated`), `ChunkPos.x()/z()` -> fields `x`/`z`; `Identifier`, `ResourceLoader` and the rest compiled unchanged. Pack format 94 (data), `minecraft` range `~1.21.11`. Proof: `fabric/gradlew :fabric-1.21.11:build` green, jar 115 files. Not checked: pack format 94 vs 94.1, everything in game.
+- [x] Fabric 1.21.10 BUILT (UNVERIFIED in game): `targets/fabric-1.21.10` (Fabric API 0.138.4+1.21.10, Java 21). Not a plain copy of 1.21.11: it still uses `ResourceLocation` (Identifier came in 1.21.11) and the old resource API `ResourceManagerHelper.registerBuiltinResourcePack` + `ResourcePackActivationType` (signatures read with javap from the real jar). Pack format 88 verified from the game jar `version.json` (data 88.0; 1.21.11 = 94.1, 1.21.8 = 81). Proof: `fabric/gradlew :fabric-1.21.10:build` green, jar 115 files.
+- [x] Fabric 1.21.8 BUILT (UNVERIFIED in game): `targets/fabric-1.21.8` (Fabric API 0.136.1+1.21.8, Java 21), copy of 1.21.10 with one change: `getRespawnData().pos()` -> `getSharedSpawnPos()`. Pack format 81 (`pack_format`, read from the game jar). Proof: `fabric/gradlew :fabric-1.21.8:build` green, jar 115 files.
+- [x] Fabric 1.20.1 BUILT (UNVERIFIED in game): `targets/fabric-1.20.1` (Fabric API 0.92.12+1.20.1, Java 17, Create Fabric). Copy of 1.21.8 with the 1.20.1 API names (`new ResourceLocation(..)`, `getMinBuildHeight/getMaxBuildHeight`, `player.getServer()`, old `teleportTo`), plus the 1.20.1 palette overlay (`powered=false` / `structure_void`) from `forge-1.20.1` and pack format 15; `processResources` uses `DuplicatesStrategy.EXCLUDE` so the overlay wins. `ChunkCleanupListener` is included and compiles (Forge 1.20.1 has none: untested whether it is wanted there). Proof: `fabric/gradlew :fabric-1.20.1:test :fabric-1.20.1:build` green, jar 115 files, `station_staircase_palette.json` identical to the Forge 1.20.1 one. Not checked: Create Fabric mod id `create`, Lost Cities Fabric 1.20.1 id, everything in game.
+- Step 4 is complete (all 6 Fabric targets built, untested in game). Remaining: release chain in Step 7. Next: Step 5 (Forge 1.19.2). Open a new chat and type "continue".
+- [ ] Release chain: `fabric/` is a second Gradle build; `release.yml` / `make-dist.sh` must build both (Step 7).
 
 ## Step 2 (closed): shared layout
 Done when: Chris approves the layout in PLAN.md "Shared layout" (one branch `multi` with `common/` plus `targets/`, or keep one branch per version). Then Step 2 moves `mc_1211` into the new layout with identical data and green tests.
@@ -36,7 +50,7 @@ Done when: PLAN.md "Risks" lists, for every row of the target table, what the ja
 ## Next steps (from PLAN.md)
 - [ ] Step 2: shared layout for data and per-loader Java, without breaking `mc_1211` and `mc_1201`
 - [x] Step 3: NeoForge 26.x (built, untested)
-- [ ] Step 4: Fabric (26.2, 26.3, 1.21.8, 1.21.10, 1.21.11, 1.20.1)
+- [ ] Step 4: Fabric (26.3 built; open: 26.2, 1.21.8, 1.21.10, 1.21.11, 1.20.1)
 - [ ] Step 5: Forge 1.19.2 (`mc_1192`)
 - [ ] Step 6: Forge 1.18.2 (`mc_1182`)
 - [ ] Step 7: test all in game, README version table, CHANGELOG, descriptions with the download notes, release

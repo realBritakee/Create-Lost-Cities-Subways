@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "create_cities_subways",
+  "version": "${version}",
+  "name": "Create: Lost Cities Subways",
+  "description": "Replaces LostCities subways and railways with Create Mod tracks.",
+  "authors": ["Britakee Studio"],
+  "license": "All Rights Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["net.britakeestudio.createcities.autoloader.LostCitiesAutoloaderMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*",
+    "create": "*",
+    "lostcities": "*"
+  }
+}

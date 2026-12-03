@@ -1,0 +1,32 @@
+// Separate Gradle build for the Fabric targets: Fabric Loom needs Gradle 9.8+, ForgeGradle (the Forge targets) needs 8.x.
+// The target folders stay in targets/ like all others; the data comes from ../common.
+pluginManagement {
+    repositories {
+        maven { url = 'https://maven.fabricmc.net/' }
+        gradlePluginPortal()
+    }
+}
+
+plugins {
+    id 'org.gradle.toolchains.foojay-resolver-convention' version '0.9.0'
+}
+
+rootProject.name = 'create-lost-cities-subways-fabric'
+
+include 'fabric-26.3'
+project(':fabric-26.3').projectDir = file('../targets/fabric-26.3')
+
+include 'fabric-26.2'
+project(':fabric-26.2').projectDir = file('../targets/fabric-26.2')
+
+include 'fabric-1.21.11'
+project(':fabric-1.21.11').projectDir = file('../targets/fabric-1.21.11')
+
+include 'fabric-1.21.10'
+project(':fabric-1.21.10').projectDir = file('../targets/fabric-1.21.10')
+
+include 'fabric-1.21.8'
+project(':fabric-1.21.8').projectDir = file('../targets/fabric-1.21.8')
+
+include 'fabric-1.20.1'
+project(':fabric-1.20.1').projectDir = file('../targets/fabric-1.20.1')

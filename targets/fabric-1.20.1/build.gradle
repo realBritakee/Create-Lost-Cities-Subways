@@ -1,0 +1,52 @@
+plugins {
+    id 'java-library'
+    id 'fabric-loom' version '1.19.7'
+}
+
+version = mod_version
+group = mod_group_id
+
+base {
+    archivesName = "create-lost-cities-subways-fabric-1.20.1"
+}
+
+// Minecraft 1.20.1 needs Java 17.
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+dependencies {
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    mappings loom.officialMojangMappings()
+    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+}
+
+// Shared data and Minecraft-free code live in common/; they go into this jar as plain source folders.
+sourceSets.main.java { srcDir '../../common/src/main/java' }
+sourceSets.main.resources { srcDir '../../common/src/main/resources' }
+
+processResources {
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+    inputs.property 'version', project.version
+    filesMatching('fabric.mod.json') {
+        expand 'version': project.version
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+// Test of the Fabric-only config reader; never part of the released jar.
+dependencies {
+    testImplementation platform('org.junit:junit-bom:5.10.2')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+tasks.named('test', Test) {
+    useJUnitPlatform()
+    testLogging {
+        events 'failed'
+        exceptionFormat 'full'
+    }
+}

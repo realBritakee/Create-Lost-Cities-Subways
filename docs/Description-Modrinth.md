@@ -31,8 +31,8 @@ Differences to Description-Modrinth.md: the Almanac and dependency links.
 <details>
 <summary>Screenshots</summary>
 
-<p style="text-align:center" align="center"><img src="https://raw.githubusercontent.com/realBritakee/Create-Lost-Cities-Subways/mc_1211/docs/items/top-view.png" alt="Top view" width="100%"></p>
-<p style="text-align:center" align="center"><img src="https://raw.githubusercontent.com/realBritakee/Create-Lost-Cities-Subways/mc_1211/docs/items/underground-subway.png" alt="Underground subway" width="100%"></p>
+<p style="text-align:center" align="center"><img src="https://raw.githubusercontent.com/realBritakee/Create-Lost-Cities-Subways/multi/docs/items/top-view.png" alt="Top view" width="100%"></p>
+<p style="text-align:center" align="center"><img src="https://raw.githubusercontent.com/realBritakee/Create-Lost-Cities-Subways/multi/docs/items/underground-subway.png" alt="Underground subway" width="100%"></p>
 
 </details>
 
